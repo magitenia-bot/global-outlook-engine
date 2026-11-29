@@ -1,16 +1,37 @@
 {
-  "generated_at_utc": "2026-11-28T05:50:22+00:00",
+  "generated_at_utc": "2026-11-29T05:53:44+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 51,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 17,
+    "changed_requires_review": 6,
     "error": 15,
-    "unchanged": 93
+    "unchanged": 104
   },
-  "source_change_events_last_4d": 55,
+  "source_change_events_last_4d": 44,
   "source_changes_recent": [
+    {
+      "source_id": "src-jpm-weekly",
+      "checked_at_utc": "2026-11-29T05:53:31+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-07",
+      "checked_at_utc": "2026-11-29T05:53:31+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-al",
+      "checked_at_utc": "2026-11-29T05:53:31+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-amundi-monthly",
       "checked_at_utc": "2026-11-28T05:50:11+00:00",
@@ -297,108 +318,170 @@
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
-    },
-    {
-      "source_id": "src-blackrock-weekly",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-capitalgroup-outlook",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-outlook",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-bnp-monthly",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-blackrock-corporate-weekly",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly-fr",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-markets-weekly",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-2026-midyear",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-capital-2026-cma",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-07",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-coverage-mandg-outlook",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-ms",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-11-24T05:53:06+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
     }
   ],
-  "candidate_documents_total": 1553,
+  "candidate_documents_total": 1573,
   "candidate_documents_recent": [
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/uk/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "Deutsch",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/ch/de-ch/hintergrundanalysen/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/ch/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/se/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "Español",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/es/es/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/es/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/pt/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/no/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/lu/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "Italiano",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/it/prospettive/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/ie/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/is/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "Deutsch",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/de/de/hintergrundanalysen/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/de/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/fi/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/dk/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "Deutsch",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/at/de/hintergrundanalysen/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/at/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?%0Ableh%20%22%20canary=1uqonipuqjt&AdType=search&placementguid=pcse_UK_adv_FTA_USSC_rjpedhjbequacc-cm-rj45-1g0823&sf268832232=1&sf268832258=1&sf269315132=1&sf269458388=1&sf269458401=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-11-29T05:53:39+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "PIMCO",
       "candidate_title": "Tracciare la rotta per l’anno venturo: idee di investimento per il 2027",
@@ -2638,166 +2721,6 @@
       "source_page_url": "https://www.brookfield.com/2026-investment-outlook",
       "discovered_at_utc": "2026-11-13T18:49:44+00:00",
       "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/podcast/the-allocation",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/podcast/the-allocation",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/apac",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/apac",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/emea",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/emea",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/real-estate",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/real-estate",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/infrastructure",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/infrastructure",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/credit",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/credit",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/private-equity",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/private-equity",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/wealth",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/wealth",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/institutional",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/institutional",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "/institutional/insights-news/insights/outlook/2026/asset-backed-finance",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026/asset-backed-finance",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "Apollo In the News",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/news",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "AI's Labor Ambitions: Myth vs. Reality Sixty years after \"cybernation\" sparked fears of mass unemployment, AI raises the same question: will it fundamentally displace human labor, or reshape it?",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/2026/05/ai-labor-ambitions-separating-myth-from-reality",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "Torsten Slok's Mid-Year Outlook Apollo Chief Economist Torsten Slok outlines the key macro dynamics shaping the landscape, from the AI boom to the industrial renaissance and policy.",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/the-view-from-apollo/2026/06/2026-mid-year-outlook",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "Insights",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "Apollo's Differentiated Strategy Marc Rowan on how Apollo’s differentiated strategy was built for this moment.",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/2025/05/marc-rowan-barrons",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Apollo Global Management",
-      "candidate_title": "Source institutional research registry",
-      "candidate_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "source_page_url": "https://www.apollo.com/institutional/insights-news/insights/outlook/2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "KKR",
-      "candidate_title": "Macro Insights Flash Macro: U.S. FOMC September 2026 LEARN MORE",
-      "candidate_url": "https://www.kkr.com/insights/flash-macro-fomc-update-september-2026",
-      "source_page_url": "https://www.kkr.com/insights/in-brief-outlook-2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "KKR",
-      "candidate_title": "Macro Insights 2026 KKR Insurance CIO Survey October 2026 LEARN MORE",
-      "candidate_url": "https://www.kkr.com/insights/2026-insurance-cio-survey",
-      "source_page_url": "https://www.kkr.com/insights/in-brief-outlook-2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "KKR",
-      "candidate_title": "Macro Insights Thoughts from the Road: Europe and Asia October 2026 LEARN MORE",
-      "candidate_url": "https://www.kkr.com/insights/2026-europe-asia-thoughts-from-the-road",
-      "source_page_url": "https://www.kkr.com/insights/in-brief-outlook-2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "KKR",
-      "candidate_title": "Read the Full Outlook",
-      "candidate_url": "https://www.kkr.com/content/dam/kkr/insights/pdf/2026-outlook-high-grading.pdf",
-      "source_page_url": "https://www.kkr.com/insights/in-brief-outlook-2026",
-      "discovered_at_utc": "2026-11-13T18:49:44+00:00",
-      "review_status": "candidate_unverified"
     }
   ],
   "views_already_recorded": 129,
