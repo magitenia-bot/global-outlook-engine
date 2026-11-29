@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-29T10:57:58.678030+00:00",
+  "utc": "2026-11-29T13:07:41.346044+00:00",
   "issues": [
     {
       "manager": "Ninety One",
@@ -14,6 +14,13 @@
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "manager": "Amundi",
+      "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+      "category": "other_error",
+      "http_code": 502,
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "manager": "Morgan Stanley Investment Management",
