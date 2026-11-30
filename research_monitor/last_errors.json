@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-30T11:18:58.605033+00:00",
+  "utc": "2026-11-30T13:29:40.311331+00:00",
   "issues": [
     {
       "manager": "Ninety One",
@@ -42,6 +42,20 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "source_url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+      "category": "other_error",
+      "http_code": 404,
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "source_url": "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/",
+      "category": "other_error",
+      "http_code": 404,
+      "message": "HTTP Error 404: Not Found"
     }
   ]
 }
