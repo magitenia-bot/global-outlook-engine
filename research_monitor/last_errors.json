@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-03T14:21:54.766221+00:00",
+  "utc": "2026-12-03T18:05:40.191322+00:00",
   "issues": [
     {
       "manager": "Ninety One",
@@ -14,13 +14,6 @@
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "manager": "Amundi",
-      "source_url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
-      "category": "other_error",
-      "http_code": 404,
-      "message": "HTTP Error 404: Not Found"
     },
     {
       "manager": "Morgan Stanley Investment Management",
