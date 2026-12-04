@@ -1,16 +1,86 @@
 {
-  "generated_at_utc": "2026-12-02T05:57:56+00:00",
+  "generated_at_utc": "2026-12-04T05:02:03+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 51,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 18,
+    "changed_requires_review": 13,
     "error": 17,
-    "unchanged": 90
+    "unchanged": 95
   },
-  "source_change_events_last_4d": 20,
+  "source_change_events_last_4d": 27,
   "source_changes_recent": [
+    {
+      "source_id": "src-capitalgroup-outlook",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-invesco-outlook",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-statestreet-markets",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-weekly-us",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-markets-weekly",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-invesco-2026-midyear",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-07",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-04",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-07",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-al",
+      "checked_at_utc": "2026-12-04T05:01:49+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-blackrock-weekly",
       "checked_at_utc": "2026-12-02T05:57:41+00:00",
@@ -129,31 +199,34 @@
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
-    },
-    {
-      "source_id": "src-jpm-weekly",
-      "checked_at_utc": "2026-11-29T05:53:31+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-07",
-      "checked_at_utc": "2026-11-29T05:53:31+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-11-29T05:53:31+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
     }
   ],
-  "candidate_documents_total": 1624,
+  "candidate_documents_total": 1627,
   "candidate_documents_recent": [
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "Remembering Warren Buffett through his most important investment lessons",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/what-warren-buffett-says-and-does-when-markets-fall",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-04T05:01:58+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "State Street Investment Management",
+      "candidate_title": "Read more",
+      "candidate_url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "source_page_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "discovered_at_utc": "2026-12-04T05:01:58+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Il punto di vista degli investitori sulla sostenibilità, sull’IA e altro arrow_forward",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/top-esg-investment-themes-and-more.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-04T05:01:58+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "Allianz Global Investors",
       "candidate_title": "Daniel Ha",
@@ -2527,30 +2600,6 @@
       "candidate_title": "English",
       "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
       "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Invesco",
-      "candidate_title": "Markets and Economy Why the AI story may be stronger than skeptics think November 16, 2026",
-      "candidate_url": "https://www.invesco.com/us/en/insights/why-ai-story-stronger-than-skeptics-think-stock-markets.html",
-      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity International",
-      "candidate_title": "Bulls, bears and bond yields",
-      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/bulls-bears-and-bond-yields",
-      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BlackRock",
-      "candidate_title": "Download full commentary (PDF)",
-      "candidate_url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261116-ai-looking-beyond-the-buildout.pdf",
-      "source_page_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
       "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
     }
