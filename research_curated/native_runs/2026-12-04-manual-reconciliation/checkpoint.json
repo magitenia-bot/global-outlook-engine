@@ -537,7 +537,7 @@
       "new_views": 0
     }
   ],
-  "next": "Complete full original document and archive review, including 25 remaining managers and aggregators. No publish until all required coverage documented.",
+  "next": "Complete 30 official source archive reviews and aggregators; publication blocked by incomplete coverage.",
   "research_candidates": [
     {
       "manager": "Amundi",
@@ -582,6 +582,35 @@
       "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/investment-outlook/",
       "observations": [],
       "status": "candidate_located_not_read_full; may predate cutoff"
+    }
+  ],
+  "current_run_evidence": [
+    {
+      "manager": "Amundi",
+      "date": "2026-12-01",
+      "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "text": "Near-term USD support, persistent inflation, tightening central banks, selective risk outlook.",
+      "status": "read"
+    },
+    {
+      "manager": "BlackRock",
+      "date": "2026-12-01",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+      "text": "US growth around 2%, favors short and medium US Treasury over 6–12 months, selective AI adoption.",
+      "status": "read"
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "date": "2026-12-02",
+      "url": "https://am.gs.com/en-nl/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+      "text": "Selective quality credit, EM, essential infrastructure and diversification beyond AI.",
+      "status": "read"
+    },
+    {
+      "manager": "Vontobel Asset Management",
+      "date": "2026-12-03",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+      "status": "lead_only_team_scope_uncertain"
     }
   ]
 }
