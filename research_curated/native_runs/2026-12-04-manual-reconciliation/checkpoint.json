@@ -378,33 +378,37 @@
   "managers": [
     {
       "manager": "BlackRock",
-      "status": "original_document_read_archive_review_incomplete",
+      "status": "original_read_pending_dedup; interactive tactical table not read",
       "new_views": 0,
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
       "document_date": "2026-12"
     },
     {
       "manager": "J.P. Morgan Asset Management",
-      "status": "not_consulted",
-      "new_views": 0
+      "status": "candidate_located_not_read_full; may predate cutoff",
+      "new_views": 0,
+      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/investment-outlook/",
+      "document_date": "2026-11"
     },
     {
       "manager": "Amundi",
-      "status": "original_document_read_archive_review_incomplete",
+      "status": "original_read_pending_dedup",
       "new_views": 0,
       "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
       "document_date": "2026-12-01"
     },
     {
       "manager": "PIMCO",
-      "status": "not_consulted",
-      "new_views": 0
+      "status": "candidate_located_not_read_full",
+      "new_views": 0,
+      "url": "https://www.pimco.com/us/en/insights/frances-fiscal-strains-a-european-test-of-a-global-challenge",
+      "document_date": "2026-12-01"
     },
     {
       "manager": "Goldman Sachs Asset Management",
-      "status": "original_document_read_archive_review_incomplete",
+      "status": "original_read_pending_dedup",
       "new_views": 0,
-      "url": "https://am.gs.com/en-us/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+      "url": "https://am.gs.com/en-nl/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
       "document_date": "2026-12-02"
     },
     {
@@ -533,7 +537,7 @@
       "new_views": 0
     }
   ],
-  "next": "Complete official archive review for first group, JP Morgan and PIMCO, remaining 25 managers and aggregators; deduplicate candidates; generate and verify publication before baseline update.",
+  "next": "Complete full original document and archive review, including 25 remaining managers and aggregators. No publish until all required coverage documented.",
   "research_candidates": [
     {
       "manager": "Amundi",
@@ -541,35 +545,43 @@
       "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
       "archive": "https://research-center.amundi.com/publications/global-investment-views",
       "observations": [
-        "Multi-asset EM local currency debt downgraded to neutral",
-        "US HY less cautious but still cautious",
-        "Positive Italian BTPs",
-        "Positive UK short end"
+        "Growth forecast increased for China; sticky inflation; two Fed hikes expected; near-term USD support; constructive selective risk backdrop"
       ],
-      "status": "source_read_pending_archive_dedup"
+      "status": "original_read_pending_dedup"
     },
     {
       "manager": "Goldman Sachs Asset Management",
       "date": "2026-12-02",
-      "url": "https://am.gs.com/en-us/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+      "url": "https://am.gs.com/en-nl/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
       "observations": [
-        "Preference front/intermediate Treasury curve",
-        "High-quality credit selective",
-        "Essential infrastructure opportunities"
+        "Favors front and intermediate Treasury curve",
+        "Selective high-quality credit",
+        "Essential infrastructure and selected emerging markets"
       ],
-      "status": "source_read_pending_archive_dedup"
+      "status": "original_read_pending_dedup"
     },
     {
       "manager": "BlackRock",
       "date": "2026-12",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
       "observations": [
-        "Overweight US and EM equities",
-        "Overweight short US Treasury",
-        "Neutral long US Treasury",
-        "Underweight IG credit and euro area sovereign bonds"
+        "Favors short and medium US Treasuries over 6–12 months; diversified AI adoption opportunities"
       ],
-      "status": "source_read_pending_archive_dedup"
+      "status": "original_read_pending_dedup; interactive tactical table not read"
+    },
+    {
+      "manager": "PIMCO",
+      "date": "2026-12-01",
+      "url": "https://www.pimco.com/us/en/insights/frances-fiscal-strains-a-european-test-of-a-global-challenge",
+      "observations": [],
+      "status": "candidate_located_not_read_full"
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "date": "2026-11",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/investment-outlook/",
+      "observations": [],
+      "status": "candidate_located_not_read_full; may predate cutoff"
     }
   ]
 }
