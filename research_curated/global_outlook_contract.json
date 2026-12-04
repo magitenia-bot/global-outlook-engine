@@ -494,5 +494,39 @@
     "required_manager_count": 30,
     "github_role": "persistent repository only",
     "fallback": "Keep legacy workflows enabled until complete successful native cycle."
+  },
+  "native_research_approval_2026_12_04": {
+    "status": "definitive",
+    "approval_date_rome": "2026-12-04",
+    "engine": "ChatGPT Native Research Engine 3.0",
+    "editorial_version": "2.2-30-managers-matrix",
+    "research_repository_role": "Persistent archive",
+    "publication_service": "Render",
+    "reference_edition": {
+      "date": "2026-12-04",
+      "run_id": "2026-12-04-native-120517",
+      "published_view_count": 229,
+      "reconciled_previous_view_count": 158,
+      "new_documented_view_count": 71,
+      "scope_manager_count": 30,
+      "matrix_shape": [
+        30,
+        16
+      ],
+      "report_commit": "dc4982cbf8612bac43131d7bf767cea5e6b789da",
+      "render_deploy_id": "dep-dc99t568bjmc738l92d0",
+      "browser_verified": true,
+      "frozen_baseline_path": "research_curated/native_runs/2026-12-04-native-120517/published-baseline.json",
+      "research_record_path": "research_curated/native_runs/2026-12-04-native-120517/research.json"
+    },
+    "continuation": {
+      "baseline_path": "research_curated/latest_report_baseline.json",
+      "publication_pointer": {
+        "repository": "magitenia-bot/trading-system-professional",
+        "branch": "report-center-publisher",
+        "path": "publisher/global_outlook_current.json"
+      },
+      "rule": "Use the latest verified published edition for comparisons. The frozen reference edition is retained for audit. Resume checkpoints only for incomplete runs. Advance the baseline and publication pointer only after Render is live and the report URL is verified."
+    }
   }
 }
