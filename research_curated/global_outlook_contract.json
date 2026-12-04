@@ -7,17 +7,20 @@
   "timezone": "Europe/Rome",
   "automation": {
     "automation_id": "6af0be4926fc81918dc8ce5d4b4350b2",
-    "phase_a": "05:00",
+    "phase_a": "05:20",
     "phase_b": "07:20",
-    "phase_a_action": "Source verification and validation of up to 20 prioritized queue candidates; persistent audit, append-only validated dataset, no HTML/email.",
-    "phase_b_action": "Produce or reuse the latest approved report and complete delivery independently of new research; persist provider receipt.",
+    "phase_a_action": "ChatGPT native research: read official sources and archives for all 30 managers, aggregators, deduplicate attributed dated views, persist incremental checkpoints, generate editorial 2.2 HTML and verify publication; update baseline only after verified publication. No email. No candidate cap or separate validation. Legacy workflows remain nonblocking fallback.",
+    "phase_b_action": "Delivery only: latest approved report, actual date, verified same-day Gmail receipt and deduplication.",
     "delivery_recovery": {
-      "automation_id": "Automation_3963fcc0f7048191b10d4cace4f4a051",
-      "time": "07:40",
+      "times": [
+        "12:20",
+        "17:20",
+        "22:20"
+      ],
       "timezone": "Europe/Rome",
-      "starts": "2026-11-23",
-      "purpose": "Check actual delivery of 07:20 slot and recover only when absent."
-    }
+      "purpose": "Delivery recovery only; same-day deduplication."
+    },
+    "manual_action": "Full research and publication immediately; no duplicate email."
   },
   "repositories": {
     "research": "magitenia-bot/global-outlook-engine",
@@ -481,5 +484,15 @@
     "send_lease_minutes": 15,
     "gmail_check_before_retry": true,
     "sent_does_not_mean_recipient_inbox_delivery": true
+  },
+  "native_research_migration": {
+    "effective_from": "2026-12-02",
+    "precedence": "Overrides conflicting legacy operational instructions, including candidate caps, separate validation, and external workflow gates; editorial format unchanged.",
+    "checkpoint_path": "research_curated/native_runs/<run_id>/checkpoint.json",
+    "active_checkpoint": "research_curated/native_runs/2026-12-04-manual-reconciliation/checkpoint.json",
+    "batch_size": 5,
+    "required_manager_count": 30,
+    "github_role": "persistent repository only",
+    "fallback": "Keep legacy workflows enabled until complete successful native cycle."
   }
 }
