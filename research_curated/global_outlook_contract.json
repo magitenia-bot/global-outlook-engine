@@ -528,5 +528,56 @@
       },
       "rule": "Use the latest verified published edition for comparisons. The frozen reference edition is retained for audit. Resume checkpoints only for incomplete runs. Advance the baseline and publication pointer only after Render is live and the report URL is verified."
     }
+  },
+  "presentation_approval_2026_12_05": {
+    "status": "definitive",
+    "effective_from": "2026-12-05",
+    "editorial_version": "2.2-30-managers-matrix",
+    "precedence": "Applies to manual and scheduled HTML editions and supersedes conflicting HTML presentation rules. Existing research, analytical baseline, schedule and delivery rules continue to apply.",
+    "verified_reference": {
+      "report_date": "2026-12-04",
+      "report_commit": "0aeedcec27f015f3f2da16995e52da78064cc093",
+      "html_blob_sha": "574d1f8309d5b1be4d7f4c456aeb93eb09635672",
+      "render_deploy_id": "dep-dca7nl68bjmc7390hhqg",
+      "browser_verified": true
+    },
+    "navigation": {
+      "sticky": true,
+      "section_links": true
+    },
+    "asset_class_matrix": {
+      "manager_count": 30,
+      "asset_class_count": 16,
+      "placement": "before section 04",
+      "sticky_headers": true,
+      "sticky_manager_column": true,
+      "filters": [
+        "manager",
+        "asset-family"
+      ],
+      "signals": "Distinguish declared allocations and qualitative views. Show source date, date precision, horizon and source for each evidenced indication. Use n.d. for missing evidence."
+    },
+    "house_views": {
+      "manager_count": 30,
+      "layout": "Expandable cards with logos visible when collapsed. Order by latest evidenced source date. Include summaries and asset-class signals with their source dates."
+    },
+    "daily_source_timeline": {
+      "order": "by original source publication date",
+      "signals": "traffic light with text labels",
+      "month_precision": "separate, without inferred day",
+      "revisions": "only when supported by the source"
+    },
+    "edition_additions_timeline": {
+      "columns": [
+        "Edizione",
+        "Edizione precedente",
+        "Gestori aggiunti",
+        "View aggiunte"
+      ],
+      "metrics": "Count distinct manager labels and view IDs present in the new archive and absent from the immediately preceding verified analytical edition. Count changes from archived IDs and manager labels, excluding visual-only revisions.",
+      "history_field": "edition_additions_history",
+      "history_pointer": "publisher/global_outlook_current.json",
+      "history_policy": "Carry forward verified comparisons, add at most one row per new analytical edition, and preserve the publication times when two editions share a day."
+    }
   }
 }
