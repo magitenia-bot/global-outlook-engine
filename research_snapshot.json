@@ -1,16 +1,72 @@
 {
-  "generated_at_utc": "2026-12-04T05:02:03+00:00",
+  "generated_at_utc": "2026-12-05T05:52:54+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 51,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 13,
+    "changed_requires_review": 11,
     "error": 17,
-    "unchanged": 95
+    "unchanged": 97
   },
-  "source_change_events_last_4d": 27,
+  "source_change_events_last_4d": 33,
   "source_changes_recent": [
+    {
+      "source_id": "src-trowe-weekly",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-gsam-monthly",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-hsbc-weekly",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-markets-weekly",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-07",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-07",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-coverage-mandg-outlook",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-al",
+      "checked_at_utc": "2026-12-05T05:52:41+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-capitalgroup-outlook",
       "checked_at_utc": "2026-12-04T05:01:49+00:00",
@@ -185,24 +241,50 @@
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
-    },
-    {
-      "source_id": "src-coverage-mandg-outlook",
-      "checked_at_utc": "2026-11-30T05:06:18+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-11-30T05:06:18+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
     }
   ],
-  "candidate_documents_total": 1627,
+  "candidate_documents_total": 1632,
   "candidate_documents_recent": [
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/lp/global-market-outlook.html?placementguid=sr_DE_adv_MYMO_Google_Generic_Exact_2026_13&gad_source=1&gad_campaignid=24031273345",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-05T05:52:48+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "Will there be a Santa Rally this year?",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/will-there-be-a-santa-rally-this-year",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-05T05:52:48+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "Why good investments can turn into costly mistakes",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-05T05:52:48+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "HSBC Asset Management",
+      "candidate_title": "Investment Monthly",
+      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-monthly-december-2026",
+      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+      "discovered_at_utc": "2026-12-05T05:52:48+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "HSBC Asset Management",
+      "candidate_title": "Investment Weekly",
+      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-4-december-2026",
+      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+      "discovered_at_utc": "2026-12-05T05:52:48+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "Fidelity International",
       "candidate_title": "Remembering Warren Buffett through his most important investment lessons",
@@ -2559,46 +2641,6 @@
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
       "candidate_url": "https://www.troweprice.com/financial-intermediary/at/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/sg/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "日本語",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/jp/ja/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "中文",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/hk/zh/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/hk/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
       "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
       "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
