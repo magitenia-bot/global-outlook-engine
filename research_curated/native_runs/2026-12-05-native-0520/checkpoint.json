@@ -1,0 +1,166 @@
+{
+  "run_id": "2026-12-05-native-0520",
+  "base_date": "2026-12-04",
+  "status": "incomplete",
+  "reconciliation": {
+    "html": 229,
+    "unique": 229,
+    "baseline": 229,
+    "missing_csv": [],
+    "missing_baseline": [],
+    "baseline_only": []
+  },
+  "managers": [
+    {
+      "manager": "BlackRock",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Amundi",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Fidelity Investments",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "UBS Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Wellington Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "T. Rowe Price",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "DWS",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Schroders",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Invesco",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Franklin Templeton",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "PGIM",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Robeco",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "M&G Investments",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Ninety One",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Eurizon",
+      "status": "not_consulted",
+      "new_views": 0
+    },
+    {
+      "manager": "Vontobel Asset Management",
+      "status": "not_consulted",
+      "new_views": 0
+    }
+  ],
+  "next": "Consult official archives and aggregators; preserve approved edition until complete."
+}
