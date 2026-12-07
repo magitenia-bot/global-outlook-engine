@@ -1,0 +1,20 @@
+name: Global Outlook 3.1 Free QA
+on:
+  push:
+    branches: [global-outlook-3.1-hybrid]
+    paths: ['hybrid31/**', '.github/workflows/hybrid31-qa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m compileall -q hybrid31
+      - run: python hybrid31/test_free.py
+      - run: python hybrid31/free_handoff.py --root . --output /tmp/global-outlook-handoff.json
