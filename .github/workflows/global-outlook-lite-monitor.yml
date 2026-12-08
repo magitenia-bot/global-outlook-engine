@@ -18,10 +18,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: python research_curated/lite_monitor.py
+      - run: python research_curated/lite_report.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research_curated/lite/source_status.json
+          git add research_curated/lite/source_status.json research_curated/lite/diagnostic_latest.html
           if ! git diff --cached --quiet; then
             git commit -m "Update Lite source monitoring status"
             git pull --rebase
