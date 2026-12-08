@@ -5,6 +5,7 @@ on:
     paths:
       - 'research_curated/lite_monitor.py'
       - 'research_curated/lite_report.py'
+      - 'research_curated/lite_extract.py'
       - '.github/workflows/global-outlook-lite-monitor.yml'
   schedule:
     - cron: '10 */2 * * *'
@@ -16,18 +17,20 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python research_curated/lite_monitor.py
+      - run: pip install beautifulsoup4 pymupdf
+      - run: python research_curated/lite_extract.py
       - run: python research_curated/lite_report.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research_curated/lite/source_status.json research_curated/lite/diagnostic_latest.html
+          git add research_curated/lite/
           if ! git diff --cached --quiet; then
             git commit -m "Update Lite source monitoring status"
             git pull --rebase
