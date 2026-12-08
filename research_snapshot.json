@@ -1,16 +1,72 @@
 {
-  "generated_at_utc": "2026-12-07T05:08:09+00:00",
+  "generated_at_utc": "2026-12-08T05:57:25+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 51,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 5,
+    "changed_requires_review": 11,
     "error": 17,
-    "unchanged": 103
+    "unchanged": 97
   },
-  "source_change_events_last_4d": 24,
+  "source_change_events_last_4d": 22,
   "source_changes_recent": [
+    {
+      "source_id": "src-blackrock-weekly",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-bnp-monthly",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-blackrock-corporate-weekly",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly-fr",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-markets-weekly",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-07",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-al",
+      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-coverage-mandg-outlook",
       "checked_at_utc": "2026-12-07T05:07:54+00:00",
@@ -108,80 +164,82 @@
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
-    },
-    {
-      "source_id": "src-capitalgroup-outlook",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-outlook",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-statestreet-markets",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-jpm-weekly-us",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-markets-weekly",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-2026-midyear",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche3-07",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-04",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-07",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-04T05:01:49+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
     }
   ],
-  "candidate_documents_total": 1632,
+  "candidate_documents_total": 1641,
   "candidate_documents_recent": [
+    {
+      "institution_name": "Wellington Management",
+      "candidate_title": "/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
+      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
+      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?9fe953=9fe953&bleh%20%22%20canary=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "New high for FTSE 100 as tech tumbles",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/new-high-for-ftse-100-as-tech-tumbles",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BlackRock",
+      "candidate_title": "Download full commentary (PDF)",
+      "candidate_url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "source_page_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Amundi",
+      "candidate_title": "7/12/2026 Inflation remains under the spotlight Examine the Euro area inflation outlook after November CPI slowed to 3.7%. Discover why sticky prices, energy costs and indirect effects may shape ECB...",
+      "candidate_url": "https://research-center.amundi.com/article/inflation-remains-under-spotlight",
+      "source_page_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BNP Paribas Asset Management",
+      "candidate_title": "Podcast TALKING HEADS Prospettive d’investimento Outlook 2027: resilienza messa alla prova mentre gli investitori affrontano opportunità divergenti By Mark Allan & other authors",
+      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/talking-heads-investment-outlook-2027/",
+      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BNP Paribas Asset Management",
+      "candidate_title": "Podcast TALKING HEADS Prospettive d’investimento COP 31: Dagli impegni sul clima agli investimenti in azione By Thibaud Clisson & other authors",
+      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/talking-heads-cop-31-clima-e-investimenti/",
+      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BNP Paribas Asset Management",
+      "candidate_title": "whitepaper Prospettive d’investimento ETF Watch – dicembre 2026 By Daniel Dornel",
+      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-watch-dicembre-2026/",
+      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BlackRock",
+      "candidate_title": "Download full commentary (PDF)",
+      "candidate_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "source_page_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "discovered_at_utc": "2026-12-08T05:57:20+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
@@ -2506,78 +2564,6 @@
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
       "candidate_url": "https://www.troweprice.com/financial-intermediary/no/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/lu/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "Italiano",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/it/prospettive/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/ie/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/is/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/de/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/fi/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/dk/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/at/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
       "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
       "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
