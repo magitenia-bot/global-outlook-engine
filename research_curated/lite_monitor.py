@@ -1,5 +1,5 @@
 """Incremental public-source monitor. No automatic financial stance inference."""
-import csv, json, hashlib, pathlib, datetime, urllib.request, concurrent.futures
+import csv, json, hashlib, pathlib, datetime, urllib.request, urllib.parse, concurrent.futures
 from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/"research_curated"/"lite"
@@ -21,10 +21,14 @@ def check(row,old):
             if len(data)>4000000: raise ValueError("response too large")
             parser=Links(); parser.feed(data.decode("utf-8",errors="replace"))
             links=sorted(parser.links)
-            digest=hashlib.sha256(json.dumps(links).encode() if links else data).hexdigest()
-            result.update(hash=digest,status="unchanged" if old.get("hash")==digest else "candidate_requires_reading",links=links,final_url=response.geturl())
+            digest=hashlib.sha256(data).hexdigest()
+            links=sorted({urllib.parse.urljoin(response.geturl(), link) for link in links if not link.startswith(("#","javascript:","mailto:"))})
+            pending=dict(old.get("pending",{}))
+            if old.get("hash")!=digest:
+                pending[digest]={"detected_at":now,"url":response.geturl(),"new_links":sorted(set(links)-set(old.get("links",[])))}
+            result.update(hash=digest,status="unchanged" if old.get("hash")==digest else "candidate_requires_reading",links=links,final_url=response.geturl(),pending=pending)
     except Exception as exc:
-        result.update(status="access_error",error=str(exc),hash=old.get("hash"))
+        result.update(status="access_error",error=str(exc),hash=old.get("hash"),pending=old.get("pending",{}),links=old.get("links",[]))
     return result
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
