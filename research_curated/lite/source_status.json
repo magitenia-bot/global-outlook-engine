@@ -2,8 +2,8 @@
   "src-blackrock-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-    "checked_at": "2026-12-08T17:15:38.191193+00:00",
-    "hash": "422fadfb549eb0eb47feb2d8dac1a3a5dd40dcb1a3f8eace9d96e305d0dfb8e8",
+    "checked_at": "2026-12-08T19:01:59.444834+00:00",
+    "hash": "d4d9c96a5c2337a3a1373c3bcf2337b6adf9aa6d1468456edd2cf2fb29ffe075",
     "status": "candidate_requires_reading",
     "links": [
       "https://brokercheck.finra.org/",
@@ -282,14 +282,19 @@
         "detected_at": "2026-12-08T17:15:38.191193+00:00",
         "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
         "new_links": []
+      },
+      "d4d9c96a5c2337a3a1373c3bcf2337b6adf9aa6d1468456edd2cf2fb29ffe075": {
+        "detected_at": "2026-12-08T19:01:59.444834+00:00",
+        "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-monthly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
-    "checked_at": "2026-12-08T17:15:38.191913+00:00",
-    "hash": "164291008fe217fb6ae847bbef581778219d9b25277d85a308db90d51e5a6044",
+    "checked_at": "2026-12-08T19:01:59.445656+00:00",
+    "hash": "f922d99772e7f15e247184faf2f5d0043d44e7264bc9d6c93bafc8e5d1cb792d",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -426,13 +431,18 @@
         "detected_at": "2026-12-08T17:15:38.191913+00:00",
         "url": "https://research-center.amundi.com/publications/global-investment-views",
         "new_links": []
+      },
+      "f922d99772e7f15e247184faf2f5d0043d44e7264bc9d6c93bafc8e5d1cb792d": {
+        "detected_at": "2026-12-08T19:01:59.445656+00:00",
+        "url": "https://research-center.amundi.com/publications/global-investment-views",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-08T17:15:38.192459+00:00",
+    "checked_at": "2026-12-08T19:01:59.446198+00:00",
     "hash": "89b87bc6a5faa188d62a961be9d894204749bbdee93f10a00bf73c1828f5d911",
     "status": "unchanged",
     "links": [
@@ -563,8 +573,8 @@
   "src-pimco-outlook": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-    "checked_at": "2026-12-08T17:15:38.193131+00:00",
-    "hash": "0ac6976a4b4413e7a62d098cf3ce7550502afbb582533c1956048894e5671787",
+    "checked_at": "2026-12-08T19:01:59.446715+00:00",
+    "hash": "e747786c7fcecbc7a22bf9934516d5f9983b900c4312f5a13a08c5b3b012d99e",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -661,13 +671,18 @@
         "detected_at": "2026-12-08T17:15:38.193131+00:00",
         "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
         "new_links": []
+      },
+      "e747786c7fcecbc7a22bf9934516d5f9983b900c4312f5a13a08c5b3b012d99e": {
+        "detected_at": "2026-12-08T19:01:59.446715+00:00",
+        "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+        "new_links": []
       }
     }
   },
   "src-schroders-outlook": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-08T17:15:38.194104+00:00",
+    "checked_at": "2026-12-08T19:01:59.447578+00:00",
     "hash": "5426d51f654b4d63881f0efcc552531457559bf230be67af938f8d0729612d01",
     "status": "unchanged",
     "links": [
@@ -773,8 +788,8 @@
   "src-capitalgroup-outlook": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-    "checked_at": "2026-12-08T17:15:38.672615+00:00",
-    "hash": "fe795e13324ee08642c5d4a60d681cf03041a750d97eb767f74d922c7d3f81ee",
+    "checked_at": "2026-12-08T19:01:59.707288+00:00",
+    "hash": "e92f5994bfc0bfcb61f18e55e51ea638b6fe685ae5b2e47aecea2c7286d4a318",
     "status": "candidate_requires_reading",
     "links": [
       "https://capitalgroup.ondemand.goldcast.io/on-demand/2bf84e6a-aad4-4e4f-b38d-2bafaf6dda55",
@@ -955,13 +970,18 @@
         "detected_at": "2026-12-08T17:15:38.672615+00:00",
         "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
         "new_links": []
+      },
+      "e92f5994bfc0bfcb61f18e55e51ea638b6fe685ae5b2e47aecea2c7286d4a318": {
+        "detected_at": "2026-12-08T19:01:59.707288+00:00",
+        "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+        "new_links": []
       }
     }
   },
   "src-statestreet-markets": {
     "manager": "State Street Investment Management",
     "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-    "checked_at": "2026-12-08T17:15:38.918526+00:00",
+    "checked_at": "2026-12-08T19:02:00.128704+00:00",
     "hash": "ed415a59941adcd140cc16a81775001430d548f4d7259d9355db97ab7f4b4429",
     "status": "unchanged",
     "links": [
@@ -997,8 +1017,8 @@
   "src-vanguard-forecast": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-08T17:15:38.992869+00:00",
-    "hash": "39a83b0432ab8a3d15b6ba9d33d3dbd530f823bc5fe71fc04c6718a928f1f9bb",
+    "checked_at": "2026-12-08T19:02:00.153334+00:00",
+    "hash": "af80ce8130026d6aa204d73f1331b2c40f10acebffda3b0c51519640c31d092a",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -1031,13 +1051,18 @@
         "detected_at": "2026-12-08T17:15:38.992869+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "af80ce8130026d6aa204d73f1331b2c40f10acebffda3b0c51519640c31d092a": {
+        "detected_at": "2026-12-08T19:02:00.153334+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-ubs-quarterly": {
     "manager": "UBS Asset Management",
     "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
-    "checked_at": "2026-12-08T17:15:39.024672+00:00",
+    "checked_at": "2026-12-08T19:02:00.289597+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -1047,8 +1072,8 @@
   "src-gsam-monthly": {
     "manager": "Goldman Sachs Asset Management",
     "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
-    "checked_at": "2026-12-08T17:15:39.115812+00:00",
-    "hash": "1041383825a4d059653dfe6cb8620bc3361aaceeb0d61985f3e4ad2686778509",
+    "checked_at": "2026-12-08T19:02:00.380471+00:00",
+    "hash": "54e09a443b4f759cb50f65b55982129000bd13725dfc8433a7a47c8f07207e8c",
     "status": "candidate_requires_reading",
     "links": [
       "https://am.gs.com/",
@@ -1089,14 +1114,19 @@
         "new_links": [
           "https://am.gs.com/en-se/institutions/insights/article/investment-outlook"
         ]
+      },
+      "54e09a443b4f759cb50f65b55982129000bd13725dfc8433a7a47c8f07207e8c": {
+        "detected_at": "2026-12-08T19:02:00.380471+00:00",
+        "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
-    "checked_at": "2026-12-08T17:15:39.167481+00:00",
-    "hash": "d84053033d016a553c67e4b50f741ee8fb811a9c89d0d5c5251a96236b3288fe",
+    "checked_at": "2026-12-08T19:02:00.435945+00:00",
+    "hash": "34899d63506ea99559f6656cc91082244eaa76c4fd7b90176557a43e846f2d18",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -1233,13 +1263,18 @@
         "detected_at": "2026-12-08T17:15:39.167481+00:00",
         "url": "https://research-center.amundi.com/publications/weekly-market-directions",
         "new_links": []
+      },
+      "34899d63506ea99559f6656cc91082244eaa76c4fd7b90176557a43e846f2d18": {
+        "detected_at": "2026-12-08T19:02:00.435945+00:00",
+        "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly-brief": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
-    "checked_at": "2026-12-08T17:15:39.340887+00:00",
+    "checked_at": "2026-12-08T19:02:00.469870+00:00",
     "hash": "3b0b8b5782a3cfab115fa80d01a4e4a52e6bad92a1cde423f8893d8b2addcf50",
     "status": "unchanged",
     "links": [
@@ -1362,9 +1397,9 @@
   "src-jpm-weekly-us": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-08T17:15:39.469062+00:00",
+    "checked_at": "2026-12-08T19:02:00.690973+00:00",
     "hash": "1e55f554292fb5b1e9bc642c0efde17ec7b59d6c6fdc01fb49194735fe0629e4",
-    "status": "candidate_requires_reading",
+    "status": "unchanged",
     "links": [
       "https://am.jpmorgan.com/authe/login?countryCode=us&languageCode=en&roleCode=institutional&ref=",
       "https://am.jpmorgan.com/authe/logout",
@@ -1450,8 +1485,8 @@
   "src-blackrock-corporate-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-    "checked_at": "2026-12-08T17:15:39.527041+00:00",
-    "hash": "94cdfd84389fe5e73bf2cc0c3392d4e00e81948c122a9113fc3170fb5c628d5e",
+    "checked_at": "2026-12-08T19:02:00.877842+00:00",
+    "hash": "88f918009f663b664816b756296e5c8f52a2ee6230a7f05326dff9bbccdbce03",
     "status": "candidate_requires_reading",
     "links": [
       "https://alumni.blackrock.com/",
@@ -1598,14 +1633,19 @@
         "detected_at": "2026-12-08T17:15:39.527041+00:00",
         "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
         "new_links": []
+      },
+      "88f918009f663b664816b756296e5c8f52a2ee6230a7f05326dff9bbccdbce03": {
+        "detected_at": "2026-12-08T19:02:00.877842+00:00",
+        "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-de": {
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
-    "checked_at": "2026-12-08T17:15:39.543385+00:00",
-    "hash": "484c354952cb094dc88232e645c111c591b876014d89abbf8eaff1b03e48c528",
+    "checked_at": "2026-12-08T19:02:00.913168+00:00",
+    "hash": "34fea10b5c715ece2d793aed0d1b4054b0d72ddd4e13c28cd565a226d8fb6a1c",
     "status": "candidate_requires_reading",
     "links": [
       "https://de.media.amundi.com/",
@@ -1788,14 +1828,19 @@
         "detected_at": "2026-12-08T17:15:39.543385+00:00",
         "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
         "new_links": []
+      },
+      "34fea10b5c715ece2d793aed0d1b4054b0d72ddd4e13c28cd565a226d8fb6a1c": {
+        "detected_at": "2026-12-08T19:02:00.913168+00:00",
+        "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-fr": {
     "manager": "Amundi",
     "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-    "checked_at": "2026-12-08T17:15:39.794818+00:00",
-    "hash": "2c956e49f6ac2e82f2d916f2d61a3f10007ba2beeb3bf70ee8bcdab53cf9fc94",
+    "checked_at": "2026-12-08T19:02:00.944044+00:00",
+    "hash": "ea8047e05886d0c49f28b4d3b7539920b2abc2e92447d4f422cb923f2ead5d67",
     "status": "candidate_requires_reading",
     "links": [
       "https://epargnant.amundi-ee.com",
@@ -1966,13 +2011,18 @@
         "detected_at": "2026-12-08T17:15:39.794818+00:00",
         "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
         "new_links": []
+      },
+      "ea8047e05886d0c49f28b4d3b7539920b2abc2e92447d4f422cb923f2ead5d67": {
+        "detected_at": "2026-12-08T19:02:00.944044+00:00",
+        "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+        "new_links": []
       }
     }
   },
   "src-allianz-week-ahead": {
     "manager": "Allianz Global Investors",
     "url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
-    "checked_at": "2026-12-08T17:15:39.834575+00:00",
+    "checked_at": "2026-12-08T19:02:01.066983+00:00",
     "status": "access_error",
     "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
     "hash": null,
@@ -1982,8 +2032,8 @@
   "src-fidelity-markets-weekly": {
     "manager": "Fidelity International",
     "url": "https://www.fidelity.co.uk/markets-insights/markets/",
-    "checked_at": "2026-12-08T17:15:39.995106+00:00",
-    "hash": "4fcb911abe497a0100704d26c6156ca9ef874f326e0d2d4e9665813ad5536066",
+    "checked_at": "2026-12-08T19:02:01.087842+00:00",
+    "hash": "8cdf93a620df33ccc6c8e2996df88f504c3b2b915ea66ebe8c127d3a28d7329c",
     "status": "candidate_requires_reading",
     "links": [
       "https://adviserservices.fidelity.co.uk/?intref=site_selector_PI_Fundsnetwork",
@@ -2548,13 +2598,18 @@
         "detected_at": "2026-12-08T17:15:39.995106+00:00",
         "url": "https://www.fidelity.co.uk/markets-insights/markets/",
         "new_links": []
+      },
+      "8cdf93a620df33ccc6c8e2996df88f504c3b2b915ea66ebe8c127d3a28d7329c": {
+        "detected_at": "2026-12-08T19:02:01.087842+00:00",
+        "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+        "new_links": []
       }
     }
   },
   "src-pictet-barometer": {
     "manager": "Pictet Asset Management",
     "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
-    "checked_at": "2026-12-08T17:15:40.150846+00:00",
+    "checked_at": "2026-12-08T19:02:01.120117+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -2564,8 +2619,8 @@
   "src-capital-2026-cma": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-    "checked_at": "2026-12-08T17:15:40.385580+00:00",
-    "hash": "0721771d9132bcc85fb4f7425417eb6d659f62d6691470080f65c2f76d3ee7da",
+    "checked_at": "2026-12-08T19:02:01.262800+00:00",
+    "hash": "24672a915e209711027ba9ea942813d2f4ae472e687881bea319e79ebe3a941c",
     "status": "candidate_requires_reading",
     "links": [
       "https://www.capitalgroup.com/about-us/careers.html",
@@ -2736,14 +2791,19 @@
         "detected_at": "2026-12-08T17:15:40.385580+00:00",
         "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
         "new_links": []
+      },
+      "24672a915e209711027ba9ea942813d2f4ae472e687881bea319e79ebe3a941c": {
+        "detected_at": "2026-12-08T19:02:01.262800+00:00",
+        "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-01": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
-    "checked_at": "2026-12-08T17:15:40.596677+00:00",
-    "hash": "266483aff19c484125eda508f1e27c2f85aee4663ab8ac8d02f3f16fdc338c02",
+    "checked_at": "2026-12-08T19:02:01.614208+00:00",
+    "hash": "473e9bc7eddec0cb7b66fc0abcd9cee437a22c4ac942f02f8b6d4d7c6552e5d2",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -2848,14 +2908,19 @@
         "detected_at": "2026-12-08T17:15:40.596677+00:00",
         "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
         "new_links": []
+      },
+      "473e9bc7eddec0cb7b66fc0abcd9cee437a22c4ac942f02f8b6d4d7c6552e5d2": {
+        "detected_at": "2026-12-08T19:02:01.614208+00:00",
+        "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+        "new_links": []
       }
     }
   },
   "src-tranche3-02": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-08T17:15:40.869842+00:00",
-    "hash": "3d439f29e3c039ad23bf8c4f2b9477cbf4f276932c979ccd1b3727c80cab0f4b",
+    "checked_at": "2026-12-08T19:02:01.737555+00:00",
+    "hash": "d5d7c0c83560cb5bc74b7792041141f58a3c62f345f1117f8046cbfa615e8520",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -2888,13 +2953,18 @@
         "detected_at": "2026-12-08T17:15:40.869842+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "d5d7c0c83560cb5bc74b7792041141f58a3c62f345f1117f8046cbfa615e8520": {
+        "detected_at": "2026-12-08T19:02:01.737555+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-08": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-08T17:15:41.179473+00:00",
+    "checked_at": "2026-12-08T19:02:01.970832+00:00",
     "hash": "5426d51f654b4d63881f0efcc552531457559bf230be67af938f8d0729612d01",
     "status": "unchanged",
     "links": [
@@ -3000,8 +3070,8 @@
   "src-tranche4-04": {
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-    "checked_at": "2026-12-08T17:15:41.184909+00:00",
-    "hash": "27d5ee2dfdc931a2664e8adc186dc03829289774549819549e495ae9ff60b02a",
+    "checked_at": "2026-12-08T19:02:01.999458+00:00",
+    "hash": "d5162be54a813979a31b6074f5ac45bd3585a844a1f5b02abc2cfee2f4c00b56",
     "status": "candidate_requires_reading",
     "links": [
       "https://engage.wellington.com/preferences.html?lang=it",
@@ -3138,140 +3208,9 @@
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "pending": {
       "d5162be54a813979a31b6074f5ac45bd3585a844a1f5b02abc2cfee2f4c00b56": {
-        "detected_at": "2026-12-08T16:10:07.677546+00:00",
+        "detected_at": "2026-12-08T19:02:01.999458+00:00",
         "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-        "new_links": [
-          "https://engage.wellington.com/preferences.html?lang=it",
-          "https://linkedin.com/shareArticle?url=https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "https://wellington.wd5.myworkdayjobs.com/External",
-          "https://www.linkedin.com/company/wellington-management",
-          "https://www.wellington.com/it-it/investitori-professionali",
-          "https://www.wellington.com/it-it/investitori-professionali/altri-documenti",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/Articoli",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/alternativi",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/azionario",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/grafico-in-primo-piano-capitale-ibrido",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investire-attraverso-lo-shock-energetico-eoin-ocallaghan-prospettive-di-mercato",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/obbligazionario",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-di-asset-allocation",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/prospettive-di-investimento",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/prospettive-di-investimento-la-ricchezza-sta-ridefinendo-i-risultati-degli-investimenti",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/sostenibilita",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/spunti-investimento-competizione-strutturale",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/audiences/universal",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/gestione-attiva",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/innovazione/intelligenza-artificiale-ia-",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/macro-e-mercati",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/macro-e-mercati/contesto-geopolitico",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/macro-e-mercati/inflazione",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/macro-e-mercati/politica-monetaria",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/mercati-privati",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/mercati-privati/private-equity",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/mercati-privati/venture-capital",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/societa-private",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/costruzione-del-portafoglio",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/asset-class/azionario",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/asset-class/multi-asset",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/asset-class/obbligazionario",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/asset-class/private-investing",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/canali/istrat",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/competenze/wealth",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/media-type/web/articolo",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/americhe",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/americhe/brasile",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/americhe/canada",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/americhe/messico",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/americhe/stati-uniti",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac/asia",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac/australia",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac/cina",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac/giappone",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/apac/india",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/africa",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/europa",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/francia",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/germania",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/italia",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/regno-unito",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/emea/russia",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/regione/mercati-emergenti",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/grafico-in-focus",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/obbligazionario-in-focus",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-trimestrale-sull-asset-allocation",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/prospettive",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/topic/portfolio-strategy/manager-selection",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/non-display/distribution-region-country/global",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook",
-          "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/video",
-          "https://www.wellington.com/it-it/investitori-professionali/associazione-junior-achievement",
-          "https://www.wellington.com/it-it/investitori-professionali/chi-siamo/diversita-equita-e-inclusione",
-          "https://www.wellington.com/it-it/investitori-professionali/collocatori-e-moduli-di-sottoscrizione",
-          "https://www.wellington.com/it-it/investitori-professionali/contatta-il-team",
-          "https://www.wellington.com/it-it/investitori-professionali/contatta-ufficio-stampa",
-          "https://www.wellington.com/it-it/investitori-professionali/contattaci",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS#documentazione",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS#factsheet",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS#kiids",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS/asia-technology-fund",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS/credit-income-fund",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS/enduring-infrastructure-assets-fund",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS/euro-credit-esg-fund",
-          "https://www.wellington.com/it-it/investitori-professionali/fondi-UCITS/euro-high-yield-bond-fund",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/azionario",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/azionario/infrastrutture-quotate",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/investimenti-alternativi",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/multi-asset",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/obbligazionario",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/obbligazionario/credito-multisettoriale",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/private-investing",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/private-investing/investimenti",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/private-investing/team",
-          "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/private-investing/value-creation",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/clara-cheong",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/eoin-o-callaghan",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/joshua-riefler",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/juhi-dhawan",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/maria-vittoria-venezia",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/mark-watson",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/noah-atlas",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/supriya-menon",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/thomas-mucha",
-          "https://www.wellington.com/it-it/investitori-professionali/i-nostri-esperti.expert/william-craig",
-          "https://www.wellington.com/it-it/investitori-professionali/informazioni-legali/informativa-cookie",
-          "https://www.wellington.com/it-it/investitori-professionali/informazioni-legali/informativa-sulla-protezione-dei-dati",
-          "https://www.wellington.com/it-it/investitori-professionali/informazioni-legali/rischi-legati-all-investimento",
-          "https://www.wellington.com/it-it/investitori-professionali/informazioni-legali/termini-di-utilizzo",
-          "https://www.wellington.com/it-it/investitori-professionali/meet-the-manager",
-          "https://www.wellington.com/it-it/investitori-professionali/notizie-da-wellington",
-          "https://www.wellington.com/it-it/investitori-professionali/risultati-ricerca",
-          "https://www.wellington.com/it-it/investitori-professionali/soluzioni-di-investimento/investire-nelle-infrastrutture",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investimenti-sostenibili/investimenti-a-impatto",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investimenti-sostenibili/investimenti-climatici",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investimenti-sostenibili/investimenti-responsabili",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investimenti-sostenibili/investimenti-tematici",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investimenti-sostenibili/normativa-europea-finanza-sostenibile-sfdr",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/investire-in-modo-sostenibile",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/stewardship-e-integrazione-dei-fattori-esg",
-          "https://www.wellington.com/it-it/investitori-professionali/sostenibilita/voto-delega",
-          "https://www.wellington.com/it-it/investitori-professionali/uffici-wellington-nel-mondo",
-          "https://www.wellington.com/it-it/investitori-professionali/wellington-management-in-italia",
-          "https://www.youtube.com/channel/UCLxxQTYBPCBn4DOXH1ON52w"
-        ]
+        "new_links": []
       },
       "c025aacafac4ba1e84bcc429928ab9ff71ac893a8e7daab86cae0f30391b0deb": {
         "detected_at": "2026-12-08T16:26:08.293632+00:00",
@@ -3288,7 +3227,7 @@
   "src-tranche4-05": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/Themes/outlooks",
-    "checked_at": "2026-12-08T17:15:41.202213+00:00",
+    "checked_at": "2026-12-08T19:02:02.234355+00:00",
     "hash": "4b6432d57337b516f55469e6a0ac48411f1daac4d24a476ab8ea5dd794ecccee",
     "status": "unchanged",
     "links": [
@@ -3520,7 +3459,7 @@
   "src-validated-20261122-am": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
-    "checked_at": "2026-12-08T17:15:41.474829+00:00",
+    "checked_at": "2026-12-08T19:02:02.249159+00:00",
     "hash": "1e01b1092ac04fbd1fc3f4311a907120d98210fa57554ce407c1461c21faaa58",
     "status": "unchanged",
     "links": [],
@@ -3536,7 +3475,7 @@
   "src-validated-20261122-ms": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-    "checked_at": "2026-12-08T17:15:41.565766+00:00",
+    "checked_at": "2026-12-08T19:02:02.599448+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -3546,7 +3485,7 @@
   "src-validated-20261122-pi": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
-    "checked_at": "2026-12-08T17:15:41.698058+00:00",
+    "checked_at": "2026-12-08T19:02:02.690329+00:00",
     "hash": "ded2eb529260574a51c8a7e435772c76889b62f331a69ef728c4dcb695348b57",
     "status": "unchanged",
     "links": [],
@@ -3562,8 +3501,8 @@
   "src-validated-20261122-al": {
     "manager": "Allianz Global Investors",
     "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-    "checked_at": "2026-12-08T17:15:41.781112+00:00",
-    "hash": "d0cbf62e03c6aa60b4167b6a10ad7fd90c6ddc712f67eb0fddd930a588597729",
+    "checked_at": "2026-12-08T19:02:03.072338+00:00",
+    "hash": "e11565ce56b64a9a923d13eb0a963e33fa2c117c4d5ebcf2739762ab86109ee3",
     "status": "candidate_requires_reading",
     "links": [
       "https://careers.allianz.com/global/en/search-results?keywords=Allianz%20Global%20Investors",
@@ -3698,6 +3637,11 @@
       },
       "d0cbf62e03c6aa60b4167b6a10ad7fd90c6ddc712f67eb0fddd930a588597729": {
         "detected_at": "2026-12-08T17:15:41.781112+00:00",
+        "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+        "new_links": []
+      },
+      "e11565ce56b64a9a923d13eb0a963e33fa2c117c4d5ebcf2739762ab86109ee3": {
+        "detected_at": "2026-12-08T19:02:03.072338+00:00",
         "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
         "new_links": []
       }
