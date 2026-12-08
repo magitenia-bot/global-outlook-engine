@@ -1,16 +1,51 @@
 {
-  "generated_at_utc": "2026-12-08T05:57:25+00:00",
+  "generated_at_utc": "2026-12-08T23:31:39+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
-  "sources_total": 51,
+  "sources_total": 52,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 11,
+    "changed_requires_review": 8,
     "error": 17,
-    "unchanged": 97
+    "unchanged": 100
   },
-  "source_change_events_last_4d": 22,
+  "source_change_events_last_4d": 27,
   "source_changes_recent": [
+    {
+      "source_id": "src-invesco-outlook",
+      "checked_at_utc": "2026-12-08T23:31:25+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-gsam-monthly",
+      "checked_at_utc": "2026-12-08T23:31:25+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly-de",
+      "checked_at_utc": "2026-12-08T23:31:25+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-markets-weekly",
+      "checked_at_utc": "2026-12-08T23:31:25+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-invesco-2026-midyear",
+      "checked_at_utc": "2026-12-08T23:31:25+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-blackrock-weekly",
       "checked_at_utc": "2026-12-08T05:57:11+00:00",
@@ -166,8 +201,48 @@
       "error": ""
     }
   ],
-  "candidate_documents_total": 1641,
+  "candidate_documents_total": 1646,
   "candidate_documents_recent": [
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?AdType=%60@jxtlqocuqe%60@&bleh%20%22%20canary=1&li_fat_id=uneykfdvkz",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-08T23:31:34+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy Walls of worry: Headlines don’t tell the full market story December 8, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-08T23:31:34+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Amundi",
+      "candidate_title": "8/12/2026 | Weekly Market Directions Euro Area Inflation Eases in November but Remains Above the ... November data show euro area inflation easing to 3.7%, while underlying pressures persist. Assess the outlook for gradual disinflation, ECB",
+      "candidate_url": "https://www.amundi.de/institutional/article/euro-area-inflation-eases-november-remains-above-ecb-target-amid-persistent-risks",
+      "source_page_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+      "discovered_at_utc": "2026-12-08T23:31:34+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Goldman Sachs Asset Management",
+      "candidate_title": "growth to diverge",
+      "candidate_url": "https://am.gs.com/en-se/institutions/insights/article/investment-outlook",
+      "source_page_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "discovered_at_utc": "2026-12-08T23:31:34+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy Walls of worry: Headlines don’t tell the full market story December 8, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-08T23:31:34+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "Wellington Management",
       "candidate_title": "/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
@@ -2524,46 +2599,6 @@
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
       "candidate_url": "https://www.troweprice.com/financial-intermediary/ch/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/se/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "Español",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/es/es/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/es/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/pt/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/no/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
       "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
       "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
