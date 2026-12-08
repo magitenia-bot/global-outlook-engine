@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-08T15:15:05.311931+00:00",
+  "utc": "2026-12-08T17:18:33.548823+00:00",
   "issues": [
     {
       "manager": "Ninety One",
@@ -42,6 +42,13 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "manager": "Fidelity International",
+      "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "category": "other_error",
+      "http_code": null,
+      "message": "The read operation timed out"
     },
     {
       "manager": "Janus Henderson Investors",
