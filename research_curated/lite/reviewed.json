@@ -9,7 +9,6 @@
       "source_url": "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf",
       "official_source": true,
       "full_document_read": true,
-      "content_sha256": "not_available_from_github_source_status",
       "outcome": "integrated",
       "view_ids": [
         "399",
@@ -20,7 +19,8 @@
         "404"
       ],
       "deduplication": "No row in current_views.csv used this report URL before this insertion; view IDs are new sequential master IDs; baseline remains unchanged until publication verification.",
-      "notes": "Qualitative stances only; no numerical weights inferred."
+      "notes": "Qualitative stances only; no numerical weights inferred.",
+      "document_key": "official-pdf-url+publication-date"
     }
   },
   "manager_checks": {
