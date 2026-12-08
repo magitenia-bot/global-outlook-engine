@@ -1,6 +1,11 @@
 name: Global Outlook Lite monitor
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'research_curated/lite_monitor.py'
+      - 'research_curated/lite_report.py'
+      - '.github/workflows/global-outlook-lite-monitor.yml'
   schedule:
     - cron: '10 */2 * * *'
 permissions:
