@@ -1,0 +1,40 @@
+Georgios Georgiou
+|
+Jenny Zeng
+16/11/2026
+Share on Facebook
+Share on LinkedIn
+US Treasuries offer protective income, UK Gilts may offer attractive valuations, and in high yield we favour AI debt backed by permit-secure data centres.
+Core government bonds rallied as investors sought refuge from an equity selloff, particularly in AI-driven stocks and technology-heavy markets. French government bonds were a notable exception as domestic fiscal challenges pushed the yield on the benchmark 10-year bond over 5% for the first time since 2002.
+1
+The European Central Bank and US Federal Reserve kept interest rates unchanged, despite GDP figures coming in strong for the third quarter and escalating tensions in the Middle East, which pushed oil prices above USD 100 a barrel. Emerging market sovereign debt gained, though Brazil stood out as its 10-year yield rose as high as 15.5% following the election victory of President Lula. Corporate bonds booked monthly gains in aggregate while more leveraged and lower-rated debt issuers came under pressure.
+Key takeaways
+At current yields, core government bonds such as US Treasuries pay meaningful income, offering a cushion against potential rate rises.
+UK Gilts offer the highest real yield of any G12 country
+2
+, in our analysis, with a backdrop of subdued economic growth contributing to outperformance potential.
+In high yield bonds, default rates are below average except for low B- and CCC rated credit. In AI, we favour debt backed by data centres that are mostly operational already and don’t face the risk of their permits being withdrawn.
+Our take and investment implications
+We believe the 10-year US Treasury yield is now close to its theoretical fair-value range at around 4.5-5% in this cycle. At current levels, long-term investors can earn meaningful income. For example, with five-year Treasury yields around 4.9%, the combination of coupon yield and relatively modest duration provides a relatively healthy cushion against further increases in interest rates. Yields would have to rise by about 140 basis points over a year before the income earned is offset by the associated capital loss. Investors no longer need a recession, and an associated fall in rates, to generate positive bond returns.
+Of course, higher capital requirements and government borrowing could push Treasury yields above this range. The US continues to display relatively strong nominal growth with inflation above the central bank’s target – as evidenced by the latest US inflation figures. That limits the scope for significant monetary easing. But there is an important asymmetry. Should US growth disappoint, or volatility in risky assets rise, US Treasuries could once again provide the defensive characteristics traditionally associated with fixed income.
+In Europe, we anticipate a steeper German yield curve. The tightening of financial conditions in the euro area on the back of the recent rise in sovereign yields – particularly in France – raises downside growth risks that may temper rate-hike expectations. In our analysis, Germany screens as the most expensive market in the euro area, while UK Gilts carry the highest real yield of any G12 country, with a strong positive signal on our relative value framework.
+Charts of the month
+High starting yields can be a good omen for annualised bond returns
+Source: Allianz Global Investors, Bloomberg, ICE BofA indices, data series 31 May 1984 – 30 October 2026. For illustrative purposes only. Past performance does not predict future returns.
+Historically, high starting yields are associated with better bond returns. Today’s starting yields mean we do not need to overreach to the long end of the yield curve, or far down the credit quality ladder, in search of strong returns. Bond investors don’t need a recession, nor do they need to get every central bank move right, to earn resilient income. A reasonably stable economy is good enough for bonds to perform. At the same time, higher financing costs and an uncertain backdrop should create greater differentiation between strong and weak borrowers across both sovereign and corporate markets. Debt issuers’ ability to compete for capital and to absorb a higher cost for that capital is crucial. Looking ahead to 2027, we believe investors should return to a more traditional fixed-income discipline: underwrite carefully and give income time to compound.
+WHAT TO WATCH
+1. Anthropic IPO
+3
+In a November filing, the maker of the popular Claude AI tool said it was seeking a valuation of around USD 1.3 trillion in its initial public offering (IPO). The IPO will serve as a litmus test for the equity market, while concerns around a possible slowdown in AI spending should be credit-positive – most of this spending was slated to be funded by debt.
+2. US Congress
+The US midterm elections delivered Democratic control of both the House and the Senate. In our view, the outcome points to more political friction than policy transformation. But greater congressional oversight and constraints on the administration could make the policy backdrop more predictable for investors, while shifting the relative appeal of sectors, asset classes and regions.
+3. Peak inflation
+There were no year-on-year figures in October’s US consumer price index report due to the government shutdown in 2025, but month-on-month changes showed inflation is still too high, adding to the odds for an interest rate hike in December. In Germany, October inflation eased, helped partly by fuel subsidies that expire at the end of the year. A lag in wholesale price increases probably means energy-driven inflation has yet to peak.
+FIXED INCOME MARKET PERFORMANCE
+Source: Bloomberg, ICE BofA and JP Morgan indices; Allianz Global Investors, data as at 9 November 2026. Index returns in USD-hedged except for Euro indices (in EUR). Asian and emerging-market indices represent USD denominated bonds. Yield-to-worst adjusts down the yield-to-maturity for corporate bonds which can be “called away” (redeemed optionally at predetermined times before their maturity date). Effective duration also takes into account the effect of these “call options”. The information above is provided for illustrative purposes only, it should not be considered a recommendation to purchase or sell any particular security or strategy or as investment advice. Past performance, or any prediction, projection or forecast, is not indicative of future performance. Index returns reflect the reinvestment of income dividends and capital gains, if any, but do not reflect fees, brokerage commissions or other expenses of investing. It is not possible to invest directly in an index.
+1
+Source: French 10-year bond yield hits 5% for first time since 2002 amid unrest, CNBC, 21 October 2026
+2
+Source: AllianzGI, November 2026
+3
+Completion of IPOs will depend on future market conditions

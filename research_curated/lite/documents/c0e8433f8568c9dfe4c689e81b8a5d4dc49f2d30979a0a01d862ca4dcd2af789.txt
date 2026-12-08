@@ -1,0 +1,164 @@
+2026 capital market assumptions | Capital Group
+Important Information
+THIS WEBSITE IS INTENDED FOR INSTITUTIONAL INVESTORS who are U.S. residents ONLY; not intended for access or distribution to retail investors.
+In order to access the Capital Group U.S. Institutional website (the “Site”), please read the following information and affirm by clicking the accept button that you have read and understand the information provided.
+You must attest that you meet the qualifications of an institutional investor as described herein and accept these Terms and Conditions in order to access the Site. Some content may require additional registration for access.
+The Site is solely intended for U.S. residents who are institutional investors or are acting on behalf of an institutional investor who has agreed to these Terms and Conditions.
+Institutional investors include, but are not limited to any person acting on behalf of/any pension fund, financial intermediary, consultant, endowment and foundation, bank, savings and loan association, insurance company, investment company registered under the Investment Company Act of 1940, investment adviser registered with the U.S. Securities and Exchange Commission or under applicable state law, government entity, entity with total assets of at least $50 million, employee benefit or qualified retirement plan with at least 100 participants, defined contribution/benefit plan, and qualified client or purchaser as defined by the U.S. Securities and Exchange Commission. By agreeing to these Terms and Conditions you are affirming your understanding that the Site is not intended for retail investors, individual plan participants or others who may not possess the financial sophistication to independently understand the content nor should it be redistributed to such persons.
+You understand that the Site does not constitute advice of any nature, including fiduciary investment advice by Capital Group or its associates.
+The reference to
+“Capital Group”
+used herein includes The Capital Group Companies, Inc., and its affiliates.
+DECLINE
+ACCEPT
+DECLINE
+ACCEPT
+Skip to main content
+DOWNLOAD THE REPORT
+VIEW WEBINAR
+A diverse opportunity set amid stable growth and elevated valuations
+Our 2026 capital market assumptions (CMAs) are broadly lower across stocks and bonds relative to last year. Valuations in equities appear stretched, as multiples have reached historic highs. Updates to our fixed income expectations varied by sector but are marginally lower in aggregate, as higher expected terminal yields were offset by lower starting yields.
+Our CMAs are projected over a 20-year horizon.
+Expand All
+Equities
+Long-term expected returns (%)
+2026 estimates
+2025 estimates
+U.S. equity
+6.1
+6.3
+Non-U.S. developed markets equity
+5.7
+6.0
+Emerging markets equity
+6.5
+6.8
+Source: Capital Group. The 2026 estimates as of December 31, 2025, with valuations as of September 30, 2025. The 2025 estimates as of December 31, 2024, with valuations as of September 30, 2024. The long-term expected returns are trailing geometric returns, which are compounded average rates of return over multiple periods.
+Fixed income
+Long-term expected returns (%)
+2026 estimates
+2025 estimates
+Cash (USD)
+3.2
+3.4
+U.S. Treasury intermediate term
+4.0
+4.0
+U.S. TIPS
+3.8
+4.1
+U.S. aggregate
+4.5
+4.6
+U.S. corporate
+5.2
+5.3
+U.S. high yield
+5.9
+6.2
+Emerging markets debt (USD)
+6.6
+7.0
+Source: Capital Group. The 2026 estimates as of December 31, 2025, with valuations as of September 30, 2025. The 2025 estimates as of December 31, 2024, with valuations as of September 30, 2024. The long-term expected returns are trailing geometric returns, which are compounded average rates of return over multiple periods.
+Macro outlook
+The three dominant themes of the past year have been trade tensions, policy uncertainty and artificial intelligence (AI). The imposition of large U.S. tariffs has affected growth without derailing the global economy. Meanwhile, technology and associated capital investment in AI have emerged as an opportunity to realize longer term productivity gains, particularly in the U.S.
+AI advances could be as a major factor in economic resilience, not only driving growth and investment but potentially offsetting various headwinds, such as inflation and demographics. Several downside risks could limit AI’s potential impact, including implementation challenges, cost overruns, regulatory restrictions, labor market disruptions and cybersecurity issues. But even if reality falls short of current market expectations, AI could still be a major structural driver of productivity and economic growth, especially in the U.S.
+We expect average annualized real gross domestic product of 2.4% in the U.S., 3% for emerging markets, 1.3% for the eurozone and U.K, as well as 0.7% for Japan. Relatedly, our inflation assumption remains largely unchanged over the past year and in line with historical ranges. The expectation for steadiness over the coming two decades derives from a combination of a long time horizon,  which can smooth shorter term impacts  — as well as the presence of significant yet countervailing economic forces.
+Asset return and volatility expectations
+Source: Capital Group. As of December 31, 2025, with valuations as of September 30, 2025. All assumptions are for market asset classes only and are reviewed at least annually. These figures represent the views of a small group of  investment professionals based on their individual research and are approved by the Capital Market Assumptions Oversight Committee. They should not be interpreted as the view of Capital Group as a whole. As Capital Group employs The Capital System™, the views of other individual analysts and portfolio managers may differ from those presented here. They are provided for informational purposes only and are not intended to provide any assurance or promise of actual returns. They reflect long-term projections of asset class returns and are based on the respective benchmark indexes or other proxies and therefore do not include any outperformance gain or loss that may result from active portfolio management. Note that the actual results will be affected by any adjustments to the mix of asset classes. All market forecasts are subject to a wide margin of error.
+Download data (Excel)
+Correlation expectations
+As of December 31, 2025, with valuations as of September 30, 2025. All assumptions are for market asset classes only and are reviewed at least annually. These figures represent the views of a small group of investment professionals based on their individual research and are approved by the Capital Market  Assumptions Oversight Committee. They should not be interpreted as the view of Capital Group as a whole. As Capital Group employs The Capital System™, the views of other individual analysts and portfolio managers may differ from those presented here. They are provided for informational purposes only and are not intended to provide any assurance or promise of actual returns. They reflect long-term projections of asset class returns and are based on the respective benchmark indexes or other proxies and therefore do not include any outperformance gain or loss that may result from active portfolio management. Note that the actual results will be affected by any adjustments to the mix of asset classes. All market forecasts are subject to a wide margin of error.
+Webinar and video summary
+Watch solutions analyst Eswarie Balan summarize key findings including a discussion on policy uncertainty and technological developments.
+watch Full webinar
+Full report
+Download the 2026 capital market assumptions for a detailed report on all major asset classes and markets.
+ACCESS HERE
+How we build our CMAs
+Expand All
+Equities
+We use a building blocks approach for our equity return assumptions as defined by this formula.
+Equity return
+Earnings growth
+-/+
+Dilution/accretion
++
+Dividend yield
++
+Valuation impact
++
+Currency impact
+more information
+Earnings growth:
+We use expected real GDP growth plus inflation as the proxy for earnings growth, in line with standard practices. For inflation and real earnings growth assumptions, we seek the input of economists on our Capital Strategy Research team and reference a global macro model.
+Dividend yield:
+For the dividend yield component for most equities, we take an average of the prevailing dividend yield and the median historical yield for the corresponding MSCI regional or country index.
+Net dilution/accretion:
+We account for net dilution/accretion to capture the expected gap between GDP growth and EPS growth, and the impact of EPS dilution or accretion. Net dilution is estimated as in Bernstein and Arnott (2003)*, which suggests using the ratio of an index’s market cap to its price level as a simple measure of the net impact of share issuance and buybacks. As markets grow through new issuance, the number of listed shares increases, diluting the ownership of existing shareholders. Hence, high economic growth doesn’t necessarily translate to higher EPS growth, as we have seen in several emerging markets over the last decade.
+We combine two approaches in determining our estimates: (1) regression using various productivity measures (the theory being that productivity growth coincides with economic growth and has also empirically been shown to be meaningful to net dilution), and (2) regression to estimate net buyback yield using cash and cash equivalents, long-term debt and tax-rate estimates as the variables, and supplement that with views from our economist team and historical trends.
+Valuation
+: The impact of valuations is computed as the multiple expansion or contraction from current valuation levels to a target valuation. The valuation measure we consider is the cyclically adjusted price-to-earnings ratio (CAPE) of the corresponding MSCI regional or country indexes. This ratio measures the real price in the numerator and the average of real earnings over the last 10 years in the denominator. The target valuation is a blend of mean reversion and “fair value” CAPE. The latter is calculated using a multivariate regression of CAPE to real GDP growth and the 10-year yields. The current CAPE ratio is measured against the target CAPE ratio to determine if a market is over or undervalued.
+*Bernstein, W.J. and R.D. Arnott (2003), “Earnings Growth: The Two Percent Dilution,” Financial Analysts Journal, 59:5, 47-55.
+Fixed income
+To arrive at our expected returns for each fixed income asset class, we compute its projected annual return for each year over the investment horizon, which we then geometrically compound before calculating the annualized return for the full period.
+Bond return bulding blocks:
+Bond return
+Yield to worst
++
+Valuation impact
++
+Default losses
++
+Currency impact
+more information
+Yield to worst:
+We start with the trailing 12-month yield to worst for the corresponding proxy index (principally Bloomberg and J.P. Morgan indexes) and generally project ending yields in 10 years’ time. Yield to worst is the lowest yield that can be realized by either calling or putting on one of the available call/put dates, or holding a bond to maturity.
+The projected ending yields are based on historical spreads over the U.S. intermediate-duration Treasuries index with a view as to whether spreads will be tighter or wider in the future relative to where they are today. Convexity adjustment is applied where prepayment is a large feature of the asset class. The return for each year is calculated based on the prevailing duration of the index and a change in yields, plus any impact from default losses and currencies.
+Default losses:
+The assumptions we use for default losses are based on historical averages and expectations for losses in that asset class.
+Currencies
+Our currency projections are based around long-run currency fair values using both the bilateral and multilateral models. Fair values are determined by a combination of relative inflation and relative productivity differential estimates along with their historical trends. Both models are complementary and ensure that our foreign exchange (FX) projections are in line with the remainder of CMAs.
+The expected nominal FX return calculations assume that currencies revert to fair values in the long run. The currency impact for each asset class is calculated based on the underlying currency weights in their respective benchmark proxies.
+Each model uses one framework to value all currencies such that the estimates are globally consistent, coherent and easily interpretable. Both models assume that current FX spot rates will gradually converge to their implied fair values. We produce forecasts across 25 currency pairs versus the U.S. dollar. Output from both models is averaged.
+Volatility and correlation assumptions
+Our assumptions about asset class volatilities and correlations are based largely on estimates from the historical return data. Estimating the correlation matrix using purely historical data is subject to estimation error and outliers in the sample data. As a result, we derive our estimates by transforming the sample matrix using a statistical method called shrinkage, which tends to pull the most extreme values toward the center, reducing estimation error.
+Capital Market Assumptions Oversight Committee
+Raj Paramaguru
+Solutions Portfolio Manager
+Philip Chitty
+Fixed Income Portfolio Manager
+Michelle Black
+Solutions Portfolio Manager
+John Queen
+Fixed Income Portfolio Manager
+William Robbins
+Equity Portfolio Manager
+Insights
+Fresh perspectives from our capital market assumptions team
+explore more
+Explore our investment capabilities
+Designed to meet a range of investment needs, whatever the market backdrop.
+Equity
+A range of equity strategies following a long-term approach to help investors achieve their goals.
+Explore now
+Fixed income
+Our distinctive approach has made us one of the world’s largest active fixed income managers.
+Explore now
+Multi-asset
+Dedicated to providing a smooth investment journey and robust risk-adjusted returns over the long term.
+Explore now
+International equity
+Seeking investment opportunites with a global view and through extensive on-the-ground research.
+Explore now
+arrow_forward
+Yield to worst (YTW): A measure used to evaluate the lowest potential return a bond can provide an investor.
+Investments are not FDIC-insured, nor are they deposits of or guaranteed by a bank or any other entity, so they may lose value.
+Statements attributed to an individual represent the opinions of that individual as of the date published and do not necessarily reflect the opinions of Capital Group or its affiliates. This information is intended to highlight issues and should not be considered advice, an endorsement or a recommendation.
+All Capital Group trademarks mentioned are owned by The Capital Group Companies, Inc., an affiliated company or fund. All other company and product names mentioned are the property of their respective companies.
+Advisory services offered through Capital Research and Management Company (CRMC) and its RIA affiliates. Capital Client Group, Inc., member FINRA.
+This content, developed by Capital Group, home of American Funds, should not be used as a primary basis for investment decisions and is not intended to serve as impartial investment or fiduciary advice.
+Use of this website is intended for U.S. residents only.
+This analysis represents the views of a small group of investment professionals based on their individual research and are approved by the Capital Market Assumptions Oversight Committee. They should not be interpreted as the view of Capital Group as a whole. As Capital Group employs The Capital System, the views of other individual analysts and portfolio managers may differ from those presented here. They are provided for informational purposes only and are not intended to provide any assurance or promise of actual returns. They reflect long-term projections of asset class returns and are based on the respective benchmark indices, or other proxies, and therefore do not include any outperformance gain or loss that may result from active portfolio management. Note that the actual results will be affected by any adjustments to the mix of asset classes. All market forecasts are subject to a wide margin of error.
+close
+close
