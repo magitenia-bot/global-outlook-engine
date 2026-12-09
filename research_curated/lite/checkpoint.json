@@ -77,6 +77,19 @@
           "422",
           "423",
           "424"
+        ],
+        "supplementary_documents": [
+          {
+            "document_title": "2027 Global Investment Outlook",
+            "document_date": "2026-12",
+            "outcome": "new_views_integrated",
+            "view_ids": [
+              "470",
+              "471",
+              "472",
+              "473"
+            ]
+          }
         ]
       },
       "J.P. Morgan Asset Management": {
@@ -174,14 +187,14 @@
         "last_checked": "2026-12-09T04:32:55+01:00",
         "latest_document": "The Red Thread — Alts moving beyond the headwinds, Edition December 2026",
         "document_date": "2026-12",
-        "outcome": "existing_view_integrated_no_new_candidate",
+        "outcome": "consulted_pending_aggregator_lead",
         "view_ids": [
           "425",
           "426",
           "427",
           "428"
         ],
-        "note": "Non attribuite view del Chief Investment Office UBS Global Wealth Management; l'asset manager è mantenuto distinto."
+        "note": "La fonte AM ufficiale Red Thread dicembre 2026 resta integrata (ID 425–428). FocusRisparmio 01/12 segnala un contenuto attribuito a Barry Gill: è stata letta una trascrizione UBS ufficiale del 12/10 sul canale Wealth Management, ma non è stata verificata come fonte primaria esatta della segnalazione; pista aggregatore resta in sospeso, nessuna view inferita."
       },
       "State Street Investment Management": {
         "last_checked": "2026-12-09T04:32:55+01:00",
@@ -321,7 +334,7 @@
     "baseline_update": "deferred_until_verified_live_publication",
     "email_sent": false
   },
-  "next_step": "Alle 06:30 generare e pubblicare HTML 2.2 dalla fotografia persistente aggiornata (Top 15, 473 view correnti); non attendere le piste aggregatori in sospeso. Verificare LIVE prima di aggiornare baseline/puntatore.",
+  "next_step": "Alle 06:30 generare e pubblicare HTML 2.2 dalla fotografia persistente Top 15 (473 view correnti); non attendere la pista UBS/FokusRisparmio in sospeso. Verificare LIVE prima di aggiornare baseline/puntatore.",
   "supplementary_views": {
     "count": 4,
     "ids": [
@@ -357,10 +370,10 @@
       {
         "channel": "FocusRisparmio",
         "url": "https://www.focusrisparmio.com/news",
-        "outcome": "follow_up_signal",
+        "outcome": "pending_primary_source_verification",
         "manager": "UBS Asset Management",
         "publication_date": "2026-12-01",
-        "note": "Segnalazione su competizione per il capitale e AI attribuita a Barry Gill; ricerca della fonte primaria ufficiale non completata, resta pista in sospeso."
+        "note": "Segnalazione FocusRisparmio 01/12 letta; trascrizione UBS ufficiale del 12/10 con Barry Gill trovata sul canale Wealth Management, ma non verificata come fonte primaria esatta. La pista resta in sospeso e non genera view."
       },
       {
         "channel": "FocusRisparmio",
