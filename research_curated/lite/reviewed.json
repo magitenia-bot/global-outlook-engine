@@ -282,6 +282,26 @@
       "view_ids": [],
       "deduplication": "URL e documento già presenti in current_views.csv con ID 287–289; nessuna view nuova. Data mantenuta a precisione mensile.",
       "notes": "Esito per hash del monitor; nessuna stance inferita dal titolo o dall'hash."
+    },
+    "jpm-monthly-views-discipline-2026-11-30": {
+      "manager": "J.P. Morgan Asset Management",
+      "document_title": "Monthly Views and Perspectives: Back to the question of discipline",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T03:35:00+01:00",
+      "source_url": "https://am.jpmorgan.com/sg/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "429",
+        "430",
+        "431",
+        "432",
+        "433",
+        "434"
+      ],
+      "deduplication": "URL esatto assente da current_views.csv; confronto con le view JPM esistenti (ID 57–61, 212, 262–264); sei righe qualitative nuove con ID progressivi 429–434. Nessun peso numerico inferito.",
+      "notes": "Articolo originale firmato da Tai Hui, Chief Market Strategist Asia Pacific. Data 30/11/2026 verificata nel corpo. View qualitative espresse esplicitamente; non attribuite al Global Asset Allocation Committee."
     }
   },
   "manager_checks": {
