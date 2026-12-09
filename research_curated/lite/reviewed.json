@@ -69,6 +69,24 @@
       ],
       "deduplication": "Compared source URL and document date with current_views.csv; December 2026 URL absent; 8 new rows appended sequentially.",
       "notes": "Asset-class stances taken from Amundi Investment Institute and Fixed Income/Equity chapters; qualitative stance only."
+    },
+    "ubs-am-red-thread+2026-12": {
+      "manager": "UBS Asset Management",
+      "document_title": "The Red Thread — Alts moving beyond the headwinds, Edition December 2026",
+      "publication_date": "2026-12",
+      "read_at": "2026-12-09T01:32:36+01:00",
+      "source_url": "https://www.ubs.com/is/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/farmland/_jcr_content/root.875778294.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9ub2luZGV4L3N0YXRpYy9pbnNpZ2h0L2ludmVzdG1lbnQtb3V0bG9vay90aGUtcmVkLXRocmVhZC9kb2NzL3RydC1hbHRzLWRlYy1lZGl0aW9uLnBkZg==/trt-alts-dec-edition.pdf",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "425",
+        "426",
+        "427",
+        "428"
+      ],
+      "deduplication": "Original UBS Asset Management PDF read in full; source not present in current_views.csv; month-only publication date preserved without inferred day.",
+      "notes": "Four explicit hedge-fund strategy views integrated. Kept distinct from UBS Global Wealth Management CIO House View, which is not the selected UBS AM entity."
     }
   },
   "manager_checks": {
@@ -121,16 +139,29 @@
         "411",
         "412"
       ]
+    },
+    "UBS Asset Management": {
+      "checked_at": "2026-12-09T01:32:36+01:00",
+      "latest_document_date": "2026-12",
+      "document_url": "https://www.ubs.com/is/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/farmland/_jcr_content/root.875778294.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9ub2luZGV4L3N0YXRpYy9pbnNpZ2h0L2ludmVzdG1lbnQtb3V0bG9vay90aGUtcmVkLXRocmVhZC9kb2NzL3RydC1hbHRzLWRlYy1lZGl0aW9uLnBkZg==/trt-alts-dec-edition.pdf",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "425",
+        "426",
+        "427",
+        "428"
+      ],
+      "note": "Alternative official source found after the Italian AM Macro Quarterly endpoint returned an access error; full UBS-AM December alternatives report read. Date precision month-only."
     }
   },
   "last_run": {
     "run_date": "2026-12-09",
     "executed_at": "2026-12-09T01:32:36+01:00",
     "scope": "Top 15 hourly progressive research",
-    "next_manager": "UBS Asset Management",
+    "next_manager": "PIMCO",
     "baseline_edition": "2026-12-05",
     "publication_due": "06:30 Europe/Rome",
-    "new_views_integrated": 20,
-    "managers_with_new_views": 2
+    "new_views_integrated": 24,
+    "managers_with_new_views": 3
   }
 }
