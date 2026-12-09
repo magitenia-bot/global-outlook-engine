@@ -562,6 +562,41 @@
       "publication": "not_republished_after_increment",
       "publication_block": "Report 09:31 already LIVE but contains 481 rows; six new views were added afterward. No generator found in engine repository. Render service live, external HTTP verification failed DNS. Baseline/pointer left unchanged.",
       "email_sent": false
+    },
+    {
+      "date": "2026-12-09",
+      "run_id": "lite-2026-12-09-1427",
+      "status": "partial_progress_saved",
+      "directly_read_managers": [
+        "J.P. Morgan Asset Management",
+        "Amundi",
+        "PIMCO",
+        "Goldman Sachs Asset Management",
+        "Vanguard",
+        "Wellington Management",
+        "Schroders"
+      ],
+      "date_conflict_pending_managers": [
+        "Wellington Management"
+      ],
+      "document_pending_managers": [
+        "State Street Investment Management"
+      ],
+      "source_status_sha_unchanged": "78661c2afdc7cf59ebefd2ea956cbd714534a2e8",
+      "reviewed_records": 121,
+      "current_views_rows": 487,
+      "baseline_view_count": 481,
+      "published_html_view_count": 481,
+      "unpublished_post_snapshot_view_ids": [
+        "482",
+        "483",
+        "484",
+        "485",
+        "486",
+        "487"
+      ],
+      "publication": "Render service and deployment LIVE; HTTP/browser URL probe not verified because of DNS resolution failure.",
+      "email_sent": false
     }
   ],
   "publication_retry": {
@@ -627,6 +662,49 @@
         "956df7b461c6bc9f99ba47a90e6aad648a7823e71630e99175388792d7572bb9"
       ],
       "source_status_untouched": true
+    },
+    {
+      "checked_at": "2026-12-09T14:27:18+01:00",
+      "manager": "Schroders",
+      "document_title": "Outlook 2027: gestire il rischio in modo consapevole",
+      "publication_date": "not_exposed",
+      "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "outcome": "duplicate_existing_views_date_not_exposed",
+      "existing_view_ids": [
+        "458",
+        "459",
+        "460"
+      ],
+      "new_view_ids": [],
+      "evidence": "Pagina ufficiale letta; nessuna data di pubblicazione esposta. I temi asset-class si sovrappongono alle view già integrate; nessuna data inferita."
+    },
+    {
+      "checked_at": "2026-12-09T14:27:18+01:00",
+      "manager": "Wellington Management",
+      "document_title": "Outlook sull'asset allocation",
+      "publication_date": "date_conflict",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "outcome": "date_conflict_pending",
+      "new_view_ids": [],
+      "pending_hashes": [
+        "2001a84516282b7d29cb78acefdba7f2ba4bdd0c011ba11d397fbc03c4cc764c",
+        "dd21c838f1882c06eda78b8ba6d136a0c34a5c8d343d2cea1430eb4a37de5b70",
+        "05f2bb2fce00ad50aa1a713bb4dfeca4d07f46dca77a495dc54314528a69e60d"
+      ],
+      "evidence": "Pagina ufficiale letta; data visualizzata 2027-10-31, ma il corpo dichiara aggiornamento a settembre 2026. Incongruenza non risolta, hash lasciati pending."
+    },
+    {
+      "checked_at": "2026-12-09T14:27:18+01:00",
+      "manager": "State Street Investment Management",
+      "document_title": "The Markets — Global Market Outlook 2027",
+      "publication_date": "2026-12-01",
+      "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "outcome": "pending_document_read",
+      "new_view_ids": [],
+      "pending_hashes": [
+        "a6441f811deff8ec3327374f2c22400508394ecf53ea0cfc42f708ed0d50cb23"
+      ],
+      "evidence": "Pagina di raccolta letta e report identificato; il PDF originale non è stato aperto in questa esecuzione. Hash lasciato pending."
     }
   ],
   "research_log": [
