@@ -1,0 +1,224 @@
+{
+  "source_sha": "a5fd7fc85bbba4ea7fec73ed5c73e200e965e8a8",
+  "module_sha": "af69a76c0d923c9b71553e0db97c3cdbba6a31f0",
+  "method": "Independent JavaScript equivalent; Python not executed",
+  "rows": 487,
+  "elapsed_ms": 8,
+  "tests": {
+    "duplicate": true,
+    "empty": true,
+    "sum": true,
+    "groups": true
+  },
+  "exact": 167,
+  "managers": 12,
+  "monthly": 57,
+  "unmapped": 113,
+  "full": {
+    "Azionario globale": {
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "missing": 11,
+      "votes": {
+        "J.P. Morgan Asset Management": "neutral",
+        "Amundi": "neutral",
+        "Goldman Sachs Asset Management": "positive",
+        "Fidelity International": "positive"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Azionario USA": {
+      "positive": 3,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 12,
+      "votes": {
+        "BlackRock": "positive",
+        "Amundi": "positive",
+        "State Street Investment Management": "positive"
+      },
+      "conflicts": [],
+      "matched": 2,
+      "momentum": 25
+    },
+    "Azionario Europa": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 1,
+      "missing": 11,
+      "votes": {
+        "BlackRock": "neutral",
+        "J.P. Morgan Asset Management": "positive",
+        "Amundi": "positive",
+        "State Street Investment Management": "negative"
+      },
+      "conflicts": [],
+      "matched": 1,
+      "momentum": 0
+    },
+    "Azionario emergenti": {
+      "positive": 4,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 11,
+      "votes": {
+        "BlackRock": "positive",
+        "Amundi": "positive",
+        "Goldman Sachs Asset Management": "positive",
+        "State Street Investment Management": "positive"
+      },
+      "conflicts": [],
+      "matched": 2,
+      "momentum": 0
+    },
+    "Governativi USA BT": {
+      "positive": 3,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 12,
+      "votes": {
+        "BlackRock": "positive",
+        "Goldman Sachs Asset Management": "positive",
+        "State Street Investment Management": "positive"
+      },
+      "conflicts": [],
+      "matched": 1,
+      "momentum": 0
+    },
+    "Governativi USA MLT": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 1,
+      "missing": 11,
+      "votes": {
+        "BlackRock": "neutral",
+        "Amundi": "positive",
+        "PIMCO": "negative",
+        "Allianz Global Investors": "positive"
+      },
+      "conflicts": [],
+      "matched": 1,
+      "momentum": 0
+    },
+    "Governativi Euro BT": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 14,
+      "votes": {
+        "Amundi": "positive"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Governativi Euro MLT": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 15,
+      "votes": {},
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Corporate IG USA": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 14,
+      "votes": {
+        "Amundi": "positive"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Corporate IG Euro": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 13,
+      "votes": {
+        "Amundi": "positive",
+        "Morgan Stanley Investment Management": "positive"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Corporate HY USA": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "missing": 14,
+      "votes": {
+        "Amundi": "negative"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Corporate HY Euro": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 15,
+      "votes": {},
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Obbligazionario emergenti": {
+      "positive": 3,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 12,
+      "votes": {
+        "Amundi": "positive",
+        "Morgan Stanley Investment Management": "positive",
+        "Allianz Global Investors": "positive"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Oro": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "missing": 14,
+      "votes": {
+        "Goldman Sachs Asset Management": "neutral"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "EUR/USD": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "missing": 14,
+      "votes": {
+        "Amundi": "negative"
+      },
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    },
+    "Brent": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "missing": 15,
+      "votes": {},
+      "conflicts": [],
+      "matched": 0,
+      "momentum": null
+    }
+  }
+}
