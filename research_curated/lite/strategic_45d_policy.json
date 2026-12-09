@@ -26,5 +26,13 @@
     "verify integrated HTML and fallback",
     "verify live URL before pointer update"
   ],
-  "archive_verified_latest_id": 495
+  "archive_verified_latest_id": 495,
+  "theme_layout": {
+    "default": "collapsed",
+    "outer": "single expandable section",
+    "desktop_columns": 3,
+    "mobile_columns": 1,
+    "expanded_macroarea": "full width",
+    "preserve_all_evidence": true
+  }
 }
