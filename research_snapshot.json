@@ -1,16 +1,73 @@
 {
-  "generated_at_utc": "2026-12-09T05:20:25+00:00",
+  "generated_at_utc": "2026-12-09T13:30:50+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
-  "sources_total": 53,
-  "sources_active": 51,
+  "sources_total": 54,
+  "sources_active": 52,
   "source_last_results": {
-    "changed_requires_review": 4,
+    "baseline_requires_review": 1,
+    "changed_requires_review": 10,
     "error": 17,
-    "unchanged": 104
+    "unchanged": 98
   },
   "source_change_events_last_4d": 28,
   "source_changes_recent": [
+    {
+      "source_id": "src-schroders-outlook",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-bnp-monthly",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-weekly-brief",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-weekly-us",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-08",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-coverage-mandg-outlook",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-al",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-yearahead-2027",
+      "checked_at_utc": "2026-12-09T13:30:34+00:00",
+      "result": "baseline_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-trowe-weekly",
       "checked_at_utc": "2026-12-09T05:20:12+00:00",
@@ -150,66 +207,250 @@
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
-    },
-    {
-      "source_id": "src-trowe-weekly",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-gsam-monthly",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-hsbc-weekly",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-markets-weekly",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche3-07",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-07",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-coverage-mandg-outlook",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-05T05:52:41+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
     }
   ],
-  "candidate_documents_total": 1647,
+  "candidate_documents_total": 1677,
   "candidate_documents_recent": [
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "From 60/40 to 60/40+",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Diversification, not just alpha",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Giving credit where credit is due",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "S&P 500 earnings growth, 2027 consensus 16% then 17% in 2028; 33% expected for 2026 Equities section",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "U.S. 10-year Treasury, expected range 4.75% to 5.25% for much of 2027, barring another inflation shock Fixed income section",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "U.S. real GDP, next four quarters 1.6% vs. 2.5% in the year ending 4Q 2026 Economy section",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Download outlook PDF",
+      "candidate_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Strategic Investment Advisory Group",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/strategic-investment-advisory-group/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Sustainable investing",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/sustainable-investing/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Long-Term Capital Market Assumptions",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Fixed Income",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Currency",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/currency/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Portfolio Insights Overview",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Market Updates",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/market-updates/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Guide to the Markets",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Eye on the Market",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Market Insights Overview",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Cash Investment Policy Statement",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Leveraging the Power of Cash Segmentation",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Partnership with fintechs",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Case Studies",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Tokenization",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization-of-money-market-funds/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Global Liquidity Investment Outlook",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Liquidity Insights Overview",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Insights",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Managed Reserves Strategy",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/funds/our-managed-reserves-strategy/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "source_page_unverified"
+    },
+    {
+      "institution_name": "Schroders",
+      "candidate_title": "Outlook 2027",
+      "candidate_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "source_page_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BNP Paribas Asset Management",
+      "candidate_title": "whitepaper Prospettive d’investimento ETF Outlook 2027: Crescita, resilienza e diversificazione By Daniel Dornel",
+      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-outlook-2027-crescita-resilienza-e-diversificazione/",
+      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Schroders",
+      "candidate_title": "Outlook 2027",
+      "candidate_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "source_page_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+      "discovered_at_utc": "2026-12-09T13:30:44+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
@@ -2368,246 +2609,6 @@
       "candidate_url": "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
       "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
       "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Asset Allocation",
-      "candidate_url": "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Topic Library",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/topics",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Webinars & Calls",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/webinars",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Series",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/series",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Spotlights",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/spotlights",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Overview",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Quarterly Market Update",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Amundi",
-      "candidate_title": "17/11/2026 | Weekly Market Directions High US Rates and Debt Costs Sustain Volatility Across Globa... Persistent US inflation, rising Treasury yields and record debt-servicing costs reinforce bond market volatility, supporting a flexible, g",
-      "candidate_url": "https://www.amundi.de/institutional/article/high-us-rates-and-debt-costs-sustain-volatility-across-global-bond-markets-and-investor-risks",
-      "source_page_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "In-depth research and expert views for professional investors",
-      "candidate_url": "https://www.troweprice.com/en/us/investment-institute/insights",
-      "source_page_url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Capital Group",
-      "candidate_title": "Cosa ci insegnano i grandi boom degli investimenti del passato sull’intelligenza artificiale arrow_forward",
-      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-past-investment-booms-can-teach-us-about-ai.html",
-      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Kotak Mahindra Asset Management",
-      "candidate_title": "Source institutional research registry",
-      "candidate_url": "https://validate.perfdrive.com/?ssa=98c7f5c1-d336-4714-a279-ff79e1813ab4&ssb=19827297257&ssc=https%3A%2F%2Fwww.kotakmf.com%2Fmonthly-market-update&ssi=9a021ee4-cslf-437e-acb5-eb74e3eeb428&ssk=botmanager_support@radware.com&ssm=62582986593944874108651594164224&ssn=6d98d4b70cae3c92d79c35d8cb9d3f297535b9050e2d-b9be-40b1-be95ee&sso=7923018d-cb502a2c27e40cc0fb190e1937999bc5331e895e44b03466&ssp=18599172491794811875179481191597150&ssq=11293069472634771374894726987336924316399&ssr=NTIuMjI0LjI0NC4xMDU=&sst=Mozilla/5.0%20(compatible;%20GlobalOutlookResearch/3.2)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiOTA1MGUyZC1iOWJlLTQwYjEtYjE4ZC1jYjUwMmEyYzI3ZTQxLTE3OTQ4OTQ3MjY2MTQwLTAwNTg4YjYyYTYyZjhkMzg5MzExMCIsInJkIjoia290YWttZi5jb20iLCJ1em14IjoiN2ZjMDAwYjg3MjkxZWItYWZhMi00NDBmLTgxYzMtODE2MWM5NmZlMjRiMS0xNzk0ODk0NzI2NjE0MC0wMGUyMjc2NGMxYzlmZDBhYWFlMTAifQ==",
-      "source_page_url": "https://www.kotakmf.com/monthly-market-update",
-      "discovered_at_utc": "2026-11-17T05:51:57+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "Italiano",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/it/prospettive/articles/2023/q3/where-now-for-global-equity-markets.html?%0Ableh+%22+canary=1&sf268390811=1",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-17T05:51:57+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Kotak Mahindra Asset Management",
-      "candidate_title": "Source institutional research registry",
-      "candidate_url": "https://validate.perfdrive.com/?ssa=bafe3a8b-d364-4d56-a618-da6c6f062932&ssb=56362299720&ssc=https%3A%2F%2Fwww.kotakmf.com%2Fmonthly-market-update&ssi=c68d02d1-cslf-40c8-b668-cbcf711a920f&ssk=botmanager_support@radware.com&ssm=48972124420986733103134553348524&ssn=c3798d0c6311b92fb3a050db4103c51556bb197006a3-d629-45a4-b50f1b&sso=bb34cdc9-0728fb6872cbb8d7b858a467922eae6f2fb6925c5f511df7&ssp=66142910411794826895179486412798364&ssq=99147396230753140142362307815836171822149&ssr=OS4yMzQuMTgxLjY1&sst=Mozilla/5.0%20(compatible;%20GlobalOutlookResearch/3.2)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxOTcwMDZhMy1kNjI5LTQ1YTQtYmRjOS0wNzI4ZmI2ODcyY2IxLTE3OTQ4NjIzMDc4NTYwLTAwNTRlNjRhYzA1ODMzYmUyNGIxMCIsInJkIjoia290YWttZi5jb20iLCJ1em14IjoiN2ZjMDAwYmY4MmYwOGQtYTZjOS00ZjQ3LWEwNTgtNDFiMTdlYzc0YWY0MS0xNzk0ODYyMzA3ODU2MC0wMGU4YzAyMDdkN2QwZGUyMDAzMTAifQ==",
-      "source_page_url": "https://www.kotakmf.com/monthly-market-update",
-      "discovered_at_utc": "2026-11-16T20:51:37+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "2025 PruFund Strategic Asset Allocation",
-      "candidate_url": "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "PruFund Global Diversification",
-      "candidate_url": "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "Weekly market commentary Market outlook from the Life Investment Office (LIO)",
-      "candidate_url": "https://www.mandg.com/adviser/about/weekly-market-updates",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "Investment insights Investment insights from the Life Investment Office (LIO).",
-      "candidate_url": "https://www.mandg.com/adviser/services/insights",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "On-demand events",
-      "candidate_url": "https://www.mandg.com/adviser/services/insights/on-demand-events",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "M&G Investments",
-      "candidate_title": "M&G Investment Markets Outlook",
-      "candidate_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "source_page_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Aberdeen Investments",
-      "candidate_title": "Podcasts",
-      "candidate_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research?article_type=Podcast",
-      "source_page_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Aberdeen Investments",
-      "candidate_title": "The Witt",
-      "candidate_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research/the-witt",
-      "source_page_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Aberdeen Investments",
-      "candidate_title": "Insights",
-      "candidate_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research/insights",
-      "source_page_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Aberdeen Investments",
-      "candidate_title": "Global Macro Research",
-      "candidate_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research/global-macro-research",
-      "source_page_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Aberdeen Investments",
-      "candidate_title": "Aberdeen House View and Investment Outlook",
-      "candidate_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "source_page_url": "https://www.aberdeeninvestments.com/en-gb/professional/insights-and-research",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Kotak Mahindra Asset Management",
-      "candidate_title": "Source institutional research registry",
-      "candidate_url": "https://validate.perfdrive.com/?ssa=ec48666b-2114-412f-b11a-c49839e2a7c4&ssb=95076204107&ssc=https%3A%2F%2Fwww.kotakmf.com%2Fmonthly-market-update&ssi=81202c75-cslf-4efd-ab73-93817021d867&ssk=botmanager_support@radware.com&ssm=76935942476848333103404913769398&ssn=278c60fc978d2143166add224663e8aa1f790edbabe0-539d-4efe-803325&sso=c462f598-08172e07f33c2716909296fa74167d3de50189ec1831de06&ssp=28253366531794810733179485827906563&ssq=67254096161545235516861615171390276116402&ssr=My40Mi4xNTcuNjU=&sst=Mozilla/5.0%20(compatible;%20GlobalOutlookResearch/3.2)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwZWRiYWJlMC01MzlkLTRlZmUtODU5OC0wODE3MmUwN2YzM2MxLTE3OTQ4NjE2MTU5NjkwLTAwNTEzNzUzZjFlNTk2NzVmZDExMCIsInJkIjoia290YWttZi5jb20iLCJ1em14IjoiN2ZjMDAwYjkwMDVjNjYtNmZhYS00MTU3LWI3ODUtNDZkNjkzY2Y0MzlkMS0xNzk0ODYxNjE1OTY5MC0wMGUzNDUxMWU0NzE2Yjc3Njg5MTAifQ==",
-      "source_page_url": "https://www.kotakmf.com/monthly-market-update",
-      "discovered_at_utc": "2026-11-16T20:40:05+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Kotak Mahindra Asset Management",
-      "candidate_title": "Source institutional research registry",
-      "candidate_url": "https://validate.perfdrive.com/?ssa=7773fb8a-df1d-46cd-b8c5-c587ee4b6c49&ssb=80419282662&ssc=https%3A%2F%2Fwww.kotakmf.com%2Fmonthly-market-update&ssi=a6d3afcf-cslf-44e2-bcc9-2181512ac235&ssk=botmanager_support@radware.com&ssm=72967501307323297108264386107479&ssn=1351bc026b9f46076a7559fd3932a742c7f71500e4d9-692b-4407-93d740&sso=2caacca5-4087d28f047b8d22ff47b03dbda63f3351435660c3c5cec7&ssp=56200658501794805286179481227676383&ssq=10568086138053409930461380975298769376523&ssr=My40Mi4xNTcuMTcz&sst=Mozilla/5.0%20(compatible;%20GlobalOutlookResearch/3.2)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOGZmMTNlYzEtOWZhMC00YTZmLThkYjQtZDRmMzA0MjE4YjFlMS0xNzk0ODYxMzgwNjQzMC0wMGUwMjkwYjllMzEwZDk5MzRjMTAiLCJyZCI6ImtvdGFrbWYuY29tIiwiX191em1mIjoiN2Y5MDAwMTUwMGU0ZDktNjkyYi00NDA3LTljYTUtNDA4N2QyOGYwNDdiMS0xNzk0ODYxMzgwNjQzMC0wMDViYzYwMTZlZjFjM2YzZjBiMTAifQ==",
-      "source_page_url": "https://www.kotakmf.com/monthly-market-update",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Eastspring Investments",
-      "candidate_title": "/docs/librariesprovider6/cio-views-documents/weekly/2026/investment-bulletin-weekly-week-46_final.pdf",
-      "candidate_url": "https://www.eastspring.com/docs/librariesprovider6/cio-views-documents/weekly/2026/investment-bulletin-weekly-week-46_final.pdf",
-      "source_page_url": "https://www.eastspring.com/insights/deep-dives/japan-equities-is-the-investment-case-sustainable",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Ashmore Group",
-      "candidate_title": "Read more about EM equity recovery dampened by US CPI and NVIDIA headwinds",
-      "candidate_url": "https://www.ashmoregroup.com/en-gb/insights/em-equity-recovery-dampened-us-cpi-and-nvidia-headwinds",
-      "source_page_url": "https://www.ashmoregroup.com/en-gb/insights/2026-emerging-markets-outlook",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fiera Capital",
-      "candidate_title": "/en/insights/6855/",
-      "candidate_url": "https://www.fieracapital.com/en/insights/6855/",
-      "source_page_url": "https://www.fieracapital.com/en/insights/q4-2026-investment-outlook-portfolio-strategy/",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/uk/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
     }
   ],
