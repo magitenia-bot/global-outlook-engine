@@ -1,0 +1,90 @@
+{
+  "run_id": "lite-2026-12-09-1427",
+  "executed_at": "2026-12-09T14:27:18+01:00",
+  "scope": "Top 15 only",
+  "prior_baseline": {
+    "date": "2026-12-09",
+    "view_count": 481,
+    "unchanged": true
+  },
+  "current_views": {
+    "rows": 487,
+    "added_ids": [
+      "482",
+      "483",
+      "484",
+      "485",
+      "486",
+      "487"
+    ]
+  },
+  "directly_read_managers": [
+    "J.P. Morgan Asset Management",
+    "Amundi",
+    "PIMCO",
+    "Goldman Sachs Asset Management",
+    "Vanguard",
+    "Wellington Management",
+    "Schroders"
+  ],
+  "pending_reviews": [
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "count": 5,
+      "reason": "Weekly source hashes; UK page lacks dated view content, US page exposes only partial weekly summary."
+    },
+    {
+      "manager": "Wellington Management",
+      "count": 3,
+      "reason": "Page date 2027-10-31 conflicts with internal updated September 2026."
+    },
+    {
+      "manager": "State Street Investment Management",
+      "count": 1,
+      "reason": "Collection page confirms the 2027 report but original PDF not read in this run."
+    }
+  ],
+  "access_error_managers": [
+    "Morgan Stanley Investment Management",
+    "UBS Asset Management",
+    "Allianz Global Investors",
+    "Pictet Asset Management"
+  ],
+  "source_status": {
+    "file": "research_curated/lite/source_status.json",
+    "sha": "78661c2afdc7cf59ebefd2ea956cbd714534a2e8",
+    "modified": false
+  },
+  "reviewed": {
+    "file": "research_curated/lite/reviewed.json",
+    "record_count": 121,
+    "updated": true
+  },
+  "house_status": {
+    "file": "research_curated/lite/house_status.json",
+    "updated": true,
+    "manager_count": 15
+  },
+  "sources_registry": {
+    "file": "sources.csv",
+    "added_source": "src-jpm-yearahead-2027",
+    "verified": true
+  },
+  "matrix": {
+    "file": "research_curated/asset_class_matrix_2026-12-09.json",
+    "rows": 15,
+    "columns": 16
+  },
+  "publication": {
+    "report_date": "2026-12-09",
+    "published_snapshot_rows": 481,
+    "render_service": "live",
+    "deploy_id": "dep-dccjiojm8hqs73dburfg",
+    "url": "https://private-report-center-publisher.onrender.com/r/cap-6b58e035215324f27fcacd8eda7ee4128f7ef2191f3b3fc1",
+    "external_http_verified": false,
+    "reason": "DNS resolution failed from runtime; six post-publication views 482–487 not included in existing HTML."
+  },
+  "baseline_updated": false,
+  "email_sent": false,
+  "next_action": "Continue hourly review of pending source hashes; next report build must consume current_views.csv through ID 487 and the 15x16 matrix snapshot."
+}
