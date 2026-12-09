@@ -1,7 +1,7 @@
 {
   "run_id": "lite-2026-12-09-0931",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T11:29:25+01:00",
+  "generated_at_local": "2026-12-09T12:30:00+01:00",
   "baseline": {
     "date": "2026-12-05",
     "version": 10,
@@ -287,11 +287,12 @@
     }
   },
   "hash_review": {
-    "records": 95,
+    "records": 97,
     "processed_this_run": 2,
     "storage": "research_curated/lite/reviewed.json",
     "source_status_modified": false,
-    "latest_resolved_hash": "a448bd73b5fbf1cf346a6508b526ca2c95fa78982bf8d31269b6aef6f2a15565"
+    "latest_resolved_hash": "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485",
+    "last_review_at": "2026-12-09T12:30:00+01:00"
   },
   "groups": [
     {
@@ -583,6 +584,22 @@
       ],
       "new_view_ids": [],
       "source_status_untouched": true
+    }
+  ],
+  "research_log": [
+    {
+      "at": "2026-12-09T12:30:00+01:00",
+      "action": "hourly_lite_pending_review",
+      "manager": "BlackRock",
+      "hash": "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485",
+      "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "document_date": "2026-12-07",
+      "result": "duplicate_existing_view",
+      "view_ids_added": [],
+      "evidence": "Official page and transcript read; existing IDs 413-424 cover 7 Dec weekly commentary; IDs 470-473 cover 1 Dec 2027 Global Investment Outlook.",
+      "reviewed_json_commit": "6e4d710e88b034195efe69f051c3b03b6d0eca65",
+      "source_status_modified": false,
+      "publication": "No new edition generated; existing 9 Dec edition remains current."
     }
   ]
 }
