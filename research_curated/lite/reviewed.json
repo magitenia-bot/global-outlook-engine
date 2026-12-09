@@ -1439,6 +1439,226 @@
       ],
       "deduplication": "Articolo originale del Global Liquidity Team letto integralmente; data 04/12/2026; due view qualitative aggiunte con attribuzione al team.",
       "notes": "Stance qualitativa; attribuzione al team esplicitata; nessun peso numerico inferito."
+    },
+    "5426d51f654b4d63881f0efcc552531457559bf230be67af938f8d0729612d01": {
+      "manager": "Schroders",
+      "document_title": "Outlook 2027: gestire il rischio in modo consapevole",
+      "publication_date": "2026-11",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "458",
+        "459",
+        "460"
+      ],
+      "deduplication": "Pagina ufficiale italiana letta; 3 view qualitative nuove aggiunte. La data giornaliera non è esposta, quindi registrata con precisione mensile."
+    },
+    "ed415a59941adcd140cc16a81775001430d548f4d7259d9355db97ab7f4b4429": {
+      "manager": "State Street Investment Management",
+      "document_title": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404"
+      ],
+      "deduplication": "Pagina ufficiale di raccolta letta; il PDF del Global Market Outlook 2027 è già integrato in current_views.csv con ID 399–404."
+    },
+    "b4f3fac0fb1bcaa5946264c4ca22ca15cfbdefd5de3acb21e772c61bd0a12bdf": {
+      "manager": "State Street Investment Management",
+      "document_title": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404"
+      ],
+      "deduplication": "Pagina ufficiale di raccolta letta; il PDF del Global Market Outlook 2027 è già integrato in current_views.csv con ID 399–404."
+    },
+    "49194fd239caf5de7ed90e5a915cd5841459f302b4f0759717f2aa853a6f60ba": {
+      "manager": "State Street Investment Management",
+      "document_title": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404"
+      ],
+      "deduplication": "Pagina ufficiale di raccolta letta; il PDF del Global Market Outlook 2027 è già integrato in current_views.csv con ID 399–404."
+    },
+    "d5162be54a813979a31b6074f5ac45bd3585a844a1f5b02abc2cfee2f4c00b56": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "c025aacafac4ba1e84bcc429928ab9ff71ac893a8e7daab86cae0f30391b0deb": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "27d5ee2dfdc931a2664e8adc186dc03829289774549819549e495ae9ff60b02a": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "94eaf12100925f8abd421f4b3a3477b2c73e8653b56977f1a6ed24959c7b8a4e": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "c18e92a879c415680438b859163e93398133ce4e88daa3d61756e7ddcdd0cc7d": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "ece61bcf0da935eb8d27001c714509783bdf288d0f386918cc5f52d032c5762c": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "eed1d6633b462625465d10cad8531e4e3319439f291851063e04b8c80c43751b": {
+      "manager": "Wellington Management",
+      "document_title": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "publication_date": "2026-11-30",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
     }
   },
   "manager_checks": {
@@ -1650,6 +1870,83 @@
         "428"
       ],
       "note": "Non attribuite view del Chief Investment Office UBS Global Wealth Management; l'asset manager è mantenuto distinto."
+    },
+    "State Street Investment Management": {
+      "last_checked": "2026-12-09T04:32:55+01:00",
+      "latest_document": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
+      "document_date": "2026-12-01",
+      "outcome": "consulted_duplicate_existing_views",
+      "view_ids": [
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404"
+      ]
+    },
+    "Wellington Management": {
+      "last_checked": "2026-12-09T04:32:55+01:00",
+      "latest_document": "Outlook di asset allocation — aggiornamento ottobre 2026",
+      "document_date": "2026-11-30",
+      "outcome": "consulted_duplicate_existing_views",
+      "view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "note": "Pagina archiviata; contenuto dichiarato aggiornato a ottobre 2026."
+    },
+    "Allianz Global Investors": {
+      "last_checked": "2026-12-09T04:32:55+01:00",
+      "latest_document": "Outlook 2027: Raising the bar",
+      "document_date": "2026-11-24",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "461",
+        "462",
+        "463",
+        "464",
+        "465",
+        "466",
+        "467",
+        "468",
+        "469"
+      ]
+    },
+    "Schroders": {
+      "last_checked": "2026-12-09T04:32:55+01:00",
+      "latest_document": "Outlook 2027: gestire il rischio in modo consapevole",
+      "document_date": "2026-11",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "458",
+        "459",
+        "460"
+      ],
+      "note": "Data di pubblicazione giornaliera non esposta; precisione mensile preservata."
+    },
+    "Pictet Asset Management": {
+      "last_checked": "2026-12-09T04:32:55+01:00",
+      "latest_document": "The investment landscape in 2027",
+      "document_date": "2026-12",
+      "outcome": "consulted_duplicate_existing_views",
+      "view_ids": [
+        "350",
+        "351",
+        "352",
+        "353",
+        "354",
+        "355",
+        "356",
+        "357"
+      ],
+      "note": "Documento ufficiale letto integralmente; già integrato il 04/12/2026, nessuna nuova view."
     }
   }
 }
