@@ -27,7 +27,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "27ead569db97aa204f74253655286825e014fb8f1f908ff3160e73db2d49677c",
-    "checked_at": "2026-12-09T01:23:58.313474+00:00",
+    "checked_at": "2026-12-09T03:14:41.570603+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -36,7 +36,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "957c44ac77736434f3099f340dc13a30b5a022ef886d4fc58a715b18434de4bd",
-    "checked_at": "2026-12-09T01:23:59.212499+00:00",
+    "checked_at": "2026-12-09T03:14:42.421863+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -189,7 +189,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "bd2d0c78ff7867cec8f15bbcb2cd5a320d3a7696f8692395a1bf734e979aeede",
-    "checked_at": "2026-12-09T01:24:07.231996+00:00",
+    "checked_at": "2026-12-09T03:14:50.455231+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -198,7 +198,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "44265982fa884fcc46e2dae36da341dd66b6f6c355de4eb7b3a4bf62615f75d2",
-    "checked_at": "2026-12-09T01:24:08.140068+00:00",
+    "checked_at": "2026-12-09T03:14:51.303526+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -279,7 +279,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "dd08609e5bbdb7aad4e6081786d9d7741599769ca26c58cc320577294f966727",
-    "checked_at": "2026-12-09T01:24:13.798193+00:00",
+    "checked_at": "2026-12-09T03:14:57.650001+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -288,7 +288,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "d3fc458fb68e07f69896be2728ab03f3348e2798d4f552e0ad8c329f16454c21",
-    "checked_at": "2026-12-09T01:24:14.936613+00:00",
+    "checked_at": "2026-12-09T03:14:58.754688+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -429,7 +429,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "d5162be54a813979a31b6074f5ac45bd3585a844a1f5b02abc2cfee2f4c00b56",
-    "checked_at": "2026-12-09T01:24:23.994936+00:00",
+    "checked_at": "2026-12-09T03:15:08.212459+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -438,7 +438,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "c025aacafac4ba1e84bcc429928ab9ff71ac893a8e7daab86cae0f30391b0deb",
-    "checked_at": "2026-12-09T01:24:24.430687+00:00",
+    "checked_at": "2026-12-09T03:15:08.361077+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -519,7 +519,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "164291008fe217fb6ae847bbef581778219d9b25277d85a308db90d51e5a6044",
-    "checked_at": "2026-12-09T01:24:00.173069+00:00",
+    "checked_at": "2026-12-09T03:14:43.282176+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -576,7 +576,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "d84053033d016a553c67e4b50f741ee8fb811a9c89d0d5c5251a96236b3288fe",
-    "checked_at": "2026-12-09T01:24:09.017020+00:00",
+    "checked_at": "2026-12-09T03:14:52.152192+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -597,7 +597,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "484c354952cb094dc88232e645c111c591b876014d89abbf8eaff1b03e48c528",
-    "checked_at": "2026-12-09T01:24:16.038403+00:00",
+    "checked_at": "2026-12-09T03:14:59.534600+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -666,7 +666,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "27d5ee2dfdc931a2664e8adc186dc03829289774549819549e495ae9ff60b02a",
-    "checked_at": "2026-12-09T01:24:24.752518+00:00",
+    "checked_at": "2026-12-09T03:15:08.547341+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -699,7 +699,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "f922d99772e7f15e247184faf2f5d0043d44e7264bc9d6c93bafc8e5d1cb792d",
-    "checked_at": "2026-12-09T01:24:01.050470+00:00",
+    "checked_at": "2026-12-09T03:14:44.196877+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -756,7 +756,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "34899d63506ea99559f6656cc91082244eaa76c4fd7b90176557a43e846f2d18",
-    "checked_at": "2026-12-09T01:24:09.953515+00:00",
+    "checked_at": "2026-12-09T03:14:53.004981+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -777,7 +777,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "34fea10b5c715ece2d793aed0d1b4054b0d72ddd4e13c28cd565a226d8fb6a1c",
-    "checked_at": "2026-12-09T01:24:17.034054+00:00",
+    "checked_at": "2026-12-09T03:15:00.345918+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -870,7 +870,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "673ddaaaa1c69a654cdba671cf4004ffef9d509c84080e68d5b006330ea2fc2e",
-    "checked_at": "2026-12-09T01:24:01.960835+00:00",
+    "checked_at": "2026-12-09T03:14:45.108716+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -939,7 +939,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "cac93721b2321ab6b9be29547cae28a262cb6760ee4e6d5b1c82c74f892c4e28",
-    "checked_at": "2026-12-09T01:24:10.893433+00:00",
+    "checked_at": "2026-12-09T03:14:53.887970+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -960,7 +960,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "90aa245e92eb5164eac2ced8eb5f6f2e8c6134fc992265bfdbb721d34e278799",
-    "checked_at": "2026-12-09T01:24:17.817903+00:00",
+    "checked_at": "2026-12-09T03:15:01.425619+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1029,7 +1029,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "94eaf12100925f8abd421f4b3a3477b2c73e8653b56977f1a6ed24959c7b8a4e",
-    "checked_at": "2026-12-09T01:24:25.113854+00:00",
+    "checked_at": "2026-12-09T03:15:08.670549+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1062,7 +1062,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "9def2314b86e40060dafc1cc36397f11a33c214961c7b2a1a3287b0b58c7b257",
-    "checked_at": "2026-12-09T01:24:02.877511+00:00",
+    "checked_at": "2026-12-09T03:14:46.005691+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1119,7 +1119,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "a288e38024b220af034cc1fe5975721dff993f68eff8e67118f20703f045f872",
-    "checked_at": "2026-12-09T01:24:11.761552+00:00",
+    "checked_at": "2026-12-09T03:14:54.731859+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1140,7 +1140,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "b918a6beb489a6adedeccfa809ac86785e8c508af5661b58e54a51095390d66a",
-    "checked_at": "2026-12-09T01:24:18.911242+00:00",
+    "checked_at": "2026-12-09T03:15:02.488771+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1209,7 +1209,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "c18e92a879c415680438b859163e93398133ce4e88daa3d61756e7ddcdd0cc7d",
-    "checked_at": "2026-12-09T01:24:25.407971+00:00",
+    "checked_at": "2026-12-09T03:15:09.004405+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1242,7 +1242,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
     "source_hash": "5c73bdab2dee91c6bc03784b4a49bac979bbe3e1132d748c522d7f2fc0cd9796",
-    "checked_at": "2026-12-09T01:24:03.743413+00:00",
+    "checked_at": "2026-12-09T03:14:46.880061+00:00",
     "final_url": "https://research-center.amundi.com/publications/global-investment-views",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1311,7 +1311,7 @@
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "source_hash": "a047bcbddcf2d4b4caa7e8801aacb7763d7aba4e18035cc825f7c45e49f8e8dd",
-    "checked_at": "2026-12-09T01:24:12.660886+00:00",
+    "checked_at": "2026-12-09T03:14:55.614132+00:00",
     "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1332,7 +1332,7 @@
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "source_hash": "0e0e15a5ddf0e8afd0d13c6b53bcd2014d79b37aad0cd10dfc505471b42f20e4",
-    "checked_at": "2026-12-09T01:24:19.748141+00:00",
+    "checked_at": "2026-12-09T03:15:03.335883+00:00",
     "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1401,7 +1401,7 @@
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "source_hash": "ece61bcf0da935eb8d27001c714509783bdf288d0f386918cc5f52d032c5762c",
-    "checked_at": "2026-12-09T01:24:25.734606+00:00",
+    "checked_at": "2026-12-09T03:15:09.103076+00:00",
     "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
     "status": "error",
     "error": "Insufficient extracted text"
@@ -1411,6 +1411,186 @@
     "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
     "source_hash": "20968ef14683486ff01674e04d1233a5c2e636f6cf816ae041dbdb24ace0db74",
     "checked_at": "2026-12-09T01:24:26.083988+00:00",
+    "final_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+    "status": "ready",
+    "text_sha256": "b6e97dc9ee0376014ef72de76ed45f5781cb99e330ba83ac8ea24c1db7b7576b",
+    "path": "research_curated/lite/documents/b6e97dc9ee0376014ef72de76ed45f5781cb99e330ba83ac8ea24c1db7b7576b.txt",
+    "characters": 6880,
+    "publication_date": null
+  },
+  "src-blackrock-weekly:62a3f8f8e9bbb01e295bc8662e00f93c18e6d1951fe7c3f0a18b1d20be7c000f": {
+    "manager": "BlackRock",
+    "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+    "source_hash": "62a3f8f8e9bbb01e295bc8662e00f93c18e6d1951fe7c3f0a18b1d20be7c000f",
+    "checked_at": "2026-12-09T03:14:40.899800+00:00",
+    "final_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+    "status": "ready",
+    "text_sha256": "23a46fffec88a6fd86cf0da866eade417eaa7fa1e8047672992ff8a098916700",
+    "path": "research_curated/lite/documents/23a46fffec88a6fd86cf0da866eade417eaa7fa1e8047672992ff8a098916700.txt",
+    "characters": 34368,
+    "publication_date": null
+  },
+  "src-amundi-monthly:bdb87762d5b5c1d25450d65eec6708e028572997895846d0f14ac919d2173016": {
+    "manager": "Amundi",
+    "url": "https://research-center.amundi.com/publications/global-investment-views",
+    "source_hash": "bdb87762d5b5c1d25450d65eec6708e028572997895846d0f14ac919d2173016",
+    "checked_at": "2026-12-09T03:14:47.779004+00:00",
+    "final_url": "https://research-center.amundi.com/publications/global-investment-views",
+    "status": "error",
+    "error": "Insufficient extracted text"
+  },
+  "src-pimco-outlook:b4adf15fda79991f5a30ae1fc9b3c4f08108c6151d76597fd9b8b1403d6feb64": {
+    "manager": "PIMCO",
+    "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+    "source_hash": "b4adf15fda79991f5a30ae1fc9b3c4f08108c6151d76597fd9b8b1403d6feb64",
+    "checked_at": "2026-12-09T03:14:48.675453+00:00",
+    "final_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+    "status": "ready",
+    "text_sha256": "80d2d6d48d2aa62b34252039c186347e413a94fbb88161fc0bfacaf5dff3cf3c",
+    "path": "research_curated/lite/documents/80d2d6d48d2aa62b34252039c186347e413a94fbb88161fc0bfacaf5dff3cf3c.txt",
+    "characters": 31401,
+    "publication_date": null
+  },
+  "src-capitalgroup-outlook:554b353a43fdd12949db64126eb8c6731063673b0dc3146590e580d573911cfb": {
+    "manager": "Capital Group",
+    "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+    "source_hash": "554b353a43fdd12949db64126eb8c6731063673b0dc3146590e580d573911cfb",
+    "checked_at": "2026-12-09T03:14:49.431757+00:00",
+    "final_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+    "status": "ready",
+    "text_sha256": "8028ce8d1ccbb7fbdf1ba488a19c6f20fec417cb265fa6ca3d884a1e9ea02bf2",
+    "path": "research_curated/lite/documents/8028ce8d1ccbb7fbdf1ba488a19c6f20fec417cb265fa6ca3d884a1e9ea02bf2.txt",
+    "characters": 17089,
+    "publication_date": null
+  },
+  "src-vanguard-forecast:a3a11f01f8736f1f211c51f956c83b7d9c11b3781388cab50f8521aeb7a17255": {
+    "manager": "Vanguard",
+    "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+    "source_hash": "a3a11f01f8736f1f211c51f956c83b7d9c11b3781388cab50f8521aeb7a17255",
+    "checked_at": "2026-12-09T03:14:49.619409+00:00",
+    "final_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+    "status": "ready",
+    "text_sha256": "65504586709f9f2531ab17bec1a7c02f8953920177c066ea500aaa1a4dde6074",
+    "path": "research_curated/lite/documents/65504586709f9f2531ab17bec1a7c02f8953920177c066ea500aaa1a4dde6074.txt",
+    "characters": 13123,
+    "publication_date": null
+  },
+  "src-gsam-monthly:70415549e2f387c3301b57f9b193db74c37d616047ae6dc217193f222c1df8f8": {
+    "manager": "Goldman Sachs Asset Management",
+    "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+    "source_hash": "70415549e2f387c3301b57f9b193db74c37d616047ae6dc217193f222c1df8f8",
+    "checked_at": "2026-12-09T03:14:49.901048+00:00",
+    "final_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+    "status": "ready",
+    "text_sha256": "21207b83b73b3a76f5a55db61170df75d14de70c8d0b6ebe7da908867b06a6c5",
+    "path": "research_curated/lite/documents/21207b83b73b3a76f5a55db61170df75d14de70c8d0b6ebe7da908867b06a6c5.txt",
+    "characters": 30497,
+    "publication_date": null
+  },
+  "src-amundi-weekly:f34ae40e4ec70e004ddc4eadeb8fef1adf0a30931bb945132a6449e790811f6a": {
+    "manager": "Amundi",
+    "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+    "source_hash": "f34ae40e4ec70e004ddc4eadeb8fef1adf0a30931bb945132a6449e790811f6a",
+    "checked_at": "2026-12-09T03:14:56.465733+00:00",
+    "final_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+    "status": "error",
+    "error": "Insufficient extracted text"
+  },
+  "src-blackrock-corporate-weekly:53a1e42f75dd7a7d9f94a90ae7601be62aa03e67e642f20410a46f31f9210562": {
+    "manager": "BlackRock",
+    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+    "source_hash": "53a1e42f75dd7a7d9f94a90ae7601be62aa03e67e642f20410a46f31f9210562",
+    "checked_at": "2026-12-09T03:14:57.315447+00:00",
+    "final_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+    "status": "ready",
+    "text_sha256": "1cd48251f86cd4359c9414978e7d212ea645370761999cb2d6cb47d9428352c1",
+    "path": "research_curated/lite/documents/1cd48251f86cd4359c9414978e7d212ea645370761999cb2d6cb47d9428352c1.txt",
+    "characters": 7243,
+    "publication_date": null
+  },
+  "src-amundi-weekly-de:23afeaefcf045e1e1ff4f31ccc4379800ef58a46192f4cc901767cbed07299ac": {
+    "manager": "Amundi",
+    "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+    "source_hash": "23afeaefcf045e1e1ff4f31ccc4379800ef58a46192f4cc901767cbed07299ac",
+    "checked_at": "2026-12-09T03:15:04.457560+00:00",
+    "final_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+    "status": "error",
+    "error": "Insufficient extracted text"
+  },
+  "src-amundi-weekly-fr:ee5c8324cf73867824268e19410ef2b6d0428532a66b1eea5a2e28356a489b74": {
+    "manager": "Amundi",
+    "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+    "source_hash": "ee5c8324cf73867824268e19410ef2b6d0428532a66b1eea5a2e28356a489b74",
+    "checked_at": "2026-12-09T03:15:05.553426+00:00",
+    "final_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+    "status": "ready",
+    "text_sha256": "deb6eac97dd30a8bf98aefdc7da099281cabc2bc7b7d64d7970f0ef5ea50ade7",
+    "path": "research_curated/lite/documents/deb6eac97dd30a8bf98aefdc7da099281cabc2bc7b7d64d7970f0ef5ea50ade7.txt",
+    "characters": 3744,
+    "publication_date": null
+  },
+  "src-fidelity-markets-weekly:0a94ed48c71aeb6682a74c748c07d9aeb77c80f24140250ff6fc093ec1630a5d": {
+    "manager": "Fidelity International",
+    "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+    "source_hash": "0a94ed48c71aeb6682a74c748c07d9aeb77c80f24140250ff6fc093ec1630a5d",
+    "checked_at": "2026-12-09T03:15:06.593885+00:00",
+    "final_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+    "status": "ready",
+    "text_sha256": "d7539bb46b5f4c9e33e5e537e97178e463397400bc72599cca8dc674c902fe87",
+    "path": "research_curated/lite/documents/d7539bb46b5f4c9e33e5e537e97178e463397400bc72599cca8dc674c902fe87.txt",
+    "characters": 47973,
+    "publication_date": null
+  },
+  "src-capital-2026-cma:50b186c8f6a36d2f1767a55736728cc23a8804d26e084f787ae2bcba450645cf": {
+    "manager": "Capital Group",
+    "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+    "source_hash": "50b186c8f6a36d2f1767a55736728cc23a8804d26e084f787ae2bcba450645cf",
+    "checked_at": "2026-12-09T03:15:07.449292+00:00",
+    "final_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+    "status": "ready",
+    "text_sha256": "c0e8433f8568c9dfe4c689e81b8a5d4dc49f2d30979a0a01d862ca4dcd2af789",
+    "path": "research_curated/lite/documents/c0e8433f8568c9dfe4c689e81b8a5d4dc49f2d30979a0a01d862ca4dcd2af789.txt",
+    "characters": 16354,
+    "publication_date": null
+  },
+  "src-tranche3-01:a8f52afc1a4ca012919099eaefe0372b62fa0a17a7ca3c17f731098a056aab7e": {
+    "manager": "PIMCO",
+    "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+    "source_hash": "a8f52afc1a4ca012919099eaefe0372b62fa0a17a7ca3c17f731098a056aab7e",
+    "checked_at": "2026-12-09T03:15:07.569411+00:00",
+    "final_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+    "status": "ready",
+    "text_sha256": "830241b379dec2addd59bdeab4d53a2d39b533065df58d9636f51b8ba351276b",
+    "path": "research_curated/lite/documents/830241b379dec2addd59bdeab4d53a2d39b533065df58d9636f51b8ba351276b.txt",
+    "characters": 16588,
+    "publication_date": null
+  },
+  "src-tranche3-02:b1627dba4247a97f88ade910a109ba80a9cb4922fb54fc6167ee60dd5b45cff8": {
+    "manager": "Vanguard",
+    "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+    "source_hash": "b1627dba4247a97f88ade910a109ba80a9cb4922fb54fc6167ee60dd5b45cff8",
+    "checked_at": "2026-12-09T03:15:08.066580+00:00",
+    "final_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+    "status": "ready",
+    "text_sha256": "65504586709f9f2531ab17bec1a7c02f8953920177c066ea500aaa1a4dde6074",
+    "path": "research_curated/lite/documents/65504586709f9f2531ab17bec1a7c02f8953920177c066ea500aaa1a4dde6074.txt",
+    "characters": 13123,
+    "publication_date": null
+  },
+  "src-tranche4-04:eed1d6633b462625465d10cad8531e4e3319439f291851063e04b8c80c43751b": {
+    "manager": "Wellington Management",
+    "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+    "source_hash": "eed1d6633b462625465d10cad8531e4e3319439f291851063e04b8c80c43751b",
+    "checked_at": "2026-12-09T03:15:09.256920+00:00",
+    "final_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+    "status": "error",
+    "error": "Insufficient extracted text"
+  },
+  "src-validated-20261122-al:b5d2c9829ac5a568b9951e741b25f3b3e9a38b9c0517e8fec380662753c38bb6": {
+    "manager": "Allianz Global Investors",
+    "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+    "source_hash": "b5d2c9829ac5a568b9951e741b25f3b3e9a38b9c0517e8fec380662753c38bb6",
+    "checked_at": "2026-12-09T03:15:09.397079+00:00",
     "final_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
     "status": "ready",
     "text_sha256": "b6e97dc9ee0376014ef72de76ed45f5781cb99e330ba83ac8ea24c1db7b7576b",
