@@ -1,0 +1,1356 @@
+{
+  "as_of": "2026-12-09",
+  "window_start": "2026-11-06",
+  "monthly_allowed": [
+    "2026-11",
+    "2026-12"
+  ],
+  "columns": [
+    "Azionario globale",
+    "Azionario USA",
+    "Azionario Europa",
+    "Azionario emergenti",
+    "Governativi USA BT",
+    "Governativi USA MLT",
+    "Governativi Euro BT",
+    "Governativi Euro MLT",
+    "Corporate IG USA",
+    "Corporate IG Euro",
+    "Corporate HY USA",
+    "Corporate HY Euro",
+    "Obbligazionario emergenti",
+    "Oro",
+    "EUR/USD",
+    "Brent"
+  ],
+  "rows": [
+    {
+      "manager": "BlackRock",
+      "cells": [
+        [],
+        [
+          {
+            "score": 1,
+            "type": "A",
+            "label": "T · 6–12 mesi",
+            "evidence": "Sovrappeso USA, con opportunità nella diffusione dell’IA oltre le società che costruiscono l’infrastruttura.",
+            "date": "2026-12-01",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "id": "305",
+            "team": "BlackRock Investment Institute",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "A",
+            "label": "S",
+            "evidence": "Sovrappeso strategico, almeno cinque anni.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T",
+            "evidence": "Europa neutrale.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "A",
+            "label": "T",
+            "evidence": "Sovrappeso emergenti.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · 6–12 mesi",
+            "evidence": "I Treasury brevi offrono reddito con un rischio di tasso più contenuto.",
+            "date": "2026-12-01",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "id": "306",
+            "team": "BlackRock Investment Institute",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "BT",
+            "evidence": "Preferenza per Treasury brevi per reddito e minore sensibilità ai tassi; nessun nuovo peso numerico.",
+            "source": 2,
+            "date": "2026-11-23",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "A",
+            "label": "T",
+            "evidence": "Sovrappeso Treasury brevi.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "solo medio",
+            "evidence": "Preferenza per Treasury medi, senza estenderla alle scadenze lunghe.",
+            "source": 3,
+            "date": "2026-11-23",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T · lungo",
+            "evidence": "Treasury lunghi neutrali: non esteso all'intero segmento medio.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T",
+            "evidence": "Governativi euro brevi e medi neutrali; il lungo non è coperto.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · 6–12 mesi",
+            "evidence": "Opportunità selettive nel debito emergente in valuta locale, con attenzione ai fondamentali.",
+            "date": "2026-12-01",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "id": "307",
+            "team": "BlackRock Investment Institute",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "HC · T",
+            "evidence": "Debito emergente in valuta forte neutrale.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "A",
+            "label": "LC · T",
+            "evidence": "Debito emergente in valuta locale sovrappeso.",
+            "source": 1,
+            "date": "2026-11-16",
+            "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "cells": [
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "2027 · relativo",
+            "evidence": "Preferenza USA rispetto al benchmark emergente concentrato nell'hardware.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/investment-outlook-2027.pdf",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "2027",
+            "evidence": "Prospettive favorevoli per utili europei e diffusione dell'IA.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/investment-outlook-2027.pdf",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · 2027",
+            "evidence": "Europa e Giappone: opportunità di diversificazione meno dipendenti dai leader tecnologici; preferenza relativa, non sovrappeso quantitativo.",
+            "date": "2026-12-03",
+            "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "id": "484",
+            "team": "J.P. Morgan AM Market Insights",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · 2027",
+            "evidence": "Treasury USA di qualità: la duration può fungere da copertura contro volatilità azionaria legata all'IA, con rendimento decennale previsto in un intervallo 4,75%–5,25%.",
+            "date": "2026-12-03",
+            "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "id": "482",
+            "team": "J.P. Morgan AM Market Insights",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "score": 0,
+            "type": "Q",
+            "label": "T · 2027",
+            "evidence": "Credito corporate: spread compressi, possibile ampliamento moderato e necessità di selezione degli emittenti; rendimenti all-in ancora interessanti.",
+            "date": "2026-12-03",
+            "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "id": "483",
+            "team": "J.P. Morgan AM Market Insights",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "cells": [
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "selezione · 2027",
+            "evidence": "Diversificare verso dividendi, valutazioni e beneficiari dell'IA.",
+            "source": 2,
+            "view_id": "271",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Tattico",
+            "evidence": "Il team multi-asset conserva una lettura positiva sulle azioni USA, accanto a Giappone ed emergenti.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "317",
+            "team": "Amundi Investment Institute · multi-asset",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Azionario USA positivo tatticamente.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Orizzonte del documento",
+            "evidence": "Il team azionario privilegia Europa, Giappone, Regno Unito ed emergenti, mantenendo un mix di ciclici di qualità e difensivi.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "320",
+            "team": "Amundi Investment Institute · equity",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Europa neutrale tatticamente.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "S",
+            "evidence": "Europa positiva strategicamente.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Tattico",
+            "evidence": "Permane una lettura costruttiva sugli emergenti nel quadro multi-asset.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "318",
+            "team": "Amundi Investment Institute · multi-asset",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "medio · 2027",
+            "evidence": "Valore nel tratto medio della curva USA.",
+            "source": 2,
+            "view_id": "265",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "2027",
+            "evidence": "Scadenze brevi interessanti nel core e nei periferici.",
+            "source": 2,
+            "view_id": "266",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · Schatz",
+            "evidence": "Favorevole sui titoli tedeschi brevi; sottoinsieme del mercato euro.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T · Bund",
+            "evidence": "Favorevole sui Bund; sottoinsieme del mercato euro.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Medio termine",
+            "evidence": "Fondamentali societari resilienti e tenuta dell’economia sostengono una lettura costruttiva.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "312",
+            "team": "Amundi Investment Institute · reddito fisso",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "fondamentali · 2027",
+            "evidence": "Fondamentali solidi; offerta elevata limita gli spread.",
+            "source": 2,
+            "view_id": "267",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Medio termine",
+            "evidence": "Mantiene la preferenza per BBB, scadenze intermedie e subordinati finanziari nel credito europeo.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "311",
+            "team": "Amundi Investment Institute · reddito fisso",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "relativo · 2027",
+            "evidence": "Euro IG relativamente conveniente rispetto agli USA.",
+            "source": 2,
+            "view_id": "268",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "S",
+            "evidence": "Credito IG europeo positivo.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "Medio termine",
+            "evidence": "Resta prudente, pur avendo attenuato la cautela dopo l’ampliamento degli spread.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "313",
+            "team": "Amundi Investment Institute · reddito fisso",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Medio termine",
+            "evidence": "Il team obbligazionario resta costruttivo su LC e HC, selezionando paesi per rendimenti reali e sostenibilità fiscale.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "314",
+            "team": "Amundi Investment Institute · reddito fisso",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "HC · 2027",
+            "evidence": "Costruttivi sul debito sovrano HC, selettivamente.",
+            "source": 2,
+            "view_id": "269",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "LC · 2027",
+            "evidence": "Carry selettivo nei Paesi con politiche credibili.",
+            "source": 2,
+            "view_id": "270",
+            "date": "2026-11-19",
+            "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "HC",
+            "evidence": "Debito emergente in valuta forte positivo.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "LC · T",
+            "evidence": "Valuta locale positiva tatticamente.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "multi-asset",
+            "evidence": "Giudizio favorevole sull'oro.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "Medio termine",
+            "evidence": "Nel breve l’istituto è prudente sull’euro e vede il dollaro sostenuto dai dati USA, dai tassi reali e dalla Fed.",
+            "date": "2026-12-01",
+            "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "id": "316",
+            "team": "Amundi Investment Institute · reddito fisso",
+            "historical": true
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Ciclo 2027",
+            "evidence": "Privilegia carry e roll-down tra 2 e 5 anni, con possibilità di beneficiare di un allentamento monetario. La preferenza riguarda il segmento indicato.",
+            "date": "2026-12-04",
+            "url": "https://www.pimco.com/mea/en/insights/the-case-for-peak-inflation",
+            "id": "376",
+            "team": "Marc Seidner e Pramol Dhawan · PIMCO Perspectives",
+            "historical": false
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "Ciclo 2027",
+            "evidence": "Deficit persistenti e offerta elevata possono mantenere sotto pressione le scadenze lunghe.",
+            "date": "2026-12-04",
+            "url": "https://www.pimco.com/mea/en/insights/the-case-for-peak-inflation",
+            "id": "377",
+            "team": "Marc Seidner e Pramol Dhawan · PIMCO Perspectives",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "CCC · 2027",
+            "evidence": "Prudenza sui costi di rifinanziamento delle CCC.",
+            "source": 2,
+            "view_id": "289",
+            "date": "2026-11",
+            "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Ciclo 2027",
+            "evidence": "La disinflazione USA e rendimenti reali elevati possono favorire tassi locali e alcuni emittenti in valuta forte.",
+            "date": "2026-12-04",
+            "url": "https://www.pimco.com/mea/en/insights/the-case-for-peak-inflation",
+            "id": "378",
+            "team": "Marc Seidner e Pramol Dhawan · PIMCO Perspectives",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "cells": [
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "commento",
+            "evidence": "Orientamento favorevole alle azioni USA, sostenuto dagli utili.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://am.gs.com/en-fr/institutions/insights/article/market-monitor-weekly",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Selezione paese per paese, con opportunità nei consumi domestici, nella sanità e nei finanziari.",
+            "date": "2026-12-02",
+            "url": "https://am.gs.com/en-us/advisors/insights/article/investment-outlook",
+            "id": "322",
+            "team": "GSAM · outlook multi-asset",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Privilegia le scadenze brevi per reddito e minore sensibilità a un ulteriore rialzo dei rendimenti.",
+            "date": "2026-12-02",
+            "url": "https://am.gs.com/en-us/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+            "id": "326",
+            "team": "GSAM · specialisti reddito fisso",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Valuta paese per paese le opportunità di debito emergente.",
+            "date": "2026-12-02",
+            "url": "https://am.gs.com/en-us/advisors/insights/article/investment-outlook",
+            "id": "323",
+            "team": "GSAM · outlook multi-asset",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "cells": [
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "commento",
+            "evidence": "Orientamento costruttivo sul rischio azionario, con attenzione alla selezione.",
+            "source": 1,
+            "date": "2026-11-09",
+            "url": "https://www.morganstanley.com/im/it-it/institutional-investor/insights/carons-corner/market-pulse-with-jim-caron-20261109.html",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "A",
+            "label": "FI · ridotto",
+            "evidence": "Sovrappeso emergente mantenuto ma progressivamente ridotto.",
+            "source": 2,
+            "view_id": "272",
+            "date": "2026-11-19",
+            "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Vanguard",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "BB/B",
+            "evidence": "Quadro più favorevole sulle qualità BB/B; non tutto HY.",
+            "source": 1,
+            "date": "2026-11-10",
+            "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/beyond-ccc-high-yield-appears-resilient.html",
+            "historical": true
+          },
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "CCC",
+            "evidence": "Prudenza sulle CCC; non tutto HY.",
+            "source": 1,
+            "date": "2026-11-10",
+            "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/beyond-ccc-high-yield-appears-resilient.html",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "cells": [
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Utili ancora in crescita e multipli ridotti sostengono la lettura costruttiva del team equity, con più attenzione a flussi di cassa e capitale impiegato.",
+            "date": "2026-12-01",
+            "url": "https://www.livewiremarkets.com/wires/2027-s-winners-will-need-more-than-a-good-story",
+            "id": "395",
+            "team": "Equities CIO · Niamh Brodie-Machura",
+            "historical": false
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Il team rimane cautamente costruttivo, con maggiore selettività nel ciclo maturo e negli investimenti in IA.",
+            "date": "2026-11",
+            "url": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf",
+            "id": "330",
+            "team": "FIL Global Macro & SAA Team",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Capital Group",
+      "cells": [
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Scenario 2027",
+            "evidence": "Spesa per difesa e stimolo tedesco aprono opportunità selettive negli industriali europei e nelle apparecchiature per la rete.",
+            "date": "2026-12-04",
+            "url": "https://www.capitalgroup.com/individual-investors/sg/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+            "id": "382",
+            "team": "Capital Group · Nick Grace",
+            "historical": false
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "cells": [
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Le valutazioni e la diversità delle fonti di crescita rendono interessanti le piccole capitalizzazioni statunitensi.",
+            "date": "2026-12-01",
+            "url": "https://www.ssga.com/us/en/institutional/insights/etf-market-outlook/look-beyond-mega-caps-for-growth",
+            "id": "391",
+            "team": "ETF Market Outlook · azionario",
+            "historical": false
+          },
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027 · posizioni al 20/11",
+            "evidence": "La crescita di utili e ricavi dovrebbe rallentare ma continuare a sostenere il mercato, con possibile rotazione della leadership.",
+            "date": "2026-12-01",
+            "url": "https://www.ssga.com/us/en/institutional/insights/etf-market-outlook/what-will-move-markets-in-2027",
+            "id": "334",
+            "team": "ETF Market Outlook · Michael Arone",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027",
+            "evidence": "Gli emergenti offrono esposizioni differenziate all’IA e opportunità legate alla crescita degli utili.",
+            "date": "2026-12-01",
+            "url": "https://www.ssga.com/us/en/institutional/insights/etf-market-outlook/look-beyond-mega-caps-for-growth",
+            "id": "392",
+            "team": "ETF Market Outlook · azionario",
+            "historical": false
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027 · posizioni al 10/11",
+            "evidence": "Preferisce reddito sul tratto breve, a tasso fisso o variabile, per ridurre la dipendenza dalla duration.",
+            "date": "2026-12-01",
+            "url": "https://www.ssga.com/us/en/institutional/insights/etf-market-outlook/prioritize-income-be-selective-with-duration",
+            "id": "370",
+            "team": "Global ETF Research Team",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "Anno 2027 · posizioni al 10/11",
+            "evidence": "Individua reddito aggiuntivo nei corporate IG statunitensi a breve scadenza.",
+            "date": "2026-12-01",
+            "url": "https://www.ssga.com/us/en/institutional/insights/etf-market-outlook/prioritize-income-be-selective-with-duration",
+            "id": "371",
+            "team": "Global ETF Research Team",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "UBS Asset Management",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Wellington Management",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "cells": [
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento costruttivo, con selettività regionale; peso non dichiarato.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento costruttivo, con selettività regionale; peso non dichiarato.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento costruttivo, con selettività regionale; peso non dichiarato.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento costruttivo, con selettività regionale; peso non dichiarato.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "FI · 5Y reddito",
+            "evidence": "Carry del Treasury a cinque anni offre un cuscinetto.",
+            "source": 2,
+            "view_id": "290",
+            "date": "2026-11-16",
+            "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento prudente.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "HC · T",
+            "evidence": "Prudenza sul debito emergente in valuta forte.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Orientamento prudente.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "T",
+            "evidence": "Preferenza per USD rispetto a EUR, espressa qui come orientamento ribassista di EUR/USD.",
+            "source": 1,
+            "date": "2026-11-13",
+            "url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-movember-2026",
+            "historical": true
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "manager": "Schroders",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "cells": [
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "6–12 mesi",
+            "evidence": "Attende una ripresa sostenuta dagli utili e dalla minore pressione inflazionistica, subordinata alla tenuta degli utili.",
+            "date": "2026-12",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+            "id": "350",
+            "team": "Multi-asset · Annual Outlook",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T",
+            "evidence": "Azionario neutrale.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "6–12 mesi",
+            "evidence": "Valutazioni relative migliorate e crescita attesa del settore IT sostengono la view USA.",
+            "date": "2026-12",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+            "id": "351",
+            "team": "Multi-asset · Annual Outlook",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T",
+            "evidence": "Azionario neutrale.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "6–12 mesi",
+            "evidence": "È più prudente su 6–12 mesi per valutazioni e rischi politico-fiscali, pur mantenendo costruttiva la tesi strutturale.",
+            "date": "2026-12",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+            "id": "352",
+            "team": "Multi-asset · Annual Outlook",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "T",
+            "evidence": "Azionario neutrale.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "ex Cina",
+            "evidence": "Potenziale favorevole emergenti esclusa Cina; non rappresenta il peso aggregato EM.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          },
+          {
+            "score": -1,
+            "type": "A",
+            "label": "Cina",
+            "evidence": "Cina sottopeso; sottoinsieme, non intero EM.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "score": -1,
+            "type": "Q",
+            "label": "6–12 mesi",
+            "evidence": "Più cauto per spread compressi e minore margine di apprezzamento dei cambi locali, con rischi in Brasile e Indonesia.",
+            "date": "2026-12",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+            "id": "353",
+            "team": "Multi-asset · Annual Outlook",
+            "historical": true
+          },
+          {
+            "score": 0,
+            "type": "A",
+            "label": "LC ex Cina",
+            "evidence": "Debito emergente locale esclusa Cina ridotto a neutrale.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [
+          {
+            "score": 1,
+            "type": "Q",
+            "label": "6–12 mesi",
+            "evidence": "Attende sostegno da un più debole dollaro e riconosce all’oro una funzione di protezione reale.",
+            "date": "2026-12",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+            "id": "357",
+            "team": "Multi-asset · Annual Outlook",
+            "historical": true
+          },
+          {
+            "score": 1,
+            "type": "A",
+            "label": "T",
+            "evidence": "Oro sovrappeso.",
+            "source": 1,
+            "date": "2026-11",
+            "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+            "historical": true
+          }
+        ],
+        [],
+        []
+      ]
+    }
+  ],
+  "coverage": [
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "scope": "Global Outlook 4.0 Lite — active Top 15",
+  "manager_count": 15
+}
