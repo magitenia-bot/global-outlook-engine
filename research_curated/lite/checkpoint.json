@@ -1,7 +1,7 @@
 {
   "run_id": "lite-2026-12-09-0432",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T07:32:50+01:00",
+  "generated_at_local": "2026-12-09T08:31:00+01:00",
   "baseline": {
     "date": "2026-12-05",
     "version": 10,
@@ -68,10 +68,10 @@
     "consulted": 15,
     "house_status": {
       "BlackRock": {
-        "last_checked": "2026-12-09T04:32:55+01:00",
-        "latest_document": "Weekly commentary — 2027 Outlook: A consequential juncture",
-        "document_date": "2026-12-07",
-        "outcome": "already_integrated",
+        "last_checked": "2026-12-09T08:31:00+01:00",
+        "latest_document": "2027 Outlook: A consequential juncture — Weekly market commentary",
+        "document_date": "2026-12",
+        "outcome": "consulted_duplicate_existing_document",
         "view_ids": [
           "413",
           "414",
@@ -293,11 +293,11 @@
     }
   },
   "hash_review": {
-    "records": 85,
-    "processed_this_run": 2,
+    "records": 86,
+    "processed_this_run": 3,
     "storage": "research_curated/lite/reviewed.json",
     "source_status_modified": false,
-    "latest_resolved_hash": "47897f3c4d1bfbc0b9491cc77b5bcde4e29b98f5dd662ea89ad5de7fa7dd0842"
+    "latest_resolved_hash": "c893c2650f00f0d34ce1507e6e74a30fa2265e29d8151da0fc3e86acba02c3b1"
   },
   "groups": [
     {
@@ -403,7 +403,7 @@
       "481"
     ]
   },
-  "next_step": "GSAM Market Pulse 08/12 integrato e salvato (ID 474–481). Pubblicazione 2.2 resta bloccata dall'assenza del generatore/deploy e del puntatore nel repository engine; baseline 05/12 intatta.",
+  "next_step": "BlackRock: pagina ufficiale weekly commentary letta; hash pending risolto come duplicato delle view già integrate (413–424 e 470–473). Prossimo controllo orario: gestore meno recentemente controllato tra Top 15.",
   "supplementary_views": {
     "count": 4,
     "ids": [
@@ -481,5 +481,15 @@
     ],
     "outcome": "new_views_integrated",
     "saved_at_local": "2026-12-09T07:32:50+01:00"
+  },
+  "hourly_review": {
+    "at": "2026-12-09T08:31:00+01:00",
+    "manager": "BlackRock",
+    "hash": "c893c2650f00f0d34ce1507e6e74a30fa2265e29d8151da0fc3e86acba02c3b1",
+    "outcome": "duplicate_existing_document",
+    "official_page_read": true,
+    "publication_date": "2026-12",
+    "new_view_ids": [],
+    "source_status_unchanged": true
   }
 }
