@@ -1,0 +1,321 @@
+{
+  "run_id": "lite-2026-12-09-0432",
+  "execution_date": "2026-12-09",
+  "generated_at_local": "2026-12-09T04:32:55+01:00",
+  "baseline": {
+    "date": "2026-12-05",
+    "version": 10,
+    "edition": "editorial-30-managers-matrix-2.2",
+    "view_id_count": 252,
+    "view_ids_sha256_note": "IDs preserved in latest_report_baseline.json; baseline not modified"
+  },
+  "current_views": {
+    "row_count": 469,
+    "first_id": "1",
+    "last_id": "469",
+    "new_ids_this_run": [
+      "435",
+      "436",
+      "437",
+      "438",
+      "439",
+      "440",
+      "441",
+      "442",
+      "443",
+      "444",
+      "445",
+      "446",
+      "447",
+      "448",
+      "449",
+      "450",
+      "451",
+      "452",
+      "453",
+      "454",
+      "455",
+      "456",
+      "457",
+      "458",
+      "459",
+      "460",
+      "461",
+      "462",
+      "463",
+      "464",
+      "465",
+      "466",
+      "467",
+      "468",
+      "469"
+    ]
+  },
+  "top15": {
+    "attempted": 15,
+    "consulted": 15,
+    "house_status": {
+      "BlackRock": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Weekly commentary — 2027 Outlook: A consequential juncture",
+        "document_date": "2026-12-07",
+        "outcome": "already_integrated",
+        "view_ids": [
+          "413",
+          "414",
+          "415",
+          "416",
+          "417",
+          "418",
+          "419",
+          "420",
+          "421",
+          "422",
+          "423",
+          "424"
+        ]
+      },
+      "J.P. Morgan Asset Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Weekly Market Recap — Signs of continued resilience beneath weak sentiment",
+        "document_date": "2026-12-07",
+        "outcome": "consulted_no_new_house_view",
+        "view_ids": []
+      },
+      "Amundi": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "2027 Investment Outlook — The Price of Power",
+        "document_date": "2026-11-19",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "435",
+          "436",
+          "437",
+          "438",
+          "439",
+          "440",
+          "441"
+        ]
+      },
+      "PIMCO": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Tracciare la rotta per l’anno venturo: idee di investimento per il 2027",
+        "document_date": "2026-11-17",
+        "outcome": "consulted_duplicate_existing_views",
+        "view_ids": []
+      },
+      "Goldman Sachs Asset Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Investment Outlook 2027: Up and Over",
+        "document_date": "2026-12-02",
+        "outcome": "consulted_duplicate_existing_views",
+        "view_ids": [
+          "322",
+          "323",
+          "324",
+          "325",
+          "326",
+          "327"
+        ]
+      },
+      "Morgan Stanley Investment Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "The Five Questions Clients Are Asking",
+        "document_date": "2026-12-04",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "456",
+          "457"
+        ]
+      },
+      "Vanguard": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "The AI boom’s critical next phase",
+        "document_date": "2026-11-19",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "442",
+          "443"
+        ]
+      },
+      "Fidelity International": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Outlook 2027 — A way through",
+        "document_date": "2026-11",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "447",
+          "448",
+          "449",
+          "450",
+          "451",
+          "452",
+          "453",
+          "454",
+          "455"
+        ]
+      },
+      "Capital Group": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Stock market outlook: Five reasons to seek balance in 2027",
+        "document_date": "2026-12-04",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "444",
+          "445",
+          "446"
+        ]
+      },
+      "UBS Asset Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "The Red Thread — Alts moving beyond the headwinds, Edition December 2026",
+        "document_date": "2026-12",
+        "outcome": "existing_view_integrated_no_new_candidate",
+        "view_ids": [
+          "425",
+          "426",
+          "427",
+          "428"
+        ],
+        "note": "Non attribuite view del Chief Investment Office UBS Global Wealth Management; l'asset manager è mantenuto distinto."
+      },
+      "State Street Investment Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
+        "document_date": "2026-12-01",
+        "outcome": "consulted_duplicate_existing_views",
+        "view_ids": [
+          "399",
+          "400",
+          "401",
+          "402",
+          "403",
+          "404"
+        ]
+      },
+      "Wellington Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Outlook di asset allocation — aggiornamento ottobre 2026",
+        "document_date": "2026-11-30",
+        "outcome": "consulted_duplicate_existing_views",
+        "view_ids": [
+          "122",
+          "123",
+          "124",
+          "125",
+          "126",
+          "127",
+          "128",
+          "129"
+        ],
+        "note": "Pagina archiviata; contenuto dichiarato aggiornato a ottobre 2026."
+      },
+      "Allianz Global Investors": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Outlook 2027: Raising the bar",
+        "document_date": "2026-11-24",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "461",
+          "462",
+          "463",
+          "464",
+          "465",
+          "466",
+          "467",
+          "468",
+          "469"
+        ]
+      },
+      "Schroders": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "Outlook 2027: gestire il rischio in modo consapevole",
+        "document_date": "2026-11",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "458",
+          "459",
+          "460"
+        ],
+        "note": "Data di pubblicazione giornaliera non esposta; precisione mensile preservata."
+      },
+      "Pictet Asset Management": {
+        "last_checked": "2026-12-09T04:32:55+01:00",
+        "latest_document": "The investment landscape in 2027",
+        "document_date": "2026-12",
+        "outcome": "consulted_duplicate_existing_views",
+        "view_ids": [
+          "350",
+          "351",
+          "352",
+          "353",
+          "354",
+          "355",
+          "356",
+          "357"
+        ],
+        "note": "Documento ufficiale letto integralmente; già integrato il 04/12/2026, nessuna nuova view."
+      }
+    },
+    "outcomes": {
+      "already_integrated": 1,
+      "consulted_no_new_house_view": 1,
+      "new_views_integrated": 7,
+      "consulted_duplicate_existing_views": 5,
+      "existing_view_integrated_no_new_candidate": 1
+    }
+  },
+  "hash_review": {
+    "records": 83,
+    "processed_this_run": 83,
+    "storage": "research_curated/lite/reviewed.json",
+    "source_status_modified": false
+  },
+  "groups": [
+    {
+      "group": 1,
+      "managers": [
+        "BlackRock",
+        "J.P. Morgan Asset Management",
+        "Amundi",
+        "PIMCO",
+        "Goldman Sachs Asset Management"
+      ],
+      "status": "complete",
+      "new_views": 7,
+      "details": "Amundi 2027 Investment Outlook integrated IDs 435-441; BlackRock IDs 413-424 already integrated; J.P. Morgan recap context-only; PIMCO and GSAM duplicates."
+    },
+    {
+      "group": 2,
+      "managers": [
+        "Morgan Stanley Investment Management",
+        "Vanguard",
+        "Fidelity International",
+        "Capital Group",
+        "UBS Asset Management"
+      ],
+      "status": "complete",
+      "new_views": 14,
+      "details": "MSIM IDs 456-457; Vanguard 442-443; Fidelity 447-455; Capital Group 444-446; UBS Asset Management prior Red Thread already represented, GWM/CIO views not attributed to AM."
+    },
+    {
+      "group": 3,
+      "managers": [
+        "State Street Investment Management",
+        "Wellington Management",
+        "Allianz Global Investors",
+        "Schroders",
+        "Pictet Asset Management"
+      ],
+      "status": "complete",
+      "new_views": 12,
+      "details": "Allianz IDs 461-469; Schroders 458-460; State Street, Wellington and Pictet matched existing views."
+    }
+  ],
+  "publication": {
+    "status": "not_attempted_before_06:30",
+    "baseline_update": "deferred_until_verified_live_publication",
+    "email_sent": false
+  },
+  "next_step": "At 06:30 generate HTML 2.2 from persistent Top 15 snapshot; active matrix 15x16; do not wait for pending queue; verify HTML and Render LIVE before updating pointer/baseline."
+}
