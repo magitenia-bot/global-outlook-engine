@@ -37,7 +37,7 @@
       "pending_hash_count": 24,
       "reviewed_pending_hash_count": 21,
       "unreviewed_pending_hash_count": 3,
-      "direct_review_this_run": true,
+      "direct_review_this_run": false,
       "result": "monitor_checked_review_queue_pending"
     },
     {
@@ -194,7 +194,7 @@
       "pending_hash_count": 1,
       "reviewed_pending_hash_count": 1,
       "unreviewed_pending_hash_count": 0,
-      "direct_review_this_run": true,
+      "direct_review_this_run": false,
       "result": "access_error_pending"
     },
     {
@@ -325,10 +325,10 @@
       ],
       "access_error_source_ids": [],
       "pending_hash_count": 5,
-      "reviewed_pending_hash_count": 5,
-      "unreviewed_pending_hash_count": 0,
-      "direct_review_this_run": true,
-      "result": "checked_no_new_distinct_view_this_iteration"
+      "reviewed_pending_hash_count": 4,
+      "unreviewed_pending_hash_count": 1,
+      "direct_review_this_run": false,
+      "result": "monitor_checked_review_queue_pending"
     },
     {
       "manager": "Wellington Management",
@@ -353,10 +353,10 @@
       ],
       "access_error_source_ids": [],
       "pending_hash_count": 10,
-      "reviewed_pending_hash_count": 10,
-      "unreviewed_pending_hash_count": 0,
+      "reviewed_pending_hash_count": 7,
+      "unreviewed_pending_hash_count": 3,
       "direct_review_this_run": true,
-      "result": "checked_no_new_distinct_view_this_iteration"
+      "result": "date_conflict_pending"
     },
     {
       "manager": "Allianz Global Investors",
