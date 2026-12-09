@@ -1,16 +1,23 @@
 {
-  "generated_at_utc": "2026-12-09T02:36:36+00:00",
+  "generated_at_utc": "2026-12-09T05:20:25+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 53,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 3,
+    "changed_requires_review": 4,
     "error": 17,
-    "unchanged": 105
+    "unchanged": 104
   },
-  "source_change_events_last_4d": 27,
+  "source_change_events_last_4d": 28,
   "source_changes_recent": [
+    {
+      "source_id": "src-trowe-weekly",
+      "checked_at_utc": "2026-12-09T05:20:12+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-invesco-outlook",
       "checked_at_utc": "2026-12-08T23:31:25+00:00",
