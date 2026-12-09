@@ -2372,6 +2372,24 @@
       "deduplication": "Pagina ufficiale letta integralmente; contenuti e asset class già rappresentati negli ID 458–460 della medesima edizione. Nessun nuovo orientamento distinto; data mantenuta mensile dove non specificata.",
       "notes": "Esito basato sul contenuto effettivo e confronto con current_views.csv/baseline; nessuna stance inferita da titolo o hash.",
       "document_key": "Schroders+2026-11+https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/"
+    },
+    "allianz-tactical-2026-12-09": {
+      "manager": "Allianz Global Investors",
+      "publication_date": "2026-12-09",
+      "read_at": "2026-12-09T22:25:58+01:00",
+      "source_url": "https://origin-www.allianzgi.com/en/insights/multi-asset-tactical-view-december-2026",
+      "outcome": "integrated",
+      "view_ids": [
+        "488",
+        "489",
+        "490",
+        "491",
+        "492",
+        "493",
+        "494",
+        "495"
+      ],
+      "notes": "Official text read; chart not verified; prior monitor hashes remain pending; week-ahead URL inaccessible; alternate official collection located."
     }
   },
   "manager_checks": {
