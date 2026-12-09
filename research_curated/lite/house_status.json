@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09T14:27:18+01:00",
+  "scope": "Global Outlook 4.0 Lite Top 15",
+  "source_status_file": "research_curated/lite/source_status.json",
+  "reviewed_file": "research_curated/lite/reviewed.json",
+  "current_views_file": "research_curated/current_views.csv",
+  "source_status_is_monitor_owned": true,
+  "houses": [
+    {
+      "manager": "BlackRock",
+      "last_checked_at_utc": "2026-12-09T11:43:36.595382+00:00",
+      "latest_document_date": "2026-12-07",
+      "latest_document_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "latest_view_ids": [
+        "413",
+        "414",
+        "415",
+        "416",
+        "417",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "423",
+        "424"
+      ],
+      "source_ids": [
+        "src-blackrock-weekly",
+        "src-blackrock-corporate-weekly"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 24,
+      "reviewed_pending_hash_count": 21,
+      "unreviewed_pending_hash_count": 3,
+      "direct_review_this_run": true,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "last_checked_at_utc": "2026-12-09T11:43:36.468199+00:00",
+      "latest_document_date": "2026-11-30",
+      "latest_document_url": " rinnovabili Europa",
+      "latest_view_ids": [
+        "429",
+        "430",
+        "431",
+        "432",
+        "433",
+        "434"
+      ],
+      "source_ids": [
+        "src-jpm-weekly",
+        "src-jpm-weekly-brief",
+        "src-jpm-weekly-us"
+      ],
+      "monitor_statuses": [
+        "unchanged",
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 7,
+      "reviewed_pending_hash_count": 2,
+      "unreviewed_pending_hash_count": 5,
+      "direct_review_this_run": false,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "Amundi",
+      "last_checked_at_utc": "2026-12-09T11:43:38.750605+00:00",
+      "latest_document_date": "2026-12-01",
+      "latest_document_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "latest_view_ids": [
+        "310",
+        "311",
+        "312",
+        "313",
+        "314",
+        "315",
+        "316",
+        "317",
+        "318",
+        "319",
+        "320",
+        "321",
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410",
+        "411",
+        "412"
+      ],
+      "source_ids": [
+        "src-amundi-monthly",
+        "src-amundi-weekly",
+        "src-amundi-weekly-de",
+        "src-amundi-weekly-fr",
+        "src-validated-20261122-am"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading",
+        "unchanged"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 48,
+      "reviewed_pending_hash_count": 12,
+      "unreviewed_pending_hash_count": 36,
+      "direct_review_this_run": true,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "PIMCO",
+      "last_checked_at_utc": "2026-12-09T11:43:38.980472+00:00",
+      "latest_document_date": "2026-12-04",
+      "latest_document_url": "https://www.pimco.com/mea/en/insights/the-case-for-peak-inflation",
+      "latest_view_ids": [
+        "376",
+        "377",
+        "378",
+        "379"
+      ],
+      "source_ids": [
+        "src-pimco-outlook",
+        "src-tranche3-01",
+        "src-validated-20261122-pi"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading",
+        "unchanged"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 25,
+      "reviewed_pending_hash_count": 21,
+      "unreviewed_pending_hash_count": 4,
+      "direct_review_this_run": true,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "last_checked_at_utc": "2026-12-09T11:43:36.195479+00:00",
+      "latest_document_date": "2026-12-08",
+      "latest_document_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "latest_view_ids": [
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
+      ],
+      "source_ids": [
+        "src-gsam-monthly"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 12,
+      "reviewed_pending_hash_count": 12,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": true,
+      "result": "checked_no_new_distinct_view_this_iteration"
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "last_checked_at_utc": "2026-12-09T11:43:38.849024+00:00",
+      "latest_document_date": "2026-12-04",
+      "latest_document_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/the-five-questions.html",
+      "latest_view_ids": [
+        "456",
+        "457"
+      ],
+      "source_ids": [
+        "src-tranche4-05",
+        "src-validated-20261122-ms"
+      ],
+      "monitor_statuses": [
+        "unchanged",
+        "access_error"
+      ],
+      "access_error_source_ids": [
+        "src-validated-20261122-ms"
+      ],
+      "pending_hash_count": 1,
+      "reviewed_pending_hash_count": 1,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": true,
+      "result": "access_error_pending"
+    },
+    {
+      "manager": "Vanguard",
+      "last_checked_at_utc": "2026-12-09T11:43:38.265593+00:00",
+      "latest_document_date": "2026-11-30",
+      "latest_document_url": "https://externalcrewnet.vanguard.com/content/corporatesite/us/en/corp/articles/ai-risk-us-heavy-portfolios.html",
+      "latest_view_ids": [
+        "328",
+        "329"
+      ],
+      "source_ids": [
+        "src-vanguard-forecast",
+        "src-tranche3-02"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 24,
+      "reviewed_pending_hash_count": 12,
+      "unreviewed_pending_hash_count": 12,
+      "direct_review_this_run": true,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "Fidelity International",
+      "last_checked_at_utc": "2026-12-09T11:43:36.972722+00:00",
+      "latest_document_date": "2026-12-01",
+      "latest_document_url": "https://www.livewiremarkets.com/wires/2027-s-winners-will-need-more-than-a-good-story",
+      "latest_view_ids": [
+        "395",
+        "396",
+        "397",
+        "398"
+      ],
+      "source_ids": [
+        "src-fidelity-markets-weekly"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 12,
+      "reviewed_pending_hash_count": 8,
+      "unreviewed_pending_hash_count": 4,
+      "direct_review_this_run": false,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "Capital Group",
+      "last_checked_at_utc": "2026-12-09T11:43:37.893028+00:00",
+      "latest_document_date": "2026-12-04",
+      "latest_document_url": "https://www.capitalgroup.com/individual-investors/gr/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+      "latest_view_ids": [
+        "380",
+        "381",
+        "382",
+        "444",
+        "445",
+        "446"
+      ],
+      "source_ids": [
+        "src-capitalgroup-outlook",
+        "src-capital-2026-cma"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 24,
+      "reviewed_pending_hash_count": 8,
+      "unreviewed_pending_hash_count": 16,
+      "direct_review_this_run": false,
+      "result": "monitor_checked_review_queue_pending"
+    },
+    {
+      "manager": "UBS Asset Management",
+      "last_checked_at_utc": "2026-12-09T11:43:36.113744+00:00",
+      "latest_document_date": "2026-12-03",
+      "latest_document_url": "https://www.ubs.com/global/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/hedge-fund.html",
+      "latest_view_ids": [
+        "335",
+        "336",
+        "337"
+      ],
+      "source_ids": [
+        "src-ubs-quarterly"
+      ],
+      "monitor_statuses": [
+        "access_error"
+      ],
+      "access_error_source_ids": [
+        "src-ubs-quarterly"
+      ],
+      "pending_hash_count": 0,
+      "reviewed_pending_hash_count": 0,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": false,
+      "result": "access_error_pending"
+    },
+    {
+      "manager": "State Street Investment Management",
+      "last_checked_at_utc": "2026-12-09T11:43:35.962188+00:00",
+      "latest_document_date": "2026-12-01",
+      "latest_document_url": "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf",
+      "latest_view_ids": [
+        "334",
+        "370",
+        "371",
+        "372",
+        "391",
+        "392",
+        "393",
+        "394",
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404"
+      ],
+      "source_ids": [
+        "src-statestreet-markets"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 5,
+      "reviewed_pending_hash_count": 5,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": true,
+      "result": "checked_no_new_distinct_view_this_iteration"
+    },
+    {
+      "manager": "Wellington Management",
+      "last_checked_at_utc": "2026-12-09T11:43:38.511236+00:00",
+      "latest_document_date": "2026-11",
+      "latest_document_url": "https://www.wellington.com/en-it/institutional/insights/monthly-asset-allocation-outlook",
+      "latest_view_ids": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129"
+      ],
+      "source_ids": [
+        "src-tranche4-04"
+      ],
+      "monitor_statuses": [
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 10,
+      "reviewed_pending_hash_count": 10,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": true,
+      "result": "checked_no_new_distinct_view_this_iteration"
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "last_checked_at_utc": "2026-12-09T11:43:39.016244+00:00",
+      "latest_document_date": "2026-11-24",
+      "latest_document_url": "https://www.allianzgi.com/en/insights/outlook-2027",
+      "latest_view_ids": [
+        "461",
+        "462",
+        "463",
+        "464",
+        "465",
+        "466",
+        "467",
+        "468",
+        "469"
+      ],
+      "source_ids": [
+        "src-allianz-week-ahead",
+        "src-validated-20261122-al"
+      ],
+      "monitor_statuses": [
+        "access_error",
+        "candidate_requires_reading"
+      ],
+      "access_error_source_ids": [
+        "src-allianz-week-ahead"
+      ],
+      "pending_hash_count": 12,
+      "reviewed_pending_hash_count": 0,
+      "unreviewed_pending_hash_count": 12,
+      "direct_review_this_run": false,
+      "result": "access_error_pending"
+    },
+    {
+      "manager": "Schroders",
+      "last_checked_at_utc": "2026-12-09T11:43:38.478392+00:00",
+      "latest_document_date": "2026-11",
+      "latest_document_url": "https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/",
+      "latest_view_ids": [
+        "458",
+        "459",
+        "460"
+      ],
+      "source_ids": [
+        "src-schroders-outlook",
+        "src-tranche3-08"
+      ],
+      "monitor_statuses": [
+        "unchanged"
+      ],
+      "access_error_source_ids": [],
+      "pending_hash_count": 4,
+      "reviewed_pending_hash_count": 4,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": true,
+      "result": "checked_no_new_distinct_view_this_iteration"
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "last_checked_at_utc": "2026-12-09T11:43:37.567052+00:00",
+      "latest_document_date": "2026-12",
+      "latest_document_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+      "latest_view_ids": [
+        "350",
+        "351",
+        "352",
+        "353",
+        "354",
+        "355",
+        "356",
+        "357"
+      ],
+      "source_ids": [
+        "src-pictet-barometer"
+      ],
+      "monitor_statuses": [
+        "access_error"
+      ],
+      "access_error_source_ids": [
+        "src-pictet-barometer"
+      ],
+      "pending_hash_count": 0,
+      "reviewed_pending_hash_count": 0,
+      "unreviewed_pending_hash_count": 0,
+      "direct_review_this_run": false,
+      "result": "access_error_pending"
+    }
+  ]
+}
