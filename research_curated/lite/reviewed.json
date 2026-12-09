@@ -21,6 +21,54 @@
       "deduplication": "No row in current_views.csv used this report URL before this insertion; view IDs are new sequential master IDs; baseline remains unchanged until publication verification.",
       "notes": "Qualitative stances only; no numerical weights inferred.",
       "document_key": "official-pdf-url+publication-date"
+    },
+    "blackrock-weekly+2026-12-07": {
+      "manager": "BlackRock",
+      "document_title": "Weekly commentary — 2027 Outlook: A consequential juncture",
+      "publication_date": "2026-12-07",
+      "read_at": "2026-12-09T01:32:36+01:00",
+      "source_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "413",
+        "414",
+        "415",
+        "416",
+        "417",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "423",
+        "424"
+      ],
+      "deduplication": "URL and document date checked against current_views.csv; no prior rows for this exact source; 12 new rows appended sequentially after ID 412.",
+      "notes": "Explicit tactical asset-class positioning transcribed; qualitative commentary kept distinct from numeric weights."
+    },
+    "amundi-giv+2026-12-01": {
+      "manager": "Amundi",
+      "document_title": "Global Investment Views — December 2026",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T01:32:36+01:00",
+      "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410",
+        "411",
+        "412"
+      ],
+      "deduplication": "Compared source URL and document date with current_views.csv; December 2026 URL absent; 8 new rows appended sequentially.",
+      "notes": "Asset-class stances taken from Amundi Investment Institute and Fixed Income/Equity chapters; qualitative stance only."
     }
   },
   "manager_checks": {
@@ -37,14 +85,52 @@
         "403",
         "404"
       ]
+    },
+    "BlackRock": {
+      "checked_at": "2026-12-09T01:32:36+01:00",
+      "latest_document_date": "2026-12-07",
+      "document_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "413",
+        "414",
+        "415",
+        "416",
+        "417",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "423",
+        "424"
+      ]
+    },
+    "Amundi": {
+      "checked_at": "2026-12-09T01:32:36+01:00",
+      "latest_document_date": "2026-12-01",
+      "document_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410",
+        "411",
+        "412"
+      ]
     }
   },
   "last_run": {
     "run_date": "2026-12-09",
-    "executed_at": "2026-12-09T00:30:00+01:00",
+    "executed_at": "2026-12-09T01:32:36+01:00",
     "scope": "Top 15 hourly progressive research",
     "next_manager": "UBS Asset Management",
     "baseline_edition": "2026-12-05",
-    "publication_due": "06:30 Europe/Rome"
+    "publication_due": "06:30 Europe/Rome",
+    "new_views_integrated": 20,
+    "managers_with_new_views": 2
   }
 }
