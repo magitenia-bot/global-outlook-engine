@@ -1,66 +1,38 @@
 {
-  "run_id": "lite-2026-12-09-0931",
+  "run_id": "lite-2026-12-09-1427",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T12:30:00+01:00",
+  "generated_at_local": "2026-12-09T14:27:18+01:00",
   "baseline": {
-    "date": "2026-12-05",
-    "version": 10,
-    "edition": "editorial-30-managers-matrix-2.2",
-    "view_id_count": 252,
-    "view_ids_sha256_note": "IDs preserved in latest_report_baseline.json; baseline not modified"
+    "date": "2026-12-09",
+    "version": 11,
+    "edition": "global-outlook-4.0-lite-15-managers-2.2",
+    "view_id_count": 481,
+    "publication_verified": {
+      "report_commit": "ce85d459024e42d2d5d1026c6176d389c6702584",
+      "deploy_id": "dep-dca7s029lscs73ab1jj0",
+      "render_status": "live",
+      "browser_verified": true,
+      "browser_archive_rows": 252,
+      "browser_matrix": [
+        30,
+        16
+      ],
+      "prepublication_qa": "passed",
+      "render_live_at_utc": "2026-12-05T21:11:57.507833Z"
+    },
+    "view_ids_sha256_note": "IDs preserved in latest_report_baseline.json; this run did not change the baseline"
   },
   "current_views": {
-    "row_count": 481,
+    "row_count": 487,
     "first_id": "1",
-    "last_id": "481",
+    "last_id": "487",
     "new_ids_this_run": [
-      "435",
-      "436",
-      "437",
-      "438",
-      "439",
-      "440",
-      "441",
-      "442",
-      "443",
-      "444",
-      "445",
-      "446",
-      "447",
-      "448",
-      "449",
-      "450",
-      "451",
-      "452",
-      "453",
-      "454",
-      "455",
-      "456",
-      "457",
-      "458",
-      "459",
-      "460",
-      "461",
-      "462",
-      "463",
-      "464",
-      "465",
-      "466",
-      "467",
-      "468",
-      "469",
-      "470",
-      "471",
-      "472",
-      "473",
-      "474",
-      "475",
-      "476",
-      "477",
-      "478",
-      "479",
-      "480",
-      "481"
+      "482",
+      "483",
+      "484",
+      "485",
+      "486",
+      "487"
     ]
   },
   "top15": {
@@ -101,13 +73,20 @@
         ]
       },
       "J.P. Morgan Asset Management": {
-        "last_checked": "2026-12-09T09:31:00+01:00",
-        "latest_document": "Weekly Market Recap — Signs of continued resilience beneath weak sentiment",
-        "document_date": "2026-12-07",
-        "outcome": "consulted_no_new_house_view",
-        "view_ids": [],
-        "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-        "note": "Pagina ufficiale letta integralmente (data 07/12/2026). Resilienza manifatturiera sostenuta da nuovi ordini/backlog e capex in data center IA, difesa ed energia; debolezza beni di consumo. Nessuna nuova preferenza di allocazione confrontabile; nessuna view aggiunta."
+        "last_checked": "2026-12-09T14:27:18+01:00",
+        "latest_document": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+        "document_date": "2026-12-03",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "482",
+          "483",
+          "484",
+          "485",
+          "486",
+          "487"
+        ],
+        "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+        "note": "PDF ufficiale di 16 pagine letto; data 03/12/2026 verificata sulla pagina ufficiale JPM 2027 outlooks and forecasts. Cinque hash delle fonti weekly restano in sospeso per contenuto/data non completamente verificati."
       },
       "Amundi": {
         "last_checked": "2026-12-09T04:32:55+01:00",
@@ -287,12 +266,12 @@
     }
   },
   "hash_review": {
-    "records": 97,
-    "processed_this_run": 2,
+    "records": 121,
+    "processed_this_run": 20,
     "storage": "research_curated/lite/reviewed.json",
     "source_status_modified": false,
-    "latest_resolved_hash": "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485",
-    "last_review_at": "2026-12-09T12:30:00+01:00"
+    "last_review_at": "2026-12-09T14:27:18+01:00",
+    "note": "19 monitor hashes reviewed or documented plus one new official source recorded by URL+publication date because source_status had no content hash."
   },
   "groups": [
     {
@@ -402,9 +381,21 @@
       "480",
       "481"
     ],
-    "archive_backfill_or_other_ids": 182
+    "archive_backfill_or_other_ids": 182,
+    "new_persistent_views_after_publication": [
+      "482",
+      "483",
+      "484",
+      "485",
+      "486",
+      "487"
+    ],
+    "report_matrix_rows": 15,
+    "report_matrix_columns": 16,
+    "matrix_snapshot_at_publication": "research_curated/asset_class_matrix_2026-12-05.json",
+    "note_after_increment": "Il report LIVE del mattino contiene 481 view e matrice HTML Top 15 x 16. Le sei view 482–487 sono state salvate dopo la fotografia pubblicata e non sono ancora nel report HTML. La matrice persistente aggiornata 15x16 è research_curated/asset_class_matrix_2026-12-09.json."
   },
-  "next_step": "Prossimo controllo orario: riprendere la casa Top 15 meno recentemente controllata dal registro house_status; non riprocessare l'hash Amundi risolto. Pending con accesso non verificato resta pendente. Pubblicazione Lite 15x16 ancora bloccata dall'assenza del generatore nel repository; non aggiornare baseline/puntatore.",
+  "next_step": "Prossimo controllo orario: riprendere la casa Top 15 meno recentemente controllata. Continuare la coda pending per fonte; 5 hash J.P. Morgan weekly non sono stati chiusi perché la pagina UK non espone una view datata e la pagina US mostra solo un estratto limitato. Gli errori di accesso restano pendenti. Il report HTML del mattino è LIVE su Render ma URL/HTTP non verificabili da questa esecuzione per DNS; non promuovere baseline o puntatore finché non è verificata una nuova pubblicazione. Le view 482–487 sono persistenti ma non incluse nell'edizione HTML 09:31.",
   "supplementary_views": {
     "count": 4,
     "ids": [
@@ -466,22 +457,20 @@
     "limitation": "La ricerca aggregatori non è esaustiva per tutti i canali; nessuna view è stata inferita da titoli o estratti."
   },
   "last_hourly_increment": {
-    "manager": "Goldman Sachs Asset Management",
-    "document": "Market Pulse: 10 for 2027",
-    "document_date": "2026-12-08",
-    "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+    "manager": "J.P. Morgan Asset Management",
+    "document": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+    "document_date": "2026-12-03",
+    "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
     "view_ids": [
-      "474",
-      "475",
-      "476",
-      "477",
-      "478",
-      "479",
-      "480",
-      "481"
+      "482",
+      "483",
+      "484",
+      "485",
+      "486",
+      "487"
     ],
     "outcome": "new_views_integrated",
-    "saved_at_local": "2026-12-09T07:32:50+01:00"
+    "saved_at_local": "2026-12-09T14:27:18+01:00"
   },
   "hourly_review": {
     "run_id": "lite-2026-12-09-1030",
@@ -545,6 +534,34 @@
       "source_status_modified": false,
       "publication": "not_republished",
       "publication_block": "Nessun generatore Lite 15x16 individuato nel repository; precedente HTML approvato resta al 05/12. Nessuna promozione baseline."
+    },
+    {
+      "date": "2026-12-09",
+      "run_id": "lite-2026-12-09-1427",
+      "executed_at": "2026-12-09T14:27:18+01:00",
+      "top15_scope": 15,
+      "manager_reviewed": "J.P. Morgan Asset Management",
+      "new_views_added": 6,
+      "new_view_ids": [
+        "482",
+        "483",
+        "484",
+        "485",
+        "486",
+        "487"
+      ],
+      "reviewed_hash_records": 121,
+      "source_status_sha_unchanged": "78661c2afdc7cf59ebefd2ea956cbd714534a2e8",
+      "current_views_rows": 487,
+      "baseline_unchanged": {
+        "date": "2026-12-09",
+        "view_count": 481
+      },
+      "matrix_snapshot": "research_curated/asset_class_matrix_2026-12-09.json",
+      "matrix_shape": "15x16",
+      "publication": "not_republished_after_increment",
+      "publication_block": "Report 09:31 already LIVE but contains 481 rows; six new views were added afterward. No generator found in engine repository. Render service live, external HTTP verification failed DNS. Baseline/pointer left unchanged.",
+      "email_sent": false
     }
   ],
   "publication_retry": {
@@ -584,6 +601,32 @@
       ],
       "new_view_ids": [],
       "source_status_untouched": true
+    },
+    {
+      "checked_at": "2026-12-09T14:27:18+01:00",
+      "manager": "J.P. Morgan Asset Management",
+      "document_title": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+      "publication_date": "2026-12-03",
+      "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "source_type": "official_primary_pdf",
+      "read_evidence": "PDF ufficiale 16 pagine letto; data 03/12/2026 confermata sulla pagina ufficiale JPM 2027 outlooks and forecasts.",
+      "outcome": "new_views_integrated",
+      "new_view_ids": [
+        "482",
+        "483",
+        "484",
+        "485",
+        "486",
+        "487"
+      ],
+      "weekly_pending_hashes": [
+        "85ddb8fff0fb92f2baa35e62ff3735f8424667b44717ee7cc61924e34f24090e",
+        "3b0b8b5782a3cfab115fa80d01a4e4a52e6bad92a1cde423f8893d8b2addcf50",
+        "1e55f554292fb5b1e9bc642c0efde17ec7b59d6c6fdc01fb49194735fe0629e4",
+        "df043576af38f26174b378d3dc1715ed68fe58611007c25af189feed056000ae",
+        "956df7b461c6bc9f99ba47a90e6aad648a7823e71630e99175388792d7572bb9"
+      ],
+      "source_status_untouched": true
     }
   ],
   "research_log": [
@@ -600,6 +643,30 @@
       "reviewed_json_commit": "6e4d710e88b034195efe69f051c3b03b6d0eca65",
       "source_status_modified": false,
       "publication": "No new edition generated; existing 9 Dec edition remains current."
+    },
+    {
+      "at": "2026-12-09T14:27:18+01:00",
+      "action": "hourly_lite_primary_source_review",
+      "manager": "J.P. Morgan Asset Management",
+      "document_title": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+      "document_date": "2026-12-03",
+      "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "result": "new_views_integrated",
+      "view_ids_added": [
+        "482",
+        "483",
+        "484",
+        "485",
+        "486",
+        "487"
+      ],
+      "evidence": "PDF 16 pagine letto e data verificata su pagina ufficiale JPM. Dedupe contro current_views.csv e baseline; URL non presente in precedenza. Fonte aggiunta a sources.csv; reviewed.json aggiornato; source_status.json non modificato.",
+      "source_status_sha": "78661c2afdc7cf59ebefd2ea956cbd714534a2e8",
+      "reviewed_json_commit": "ba1e81143f8d5e743ed310640a57f917e7c5abd4",
+      "current_views_rows": 487,
+      "baseline_updated": false,
+      "publication": "existing 09:31 report remains live but stale relative to six new persisted views; no replacement published."
     }
-  ]
+  ],
+  "previous_run_id": "lite-2026-12-09-0931"
 }
