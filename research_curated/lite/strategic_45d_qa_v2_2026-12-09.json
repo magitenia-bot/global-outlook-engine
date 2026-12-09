@@ -1,0 +1,34 @@
+{
+  "source_sha": "a5fd7fc85bbba4ea7fec73ed5c73e200e965e8a8",
+  "module_sha": "5b59c28c0ddd4a9ad2b4b8a6b26caf94c664f3e8",
+  "method": "Independent JS mapping check; Python not executed",
+  "exact": 167,
+  "mapped": 72,
+  "counts": {
+    "Obbligazionario emergenti": 13,
+    "Azionario Europa": 8,
+    "Azionario USA": 8,
+    "Azionario emergenti": 10,
+    "Governativi USA BT": 6,
+    "Governativi USA MLT": 6,
+    "Azionario globale": 10,
+    "Corporate IG Euro": 3,
+    "Governativi Euro BT": 1,
+    "Corporate IG USA": 3,
+    "Corporate HY USA": 2,
+    "EUR/USD": 1,
+    "Oro": 1
+  },
+  "themes": {
+    "Obbligazionario": 43,
+    "Azionario": 33,
+    "Alternativi": 8,
+    "Multi-asset": 3,
+    "Real asset e infrastrutture": 2,
+    "Materie prime e oro": 2,
+    "Alternativi e private markets": 1,
+    "Valute": 1,
+    "Materie prime": 2
+  },
+  "monthly": 57
+}
