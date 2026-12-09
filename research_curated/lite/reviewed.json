@@ -1847,6 +1847,19 @@
       "outcome": "duplicate_existing_document",
       "view_ids": [],
       "deduplication": "Pagina ufficiale Amundi Research Center e contenuto completo letti. Pubblicazione datata 1 dicembre 2026. Le preferenze di duration, credito IG/HY, debito emergente LC, azioni Europa/Giappone/emergenti e multi-asset risultano già rappresentate nella fotografia current_views.csv dagli ID 405–412 e dai precedenti ID 310–321; non emergono nuove osservazioni autonome deduplicate. Nessun ID aggiunto."
+    },
+    "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485": {
+      "manager": "BlackRock",
+      "document_title": "2027 Outlook: A consequential juncture — Weekly market commentary / transcript",
+      "publication_date": "2026-12-07",
+      "read_at": "2026-12-09T12:30:00+01:00",
+      "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_view",
+      "view_ids": [],
+      "deduplication": "Pagina ufficiale e trascrizione integrale consultate. Il contenuto del 7 dicembre è già rappresentato dalle view BlackRock ID 413–424; il 2027 Global Investment Outlook del 1 dicembre è già rappresentato dagli ID 470–473. Nessuna view distinta aggiunta; link di navigazione e social non sono documenti di investimento autonomi.",
+      "notes": "Nessuna stance inferita dall'hash o dai titoli. Confermata la duplicazione tramite contenuto e date."
     }
   },
   "manager_checks": {
