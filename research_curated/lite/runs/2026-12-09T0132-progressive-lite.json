@@ -1,0 +1,73 @@
+{
+  "run_id": "2026-12-09T0132-progressive-lite",
+  "executed_at": "2026-12-09T01:32:36+01:00",
+  "scope": "Top 15 progressive research; per-source official document reading",
+  "baseline": {
+    "date": "2026-12-05",
+    "view_count": 252,
+    "unchanged": true
+  },
+  "master": {
+    "rows": 428,
+    "highest_id": 428,
+    "duplicate_ids": [],
+    "malformed_rows": 125
+  },
+  "integrated": {
+    "managers": [
+      "State Street Investment Management",
+      "Amundi",
+      "BlackRock",
+      "UBS Asset Management"
+    ],
+    "view_ids": [
+      "399",
+      "400",
+      "401",
+      "402",
+      "403",
+      "404",
+      "405",
+      "406",
+      "407",
+      "408",
+      "409",
+      "410",
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "416",
+      "417",
+      "418",
+      "419",
+      "420",
+      "421",
+      "422",
+      "423",
+      "424",
+      "425",
+      "426",
+      "427",
+      "428"
+    ],
+    "count": 30,
+    "details": "State Street 399-404 from preceding 00:30 review; Amundi 405-412; BlackRock 413-424; UBS AM 425-428."
+  },
+  "reviewed_file": "research_curated/lite/reviewed.json",
+  "source_status_read": true,
+  "source_status_modified": false,
+  "qa": {
+    "csv_field_count_14": false,
+    "unique_ids": true,
+    "reviewed_json_parse": true,
+    "baseline_preserved": true
+  },
+  "publication": {
+    "status": "not_attempted",
+    "reason": "The Lite publication phase is scheduled for 06:30; no publication is claimed in this research iteration."
+  },
+  "next_manager": "PIMCO",
+  "pending": "Remaining Top 15 managers are to be checked progressively; any inaccessible source remains pending."
+}
