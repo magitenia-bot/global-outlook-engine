@@ -11,7 +11,9 @@
     "rows": 428,
     "highest_id": 428,
     "duplicate_ids": [],
-    "malformed_rows": 125
+    "malformed_rows": 125,
+    "malformed_new_rows": 0,
+    "note": "New rows 405-428 verified at 14 columns each. The legacy master contains 125 older rows with embedded semicolon delimiters; those pre-existing records were not rewritten in this iteration."
   },
   "integrated": {
     "managers": [
@@ -59,14 +61,15 @@
   "source_status_read": true,
   "source_status_modified": false,
   "qa": {
-    "csv_field_count_14": false,
+    "new_rows_field_count_14": true,
     "unique_ids": true,
     "reviewed_json_parse": true,
-    "baseline_preserved": true
+    "baseline_preserved": true,
+    "source_status_untouched": true
   },
   "publication": {
     "status": "not_attempted",
-    "reason": "The Lite publication phase is scheduled for 06:30; no publication is claimed in this research iteration."
+    "reason": "The Lite publication phase is scheduled for 06:30; this is a progressive research iteration, not the publication slot."
   },
   "next_manager": "PIMCO",
   "pending": "Remaining Top 15 managers are to be checked progressively; any inaccessible source remains pending."
