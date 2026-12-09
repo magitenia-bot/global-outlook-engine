@@ -1,6 +1,13 @@
 {
-  "utc": "2026-12-09T11:48:52.495661+00:00",
+  "utc": "2026-12-09T13:30:32.116861+00:00",
   "issues": [
+    {
+      "manager": "Janus Henderson Investors",
+      "source_url": "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/",
+      "category": "other_error",
+      "http_code": 404,
+      "message": "HTTP Error 404: Not Found"
+    },
     {
       "manager": "Ninety One",
       "source_url": "https://ninetyone.com/en/insights/2026-investment-views",
@@ -46,13 +53,6 @@
     {
       "manager": "Janus Henderson Investors",
       "source_url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
-      "category": "other_error",
-      "http_code": 404,
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "manager": "Janus Henderson Investors",
-      "source_url": "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/",
       "category": "other_error",
       "http_code": 404,
       "message": "HTTP Error 404: Not Found"
