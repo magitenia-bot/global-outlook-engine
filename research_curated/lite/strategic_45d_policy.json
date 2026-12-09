@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "approved_design_pending_production_qa",
+  "status": "production_enabled_optional_pending_first_verified_edition",
   "module": "research_curated/lite/strategic_45d.py",
   "window_days": 45,
   "manager_scope": 15,
@@ -34,5 +34,18 @@
     "mobile_columns": 1,
     "expanded_macroarea": "full width",
     "preserve_all_evidence": true
+  },
+  "production": {
+    "enabled": true,
+    "enabled_on": "2026-12-09",
+    "mode": "optional",
+    "engine_automation_id": "Automation_4f3c6cf75c808191948c6401592d2cfc",
+    "release_ref": "d2ab76257228848fb9171811307771b50885a73f",
+    "entrypoint": "research_curated/lite/strategic_45d_overlay.py",
+    "first_verified_edition": null,
+    "local_generation_budget_seconds": 15,
+    "snapshot_identity": "exact archive IDs matching the ordinary edition",
+    "unusable_url_policy": "exclude from 45D only and record the IDs; preserve archive",
+    "on_failure": "publish the byte-identical ordinary HTML without delaying ordinary publication or delivery"
   }
 }
