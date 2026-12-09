@@ -2,8 +2,8 @@
   "src-blackrock-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-    "checked_at": "2026-12-09T07:50:23.730092+00:00",
-    "hash": "32e2429a7529358d2b76530f594220d8bb3c6670c852600533846061a296bff7",
+    "checked_at": "2026-12-09T09:56:33.362626+00:00",
+    "hash": "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485",
     "status": "candidate_requires_reading",
     "links": [
       "https://brokercheck.finra.org/",
@@ -317,14 +317,19 @@
         "detected_at": "2026-12-09T07:50:23.730092+00:00",
         "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
         "new_links": []
+      },
+      "371801b091e56ab81576c48a374c20e418bc4786e28e66dd9f1a333908de4485": {
+        "detected_at": "2026-12-09T09:56:33.362626+00:00",
+        "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-monthly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
-    "checked_at": "2026-12-09T07:50:23.730974+00:00",
-    "hash": "cd9a103bcf8fa8951a4407f9fc0613ccff5c7ad97f855cb15b16837ec95fd893",
+    "checked_at": "2026-12-09T09:56:33.363390+00:00",
+    "hash": "3cdf05707788d2c13fe061fb292f4c86fb2e86b947ab788be1b9c763cd3702fb",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -496,15 +501,20 @@
         "detected_at": "2026-12-09T07:50:23.730974+00:00",
         "url": "https://research-center.amundi.com/publications/global-investment-views",
         "new_links": []
+      },
+      "3cdf05707788d2c13fe061fb292f4c86fb2e86b947ab788be1b9c763cd3702fb": {
+        "detected_at": "2026-12-09T09:56:33.363390+00:00",
+        "url": "https://research-center.amundi.com/publications/global-investment-views",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-09T07:50:23.731499+00:00",
+    "checked_at": "2026-12-09T09:56:33.363801+00:00",
     "hash": "89b87bc6a5faa188d62a961be9d894204749bbdee93f10a00bf73c1828f5d911",
-    "status": "candidate_requires_reading",
+    "status": "unchanged",
     "links": [
       "http://www.chase.com/",
       "http://www.jpmorganchase.com/",
@@ -578,8 +588,8 @@
   "src-pimco-outlook": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-    "checked_at": "2026-12-09T07:50:23.732038+00:00",
-    "hash": "74a02ea9722dd18eaae18b8a752b88d8975ee0891bea1b5ba67e47e0737167df",
+    "checked_at": "2026-12-09T09:56:33.364240+00:00",
+    "hash": "164438154ad3039fd5f31c9154b82d4e001b44efd7dd190bc429a64768b4abcd",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -711,15 +721,20 @@
         "detected_at": "2026-12-09T07:50:23.732038+00:00",
         "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
         "new_links": []
+      },
+      "164438154ad3039fd5f31c9154b82d4e001b44efd7dd190bc429a64768b4abcd": {
+        "detected_at": "2026-12-09T09:56:33.364240+00:00",
+        "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+        "new_links": []
       }
     }
   },
   "src-schroders-outlook": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-09T07:50:23.732925+00:00",
-    "hash": "5426d51f654b4d63881f0efcc552531457559bf230be67af938f8d0729612d01",
-    "status": "unchanged",
+    "checked_at": "2026-12-09T09:56:33.364876+00:00",
+    "hash": "1db813afad56af9789b2bfbef6dab52e1c46a0c57bb7c9026e7c1b557e4e31df",
+    "status": "candidate_requires_reading",
     "links": [
       "https://www.facebook.com/SchrodersIM/",
       "https://www.linkedin.com/company/schroders",
@@ -759,7 +774,7 @@
       "https://www.schroders.com/it-it/it/investitori-privati/footer/protezione-contro-le-truffe/",
       "https://www.schroders.com/it-it/it/investitori-privati/fund-centre/",
       "https://www.schroders.com/it-it/it/investitori-privati/glossario/",
-      "https://www.schroders.com/it-it/it/investitori-privati/investment-outlook/",
+      "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
       "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
       "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
       "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/",
@@ -817,14 +832,21 @@
           "https://www.schroderscapital.com/en/global/professional/",
           "https://www.twitter.com/schroders"
         ]
+      },
+      "1db813afad56af9789b2bfbef6dab52e1c46a0c57bb7c9026e7c1b557e4e31df": {
+        "detected_at": "2026-12-09T09:56:33.364876+00:00",
+        "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+        "new_links": [
+          "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/"
+        ]
       }
     }
   },
   "src-capitalgroup-outlook": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-    "checked_at": "2026-12-09T07:50:24.012223+00:00",
-    "hash": "f4558eb0a689943836da6ac1bea223552b397a80683b50c74e1d354312d9b6e0",
+    "checked_at": "2026-12-09T09:56:33.648813+00:00",
+    "hash": "2ce608fd0ee79b330f5a06fb38c9fd0f0fd9b3a6acda8bedad3b2656abececef",
     "status": "candidate_requires_reading",
     "links": [
       "https://capitalgroup.ondemand.goldcast.io/on-demand/2bf84e6a-aad4-4e4f-b38d-2bafaf6dda55",
@@ -1040,14 +1062,19 @@
         "detected_at": "2026-12-09T07:50:24.012223+00:00",
         "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
         "new_links": []
+      },
+      "2ce608fd0ee79b330f5a06fb38c9fd0f0fd9b3a6acda8bedad3b2656abececef": {
+        "detected_at": "2026-12-09T09:56:33.648813+00:00",
+        "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+        "new_links": []
       }
     }
   },
   "src-statestreet-markets": {
     "manager": "State Street Investment Management",
     "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-    "checked_at": "2026-12-09T07:50:24.196011+00:00",
-    "hash": "178bcf0927ad51e37eee70eabddfb3c3159b7ea655d4a218c55870e7f3ed0674",
+    "checked_at": "2026-12-09T09:56:33.856974+00:00",
+    "hash": "a6441f811deff8ec3327374f2c22400508394ecf53ea0cfc42f708ed0d50cb23",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.finra.org/",
@@ -1081,14 +1108,19 @@
         "detected_at": "2026-12-09T07:50:24.196011+00:00",
         "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
         "new_links": []
+      },
+      "a6441f811deff8ec3327374f2c22400508394ecf53ea0cfc42f708ed0d50cb23": {
+        "detected_at": "2026-12-09T09:56:33.856974+00:00",
+        "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+        "new_links": []
       }
     }
   },
   "src-vanguard-forecast": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-09T07:50:24.269019+00:00",
-    "hash": "3e941c01c8c17aad70beb010ec8444a32631085571f36794c200713f003b1c56",
+    "checked_at": "2026-12-09T09:56:34.120282+00:00",
+    "hash": "a5edd3af43254027893eea0e7ef7817be639b2fbfd1df163143f2ab7862b7d4b",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -1156,13 +1188,18 @@
         "detected_at": "2026-12-09T07:50:24.269019+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "a5edd3af43254027893eea0e7ef7817be639b2fbfd1df163143f2ab7862b7d4b": {
+        "detected_at": "2026-12-09T09:56:34.120282+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-ubs-quarterly": {
     "manager": "UBS Asset Management",
     "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
-    "checked_at": "2026-12-09T07:50:24.340909+00:00",
+    "checked_at": "2026-12-09T09:56:34.271759+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -1172,8 +1209,8 @@
   "src-gsam-monthly": {
     "manager": "Goldman Sachs Asset Management",
     "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
-    "checked_at": "2026-12-09T07:50:24.378014+00:00",
-    "hash": "6b908fd761a39c65e22365d487a2d532397d16166cc259d3a5d85bd6f46f6819",
+    "checked_at": "2026-12-09T09:56:34.327862+00:00",
+    "hash": "edac78558d2ca0b7d8c84b327a9d325bc8a95e1a6004a7cc00314e54d9ac9edf",
     "status": "candidate_requires_reading",
     "links": [
       "https://am.gs.com/",
@@ -1249,14 +1286,19 @@
         "detected_at": "2026-12-09T07:50:24.378014+00:00",
         "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
         "new_links": []
+      },
+      "edac78558d2ca0b7d8c84b327a9d325bc8a95e1a6004a7cc00314e54d9ac9edf": {
+        "detected_at": "2026-12-09T09:56:34.327862+00:00",
+        "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
-    "checked_at": "2026-12-09T07:50:24.378161+00:00",
-    "hash": "3cbd513317f5e7f448b5987ba801647e51c44b137efd4ec5ee51578601de9f02",
+    "checked_at": "2026-12-09T09:56:34.337303+00:00",
+    "hash": "8f71a464b82bed97a5158d0cf4f4d56afb70bf359e7fcaddcbc00509eeb8e697",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -1428,15 +1470,20 @@
         "detected_at": "2026-12-09T07:50:24.378161+00:00",
         "url": "https://research-center.amundi.com/publications/weekly-market-directions",
         "new_links": []
+      },
+      "8f71a464b82bed97a5158d0cf4f4d56afb70bf359e7fcaddcbc00509eeb8e697": {
+        "detected_at": "2026-12-09T09:56:34.337303+00:00",
+        "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly-brief": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
-    "checked_at": "2026-12-09T07:50:24.554265+00:00",
-    "hash": "3b0b8b5782a3cfab115fa80d01a4e4a52e6bad92a1cde423f8893d8b2addcf50",
-    "status": "unchanged",
+    "checked_at": "2026-12-09T09:56:34.350176+00:00",
+    "hash": "85ddb8fff0fb92f2baa35e62ff3735f8424667b44717ee7cc61924e34f24090e",
+    "status": "candidate_requires_reading",
     "links": [
       "https://am.jpmorgan.com/authe/login?ref=&countryCode=gb&languageCode=en&roleCode=liq",
       "https://am.jpmorgan.com/authe/logout",
@@ -1492,7 +1539,7 @@
     "final_url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
     "pending": {
       "85ddb8fff0fb92f2baa35e62ff3735f8424667b44717ee7cc61924e34f24090e": {
-        "detected_at": "2026-12-08T23:01:43.701401+00:00",
+        "detected_at": "2026-12-09T09:56:34.350176+00:00",
         "url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
         "new_links": []
       },
@@ -1506,9 +1553,9 @@
   "src-jpm-weekly-us": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-09T07:50:24.559622+00:00",
-    "hash": "df043576af38f26174b378d3dc1715ed68fe58611007c25af189feed056000ae",
-    "status": "unchanged",
+    "checked_at": "2026-12-09T09:56:34.472578+00:00",
+    "hash": "1e55f554292fb5b1e9bc642c0efde17ec7b59d6c6fdc01fb49194735fe0629e4",
+    "status": "candidate_requires_reading",
     "links": [
       "https://am.jpmorgan.com/authe/login?countryCode=us&languageCode=en&roleCode=institutional&ref=",
       "https://am.jpmorgan.com/authe/logout",
@@ -1580,7 +1627,7 @@
     "final_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
     "pending": {
       "1e55f554292fb5b1e9bc642c0efde17ec7b59d6c6fdc01fb49194735fe0629e4": {
-        "detected_at": "2026-12-09T01:23:43.287275+00:00",
+        "detected_at": "2026-12-09T09:56:34.472578+00:00",
         "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
         "new_links": []
       },
@@ -1594,8 +1641,8 @@
   "src-blackrock-corporate-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-    "checked_at": "2026-12-09T07:50:24.745733+00:00",
-    "hash": "0c0c01d48d1127766a4791045827ba8eab28e16b0414d5e99655925a9480cf41",
+    "checked_at": "2026-12-09T09:56:34.663558+00:00",
+    "hash": "a41dec971a563cc5031498f08c001865b387b54975cbd203c35943d3a42af346",
     "status": "candidate_requires_reading",
     "links": [
       "https://alumni.blackrock.com/",
@@ -1777,14 +1824,19 @@
         "detected_at": "2026-12-09T07:50:24.745733+00:00",
         "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
         "new_links": []
+      },
+      "a41dec971a563cc5031498f08c001865b387b54975cbd203c35943d3a42af346": {
+        "detected_at": "2026-12-09T09:56:34.663558+00:00",
+        "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-de": {
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
-    "checked_at": "2026-12-09T07:50:24.758467+00:00",
-    "hash": "0f0f0d42ca78ada0031ab0467df6f15d4ccfd0c666e5d350221b1caa90f91b70",
+    "checked_at": "2026-12-09T09:56:34.869975+00:00",
+    "hash": "41b9728eb06bda2ea28373edd44be4fe8ee47251ce226685c0c94c46c0a642b1",
     "status": "candidate_requires_reading",
     "links": [
       "https://de.media.amundi.com/",
@@ -2002,16 +2054,98 @@
         "detected_at": "2026-12-09T07:50:24.758467+00:00",
         "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
         "new_links": []
+      },
+      "41b9728eb06bda2ea28373edd44be4fe8ee47251ce226685c0c94c46c0a642b1": {
+        "detected_at": "2026-12-09T09:56:34.869975+00:00",
+        "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-fr": {
     "manager": "Amundi",
     "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-    "checked_at": "2026-12-09T07:50:24.810612+00:00",
-    "status": "access_error",
-    "error": "HTTP Error 503: Service Unavailable",
-    "hash": "fe3304e455f1012fdc1d5aaa478ad36bec0b5d8b35cb805632fd2da4f94d3202",
+    "checked_at": "2026-12-09T09:56:35.016914+00:00",
+    "hash": "cd4045f284a108ec593dc12cc913906d7a515a6e6f0df657e2f508278016a745",
+    "status": "candidate_requires_reading",
+    "links": [
+      "https://epargnant.amundi-ee.com",
+      "https://www.amundi-ee.com/entr/",
+      "https://www.amundi-ee.com/epargnant",
+      "https://www.amundi-ee.com/epargnant/",
+      "https://www.amundi-ee.com/epargnant/accessibilite",
+      "https://www.amundi-ee.com/epargnant/article/agir-concretement-avec-son-epargne",
+      "https://www.amundi-ee.com/epargnant/article/amundi-gestionnaire-engage",
+      "https://www.amundi-ee.com/epargnant/article/amundi-monetaire-esr-gestion-du-risque-de-liquidite",
+      "https://www.amundi-ee.com/epargnant/article/analyser-la-performance-d-un-fcpe",
+      "https://www.amundi-ee.com/epargnant/article/arbitrer-vos-fonds-dans-un-pee-sans-exces",
+      "https://www.amundi-ee.com/epargnant/article/articuler-per-collectif-et-per-individuel-pour-optimiser-votre-retraite",
+      "https://www.amundi-ee.com/epargnant/article/choisir-un-placement-adapte-son-profil-de-risque",
+      "https://www.amundi-ee.com/epargnant/article/choix-de-sortie-en-capital-ou-en-rente-du-per-col",
+      "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale",
+      "https://www.amundi-ee.com/epargnant/article/comprendre-comment-preparer-votre-retraite-avec-votre-per-col",
+      "https://www.amundi-ee.com/epargnant/article/comprendre-l-investissement-responsable",
+      "https://www.amundi-ee.com/epargnant/article/comprendre-le-fcpe",
+      "https://www.amundi-ee.com/epargnant/article/consulter-le-solde-de-votre-epargne-salariale",
+      "https://www.amundi-ee.com/epargnant/article/financer-vos-projets-de-vie-avec-votre-epargne-salariale",
+      "https://www.amundi-ee.com/epargnant/article/information-sur-vos-supports-de-placement-fcpe",
+      "https://www.amundi-ee.com/epargnant/article/information-sur-votre-support-de-placement-amundi-3-mois-esr",
+      "https://www.amundi-ee.com/epargnant/article/investir-de-facon-responsable",
+      "https://www.amundi-ee.com/epargnant/article/maitriser-la-fiscalite-de-votre-per-col",
+      "https://www.amundi-ee.com/epargnant/article/participation-epargner-ou-percevoir-sa-prime",
+      "https://www.amundi-ee.com/epargnant/article/participation-interessement-et-abondement",
+      "https://www.amundi-ee.com/epargnant/article/pee-et-per-col-differences-avantages-et-comment-choisir",
+      "https://www.amundi-ee.com/epargnant/article/pee-per-col-et-abondement-expliques-simplement",
+      "https://www.amundi-ee.com/epargnant/article/placement-arbitrage-deblocage-pour-agir-sur-votre-epargne-salariale",
+      "https://www.amundi-ee.com/epargnant/article/preparer-votre-retraite-avec-votre-per-col",
+      "https://www.amundi-ee.com/epargnant/article/recuperer-l-argent-de-votre-pee",
+      "https://www.amundi-ee.com/epargnant/article/versement-per-col-sources-plafonds-fiscalite",
+      "https://www.amundi-ee.com/epargnant/cas-de-deblocage",
+      "https://www.amundi-ee.com/epargnant/contacter-amundi",
+      "https://www.amundi-ee.com/epargnant/demarche-qualite",
+      "https://www.amundi-ee.com/epargnant/donner-du-sens-votre-epargne",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/0455359b-3285-44e1-b95e-cfacff8fcbc8?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/0ec3ee96-c6ae-4c24-89fd-7ded9a439c90?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/2e402ded-9530-4795-b8c7-0e6f3ef02f52?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/34ad74b4-8035-411f-9a1c-3a3749649738?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/3842508d-b5da-43ea-b7ec-bcfef52cbeab?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/5ee84206-3873-4b0e-b939-dc743bd59aab?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/73ca4cba-f7e9-415b-b634-7f860e6b80c0?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/7c58a283-2265-412e-95a1-842913d0aee6?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/8113d511-85c0-49ec-9d80-0124a0ba0794?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/82fe0f9b-302b-4bf2-bb7c-723735de34f5?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/92c50406-155a-4733-b1a6-1f55ee0f0a7a?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/943959b8-e362-4b6e-b020-31f8f7c9051d?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/9f67bf0d-386a-4c21-9d55-5aff523d6472?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/a8a619cd-3f17-4f01-80b3-0c6c1d7b6dcb?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/aac13b51-437f-4209-a886-3714d06b7621?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ad3637ac-68a9-4dc3-b787-95c4ebb7362f?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/b7b53e1f-0adf-497a-a78a-bd8e53764a41?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c2231ab8-03e8-4170-a86c-893ab000f737?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c2a49075-e2d7-45ef-9cb0-11e5b2e43212?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c60b8c43-a694-40f8-b3fd-6c118c283664?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c7d68d18-3adc-42ab-9979-cc5e0e4394f9?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/cc3a5a54-531f-4c65-bdb5-bb9878812793?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ec09c6ed-a9c6-432d-a209-b90c70ddd64b?inline=",
+      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ef401c04-3e01-4ef3-90e5-006f8c7de01f?inline=",
+      "https://www.amundi-ee.com/epargnant/gamme-de-fcpe-multi-entreprises",
+      "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+      "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches?page=1&latest_publications_paragraph=7394",
+      "https://www.amundi-ee.com/epargnant/le-groupe-amundi",
+      "https://www.amundi-ee.com/epargnant/le-point-marches-en-video",
+      "https://www.amundi-ee.com/epargnant/les-mentions-legales",
+      "https://www.amundi-ee.com/epargnant/news",
+      "https://www.amundi-ee.com/epargnant/news/informations-aux-porteurs",
+      "https://www.amundi-ee.com/epargnant/nos-partenaires",
+      "https://www.amundi-ee.com/epargnant/politique-de-gestion-des-reclamations",
+      "https://www.amundi-ee.com/epargnant/protection-des-donnees-personnelles",
+      "https://www.amundi-ee.com/epargnant/search",
+      "https://www.amundi-ee.com/epargnant/securite",
+      "https://www.amundi-ee.com/epargnant/votre-appli-mobile",
+      "https://www.linkedin.com/company/amundi-/posts/?feedView=all",
+      "https://www.youtube.com/user/AmundiGroup"
+    ],
+    "final_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
     "pending": {
       "41d6a5882b07964b6f315894b4b5f29dbc1b2585ecbb3668b2fdc5b66b421dad": {
         "detected_at": "2026-12-08T16:10:05.928596+00:00",
@@ -2133,90 +2267,18 @@
         "detected_at": "2026-12-09T05:35:49.622125+00:00",
         "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
         "new_links": []
+      },
+      "cd4045f284a108ec593dc12cc913906d7a515a6e6f0df657e2f508278016a745": {
+        "detected_at": "2026-12-09T09:56:35.016914+00:00",
+        "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+        "new_links": []
       }
-    },
-    "links": [
-      "https://epargnant.amundi-ee.com",
-      "https://www.amundi-ee.com/entr/",
-      "https://www.amundi-ee.com/epargnant",
-      "https://www.amundi-ee.com/epargnant/",
-      "https://www.amundi-ee.com/epargnant/accessibilite",
-      "https://www.amundi-ee.com/epargnant/article/agir-concretement-avec-son-epargne",
-      "https://www.amundi-ee.com/epargnant/article/amundi-gestionnaire-engage",
-      "https://www.amundi-ee.com/epargnant/article/amundi-monetaire-esr-gestion-du-risque-de-liquidite",
-      "https://www.amundi-ee.com/epargnant/article/analyser-la-performance-d-un-fcpe",
-      "https://www.amundi-ee.com/epargnant/article/arbitrer-vos-fonds-dans-un-pee-sans-exces",
-      "https://www.amundi-ee.com/epargnant/article/articuler-per-collectif-et-per-individuel-pour-optimiser-votre-retraite",
-      "https://www.amundi-ee.com/epargnant/article/choisir-un-placement-adapte-son-profil-de-risque",
-      "https://www.amundi-ee.com/epargnant/article/choix-de-sortie-en-capital-ou-en-rente-du-per-col",
-      "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale",
-      "https://www.amundi-ee.com/epargnant/article/comprendre-comment-preparer-votre-retraite-avec-votre-per-col",
-      "https://www.amundi-ee.com/epargnant/article/comprendre-l-investissement-responsable",
-      "https://www.amundi-ee.com/epargnant/article/comprendre-le-fcpe",
-      "https://www.amundi-ee.com/epargnant/article/consulter-le-solde-de-votre-epargne-salariale",
-      "https://www.amundi-ee.com/epargnant/article/financer-vos-projets-de-vie-avec-votre-epargne-salariale",
-      "https://www.amundi-ee.com/epargnant/article/information-sur-vos-supports-de-placement-fcpe",
-      "https://www.amundi-ee.com/epargnant/article/information-sur-votre-support-de-placement-amundi-3-mois-esr",
-      "https://www.amundi-ee.com/epargnant/article/investir-de-facon-responsable",
-      "https://www.amundi-ee.com/epargnant/article/maitriser-la-fiscalite-de-votre-per-col",
-      "https://www.amundi-ee.com/epargnant/article/participation-epargner-ou-percevoir-sa-prime",
-      "https://www.amundi-ee.com/epargnant/article/participation-interessement-et-abondement",
-      "https://www.amundi-ee.com/epargnant/article/pee-et-per-col-differences-avantages-et-comment-choisir",
-      "https://www.amundi-ee.com/epargnant/article/pee-per-col-et-abondement-expliques-simplement",
-      "https://www.amundi-ee.com/epargnant/article/placement-arbitrage-deblocage-pour-agir-sur-votre-epargne-salariale",
-      "https://www.amundi-ee.com/epargnant/article/preparer-votre-retraite-avec-votre-per-col",
-      "https://www.amundi-ee.com/epargnant/article/recuperer-l-argent-de-votre-pee",
-      "https://www.amundi-ee.com/epargnant/article/versement-per-col-sources-plafonds-fiscalite",
-      "https://www.amundi-ee.com/epargnant/cas-de-deblocage",
-      "https://www.amundi-ee.com/epargnant/contacter-amundi",
-      "https://www.amundi-ee.com/epargnant/demarche-qualite",
-      "https://www.amundi-ee.com/epargnant/donner-du-sens-votre-epargne",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/0455359b-3285-44e1-b95e-cfacff8fcbc8?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/0ec3ee96-c6ae-4c24-89fd-7ded9a439c90?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/2e402ded-9530-4795-b8c7-0e6f3ef02f52?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/34ad74b4-8035-411f-9a1c-3a3749649738?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/3842508d-b5da-43ea-b7ec-bcfef52cbeab?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/5ee84206-3873-4b0e-b939-dc743bd59aab?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/73ca4cba-f7e9-415b-b634-7f860e6b80c0?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/7c58a283-2265-412e-95a1-842913d0aee6?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/8113d511-85c0-49ec-9d80-0124a0ba0794?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/82fe0f9b-302b-4bf2-bb7c-723735de34f5?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/92c50406-155a-4733-b1a6-1f55ee0f0a7a?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/943959b8-e362-4b6e-b020-31f8f7c9051d?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/9f67bf0d-386a-4c21-9d55-5aff523d6472?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/a8a619cd-3f17-4f01-80b3-0c6c1d7b6dcb?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/aac13b51-437f-4209-a886-3714d06b7621?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ad3637ac-68a9-4dc3-b787-95c4ebb7362f?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/b7b53e1f-0adf-497a-a78a-bd8e53764a41?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c2231ab8-03e8-4170-a86c-893ab000f737?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c2a49075-e2d7-45ef-9cb0-11e5b2e43212?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c60b8c43-a694-40f8-b3fd-6c118c283664?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/c7d68d18-3adc-42ab-9979-cc5e0e4394f9?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/cc3a5a54-531f-4c65-bdb5-bb9878812793?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ec09c6ed-a9c6-432d-a209-b90c70ddd64b?inline=",
-      "https://www.amundi-ee.com/epargnant/files/nuxeo/dl/ef401c04-3e01-4ef3-90e5-006f8c7de01f?inline=",
-      "https://www.amundi-ee.com/epargnant/gamme-de-fcpe-multi-entreprises",
-      "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-      "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches?page=1&latest_publications_paragraph=7394",
-      "https://www.amundi-ee.com/epargnant/le-groupe-amundi",
-      "https://www.amundi-ee.com/epargnant/le-point-marches-en-video",
-      "https://www.amundi-ee.com/epargnant/les-mentions-legales",
-      "https://www.amundi-ee.com/epargnant/news",
-      "https://www.amundi-ee.com/epargnant/news/informations-aux-porteurs",
-      "https://www.amundi-ee.com/epargnant/nos-partenaires",
-      "https://www.amundi-ee.com/epargnant/politique-de-gestion-des-reclamations",
-      "https://www.amundi-ee.com/epargnant/protection-des-donnees-personnelles",
-      "https://www.amundi-ee.com/epargnant/search",
-      "https://www.amundi-ee.com/epargnant/securite",
-      "https://www.amundi-ee.com/epargnant/votre-appli-mobile",
-      "https://www.linkedin.com/company/amundi-/posts/?feedView=all",
-      "https://www.youtube.com/user/AmundiGroup"
-    ]
+    }
   },
   "src-allianz-week-ahead": {
     "manager": "Allianz Global Investors",
     "url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
-    "checked_at": "2026-12-09T07:50:24.864614+00:00",
+    "checked_at": "2026-12-09T09:56:35.049800+00:00",
     "status": "access_error",
     "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
     "hash": null,
@@ -2226,8 +2288,8 @@
   "src-fidelity-markets-weekly": {
     "manager": "Fidelity International",
     "url": "https://www.fidelity.co.uk/markets-insights/markets/",
-    "checked_at": "2026-12-09T07:50:24.880742+00:00",
-    "hash": "e8e64cbf8f63a011f9b6b11b856b7470a2bfd88876470c3e10b02dd534ab5a87",
+    "checked_at": "2026-12-09T09:56:36.124353+00:00",
+    "hash": "53f6e47bde7c1ba6ddc0999e8106deb40de0a31cd714b0ca7ceee710549734e7",
     "status": "candidate_requires_reading",
     "links": [
       "https://adviserservices.fidelity.co.uk/?intref=site_selector_PI_Fundsnetwork",
@@ -2827,13 +2889,18 @@
         "detected_at": "2026-12-09T07:50:24.880742+00:00",
         "url": "https://www.fidelity.co.uk/markets-insights/markets/",
         "new_links": []
+      },
+      "53f6e47bde7c1ba6ddc0999e8106deb40de0a31cd714b0ca7ceee710549734e7": {
+        "detected_at": "2026-12-09T09:56:36.124353+00:00",
+        "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+        "new_links": []
       }
     }
   },
   "src-pictet-barometer": {
     "manager": "Pictet Asset Management",
     "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
-    "checked_at": "2026-12-09T07:50:25.169133+00:00",
+    "checked_at": "2026-12-09T09:56:36.584541+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -2843,8 +2910,8 @@
   "src-capital-2026-cma": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-    "checked_at": "2026-12-09T07:50:25.372654+00:00",
-    "hash": "d09e2b9ff098e1437b90cb3f2419f663c7c39d2b63acc90215bd2cbb27c2f653",
+    "checked_at": "2026-12-09T09:56:36.631816+00:00",
+    "hash": "ce2b0c91e68788c89b8643ce069da4eb5e3b05a70d238463cee379b95323c1e0",
     "status": "candidate_requires_reading",
     "links": [
       "https://www.capitalgroup.com/about-us/careers.html",
@@ -3050,14 +3117,19 @@
         "detected_at": "2026-12-09T07:50:25.372654+00:00",
         "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
         "new_links": []
+      },
+      "ce2b0c91e68788c89b8643ce069da4eb5e3b05a70d238463cee379b95323c1e0": {
+        "detected_at": "2026-12-09T09:56:36.631816+00:00",
+        "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-01": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
-    "checked_at": "2026-12-09T07:50:25.453491+00:00",
-    "hash": "fd072bdca441ffc76b71bd063dc9acea03bcb304d9967b0ee9691dd47bff4c9a",
+    "checked_at": "2026-12-09T09:56:36.919426+00:00",
+    "hash": "e9973c04b8262b9d0708c1781a1548768f885b743a9f097e98eca55f75fb1a04",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -3197,14 +3269,19 @@
         "detected_at": "2026-12-09T07:50:25.453491+00:00",
         "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
         "new_links": []
+      },
+      "e9973c04b8262b9d0708c1781a1548768f885b743a9f097e98eca55f75fb1a04": {
+        "detected_at": "2026-12-09T09:56:36.919426+00:00",
+        "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+        "new_links": []
       }
     }
   },
   "src-tranche3-02": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-09T07:50:25.629597+00:00",
-    "hash": "246f4a4bc1bf8f5d125d9a043b06e49315abc57314d21219f4916a5cf3b50390",
+    "checked_at": "2026-12-09T09:56:36.934111+00:00",
+    "hash": "f414eb78f042813b25875d26f6923e595ab5c57ac6749bf5e65b14321b5c0bda",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -3272,15 +3349,20 @@
         "detected_at": "2026-12-09T07:50:25.629597+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "f414eb78f042813b25875d26f6923e595ab5c57ac6749bf5e65b14321b5c0bda": {
+        "detected_at": "2026-12-09T09:56:36.934111+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-08": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-09T07:50:25.817438+00:00",
-    "hash": "5426d51f654b4d63881f0efcc552531457559bf230be67af938f8d0729612d01",
-    "status": "unchanged",
+    "checked_at": "2026-12-09T09:56:37.169572+00:00",
+    "hash": "1db813afad56af9789b2bfbef6dab52e1c46a0c57bb7c9026e7c1b557e4e31df",
+    "status": "candidate_requires_reading",
     "links": [
       "https://www.facebook.com/SchrodersIM/",
       "https://www.linkedin.com/company/schroders",
@@ -3320,7 +3402,7 @@
       "https://www.schroders.com/it-it/it/investitori-privati/footer/protezione-contro-le-truffe/",
       "https://www.schroders.com/it-it/it/investitori-privati/fund-centre/",
       "https://www.schroders.com/it-it/it/investitori-privati/glossario/",
-      "https://www.schroders.com/it-it/it/investitori-privati/investment-outlook/",
+      "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
       "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
       "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
       "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/",
@@ -3378,14 +3460,21 @@
           "https://www.schroderscapital.com/en/global/professional/",
           "https://www.twitter.com/schroders"
         ]
+      },
+      "1db813afad56af9789b2bfbef6dab52e1c46a0c57bb7c9026e7c1b557e4e31df": {
+        "detected_at": "2026-12-09T09:56:37.169572+00:00",
+        "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+        "new_links": [
+          "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/"
+        ]
       }
     }
   },
   "src-tranche4-04": {
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-    "checked_at": "2026-12-09T07:50:25.845249+00:00",
-    "hash": "94eaf12100925f8abd421f4b3a3477b2c73e8653b56977f1a6ed24959c7b8a4e",
+    "checked_at": "2026-12-09T09:56:37.275941+00:00",
+    "hash": "dd21c838f1882c06eda78b8ba6d136a0c34a5c8d343d2cea1430eb4a37de5b70",
     "status": "candidate_requires_reading",
     "links": [
       "https://engage.wellington.com/preferences.html?lang=it",
@@ -3560,13 +3649,18 @@
         "detected_at": "2026-12-09T05:35:50.750522+00:00",
         "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
         "new_links": []
+      },
+      "dd21c838f1882c06eda78b8ba6d136a0c34a5c8d343d2cea1430eb4a37de5b70": {
+        "detected_at": "2026-12-09T09:56:37.275941+00:00",
+        "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+        "new_links": []
       }
     }
   },
   "src-tranche4-05": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/Themes/outlooks",
-    "checked_at": "2026-12-09T07:50:25.956960+00:00",
+    "checked_at": "2026-12-09T09:56:37.371064+00:00",
     "hash": "4b6432d57337b516f55469e6a0ac48411f1daac4d24a476ab8ea5dd794ecccee",
     "status": "unchanged",
     "links": [
@@ -3798,7 +3892,7 @@
   "src-validated-20261122-am": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
-    "checked_at": "2026-12-09T07:50:26.059629+00:00",
+    "checked_at": "2026-12-09T09:56:37.575205+00:00",
     "hash": "1e01b1092ac04fbd1fc3f4311a907120d98210fa57554ce407c1461c21faaa58",
     "status": "unchanged",
     "links": [],
@@ -3814,7 +3908,7 @@
   "src-validated-20261122-ms": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-    "checked_at": "2026-12-09T07:50:26.102619+00:00",
+    "checked_at": "2026-12-09T09:56:37.771386+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -3824,7 +3918,7 @@
   "src-validated-20261122-pi": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
-    "checked_at": "2026-12-09T07:50:26.141805+00:00",
+    "checked_at": "2026-12-09T09:56:37.892902+00:00",
     "hash": "ded2eb529260574a51c8a7e435772c76889b62f331a69ef728c4dcb695348b57",
     "status": "unchanged",
     "links": [],
@@ -3840,12 +3934,11 @@
   "src-validated-20261122-al": {
     "manager": "Allianz Global Investors",
     "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-    "checked_at": "2026-12-09T07:50:26.214419+00:00",
-    "hash": "dda8434fc37b580e8d357812ae4c2afa61688ed15e1b7e58ce0c986973ce1ca6",
+    "checked_at": "2026-12-09T09:56:38.091330+00:00",
+    "hash": "fba408a985fc07843d548a2f025dfd64dd809356c78d1ba29cba4614d601f96f",
     "status": "candidate_requires_reading",
     "links": [
       "https://careers.allianz.com/global/en/search-results?keywords=Allianz%20Global%20Investors",
-      "https://www.allianzgi.com/4_Global/Corporate/Home/insights/outlook-and-commentary",
       "https://www.allianzgi.com/en/",
       "https://www.allianzgi.com/en/affiliates",
       "https://www.allianzgi.com/en/ariba",
@@ -3899,7 +3992,9 @@
       "https://www.allianzgi.com/en/sustainability/policies-and-reporting",
       "https://www.allianzgi.com/en/sustainability/sustainability-report-2025",
       "https://www.allianzgi.com/en/sustainability/sustainable-investing",
-      "https://www.allianzgi.com/en/terms-of-use"
+      "https://www.allianzgi.com/en/terms-of-use",
+      "https://www.linkedin.com/company/allianz-global-investors",
+      "https://www.youtube.com/user/internetteamagi?feature=results_main"
     ],
     "final_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
     "pending": {
@@ -4015,6 +4110,14 @@
         "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
         "new_links": [
           "https://www.allianzgi.com/4_Global/Corporate/Home/insights/outlook-and-commentary"
+        ]
+      },
+      "fba408a985fc07843d548a2f025dfd64dd809356c78d1ba29cba4614d601f96f": {
+        "detected_at": "2026-12-09T09:56:38.091330+00:00",
+        "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+        "new_links": [
+          "https://www.linkedin.com/company/allianz-global-investors",
+          "https://www.youtube.com/user/internetteamagi?feature=results_main"
         ]
       }
     }
