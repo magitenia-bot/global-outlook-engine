@@ -2277,6 +2277,26 @@
       "view_ids": [],
       "deduplication": "Hash ripetuto della pagina di ottobre; nessuna nuova view distinta.",
       "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+    },
+    "jpm-year-ahead-2027+2026-12-03": {
+      "manager": "J.P. Morgan Asset Management",
+      "document_title": "2027 Year-Ahead Investment Outlook — Finding Balance in a Moderating Economic Environment",
+      "publication_date": "2026-12-03",
+      "read_at": "2026-12-09T14:27:18+01:00",
+      "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "482",
+        "483",
+        "484",
+        "485",
+        "486",
+        "487"
+      ],
+      "deduplication": "URL PDF confrontato con current_views.csv: non presente prima dell'inserimento. Le view sono state confrontate con le precedenti view J.P. Morgan (IDs 262–264 e 429–434); solo sei osservazioni distinte o aggiornamenti di team/asset sono state aggiunte. Data verificata sulla pagina ufficiale di raccolta JPM, non inferita dal titolo.",
+      "notes": "Fonte originale PDF di 16 pagine letta; la pagina PDF non espone una data di pubblicazione, che è stata verificata al 03/12/2026 sulla pagina ufficiale JPM. Registrazione per chiave documentale URL+data: il monitor source_status non aveva ancora un hash per questa fonte."
     }
   },
   "manager_checks": {
