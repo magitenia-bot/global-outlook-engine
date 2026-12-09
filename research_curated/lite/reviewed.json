@@ -2290,6 +2290,88 @@
       ],
       "deduplication": "URL PDF confrontato con current_views.csv: non presente prima dell'inserimento. Le view sono state confrontate con le precedenti view J.P. Morgan (IDs 262–264 e 429–434); solo sei osservazioni distinte o aggiornamenti di team/asset sono state aggiunte. Data verificata sulla pagina ufficiale di raccolta JPM, non inferita dal titolo.",
       "notes": "Fonte originale PDF di 16 pagine letta; la pagina PDF non espone una data di pubblicazione, che è stata verificata al 03/12/2026 sulla pagina ufficiale JPM. Registrazione per chiave documentale URL+data: il monitor source_status non aveva ancora un hash per questa fonte."
+    },
+    "80e04b6531262b80e6edb730f6b012e1cad2f7bf7a1c8d1012b8b62ddc17a4cf": {
+      "manager": "BlackRock",
+      "document_title": "Weekly commentary — 2027 Outlook: A consequential juncture",
+      "publication_date": "2026-12-07",
+      "read_at": "2026-12-09T15:29:41+01:00",
+      "source_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_document",
+      "view_ids": [
+        "413",
+        "414",
+        "415",
+        "416",
+        "417",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "423",
+        "424"
+      ],
+      "deduplication": "Documento integrale letto; stessa URL e data già integrate nella scheda blackrock-weekly+2026-12-07. Nessun nuovo ID.",
+      "notes": "Esito basato sul contenuto effettivo e confronto con current_views.csv/baseline; nessuna stance inferita da titolo o hash.",
+      "document_key": "BlackRock+2026-12-07+https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf"
+    },
+    "1380ef5ba8f051b5d7d52167c7b971bf88295d18e22cba1777726b9a8375b888": {
+      "manager": "Amundi",
+      "document_title": "Global Investment Views — December 2026",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T15:29:41+01:00",
+      "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_document",
+      "view_ids": [
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410",
+        "411",
+        "412"
+      ],
+      "deduplication": "Pagina ufficiale letta; data 1 dicembre 2026. Stessa edizione e stessi ID già integrati; nessuna view distinta.",
+      "notes": "Esito basato sul contenuto effettivo e confronto con current_views.csv/baseline; nessuna stance inferita da titolo o hash.",
+      "document_key": "Amundi+2026-12-01+https://research-center.amundi.com/article/global-investment-views-december-2026"
+    },
+    "9aa34be27d95c66c715071b68dbd1f736ddd8396da4f86ef6a85c8e1d78554f5": {
+      "manager": "PIMCO",
+      "document_title": "Punto di rottura e resilienza — Secular Outlook 2026",
+      "publication_date": "2026-06-10",
+      "read_at": "2026-12-09T15:29:41+01:00",
+      "source_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "no_new_view_superseded",
+      "view_ids": [],
+      "deduplication": "Pagina integrale letta: documento datato 10/06/2026, Secular Outlook quinquennale. Successivo aggiornamento ciclico PIMCO del 06/10/2026 già presente (ID 94–95); non sostituisce la fotografia più recente.",
+      "notes": "Esito basato sul contenuto effettivo e confronto con current_views.csv/baseline; nessuna stance inferita da titolo o hash.",
+      "document_key": "PIMCO+2026-06-10+https://www.pimco.com/it/it/insights/rupture-and-resilience"
+    },
+    "b03964424f6454c680720d448ef60de12a769157c2dbaf82b95cb2935ed89a35": {
+      "manager": "Schroders",
+      "document_title": "Outlook 2027: gestire il rischio in modo consapevole",
+      "publication_date": "2026-11",
+      "read_at": "2026-12-09T15:29:41+01:00",
+      "source_url": "https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_document",
+      "view_ids": [
+        "458",
+        "459",
+        "460"
+      ],
+      "deduplication": "Pagina ufficiale letta integralmente; contenuti e asset class già rappresentati negli ID 458–460 della medesima edizione. Nessun nuovo orientamento distinto; data mantenuta mensile dove non specificata.",
+      "notes": "Esito basato sul contenuto effettivo e confronto con current_views.csv/baseline; nessuna stance inferita da titolo o hash.",
+      "document_key": "Schroders+2026-11+https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/"
     }
   },
   "manager_checks": {
