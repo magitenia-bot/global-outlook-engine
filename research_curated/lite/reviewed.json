@@ -1835,6 +1835,18 @@
       "view_ids": [],
       "deduplication": "Pagina istituzionale ufficiale BlackRock letta; trascrizione e sezioni asset-class corrispondono al 2027 Global Outlook del 7 dicembre 2026 già integrato in current_views.csv (ID 413–424). Le posizioni di dicembre sono già rappresentate anche nelle view supplementari BlackRock 470–473. Nessuna osservazione distinta; non aggiunti ID.",
       "notes": "Nuovi link della scansione sono navigazione corporate, documenti amministrativi o il PDF del 07/12 già integrato; nessun ulteriore documento di house view autonomo."
+    },
+    "cd9a103bcf8fa8951a4407f9fc0613ccff5c7ad97f855cb15b16837ec95fd893": {
+      "manager": "Amundi",
+      "document_title": "Global Investment Views - December 2026",
+      "publication_date": "2026-12-01",
+      "read_at": "2026-12-09T10:30:00+01:00",
+      "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_document",
+      "view_ids": [],
+      "deduplication": "Pagina ufficiale Amundi Research Center e contenuto completo letti. Pubblicazione datata 1 dicembre 2026. Le preferenze di duration, credito IG/HY, debito emergente LC, azioni Europa/Giappone/emergenti e multi-asset risultano già rappresentate nella fotografia current_views.csv dagli ID 405–412 e dai precedenti ID 310–321; non emergono nuove osservazioni autonome deduplicate. Nessun ID aggiunto."
     }
   },
   "manager_checks": {
