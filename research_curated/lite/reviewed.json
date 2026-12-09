@@ -1659,6 +1659,29 @@
         "129"
       ],
       "deduplication": "Pagina ufficiale letta; posizionamenti già rappresentati da ID 122–129. La pagina è archiviata e il contenuto dichiara aggiornamento a ottobre 2026."
+    },
+    "gsam-market-pulse+2026-12-08": {
+      "manager": "Goldman Sachs Asset Management",
+      "document_title": "Market Pulse: 10 for 2027",
+      "publication_date": "2026-12-08",
+      "read_at": "2026-12-09T07:32:50+01:00",
+      "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
+      ],
+      "deduplication": "Confrontato con current_views.csv (righe GSAM 240–248 e 322–327); nessuna view del Market Pulse dell'8 dicembre presente. Otto indicazioni qualitative distinte aggiunte con ID nuovi 474–481.",
+      "notes": "Contenuto effettivo e data verificati. Pro-risk ma risk-aware; nessun peso quantitativo inferito. Il calo petrolio è scenario di prezzo, non sottopeso esplicito.",
+      "document_key": "official-url+2026-12-08"
     }
   },
   "manager_checks": {
@@ -1732,19 +1755,36 @@
       "outcome": "reviewed_no_new_views",
       "view_ids": [],
       "note": "Tre documenti originali aperti e letti; uno precedente a view già presenti, uno duplicato (ID 287–289), uno documento 2026 più vecchio della view ciclica di ottobre. Nessuna integrazione incrementale."
+    },
+    "Goldman Sachs Asset Management": {
+      "checked_at": "2026-12-09T07:32:50+01:00",
+      "latest_document_date": "2026-12-08",
+      "document_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
+      ],
+      "note": "Market Pulse: 10 for 2027; James Ashley, Simona Gambarini, Adrien Forrest. Documento ufficiale letto integralmente; contenuto distinto dall'Investment Outlook 2027 del 2 dicembre."
     }
   },
   "last_run": {
     "run_date": "2026-12-09",
-    "executed_at": "2026-12-09T02:29:49+01:00",
+    "executed_at": "2026-12-09T07:32:50+01:00",
     "scope": "Top 15 hourly progressive research",
     "next_manager": "Goldman Sachs Asset Management",
     "baseline_edition": "2026-12-05",
-    "publication_due": "06:30 Europe/Rome",
-    "new_views_integrated": 24,
-    "managers_with_new_views": 3,
-    "last_manager_checked": "PIMCO",
-    "last_manager_outcome": "reviewed_no_new_views"
+    "new_views_integrated": 32,
+    "managers_with_new_views": 4,
+    "last_manager_checked": "Goldman Sachs Asset Management",
+    "last_manager_outcome": "new_views_integrated",
+    "note": "Otto nuove view qualitative integrate dal Market Pulse ufficiale dell'8 dicembre; current_views.csv aggiornato a 481 righe."
   },
   "house_status": {
     "BlackRock": {
@@ -1810,17 +1850,19 @@
       "view_ids": []
     },
     "Goldman Sachs Asset Management": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
-      "latest_document": "Investment Outlook 2027: Up and Over",
-      "document_date": "2026-12-02",
-      "outcome": "consulted_duplicate_existing_views",
+      "last_checked": "2026-12-09T07:32:50+01:00",
+      "latest_document": "Market Pulse: 10 for 2027",
+      "document_date": "2026-12-08",
+      "outcome": "new_views_integrated",
       "view_ids": [
-        "322",
-        "323",
-        "324",
-        "325",
-        "326",
-        "327"
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
       ]
     },
     "Morgan Stanley Investment Management": {
