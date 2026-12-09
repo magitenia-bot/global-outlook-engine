@@ -1875,14 +1875,14 @@
       "last_checked": "2026-12-09T04:32:55+01:00",
       "latest_document": "The Red Thread — Alts moving beyond the headwinds, Edition December 2026",
       "document_date": "2026-12",
-      "outcome": "existing_view_integrated_no_new_candidate",
+      "outcome": "consulted_pending_aggregator_lead",
       "view_ids": [
         "425",
         "426",
         "427",
         "428"
       ],
-      "note": "Non attribuite view del Chief Investment Office UBS Global Wealth Management; l'asset manager è mantenuto distinto."
+      "note": "La fonte AM ufficiale Red Thread dicembre 2026 resta integrata (ID 425–428). FocusRisparmio 01/12 segnala un contenuto attribuito a Barry Gill: è stata letta una trascrizione UBS ufficiale del 12/10 sul canale Wealth Management, ma non è stata verificata come fonte primaria esatta della segnalazione; pista aggregatore resta in sospeso, nessuna view inferita."
     },
     "State Street Investment Management": {
       "last_checked": "2026-12-09T04:32:55+01:00",
@@ -1980,6 +1980,20 @@
         "473"
       ],
       "deduplication": "Confrontato con le view BlackRock 413–424 del Weekly Commentary del 07/12; aggiunte solo le view strategiche nuove su inflation-linked, infrastrutture/real assets, macro hedge funds e private credit selezionato. Nessun duplicato delle view tattiche già presenti."
+    },
+    {
+      "manager": "UBS Asset Management",
+      "document_title": "Video: USD 3.5 Trillion behind the AI boom — transcript with Barry Gill",
+      "publication_date": "2026-10-12",
+      "read_at": "2026-12-09T04:32:55+01:00",
+      "source_url": "https://www.ubs.com/global/en/wealthmanagement/insights/marketnews/article.3831619.html",
+      "official_ubs_channel": true,
+      "full_transcript_read": true,
+      "attribution": "Barry Gill, Co-Head of Investments, UBS Asset Management",
+      "channel": "UBS Global Wealth Management",
+      "outcome": "context_only_adjacent_source",
+      "view_ids": [],
+      "note": "Trascrizione ufficiale letta, ma pubblicata sul canale Wealth Management il 12/10/2026 e non identificata come la fonte primaria dell'articolo FocusRisparmio del 01/12. Contesto sul finanziamento dell'IA, senza nuova stance di allocazione; non attribuita al consensus UBS Asset Management."
     }
   ]
 }
