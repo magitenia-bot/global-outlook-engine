@@ -1,7 +1,7 @@
 {
   "run_id": "lite-2026-12-09-0931",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T09:34:30+01:00",
+  "generated_at_local": "2026-12-09T11:29:25+01:00",
   "baseline": {
     "date": "2026-12-05",
     "version": 10,
@@ -269,21 +269,13 @@
         "note": "Data di pubblicazione giornaliera non esposta; precisione mensile preservata."
       },
       "Pictet Asset Management": {
-        "last_checked": "2026-12-09T04:32:55+01:00",
-        "latest_document": "The investment landscape in 2027",
+        "last_checked": "2026-12-09T11:29:25+01:00",
+        "latest_document": "Annual Outlook per il 2027",
         "document_date": "2026-12",
-        "outcome": "consulted_duplicate_existing_views",
-        "view_ids": [
-          "350",
-          "351",
-          "352",
-          "353",
-          "354",
-          "355",
-          "356",
-          "357"
-        ],
-        "note": "Documento ufficiale letto integralmente; già integrato il 04/12/2026, nessuna nuova view."
+        "outcome": "consulted_duplicate_existing_document",
+        "view_ids": [],
+        "note": "Pagina ufficiale Pictet Asset Management letta integralmente in questa esecuzione (9 dicembre 2026). Documento datato dicembre 2026. Deduplicato contro current_views.csv: medesimo URL già presente per gli ID 350–357, inseriti il 04/12/2026; nessuna nuova view aggiunta. Le posizioni già archiviate restano invariate.",
+        "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027"
       }
     },
     "outcomes": {
@@ -568,5 +560,29 @@
     "new_lite_html": "not_generated",
     "baseline_updated": false,
     "reason": "The research repository has no discoverable 15x16 HTML generator; the publisher repo contains the read-only app and QA validator but not a generator. No unvalidated replacement HTML or baseline promotion."
-  }
+  },
+  "hourly_reviews": [
+    {
+      "checked_at": "2026-12-09T11:29:25+01:00",
+      "manager": "Pictet Asset Management",
+      "document_title": "Annual Outlook per il 2027",
+      "publication_date": "2026-12",
+      "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+      "source_type": "official_primary_page",
+      "read_evidence": "Web page lines 42–190; Pictet Asset Management Strategy Unit; December 2026.",
+      "outcome": "duplicate_existing_document",
+      "existing_view_ids": [
+        "350",
+        "351",
+        "352",
+        "353",
+        "354",
+        "355",
+        "356",
+        "357"
+      ],
+      "new_view_ids": [],
+      "source_status_untouched": true
+    }
+  ]
 }
