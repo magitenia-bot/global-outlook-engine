@@ -1705,6 +1705,19 @@
       ],
       "deduplication": "Deduplicato contro current_views.csv; documento non presente prima della lettura. Otto view nuove salvate con ID 474–481.",
       "notes": "Hash della voce pending GSAM letta e risolta. Il file source_status.json non è stato modificato."
+    },
+    "c893c2650f00f0d34ce1507e6e74a30fa2265e29d8151da0fc3e86acba02c3b1": {
+      "manager": "BlackRock",
+      "document_title": "2027 Outlook: A consequential juncture — Weekly market commentary",
+      "publication_date": "2026-12",
+      "read_at": "2026-12-09T08:31:00+01:00",
+      "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "duplicate_existing_document",
+      "view_ids": [],
+      "deduplication": "Pagina ufficiale BlackRock letta integralmente. Trascrizione e tabelle asset-class riportano il 2027 Global Outlook di dicembre 2026; il contenuto è già rappresentato dal PDF ufficiale del 07/12 (ID 413–424) e dal 2027 Global Investment Outlook integrato in precedenza (ID 470–473). Nessuna view distinta aggiunta; nessuna duplicazione inserita in current_views.csv.",
+      "notes": "Confermati nel testo: preferenza per selettive azioni USA/EM, Treasury USA brevi, credito IG selettivo, diversificazione più ampia. Registrato come duplicato di contenuto già integrato; data mensile del contenuto mantenuta dove non esposto il giorno."
     }
   },
   "manager_checks": {
