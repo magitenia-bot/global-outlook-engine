@@ -2075,7 +2075,7 @@
     "1db813afad56af9789b2bfbef6dab52e1c46a0c57bb7c9026e7c1b557e4e31df": {
       "manager": "Schroders",
       "document_title": "Outlook 2027: gestire il rischio in modo consapevole",
-      "publication_date": "2026-11",
+      "publication_date": "not_exposed",
       "read_at": "2026-12-09T14:27:18+01:00",
       "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
       "official_source": true,
@@ -2087,7 +2087,7 @@
         "460"
       ],
       "deduplication": "Pagina ufficiale letta. Precisione della data preservata a livello mensile; le view pertinenti del report 2027 sono già archiviate negli ID 458–460. Nessuna ulteriore view distinta sostenuta dal testo consultato.",
-      "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+      "notes": "Pagina ufficiale letta; non espone una data di pubblicazione. Contenuto sovrapposto alle view Schroders già archiviate negli ID 458–460, quindi nessuna view distinta integrata. Precisione della data non inferita."
     },
     "6b908fd761a39c65e22365d487a2d532397d16166cc259d3a5d85bd6f46f6819": {
       "manager": "Goldman Sachs Asset Management",
@@ -2226,57 +2226,50 @@
       "read_at": "2026-12-09T14:27:18+01:00",
       "source_url": "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf",
       "official_source": true,
-      "full_document_read": true,
-      "outcome": "duplicate_existing_views",
-      "view_ids": [
-        "399",
-        "400",
-        "401",
-        "402",
-        "403",
-        "404"
-      ],
+      "full_document_read": false,
+      "outcome": "pending_document_read",
+      "view_ids": [],
       "deduplication": "Pagina ufficiale The Markets e documento Global Market Outlook 2027 verificati; il documento originale è già integrato negli ID 399–404.",
-      "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+      "notes": "Pagina ufficiale The Markets letta e presenza del Global Market Outlook 2027 confermata, ma il PDF originale non è stato aperto in questa esecuzione. Hash lasciato pending fino a lettura integrale."
     },
     "2001a84516282b7d29cb78acefdba7f2ba4bdd0c011ba11d397fbc03c4cc764c": {
       "manager": "Wellington Management",
       "document_title": "Outlook asset allocation ottobre 2026",
-      "publication_date": "2026-10",
+      "publication_date": "date_conflict",
       "read_at": "2026-12-09T14:27:18+01:00",
       "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
       "official_source": true,
       "full_document_read": true,
-      "outcome": "no_new_view_superseded",
+      "outcome": "date_conflict_pending",
       "view_ids": [],
-      "deduplication": "Pagina di ottobre 2026, già precedente alle view Wellington successive presenti nell'archivio; nessuna nuova view corrente dedotta.",
-      "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+      "deduplication": "No view integrated. La pagina mostra 2027-10-31 ma dichiara che il contenuto è aggiornato a settembre 2026; incongruenza non risolta, mantenere pending.",
+      "notes": "Pagina ufficiale letta il 2026-12-09; data visibile 2027-10-31 incompatibile con il testo interno aggiornato a settembre 2026. Nessuna stance aggiunta finché la data non è chiarita."
     },
     "dd21c838f1882c06eda78b8ba6d136a0c34a5c8d343d2cea1430eb4a37de5b70": {
       "manager": "Wellington Management",
       "document_title": "Outlook asset allocation ottobre 2026",
-      "publication_date": "2026-10",
+      "publication_date": "date_conflict",
       "read_at": "2026-12-09T14:27:18+01:00",
       "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
       "official_source": true,
       "full_document_read": true,
-      "outcome": "no_new_view_superseded",
+      "outcome": "date_conflict_pending",
       "view_ids": [],
-      "deduplication": "Hash ripetuto della pagina di ottobre; non costituisce una nuova pubblicazione.",
-      "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+      "deduplication": "No view integrated. La pagina mostra 2027-10-31 ma dichiara che il contenuto è aggiornato a settembre 2026; incongruenza non risolta, mantenere pending.",
+      "notes": "Pagina ufficiale letta il 2026-12-09; data visibile 2027-10-31 incompatibile con il testo interno aggiornato a settembre 2026. Nessuna stance aggiunta finché la data non è chiarita."
     },
     "05f2bb2fce00ad50aa1a713bb4dfeca4d07f46dca77a495dc54314528a69e60d": {
       "manager": "Wellington Management",
       "document_title": "Outlook asset allocation ottobre 2026",
-      "publication_date": "2026-10",
+      "publication_date": "date_conflict",
       "read_at": "2026-12-09T14:27:18+01:00",
       "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
       "official_source": true,
       "full_document_read": true,
-      "outcome": "no_new_view_superseded",
+      "outcome": "date_conflict_pending",
       "view_ids": [],
-      "deduplication": "Hash ripetuto della pagina di ottobre; nessuna nuova view distinta.",
-      "notes": "Esito registrato per hash in reviewed.json; source_status.json lasciato invariato."
+      "deduplication": "No view integrated. La pagina mostra 2027-10-31 ma dichiara che il contenuto è aggiornato a settembre 2026; incongruenza non risolta, mantenere pending.",
+      "notes": "Pagina ufficiale letta il 2026-12-09; data visibile 2027-10-31 incompatibile con il testo interno aggiornato a settembre 2026. Nessuna stance aggiunta finché la data non è chiarita."
     },
     "jpm-year-ahead-2027+2026-12-03": {
       "manager": "J.P. Morgan Asset Management",
