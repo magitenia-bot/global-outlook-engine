@@ -1,7 +1,7 @@
 {
   "run_id": "lite-2026-12-09-0432",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T04:32:55+01:00",
+  "generated_at_local": "2026-12-09T07:32:50+01:00",
   "baseline": {
     "date": "2026-12-05",
     "version": 10,
@@ -10,9 +10,9 @@
     "view_ids_sha256_note": "IDs preserved in latest_report_baseline.json; baseline not modified"
   },
   "current_views": {
-    "row_count": 473,
+    "row_count": 481,
     "first_id": "1",
-    "last_id": "473",
+    "last_id": "481",
     "new_ids_this_run": [
       "435",
       "436",
@@ -52,7 +52,15 @@
       "470",
       "471",
       "472",
-      "473"
+      "473",
+      "474",
+      "475",
+      "476",
+      "477",
+      "478",
+      "479",
+      "480",
+      "481"
     ]
   },
   "top15": {
@@ -122,17 +130,19 @@
         "view_ids": []
       },
       "Goldman Sachs Asset Management": {
-        "last_checked": "2026-12-09T04:32:55+01:00",
-        "latest_document": "Investment Outlook 2027: Up and Over",
-        "document_date": "2026-12-02",
-        "outcome": "consulted_duplicate_existing_views",
+        "last_checked": "2026-12-09T07:32:50+01:00",
+        "latest_document": "Market Pulse: 10 for 2027",
+        "document_date": "2026-12-08",
+        "outcome": "new_views_integrated",
         "view_ids": [
-          "322",
-          "323",
-          "324",
-          "325",
-          "326",
-          "327"
+          "474",
+          "475",
+          "476",
+          "477",
+          "478",
+          "479",
+          "480",
+          "481"
         ]
       },
       "Morgan Stanley Investment Management": {
@@ -277,14 +287,14 @@
     "outcomes": {
       "already_integrated": 1,
       "consulted_no_new_house_view": 1,
-      "new_views_integrated": 7,
+      "new_views_integrated": 8,
       "consulted_duplicate_existing_views": 5,
       "existing_view_integrated_no_new_candidate": 1
     }
   },
   "hash_review": {
-    "records": 83,
-    "processed_this_run": 83,
+    "records": 84,
+    "processed_this_run": 1,
     "storage": "research_curated/lite/reviewed.json",
     "source_status_modified": false
   },
@@ -333,7 +343,7 @@
     "status": "blocked_not_published",
     "attempted_at_local": "2026-12-09T06:33:57+01:00",
     "snapshot_used": "research_curated/current_views.csv",
-    "snapshot_rows": 473,
+    "snapshot_rows": 481,
     "top15_attempted": 15,
     "top15_consulted": 15,
     "new_view_ids_this_run": [
@@ -378,11 +388,21 @@
       "473"
     ],
     "baseline_update": "not_performed",
-    "reason": "Nessun generatore HTML 2.2 eseguibile o pipeline di build/deploy accessibile in questa sessione. L'unico HTML Lite disponibile nel repository è test_report_2026-12-08.html, esplicitamente marcato TEST e basato sulla fotografia 2026-12-05/252 view; non è stato promosso. Il puntatore LIVE del publisher indica ancora l'edizione 2026-12-05. Tentativo di apertura dell'URL Render corrente non verificabile: risposta interna di errore dello strumento web.",
+    "reason": "Nuovo incremento GSAM salvato. Ripetuto controllo repository: nessun generatore HTML 2.2 o pipeline deploy disponibile/esposto nel repository engine; puntatore LIVE non presente in questo repository (latest_report_pointer.json NOT_FOUND). Non promuovere file test né aggiornare baseline senza HTML e verifica LIVE.",
     "email_sent": false,
-    "next_step": "Riprendere la pubblicazione dalla fotografia persistente di 473 righe con generatore e deploy Render; non attendere la pista UBS ancora pendente."
+    "next_step": "Riprendere pubblicazione con generatore e deploy Render accessibili; mantenere baseline approvata 05/12 invariata.",
+    "latest_new_view_ids": [
+      "474",
+      "475",
+      "476",
+      "477",
+      "478",
+      "479",
+      "480",
+      "481"
+    ]
   },
-  "next_step": "Pubblicazione non completata: snapshot Top 15 persistente disponibile (473 righe); riprovare al prossimo slot con generatore/deploy accessibile. Baseline e puntatore invariati.",
+  "next_step": "GSAM Market Pulse 08/12 integrato e salvato (ID 474–481). Pubblicazione 2.2 resta bloccata dall'assenza del generatore/deploy e del puntatore nel repository engine; baseline 05/12 intatta.",
   "supplementary_views": {
     "count": 4,
     "ids": [
@@ -442,5 +462,23 @@
     ],
     "nonblocking": true,
     "limitation": "La ricerca aggregatori non è esaustiva per tutti i canali; nessuna view è stata inferita da titoli o estratti."
+  },
+  "last_hourly_increment": {
+    "manager": "Goldman Sachs Asset Management",
+    "document": "Market Pulse: 10 for 2027",
+    "document_date": "2026-12-08",
+    "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+    "view_ids": [
+      "474",
+      "475",
+      "476",
+      "477",
+      "478",
+      "479",
+      "480",
+      "481"
+    ],
+    "outcome": "new_views_integrated",
+    "saved_at_local": "2026-12-09T07:32:50+01:00"
   }
 }
