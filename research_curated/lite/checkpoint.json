@@ -293,10 +293,11 @@
     }
   },
   "hash_review": {
-    "records": 84,
-    "processed_this_run": 1,
+    "records": 85,
+    "processed_this_run": 2,
     "storage": "research_curated/lite/reviewed.json",
-    "source_status_modified": false
+    "source_status_modified": false,
+    "latest_resolved_hash": "47897f3c4d1bfbc0b9491cc77b5bcde4e29b98f5dd662ea89ad5de7fa7dd0842"
   },
   "groups": [
     {
