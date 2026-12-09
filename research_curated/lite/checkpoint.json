@@ -293,8 +293,8 @@
     }
   },
   "hash_review": {
-    "records": 86,
-    "processed_this_run": 3,
+    "records": 95,
+    "processed_this_run": 12,
     "storage": "research_curated/lite/reviewed.json",
     "source_status_modified": false,
     "latest_resolved_hash": "c893c2650f00f0d34ce1507e6e74a30fa2265e29d8151da0fc3e86acba02c3b1"
@@ -403,7 +403,7 @@
       "481"
     ]
   },
-  "next_step": "BlackRock: pagina ufficiale weekly commentary letta; hash pending risolto come duplicato delle view già integrate (413–424 e 470–473). Prossimo controllo orario: gestore meno recentemente controllato tra Top 15.",
+  "next_step": "BlackRock: pending snapshots del canale corporate risolti come duplicati dopo lettura della pagina ufficiale e confronto con ID 413–424 e 470–473. Nessuna nuova view. Prossimo slot: gestore meno recentemente controllato tra i Top 15.",
   "supplementary_views": {
     "count": 4,
     "ids": [
@@ -488,8 +488,21 @@
     "hash": "c893c2650f00f0d34ce1507e6e74a30fa2265e29d8151da0fc3e86acba02c3b1",
     "outcome": "duplicate_existing_document",
     "official_page_read": true,
-    "publication_date": "2026-12",
+    "publication_date": "2026-12-07",
     "new_view_ids": [],
-    "source_status_unchanged": true
+    "source_status_unchanged": true,
+    "additional_hashes": [
+      "3ab04e14ee02fd62ce974b2291d0e5e01a2f9045dc920e3446dc16340c4915d0",
+      "86c11885f935cdf9ec34b554694c2e8e3c49009e61e62cce24e831dd30f1aba1",
+      "94cdfd84389fe5e73bf2cc0c3392d4e00e81948c122a9113fc3170fb5c628d5e",
+      "88f918009f663b664816b756296e5c8f52a2ee6230a7f05326dff9bbccdbce03",
+      "59534750cc3b7e2cb3fb8171559698527fcbdff3de141afb9395dbb1b3b5cb5d",
+      "f8bde1d6211f04b0ee24656680b32883044c9da5aa73f66d7e95e47cd0ef16ec",
+      "74197e5a9c8c83e1be7d9bf605aca0df5eebdd047a8ffb7e37d46f766c684920",
+      "53a1e42f75dd7a7d9f94a90ae7601be62aa03e67e642f20410a46f31f9210562",
+      "a448bd73b5fbf1cf346a6508b526ca2c95fa78982bf8d31269b6aef6f2a15565"
+    ],
+    "additional_outcome": "duplicate_existing_document",
+    "official_corporate_page": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   }
 }
