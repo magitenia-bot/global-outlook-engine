@@ -1,7 +1,7 @@
 {
   "run_id": "lite-2026-12-09-0931",
   "execution_date": "2026-12-09",
-  "generated_at_local": "2026-12-09T09:31:00+01:00",
+  "generated_at_local": "2026-12-09T09:34:30+01:00",
   "baseline": {
     "date": "2026-12-05",
     "version": 10,
@@ -343,13 +343,24 @@
     }
   ],
   "publication": {
-    "status": "blocked_not_published",
-    "attempted_at_local": "2026-12-09T06:33:57+01:00",
+    "status": "published_render_live_open_unverified",
+    "attempted_at_local": "2026-12-09T09:31:00+01:00",
+    "completed_at_local": "2026-12-09T09:34:30+01:00",
     "snapshot_used": "research_curated/current_views.csv",
     "snapshot_rows": 481,
     "top15_attempted": 15,
     "top15_consulted": 15,
-    "new_view_ids_this_run": [
+    "report_path": "publisher/reports/cap-6b58e035215324f27fcacd8eda7ee4128f7ef2191f3b3fc1.html",
+    "report_url": "https://private-report-center-publisher.onrender.com/r/cap-6b58e035215324f27fcacd8eda7ee4128f7ef2191f3b3fc1",
+    "report_html_sha": "eb93ca998de2b893d21659358587a2df19550878",
+    "render_deploy_id": "dep-dcch4rbrjlhs73fufegg",
+    "render_status": "live",
+    "browser_verified": false,
+    "http_status": "unverified_due_temporary_dns_failure",
+    "baseline_update": "performed_after_render_live",
+    "email_sent": false,
+    "reason": "HTML integrity verificata (481 righe archivio, 15 schede, matrice 15x16) e deploy Render LIVE. Apertura esterna non verificabile per errore DNS temporaneo; URL reale conservato nel puntatore con stato esplicito.",
+    "new_integrated_view_ids": [
       "435",
       "436",
       "437",
@@ -388,13 +399,7 @@
       "470",
       "471",
       "472",
-      "473"
-    ],
-    "baseline_update": "not_performed",
-    "reason": "Nuovo incremento GSAM salvato. Ripetuto controllo repository: nessun generatore HTML 2.2 o pipeline deploy disponibile/esposto nel repository engine; puntatore LIVE non presente in questo repository (latest_report_pointer.json NOT_FOUND). Non promuovere file test né aggiornare baseline senza HTML e verifica LIVE.",
-    "email_sent": false,
-    "next_step": "Riprendere pubblicazione con generatore e deploy Render accessibili; mantenere baseline approvata 05/12 invariata.",
-    "latest_new_view_ids": [
+      "473",
       "474",
       "475",
       "476",
@@ -403,7 +408,8 @@
       "479",
       "480",
       "481"
-    ]
+    ],
+    "archive_backfill_or_other_ids": 182
   },
   "next_step": "Prossimo slot: Amundi (gestore successivo meno recentemente controllato nel registro Top 15); mantenere in pending le fonti con errori di accesso e completare lettura dei candidati prima di marcarli risolti.",
   "supplementary_views": {
@@ -517,6 +523,19 @@
       "publication": "not_republished",
       "publication_block": "No Lite 15x16 HTML generator or prepublication build workflow found in accessible engine repository. Publisher branch exposes static serving app and validator only. Latest publisher pointer still references 5 Dec 30x16 edition; current 15x16 output not generated. Render service latest deploy is LIVE but is a delivery-log commit, not a new report. External URL verification from this runtime failed DNS resolution; baseline/pointer not changed.",
       "email_sent": false
+    },
+    {
+      "date": "2026-12-09",
+      "run_id": "lite-2026-12-09-0931",
+      "status": "published_render_live_open_unverified",
+      "top15_attempted": 15,
+      "top15_consulted": 15,
+      "view_count": 481,
+      "new_integrated_views": 47,
+      "archive_backfill_or_other_ids": 182,
+      "hashes_processed_this_hour": 2,
+      "render_deploy_id": "dep-dcch4rbrjlhs73fufegg",
+      "browser_verified": false
     }
   ],
   "publication_retry": {
