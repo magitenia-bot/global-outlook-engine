@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-08T23:31:39+00:00",
+  "generated_at_utc": "2026-12-09T02:36:36+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
-  "sources_total": 52,
+  "sources_total": 53,
   "sources_active": 51,
   "source_last_results": {
-    "changed_requires_review": 8,
+    "changed_requires_review": 3,
     "error": 17,
-    "unchanged": 100
+    "unchanged": 105
   },
   "source_change_events_last_4d": 27,
   "source_changes_recent": [
@@ -201,8 +201,16 @@
       "error": ""
     }
   ],
-  "candidate_documents_total": 1646,
+  "candidate_documents_total": 1647,
   "candidate_documents_recent": [
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?bleh+%22+canary=1&sf268832232=1&sf269315132=1ptwxucsgar1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-09T02:36:30+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
@@ -2591,14 +2599,6 @@
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
       "candidate_url": "https://www.troweprice.com/financial-intermediary/uk/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-16T20:36:08+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "English",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/ch/en/thinking/articles/2014/q4/2015-emerging-markets-outlook.html",
       "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
       "discovered_at_utc": "2026-11-16T20:36:08+00:00",
       "review_status": "candidate_unverified"
