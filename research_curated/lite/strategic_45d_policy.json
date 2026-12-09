@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "status": "approved_design_pending_production_qa",
+  "module": "research_curated/lite/strategic_45d.py",
+  "window_days": 45,
+  "manager_scope": 15,
+  "asset_classes": 16,
+  "period_days": 15,
+  "read_only": true,
+  "network": false,
+  "publication_blocking": false,
+  "publication_time": "06:30 Europe/Rome",
+  "delivery_unchanged": true,
+  "coverage": {
+    "adequate": 8,
+    "limited": 4,
+    "momentum_min_matched": 4
+  },
+  "monthly_separate": true,
+  "theme_evidence_preserved": true,
+  "composite_score": "disabled_pending_evidence",
+  "presentation": "5 December 2.2",
+  "fallback": "omit strategic section on failure; publish ordinary report",
+  "activation_gate": [
+    "execute Python directly",
+    "verify integrated HTML and fallback",
+    "verify live URL before pointer update"
+  ],
+  "archive_verified_latest_id": 495
+}
