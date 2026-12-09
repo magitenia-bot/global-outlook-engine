@@ -10,9 +10,9 @@
     "view_ids_sha256_note": "IDs preserved in latest_report_baseline.json; baseline not modified"
   },
   "current_views": {
-    "row_count": 469,
+    "row_count": 473,
     "first_id": "1",
-    "last_id": "469",
+    "last_id": "473",
     "new_ids_this_run": [
       "435",
       "436",
@@ -48,7 +48,11 @@
       "466",
       "467",
       "468",
-      "469"
+      "469",
+      "470",
+      "471",
+      "472",
+      "473"
     ]
   },
   "top15": {
@@ -317,5 +321,65 @@
     "baseline_update": "deferred_until_verified_live_publication",
     "email_sent": false
   },
-  "next_step": "At 06:30 generate HTML 2.2 from persistent Top 15 snapshot; active matrix 15x16; do not wait for pending queue; verify HTML and Render LIVE before updating pointer/baseline."
+  "next_step": "Alle 06:30 generare e pubblicare HTML 2.2 dalla fotografia persistente aggiornata (Top 15, 473 view correnti); non attendere le piste aggregatori in sospeso. Verificare LIVE prima di aggiornare baseline/puntatore.",
+  "supplementary_views": {
+    "count": 4,
+    "ids": [
+      "470",
+      "471",
+      "472",
+      "473"
+    ],
+    "manager": "BlackRock",
+    "document": "2027 Global Investment Outlook",
+    "document_date": "2026-12",
+    "status": "integrated_after_aggregator_discovery"
+  },
+  "aggregator_review": {
+    "searched_at": "2026-12-09T04:32:55+01:00",
+    "channels": [
+      "FocusRisparmio",
+      "Advisor Perspectives",
+      "We Wealth",
+      "Investment Officer",
+      "e-fundresearch",
+      "Portfolio Adviser"
+    ],
+    "findings": [
+      {
+        "channel": "FocusRisparmio",
+        "url": "https://www.focusrisparmio.com/news/fidelity-international-investire-nel-2027-ripensando-le-fonti-di-diversificazione",
+        "outcome": "read_signal",
+        "manager": "Fidelity International",
+        "publication_date": "2026-12-04",
+        "note": "Articolo letto; riprende Outlook 2027 ufficiale già integrato. Ulteriori CMA 10 anni citate nell'intervista non attribuite a un documento primario separato; non aggiunte alla matrice."
+      },
+      {
+        "channel": "FocusRisparmio",
+        "url": "https://www.focusrisparmio.com/news",
+        "outcome": "follow_up_signal",
+        "manager": "UBS Asset Management",
+        "publication_date": "2026-12-01",
+        "note": "Segnalazione su competizione per il capitale e AI attribuita a Barry Gill; ricerca della fonte primaria ufficiale non completata, resta pista in sospeso."
+      },
+      {
+        "channel": "FocusRisparmio",
+        "url": "https://www.focusrisparmio.com/news",
+        "outcome": "duplicate_lead",
+        "manager": "BlackRock",
+        "publication_date": "2026-12-01",
+        "note": "Segnalazione conduce al 2027 Global Investment Outlook ufficiale; 4 nuove view strategiche integrate con ID 470–473."
+      },
+      {
+        "channel": "FocusRisparmio",
+        "url": "https://www.focusrisparmio.com/news",
+        "outcome": "duplicate",
+        "manager": "Amundi",
+        "publication_date": "2026-12-01",
+        "note": "Segnalazione del 2027 Outlook The Price of Power; view principali già deduplicate contro ID 435–441."
+      }
+    ],
+    "nonblocking": true,
+    "limitation": "La ricerca aggregatori non è esaustiva per tutti i canali; nessuna view è stata inferita da titoli o estratti."
+  }
 }
