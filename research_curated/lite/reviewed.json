@@ -1682,6 +1682,29 @@
       "deduplication": "Confrontato con current_views.csv (righe GSAM 240–248 e 322–327); nessuna view del Market Pulse dell'8 dicembre presente. Otto indicazioni qualitative distinte aggiunte con ID nuovi 474–481.",
       "notes": "Contenuto effettivo e data verificati. Pro-risk ma risk-aware; nessun peso quantitativo inferito. Il calo petrolio è scenario di prezzo, non sottopeso esplicito.",
       "document_key": "official-url+2026-12-08"
+    },
+    "47897f3c4d1bfbc0b9491cc77b5bcde4e29b98f5dd662ea89ad5de7fa7dd0842": {
+      "manager": "Goldman Sachs Asset Management",
+      "document_title": "Market Pulse: 10 for 2027",
+      "publication_date": "2026-12-08",
+      "read_at": "2026-12-09T07:32:50+01:00",
+      "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "source_hash": "47897f3c4d1bfbc0b9491cc77b5bcde4e29b98f5dd662ea89ad5de7fa7dd0842",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
+      ],
+      "deduplication": "Deduplicato contro current_views.csv; documento non presente prima della lettura. Otto view nuove salvate con ID 474–481.",
+      "notes": "Hash della voce pending GSAM letta e risolta. Il file source_status.json non è stato modificato."
     }
   },
   "manager_checks": {
