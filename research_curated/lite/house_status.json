@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:27:18+01:00",
+  "updated_at": "2026-12-09T15:29:41+01:00",
   "scope": "Global Outlook 4.0 Lite Top 15",
   "source_status_file": "research_curated/lite/source_status.json",
   "reviewed_file": "research_curated/lite/reviewed.json",
@@ -9,7 +9,7 @@
   "houses": [
     {
       "manager": "BlackRock",
-      "last_checked_at_utc": "2026-12-09T11:43:36.595382+00:00",
+      "last_checked_at_utc": "2026-12-09T14:29:41+00:00",
       "latest_document_date": "2026-12-07",
       "latest_document_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
       "latest_view_ids": [
@@ -37,8 +37,8 @@
       "pending_hash_count": 24,
       "reviewed_pending_hash_count": 21,
       "unreviewed_pending_hash_count": 3,
-      "direct_review_this_run": false,
-      "result": "monitor_checked_review_queue_pending"
+      "direct_review_this_run": true,
+      "result": "duplicate_existing_document; pending hash reviewed"
     },
     {
       "manager": "J.P. Morgan Asset Management",
@@ -73,7 +73,7 @@
     },
     {
       "manager": "Amundi",
-      "last_checked_at_utc": "2026-12-09T11:43:38.750605+00:00",
+      "last_checked_at_utc": "2026-12-09T14:29:41+00:00",
       "latest_document_date": "2026-12-01",
       "latest_document_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
       "latest_view_ids": [
@@ -114,13 +114,13 @@
       "reviewed_pending_hash_count": 12,
       "unreviewed_pending_hash_count": 36,
       "direct_review_this_run": true,
-      "result": "monitor_checked_review_queue_pending"
+      "result": "duplicate_existing_document; pending hash reviewed"
     },
     {
       "manager": "PIMCO",
-      "last_checked_at_utc": "2026-12-09T11:43:38.980472+00:00",
-      "latest_document_date": "2026-12-04",
-      "latest_document_url": "https://www.pimco.com/mea/en/insights/the-case-for-peak-inflation",
+      "last_checked_at_utc": "2026-12-09T14:29:41+00:00",
+      "latest_document_date": "2026-06-10",
+      "latest_document_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
       "latest_view_ids": [
         "376",
         "377",
@@ -141,7 +141,7 @@
       "reviewed_pending_hash_count": 21,
       "unreviewed_pending_hash_count": 4,
       "direct_review_this_run": true,
-      "result": "monitor_checked_review_queue_pending"
+      "result": "no_new_view_superseded; source reviewed"
     },
     {
       "manager": "Goldman Sachs Asset Management",
@@ -393,7 +393,7 @@
     },
     {
       "manager": "Schroders",
-      "last_checked_at_utc": "2026-12-09T11:43:38.478392+00:00",
+      "last_checked_at_utc": "2026-12-09T14:29:41+00:00",
       "latest_document_date": "2026-11",
       "latest_document_url": "https://www.schroders.com/it-it/it/investitori-professionali/outlook-2027/",
       "latest_view_ids": [
@@ -413,7 +413,7 @@
       "reviewed_pending_hash_count": 4,
       "unreviewed_pending_hash_count": 0,
       "direct_review_this_run": true,
-      "result": "checked_no_new_distinct_view_this_iteration"
+      "result": "duplicate_existing_document; pending hash reviewed"
     },
     {
       "manager": "Pictet Asset Management",
