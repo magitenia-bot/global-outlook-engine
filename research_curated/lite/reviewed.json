@@ -2509,20 +2509,50 @@
         "481"
       ],
       "note": "Market Pulse: 10 for 2027; James Ashley, Simona Gambarini, Adrien Forrest. Documento ufficiale letto integralmente; contenuto distinto dall'Investment Outlook 2027 del 2 dicembre."
+    },
+    "Capital Group": {
+      "checked_at": "2026-12-10T22:30:00+01:00",
+      "latest_document_date": "2026-12-04",
+      "document_url": "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+      "outcome": "duplicate_and_pending_webinar",
+      "view_ids": [
+        "444",
+        "445",
+        "446"
+      ],
+      "new_views": 0,
+      "duplicates": 1,
+      "errors": 1,
+      "urls_read": [
+        "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+        "https://www.capitalgroup.com/intermediaries/be/en/insights/webinars/2027-outlook.html",
+        "https://www.capitalgroup.com/institutional/insights/webinars.html"
+      ],
+      "note": "Outlook azionario già archiviato; webinar 10 dicembre con registrazione riservata, nessuna trascrizione letta. Archivio webinar consultato. Nessun hash monitor chiuso.",
+      "next_manager": "Fidelity International"
     }
   },
   "last_run": {
-    "run_id": "lite-2026-12-09-0931",
-    "execution_date": "2026-12-09",
-    "read_at": "2026-12-09T09:31:00+01:00",
-    "manager": "J.P. Morgan Asset Management",
-    "hashes_processed": [
-      "5f0b622f77d67c530db876dbd5cb6d1d6d259786bdec3df2f8652ed3882522d7",
-      "89b87bc6a5faa188d62a961be9d894204749bbdee93f10a00bf73c1828f5d911"
+    "checked_at": "2026-12-10T22:30:00+01:00",
+    "latest_document_date": "2026-12-04",
+    "document_url": "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+    "outcome": "duplicate_and_pending_webinar",
+    "view_ids": [
+      "444",
+      "445",
+      "446"
     ],
-    "outcome": "consulted_no_new_house_view",
-    "view_ids": [],
-    "source_status_modified": false
+    "new_views": 0,
+    "duplicates": 1,
+    "errors": 1,
+    "urls_read": [
+      "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+      "https://www.capitalgroup.com/intermediaries/be/en/insights/webinars/2027-outlook.html",
+      "https://www.capitalgroup.com/institutional/insights/webinars.html"
+    ],
+    "note": "Outlook azionario già archiviato; webinar 10 dicembre con registrazione riservata, nessuna trascrizione letta. Archivio webinar consultato. Nessun hash monitor chiuso.",
+    "next_manager": "Fidelity International",
+    "manager": "Capital Group"
   },
   "house_status": {
     "BlackRock": {
@@ -2642,15 +2672,16 @@
       ]
     },
     "Capital Group": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
+      "last_checked": "2026-12-10T22:30:00+01:00",
       "latest_document": "Stock market outlook: Five reasons to seek balance in 2027",
       "document_date": "2026-12-04",
-      "outcome": "new_views_integrated",
+      "outcome": "duplicate_and_pending_webinar",
       "view_ids": [
         "444",
         "445",
         "446"
-      ]
+      ],
+      "note": "Outlook azionario già archiviato; webinar 10 dicembre con registrazione riservata, nessuna trascrizione letta. Archivio webinar consultato. Nessun hash monitor chiuso."
     },
     "UBS Asset Management": {
       "last_checked": "2026-12-09T04:32:55+01:00",
