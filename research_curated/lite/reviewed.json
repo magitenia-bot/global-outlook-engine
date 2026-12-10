@@ -2530,29 +2530,44 @@
       ],
       "note": "Outlook azionario già archiviato; webinar 10 dicembre con registrazione riservata, nessuna trascrizione letta. Archivio webinar consultato. Nessun hash monitor chiuso.",
       "next_manager": "Fidelity International"
+    },
+    "Fidelity International": {
+      "checked_at": "2026-12-10T23:32:31+01:00",
+      "latest_document_date": "2026-12-08",
+      "document_url": "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/",
+      "outcome": "consulted_no_new_house_view_partial_pdf",
+      "view_ids": [],
+      "new_views": 0,
+      "duplicates": 1,
+      "errors": 1,
+      "documents_read": 2,
+      "urls_read": [
+        "https://www.fidelity.co.uk/markets-insights/markets/",
+        "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes/",
+        "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/"
+      ],
+      "note": "Testi del 4 e 8 dicembre letti: commenti Personal Investing su diversificazione e rischi, non nuove stance del team AM. Outlook 2027 PDF non accessibile integralmente; pagine indicizzate 4 e 6 coincidono con ID 447–455, duplicato parziale. Nessun hash chiuso. Aggregatori non consultati.",
+      "next_manager": "Morgan Stanley Investment Management"
     }
   },
   "last_run": {
-    "checked_at": "2026-12-10T22:30:00+01:00",
-    "latest_document_date": "2026-12-04",
-    "document_url": "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
-    "outcome": "duplicate_and_pending_webinar",
-    "view_ids": [
-      "444",
-      "445",
-      "446"
-    ],
+    "manager": "Fidelity International",
+    "checked_at": "2026-12-10T23:32:31+01:00",
+    "latest_document_date": "2026-12-08",
+    "document_url": "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/",
+    "outcome": "consulted_no_new_house_view_partial_pdf",
+    "view_ids": [],
     "new_views": 0,
     "duplicates": 1,
     "errors": 1,
+    "documents_read": 2,
     "urls_read": [
-      "https://www.capitalgroup.com/individual-investors/is/en/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
-      "https://www.capitalgroup.com/intermediaries/be/en/insights/webinars/2027-outlook.html",
-      "https://www.capitalgroup.com/institutional/insights/webinars.html"
+      "https://www.fidelity.co.uk/markets-insights/markets/",
+      "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes/",
+      "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/"
     ],
-    "note": "Outlook azionario già archiviato; webinar 10 dicembre con registrazione riservata, nessuna trascrizione letta. Archivio webinar consultato. Nessun hash monitor chiuso.",
-    "next_manager": "Fidelity International",
-    "manager": "Capital Group"
+    "note": "Testi del 4 e 8 dicembre letti: commenti Personal Investing su diversificazione e rischi, non nuove stance del team AM. Outlook 2027 PDF non accessibile integralmente; pagine indicizzate 4 e 6 coincidono con ID 447–455, duplicato parziale. Nessun hash chiuso. Aggregatori non consultati.",
+    "next_manager": "Morgan Stanley Investment Management"
   },
   "house_status": {
     "BlackRock": {
@@ -2655,7 +2670,7 @@
       ]
     },
     "Fidelity International": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
+      "last_checked": "2026-12-10T23:32:31+01:00",
       "latest_document": "Outlook 2027 — A way through",
       "document_date": "2026-11",
       "outcome": "new_views_integrated",
@@ -2669,7 +2684,25 @@
         "453",
         "454",
         "455"
-      ]
+      ],
+      "last_review": {
+        "checked_at": "2026-12-10T23:32:31+01:00",
+        "latest_document_date": "2026-12-08",
+        "document_url": "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/",
+        "outcome": "consulted_no_new_house_view_partial_pdf",
+        "view_ids": [],
+        "new_views": 0,
+        "duplicates": 1,
+        "errors": 1,
+        "documents_read": 2,
+        "urls_read": [
+          "https://www.fidelity.co.uk/markets-insights/markets/",
+          "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes/",
+          "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/"
+        ],
+        "note": "Testi del 4 e 8 dicembre letti: commenti Personal Investing su diversificazione e rischi, non nuove stance del team AM. Outlook 2027 PDF non accessibile integralmente; pagine indicizzate 4 e 6 coincidono con ID 447–455, duplicato parziale. Nessun hash chiuso. Aggregatori non consultati.",
+        "next_manager": "Morgan Stanley Investment Management"
+      }
     },
     "Capital Group": {
       "last_checked": "2026-12-10T22:30:00+01:00",
