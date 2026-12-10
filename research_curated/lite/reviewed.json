@@ -2390,6 +2390,26 @@
         "495"
       ],
       "notes": "Official text read; chart not verified; prior monitor hashes remain pending; week-ahead URL inaccessible; alternate official collection located."
+    },
+    "pictet-annual-2027-recheck-2026-12-10": {
+      "manager": "Pictet Asset Management",
+      "read_at": "2026-12-10T01:25:22+01:00",
+      "publication_date": "2026-12",
+      "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+      "alternative_url": "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027",
+      "outcome": "duplicate_partial_read",
+      "full_document_read": false,
+      "view_ids": [
+        "350",
+        "351",
+        "352",
+        "353",
+        "354",
+        "355",
+        "356",
+        "357"
+      ],
+      "notes": "Official summary and collection checked; existing annual outlook already archived. Tactical chart not inspected. No new stance inferred; no monitor hash closed."
     }
   },
   "manager_checks": {
