@@ -1,17 +1,37 @@
 {
-  "generated_at_utc": "2026-12-09T13:30:50+00:00",
+  "generated_at_utc": "2026-12-10T05:34:24+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 54,
   "sources_active": 52,
   "source_last_results": {
-    "baseline_requires_review": 1,
-    "changed_requires_review": 10,
-    "error": 17,
-    "unchanged": 98
+    "changed_requires_review": 6,
+    "error": 18,
+    "unchanged": 102
   },
-  "source_change_events_last_4d": 28,
+  "source_change_events_last_4d": 31,
   "source_changes_recent": [
+    {
+      "source_id": "src-amundi-monthly",
+      "checked_at_utc": "2026-12-10T05:34:09+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly",
+      "checked_at_utc": "2026-12-10T05:34:09+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-investments-quarterly",
+      "checked_at_utc": "2026-12-10T05:34:09+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
     {
       "source_id": "src-schroders-outlook",
       "checked_at_utc": "2026-12-09T13:30:34+00:00",
@@ -209,8 +229,16 @@
       "error": ""
     }
   ],
-  "candidate_documents_total": 1677,
+  "candidate_documents_total": 1678,
   "candidate_documents_recent": [
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?9fe953=9fe953&bleh%20%22%20canary=1&placementguid=pcse_UK_adv_FTA_USSC_0823&sf268832232=1",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-10T05:34:20+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "J.P. Morgan Asset Management",
       "candidate_title": "From 60/40 to 60/40+",
@@ -2599,14 +2627,6 @@
       "institution_name": "Fidelity Investments",
       "candidate_title": "Featured Outlook: Five forces that could shape markets in 2026 Fidelity's Asset Allocation Research Team outlines key investment risks and opportunities for the year ahead.",
       "candidate_url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Portfolio Insights",
-      "candidate_url": "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
       "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
       "discovered_at_utc": "2026-11-17T20:03:37+00:00",
       "review_status": "candidate_unverified"
