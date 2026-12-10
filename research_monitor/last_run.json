@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-09T19:11:52.541374+00:00",
-  "mode": "hourly",
+  "utc": "2026-12-10T03:45:41.422041+00:00",
+  "mode": "daily",
   "registered_managers": 30,
   "registered_sources": 49,
   "sources_checked": 49,
@@ -11,7 +11,7 @@
   "priority2_registered": 33,
   "priority3_registered": 2,
   "source_scan_policy": "rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading",
-  "new_records": 19,
+  "new_records": 33,
   "partial_scans": 9,
   "errors": 8,
   "error_categories": {
