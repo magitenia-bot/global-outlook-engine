@@ -2410,6 +2410,15 @@
         "357"
       ],
       "notes": "Official summary and collection checked; existing annual outlook already archived. Tactical chart not inspected. No new stance inferred; no monitor hash closed."
+    },
+    "ubs-am-direct-search+2026-12-10-0327": {
+      "manager": "UBS Asset Management",
+      "read_at": "2026-12-10T03:27:25+01:00",
+      "source_url": "https://www.ubs.com/global/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/hedge-fund.html",
+      "publication_date": "2026-12",
+      "outcome": "partial_review_no_new_view_integrated",
+      "view_ids": [],
+      "notes": "Ricerca diretta: estratti ufficiali Red Thread già rappresentati da ID 335–337 e 425–428; risultati CIO Wealth Management esclusi. Lettura integrale di nuovi documenti non effettuata; nessun hash chiuso. Baseline 481, archivio corrente 495 ID fino a 495; nessuna modifica CSV."
     }
   },
   "manager_checks": {
