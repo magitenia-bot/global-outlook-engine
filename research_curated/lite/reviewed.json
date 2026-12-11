@@ -2608,24 +2608,45 @@
       ],
       "note": "Testo originale AU del 7 dicembre letto: resilienza manifatturiera, domanda di beni capitali e debolezza relativa dei consumi; nessuna stance allocativa. Già registrato in house_status. Weekly Brief BE e Library US aperti ma contenuto analitico non restituito; piste AISS e Fed da approfondire. Nessun hash chiuso. Aggregatori non consultati.",
       "next_manager": "Vanguard"
+    },
+    "Vanguard": {
+      "manager": "Vanguard",
+      "checked_at": "2026-12-11T07:30:17+01:00",
+      "latest_document_date": "2026-12-10",
+      "document_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+      "outcome": "consulted_duplicate_and_macro_context",
+      "view_ids": [],
+      "new_views": 0,
+      "duplicates": 1,
+      "errors": 0,
+      "documents_read": 3,
+      "urls_read": [
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/ai-booms-critical-next-phase.html?trk=public_post_comment-text",
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html"
+      ],
+      "note": "10 dicembre: Josh Hirt prevede un solo rialzo Fed nel 2027, scenario macro senza stance allocativa. 19 novembre: preferenze già rappresentate da ID 442–443 e 328–329; dettaglio governativi brevi/intermedi non attribuito a singola geografia. VCMM 21 ottobre: previsioni quantitative a 10/30 anni, non indicazioni allocative, non trasformate in stance. Outlook completo 2027 non reperito nel hub consultato. Nessun hash chiuso; aggregatori non consultati."
     }
   },
   "last_run": {
-    "manager": "J.P. Morgan Asset Management",
-    "checked_at": "2026-12-11T06:33:45+01:00",
-    "latest_document_date": "2026-12-07",
-    "document_url": "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
-    "outcome": "consulted_duplicate_partial_archive",
+    "manager": "Vanguard",
+    "checked_at": "2026-12-11T07:30:17+01:00",
+    "latest_document_date": "2026-12-10",
+    "document_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+    "outcome": "consulted_duplicate_and_macro_context",
     "view_ids": [],
     "new_views": 0,
     "duplicates": 1,
-    "errors": 2,
-    "documents_read": 1,
+    "errors": 0,
+    "documents_read": 3,
     "urls_read": [
-      "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
+      "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+      "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/ai-booms-critical-next-phase.html?trk=public_post_comment-text",
+      "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html"
     ],
-    "note": "Testo originale AU del 7 dicembre letto: resilienza manifatturiera, domanda di beni capitali e debolezza relativa dei consumi; nessuna stance allocativa. Già registrato in house_status. Weekly Brief BE e Library US aperti ma contenuto analitico non restituito; piste AISS e Fed da approfondire. Nessun hash chiuso. Aggregatori non consultati.",
-    "next_manager": "Vanguard"
+    "note": "10 dicembre: Josh Hirt prevede un solo rialzo Fed nel 2027, scenario macro senza stance allocativa. 19 novembre: preferenze già rappresentate da ID 442–443 e 328–329; dettaglio governativi brevi/intermedi non attribuito a singola geografia. VCMM 21 ottobre: previsioni quantitative a 10/30 anni, non indicazioni allocative, non trasformate in stance. Outlook completo 2027 non reperito nel hub consultato. Nessun hash chiuso; aggregatori non consultati."
   },
   "house_status": {
     "BlackRock": {
@@ -2757,14 +2778,33 @@
       }
     },
     "Vanguard": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
+      "last_checked": "2026-12-11T07:30:17+01:00",
       "latest_document": "The AI boom’s critical next phase",
       "document_date": "2026-11-19",
       "outcome": "new_views_integrated",
       "view_ids": [
         "442",
         "443"
-      ]
+      ],
+      "last_review": {
+        "manager": "Vanguard",
+        "checked_at": "2026-12-11T07:30:17+01:00",
+        "latest_document_date": "2026-12-10",
+        "document_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+        "outcome": "consulted_duplicate_and_macro_context",
+        "view_ids": [],
+        "new_views": 0,
+        "duplicates": 1,
+        "errors": 0,
+        "documents_read": 3,
+        "urls_read": [
+          "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+          "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/ai-booms-critical-next-phase.html?trk=public_post_comment-text",
+          "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html"
+        ],
+        "note": "10 dicembre: Josh Hirt prevede un solo rialzo Fed nel 2027, scenario macro senza stance allocativa. 19 novembre: preferenze già rappresentate da ID 442–443 e 328–329; dettaglio governativi brevi/intermedi non attribuito a singola geografia. VCMM 21 ottobre: previsioni quantitative a 10/30 anni, non indicazioni allocative, non trasformate in stance. Outlook completo 2027 non reperito nel hub consultato. Nessun hash chiuso; aggregatori non consultati."
+      }
     },
     "Fidelity International": {
       "last_checked": "2026-12-10T23:32:31+01:00",
