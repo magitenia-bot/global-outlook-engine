@@ -2439,18 +2439,23 @@
   },
   "manager_checks": {
     "State Street Investment Management": {
-      "checked_at": "2026-12-09T00:30:00+01:00",
-      "latest_document_date": "2026-12-01",
-      "document_url": "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf",
-      "outcome": "new_views_integrated",
-      "view_ids": [
-        "399",
-        "400",
-        "401",
-        "402",
-        "403",
-        "404"
-      ]
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-11T02:29:00+01:00",
+      "latest_document_date": "2026-12-03",
+      "document_url": "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+      "outcome": "consulted_duplicate_and_context_only",
+      "view_ids": [],
+      "new_views": 0,
+      "duplicates": 1,
+      "errors": 0,
+      "documents_read": 2,
+      "urls_read": [
+        "https://www.ssga.com/us/en/institutional/insights/the-markets",
+        "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+        "https://www.ssga.com/us/en/intermediary/insights/gmo-equity-outlook"
+      ],
+      "note": "Equity Outlook 1 dicembre: indicazioni geografiche già presenti ID 399–403, capitolo dello stesso outlook; non duplicato. ETF flows 3 dicembre: flussi osservati e diversificazione generale, nessuna nuova stance direzionale. Altri PDF individuati ma non letti integralmente; aggregatori non consultati. Nessun hash chiuso.",
+      "next_manager": "Wellington Management"
     },
     "BlackRock": {
       "checked_at": "2026-12-09T01:32:36+01:00",
@@ -2589,26 +2594,23 @@
     }
   },
   "last_run": {
-    "manager": "Morgan Stanley Investment Management",
-    "checked_at": "2026-12-11T01:34:58+01:00",
-    "latest_document_date": "2026-12-09",
-    "document_url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
-    "outcome": "new_views_integrated",
-    "view_ids": [
-      "496",
-      "497",
-      "498",
-      "499"
-    ],
-    "new_views": 4,
-    "duplicates": 0,
-    "errors": 1,
-    "documents_read": 1,
+    "manager": "State Street Investment Management",
+    "checked_at": "2026-12-11T02:29:00+01:00",
+    "latest_document_date": "2026-12-03",
+    "document_url": "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+    "outcome": "consulted_duplicate_and_context_only",
+    "view_ids": [],
+    "new_views": 0,
+    "duplicates": 1,
+    "errors": 0,
+    "documents_read": 2,
     "urls_read": [
-      "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html"
+      "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+      "https://www.ssga.com/us/en/intermediary/insights/gmo-equity-outlook"
     ],
-    "note": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato.",
-    "next_manager": "State Street Investment Management"
+    "note": "Equity Outlook 1 dicembre: indicazioni geografiche già presenti ID 399–403, capitolo dello stesso outlook; non duplicato. ETF flows 3 dicembre: flussi osservati e diversificazione generale, nessuna nuova stance direzionale. Altri PDF individuati ma non letti integralmente; aggregatori non consultati. Nessun hash chiuso.",
+    "next_manager": "Wellington Management"
   },
   "house_status": {
     "BlackRock": {
@@ -2804,7 +2806,26 @@
         "402",
         "403",
         "404"
-      ]
+      ],
+      "last_review": {
+        "manager": "State Street Investment Management",
+        "checked_at": "2026-12-11T02:29:00+01:00",
+        "latest_document_date": "2026-12-03",
+        "document_url": "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+        "outcome": "consulted_duplicate_and_context_only",
+        "view_ids": [],
+        "new_views": 0,
+        "duplicates": 1,
+        "errors": 0,
+        "documents_read": 2,
+        "urls_read": [
+          "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
+          "https://www.ssga.com/us/en/intermediary/insights/gmo-equity-outlook"
+        ],
+        "note": "Equity Outlook 1 dicembre: indicazioni geografiche già presenti ID 399–403, capitolo dello stesso outlook; non duplicato. ETF flows 3 dicembre: flussi osservati e diversificazione generale, nessuna nuova stance direzionale. Altri PDF individuati ma non letti integralmente; aggregatori non consultati. Nessun hash chiuso.",
+        "next_manager": "Wellington Management"
+      }
     },
     "Wellington Management": {
       "last_checked": "2026-12-09T04:32:55+01:00",
