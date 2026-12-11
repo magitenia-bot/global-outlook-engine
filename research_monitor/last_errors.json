@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-10T08:49:40.513895+00:00",
+  "utc": "2026-12-11T03:23:20.271673+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -30,6 +30,13 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "manager": "PGIM",
+      "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+      "category": "other_error",
+      "http_code": null,
+      "message": "Remote end closed connection without response"
+    },
+    {
       "manager": "Pictet Asset Management",
       "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
       "category": "access_restricted",
@@ -42,13 +49,6 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
-    },
-    {
-      "manager": "Eurizon",
-      "source_url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
-      "category": "redirect_error",
-      "http_code": 302,
-      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
     },
     {
       "manager": "Janus Henderson Investors",
