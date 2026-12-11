@@ -1,23 +1,23 @@
 {
-  "utc": "2026-12-11T17:58:56.359539+00:00",
-  "mode": "daily",
+  "utc": "2026-12-11T20:48:48.147050+00:00",
+  "mode": "hourly",
   "registered_managers": 30,
   "registered_sources": 49,
   "sources_checked": 49,
-  "sources_successfully_read": 44,
+  "sources_successfully_read": 43,
   "sources_failed": 6,
   "source_catalog_coverage_percent": 100.0,
   "priority1_registered": 14,
   "priority2_registered": 33,
   "priority3_registered": 2,
   "source_scan_policy": "rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading",
-  "new_records": 46,
+  "new_records": 24,
   "partial_scans": 9,
   "errors": 6,
   "error_categories": {
     "access_restricted": 2,
     "throttled": 0,
-    "redirect_error": 1,
+    "redirect_error": 2,
     "other_error": 2
   },
   "view_classifications_created": 0

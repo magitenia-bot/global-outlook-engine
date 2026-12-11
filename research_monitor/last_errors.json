@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-11T17:58:56.359539+00:00",
+  "utc": "2026-12-11T20:48:48.147050+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -28,6 +28,13 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+    },
+    {
+      "manager": "Eurizon",
+      "source_url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
+      "category": "redirect_error",
+      "http_code": 302,
+      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
     },
     {
       "manager": "Janus Henderson Investors",
