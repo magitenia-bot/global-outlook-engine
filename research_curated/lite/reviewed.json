@@ -2591,26 +2591,41 @@
       ],
       "note": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato.",
       "next_manager": "State Street Investment Management"
+    },
+    "J.P. Morgan Asset Management": {
+      "manager": "J.P. Morgan Asset Management",
+      "checked_at": "2026-12-11T06:33:45+01:00",
+      "latest_document_date": "2026-12-07",
+      "document_url": "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
+      "outcome": "consulted_duplicate_partial_archive",
+      "view_ids": [],
+      "new_views": 0,
+      "duplicates": 1,
+      "errors": 2,
+      "documents_read": 1,
+      "urls_read": [
+        "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
+      ],
+      "note": "Testo originale AU del 7 dicembre letto: resilienza manifatturiera, domanda di beni capitali e debolezza relativa dei consumi; nessuna stance allocativa. Già registrato in house_status. Weekly Brief BE e Library US aperti ma contenuto analitico non restituito; piste AISS e Fed da approfondire. Nessun hash chiuso. Aggregatori non consultati.",
+      "next_manager": "Vanguard"
     }
   },
   "last_run": {
-    "manager": "State Street Investment Management",
-    "checked_at": "2026-12-11T02:29:00+01:00",
-    "latest_document_date": "2026-12-03",
-    "document_url": "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
-    "outcome": "consulted_duplicate_and_context_only",
+    "manager": "J.P. Morgan Asset Management",
+    "checked_at": "2026-12-11T06:33:45+01:00",
+    "latest_document_date": "2026-12-07",
+    "document_url": "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
+    "outcome": "consulted_duplicate_partial_archive",
     "view_ids": [],
     "new_views": 0,
     "duplicates": 1,
-    "errors": 0,
-    "documents_read": 2,
+    "errors": 2,
+    "documents_read": 1,
     "urls_read": [
-      "https://www.ssga.com/us/en/institutional/insights/the-markets",
-      "https://www.ssga.com/us/en/intermediary/insights/a-shot-of-volatility",
-      "https://www.ssga.com/us/en/intermediary/insights/gmo-equity-outlook"
+      "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
     ],
-    "note": "Equity Outlook 1 dicembre: indicazioni geografiche già presenti ID 399–403, capitolo dello stesso outlook; non duplicato. ETF flows 3 dicembre: flussi osservati e diversificazione generale, nessuna nuova stance direzionale. Altri PDF individuati ma non letti integralmente; aggregatori non consultati. Nessun hash chiuso.",
-    "next_manager": "Wellington Management"
+    "note": "Testo originale AU del 7 dicembre letto: resilienza manifatturiera, domanda di beni capitali e debolezza relativa dei consumi; nessuna stance allocativa. Già registrato in house_status. Weekly Brief BE e Library US aperti ma contenuto analitico non restituito; piste AISS e Fed da approfondire. Nessun hash chiuso. Aggregatori non consultati.",
+    "next_manager": "Vanguard"
   },
   "house_status": {
     "BlackRock": {
@@ -2647,12 +2662,29 @@
       ]
     },
     "J.P. Morgan Asset Management": {
-      "last_checked": "2026-12-09T09:31:00+01:00",
+      "last_checked": "2026-12-11T06:33:45+01:00",
       "latest_document": "Weekly Market Recap — Signs of continued resilience beneath weak sentiment",
       "document_date": "2026-12-07",
       "outcome": "consulted_no_new_house_view",
       "view_ids": [],
-      "note": "Pagina ufficiale AU letta integralmente; segnali macro/attività manifatturiera, nessuna nuova view di allocazione. Duplicata per due hash."
+      "note": "Pagina ufficiale AU letta integralmente; segnali macro/attività manifatturiera, nessuna nuova view di allocazione. Duplicata per due hash.",
+      "last_review": {
+        "manager": "J.P. Morgan Asset Management",
+        "checked_at": "2026-12-11T06:33:45+01:00",
+        "latest_document_date": "2026-12-07",
+        "document_url": "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
+        "outcome": "consulted_duplicate_partial_archive",
+        "view_ids": [],
+        "new_views": 0,
+        "duplicates": 1,
+        "errors": 2,
+        "documents_read": 1,
+        "urls_read": [
+          "https://am.jpmorgan.com/au/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
+        ],
+        "note": "Testo originale AU del 7 dicembre letto: resilienza manifatturiera, domanda di beni capitali e debolezza relativa dei consumi; nessuna stance allocativa. Già registrato in house_status. Weekly Brief BE e Library US aperti ma contenuto analitico non restituito; piste AISS e Fed da approfondire. Nessun hash chiuso. Aggregatori non consultati.",
+        "next_manager": "Vanguard"
+      }
     },
     "Amundi": {
       "last_checked": "2026-12-09T04:32:55+01:00",
