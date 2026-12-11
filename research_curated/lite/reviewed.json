@@ -2435,6 +2435,28 @@
         "499"
       ],
       "notes": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato."
+    },
+    "pimco-income+2026-11-16": {
+      "manager": "PIMCO",
+      "document_title": "Income Update: Compelling Yields Drive Long-Term Opportunities",
+      "publication_date": "2026-11-16",
+      "read_at": "2026-12-11T14:26:38+01:00",
+      "source_url": "https://www.pimco.com/se/en/insights/income-update-compelling-yields-drive-long-term-opportunities",
+      "official_source": true,
+      "full_document_read": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "513",
+        "514"
+      ],
+      "deduplication": "URL and existing PIMCO records checked; distinct strategy attribution.",
+      "notes": "Qualitative, no numerical weights."
     }
   },
   "manager_checks": {
@@ -2507,12 +2529,31 @@
       "note": "Alternative official source found after the Italian AM Macro Quarterly endpoint returned an access error; full UBS-AM December alternatives report read. Date precision month-only."
     },
     "PIMCO": {
-      "checked_at": "2026-12-09T02:29:49+01:00",
-      "latest_document_date": "2026-11",
-      "document_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
-      "outcome": "reviewed_no_new_views",
-      "view_ids": [],
-      "note": "Tre documenti originali aperti e letti; uno precedente a view già presenti, uno duplicato (ID 287–289), uno documento 2026 più vecchio della view ciclica di ottobre. Nessuna integrazione incrementale."
+      "manager": "PIMCO",
+      "checked_at": "2026-12-11T14:26:38+01:00",
+      "latest_document_date": "2026-12-09",
+      "document_url": "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy",
+      "outcome": "integrated",
+      "view_ids": [
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "513",
+        "514"
+      ],
+      "new_views": 8,
+      "duplicates": 0,
+      "errors": 0,
+      "documents_read": 2,
+      "urls_read": [
+        "https://www.pimco.com/se/en/insights/income-update-compelling-yields-drive-long-term-opportunities",
+        "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+      ],
+      "note": "Income Strategy 16 novembre distinta da house view; otto record verificati nel CSV. Commento Fed 9 dicembre solo macro. Nessun hash monitor chiuso; aggregatori non consultati.",
+      "next_manager": "UBS Asset Management"
     },
     "Goldman Sachs Asset Management": {
       "checked_at": "2026-12-09T07:32:50+01:00",
@@ -2723,11 +2764,47 @@
       ]
     },
     "PIMCO": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
-      "latest_document": "Tracciare la rotta per l’anno venturo: idee di investimento per il 2027",
-      "document_date": "2026-11-17",
-      "outcome": "consulted_duplicate_existing_views",
-      "view_ids": []
+      "last_checked": "2026-12-11T14:26:38+01:00",
+      "latest_document": "A Hawkish Fed Meets a Peaking Economy?",
+      "document_date": "2026-12-09",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "513",
+        "514"
+      ],
+      "last_review": {
+        "manager": "PIMCO",
+        "checked_at": "2026-12-11T14:26:38+01:00",
+        "latest_document_date": "2026-12-09",
+        "document_url": "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy",
+        "outcome": "integrated",
+        "view_ids": [
+          "507",
+          "508",
+          "509",
+          "510",
+          "511",
+          "512",
+          "513",
+          "514"
+        ],
+        "new_views": 8,
+        "duplicates": 0,
+        "errors": 0,
+        "documents_read": 2,
+        "urls_read": [
+          "https://www.pimco.com/se/en/insights/income-update-compelling-yields-drive-long-term-opportunities",
+          "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+        ],
+        "note": "Income Strategy 16 novembre distinta da house view; otto record verificati nel CSV. Commento Fed 9 dicembre solo macro. Nessun hash monitor chiuso; aggregatori non consultati.",
+        "next_manager": "UBS Asset Management"
+      }
     },
     "Goldman Sachs Asset Management": {
       "last_checked": "2026-12-09T07:32:50+01:00",
