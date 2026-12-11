@@ -2419,6 +2419,22 @@
       "outcome": "partial_review_no_new_view_integrated",
       "view_ids": [],
       "notes": "Ricerca diretta: estratti ufficiali Red Thread già rappresentati da ID 335–337 e 425–428; risultati CIO Wealth Management esclusi. Lettura integrale di nuovi documenti non effettuata; nessun hash chiuso. Baseline 481, archivio corrente 495 ID fino a 495; nessuna modifica CSV."
+    },
+    "msim-private-credit-2027+2026-12-09": {
+      "manager": "Morgan Stanley Investment Management",
+      "document_title": "Private Credit 2027 Outlook: Dispersion Creates Opportunity",
+      "publication_date": "2026-12-09",
+      "read_at": "2026-12-11T01:34:58+01:00",
+      "source_url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
+      "official_source": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "496",
+        "497",
+        "498",
+        "499"
+      ],
+      "notes": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato."
     }
   },
   "manager_checks": {
@@ -2548,26 +2564,51 @@
       ],
       "note": "Testi del 4 e 8 dicembre letti: commenti Personal Investing su diversificazione e rischi, non nuove stance del team AM. Outlook 2027 PDF non accessibile integralmente; pagine indicizzate 4 e 6 coincidono con ID 447–455, duplicato parziale. Nessun hash chiuso. Aggregatori non consultati.",
       "next_manager": "Morgan Stanley Investment Management"
+    },
+    "Morgan Stanley Investment Management": {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2026-12-11T01:34:58+01:00",
+      "latest_document_date": "2026-12-09",
+      "document_url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
+      "outcome": "new_views_integrated",
+      "view_ids": [
+        "496",
+        "497",
+        "498",
+        "499"
+      ],
+      "new_views": 4,
+      "duplicates": 0,
+      "errors": 1,
+      "documents_read": 1,
+      "urls_read": [
+        "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html"
+      ],
+      "note": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato.",
+      "next_manager": "State Street Investment Management"
     }
   },
   "last_run": {
-    "manager": "Fidelity International",
-    "checked_at": "2026-12-10T23:32:31+01:00",
-    "latest_document_date": "2026-12-08",
-    "document_url": "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/",
-    "outcome": "consulted_no_new_house_view_partial_pdf",
-    "view_ids": [],
-    "new_views": 0,
-    "duplicates": 1,
-    "errors": 1,
-    "documents_read": 2,
-    "urls_read": [
-      "https://www.fidelity.co.uk/markets-insights/markets/",
-      "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes/",
-      "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market/"
+    "manager": "Morgan Stanley Investment Management",
+    "checked_at": "2026-12-11T01:34:58+01:00",
+    "latest_document_date": "2026-12-09",
+    "document_url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
+    "outcome": "new_views_integrated",
+    "view_ids": [
+      "496",
+      "497",
+      "498",
+      "499"
     ],
-    "note": "Testi del 4 e 8 dicembre letti: commenti Personal Investing su diversificazione e rischi, non nuove stance del team AM. Outlook 2027 PDF non accessibile integralmente; pagine indicizzate 4 e 6 coincidono con ID 447–455, duplicato parziale. Nessun hash chiuso. Aggregatori non consultati.",
-    "next_manager": "Morgan Stanley Investment Management"
+    "new_views": 4,
+    "duplicates": 0,
+    "errors": 1,
+    "documents_read": 1,
+    "urls_read": [
+      "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html"
+    ],
+    "note": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato.",
+    "next_manager": "State Street Investment Management"
   },
   "house_status": {
     "BlackRock": {
@@ -2650,14 +2691,36 @@
       ]
     },
     "Morgan Stanley Investment Management": {
-      "last_checked": "2026-12-09T04:32:55+01:00",
+      "last_checked": "2026-12-11T01:34:58+01:00",
       "latest_document": "The Five Questions Clients Are Asking",
       "document_date": "2026-12-04",
       "outcome": "new_views_integrated",
       "view_ids": [
         "456",
         "457"
-      ]
+      ],
+      "last_review": {
+        "manager": "Morgan Stanley Investment Management",
+        "checked_at": "2026-12-11T01:34:58+01:00",
+        "latest_document_date": "2026-12-09",
+        "document_url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
+        "outcome": "new_views_integrated",
+        "view_ids": [
+          "496",
+          "497",
+          "498",
+          "499"
+        ],
+        "new_views": 4,
+        "duplicates": 0,
+        "errors": 1,
+        "documents_read": 1,
+        "urls_read": [
+          "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html"
+        ],
+        "note": "Testo analitico ufficiale e dichiarazioni dei team letti tramite versione regionale indicizzata; apertura diretta US non accessibile. Nessun hash monitor chiuso; aggregatori non consultati. Archivio CSV riletto e verificato.",
+        "next_manager": "State Street Investment Management"
+      }
     },
     "Vanguard": {
       "last_checked": "2026-12-09T04:32:55+01:00",
