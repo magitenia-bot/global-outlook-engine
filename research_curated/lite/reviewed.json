@@ -1,6 +1,25 @@
 {
   "version": 1,
   "records": {
+    "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf|2026-11|asia-pacific-p16": {
+      "manager": "Fidelity International",
+      "document_title": "Outlook 2027 — Asia-Pacific, p. 16",
+      "publication_date": "2026-11",
+      "source_url": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf#page=16",
+      "canonical_source_url": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf",
+      "section": "Asia-Pacific, p. 16",
+      "official_source": true,
+      "full_document_read": false,
+      "outcome": "integrated",
+      "view_ids": [
+        "517",
+        "518",
+        "519"
+      ],
+      "archive_blob_sha": "62268884c951b54b11f596830e2596dafc108322",
+      "deduplication": "Backfill of IDs already present in current_views.csv. This review record does not append or alter any view; the earlier document aliases and IDs 447–455 remain unchanged.",
+      "notes": "Regional qualitative evidence, not independent house votes. Publication date has month precision. This is an archive-to-ledger reconciliation, not a new source read."
+    },
     "official-pdf-url+2026-12-01": {
       "manager": "State Street Investment Management",
       "document_title": "Global Market Outlook 2027 — Uneven terrain, fresh horizons",
