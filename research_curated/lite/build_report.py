@@ -110,16 +110,74 @@ def summarize_market(consensus):
             "defensives": defensives}
 
 
-def market_panel(view, start, end):
+def market_comment(view):
+    def phrase(name, votes):
+        n = votes["covered"]
+        if not n:
+            return f"Per {name} mancano indicazioni utilizzabili."
+        positive, negative = votes["positive"], votes["negative"]
+        if positive == negative:
+            trend = "mostra indicazioni bilanciate" if positive else "raccoglie giudizi neutrali"
+        else:
+            trend = "mostra un orientamento favorevole" if positive > negative else "mostra un orientamento prudente"
+        return f"{name} {trend}, con {positive} favorevoli e {negative} prudenti su {n}."
+
+    equity = phrase("L’azionario", view["sleeves"]["Azionario"])
+    credit = phrase("Il credito a rischio", view["sleeves"]["Credito a rischio"])
+    rates = view["defensives"]["Governativi USA MLT"]
+    context = ("Sui governativi USA a medio-lungo termine i giudizi restano divisi."
+               if rates["positive"] and rates["negative"] else "")
+    return " ".join(part for part in (equity, credit, context) if part)
+
+
+def market_motivations(consensus, records):
+    """Select documented examples from the same exact-date votes used in the report."""
+    examples = []
+    topics = (
+        ("Azionario", RISK_SLEEVES["Azionario"]),
+        ("Credito a rischio", RISK_SLEEVES["Credito a rischio"]),
+        ("Governativi USA a medio-lungo termine", ("Governativi USA MLT",)),
+    )
+    for topic, groups in topics:
+        pointers = {}
+        for group in groups:
+            votes = consensus[group]
+            for manager, keys in votes["ids"].items():
+                for key in keys:
+                    r = records[key]
+                    evidence = r["evidence"].split(", ChatGPT ·", 1)[0].strip(" ,;.")
+                    if evidence:
+                        pointers[key] = (group, votes["votes"][manager], r, evidence)
+        if not pointers:
+            continue
+        ranked = sorted(pointers.values(), key=lambda p: (p[0] == "Azionario globale", len(p[3]) >= 75, p[2]["date"], int(p[2]["id"])), reverse=True)
+        directions = {example[1] for example in ranked}
+        if "positive" in directions and "negative" in directions:
+            chosen = [next(p for p in ranked if p[1] == stance) for stance in ("positive", "negative")]
+        else:
+            first = ranked[0]
+            alternatives = [p for p in ranked if p[2]["manager"] != first[2]["manager"] and p[2]["url"] != first[2]["url"]]
+            chosen = [first, *alternatives[:1]]
+        examples.append((topic, chosen))
+    return examples
+
+
+def market_panel(view, start, end, consensus, records):
     c = view["counts"]
     n = c["covered"]
     confidence = view["confidence"]
     badge = confidence if confidence == "Copertura insufficiente" else "Confidenza " + confidence.lower()
     evidence = {**view["sleeves"], **view["defensives"]}
-    drivers = " · ".join(
-        f'{label} {votes["positive"]} favorevoli e {votes["negative"]} prudenti su {votes["covered"]} case'
-        if votes["covered"] else f"{label} senza indicazioni utilizzabili"
-        for label, votes in view["sleeves"].items()
+    motivation_cards = []
+    for topic, examples in market_motivations(consensus, records):
+        lines = []
+        for group, stance, r, evidence_text in examples:
+            lines.append(f'<li>{signal(stance)} <b>{escape(group)} · {escape(r["manager"])}</b> '
+                         f'{escape(evidence_text)}. <small>{escape(r["date"])} · {source(r["url"])}</small></li>')
+        motivation_cards.append(f'<div><h5>{escape(topic)}</h5><ul>{"".join(lines)}</ul></div>')
+    motivations = (
+        f'<div id="market-view-motivations"><h4>Motivazioni dei gestori</h4>{"".join(motivation_cards)}</div>'
+        if motivation_cards else '<p id="market-view-motivations">Motivazioni puntuali non disponibili.</p>'
     )
     breakdown = table("market-view-evidence", ("Area", "Favorevoli", "Neutrali", "Sfavorevoli", "Case"),
                       "".join(row(escape(label), v["positive"], v["neutral"], v["negative"], f"{v['covered']}/{len(TOP)}")
@@ -131,9 +189,9 @@ def market_panel(view, start, end):
         f' · {n}/{len(TOP)} gestori con indicazioni utilizzabili</p>'
         f'<p>{c["positive"]} favorevoli al rischio · {c["neutral"]} neutrali o discordanti · '
         f'{c["negative"]} prudenti · {len(TOP)-n} senza indicazioni utilizzabili.</p>'
-        f'<p>{escape(drivers)}.</p>'
-        f'<p>Finestra {escape(start)}–{escape(end)}. La tabella mostra il contributo di azionario e credito a rischio'
-        f' e il quadro di governativi a medio-lungo termine e oro.</p>'
+        f'<p id="market-view-comment">{escape(market_comment(view))}</p>'
+        f'{motivations}'
+        f'<p>Finestra del consensus {escape(start)}–{escape(end)}.</p>'
         f'<details><summary>Contributi al giudizio e metodo</summary>{breakdown}'
         '<p>Un voto per gestore. Nell’azionario prevale la view globale, se disponibile. Le posizioni regionali '
         'suppliscono in sua assenza. High yield e debito emergente compongono il credito a rischio. I segnali '
@@ -263,7 +321,7 @@ def build(raw, baseline, now, prior=None):
     coverage = ", ".join(f"{escape(group)} ({len(TOP) - v['missing']}/{len(TOP)})"
                          for group, v in sorted(current_votes.items(), key=lambda item: item[1]["missing"])[:4])
     sections = [
-        ("executive", "Sintesi", market_panel(market_view, analysis["start"], analysis["end"]) + '<div class="kpis">' + "".join(f'<div class="kpi"><b>{n}</b><span>{label}</span></div>' for label, n in kpis)
+        ("executive", "Sintesi", market_panel(market_view, analysis["start"], analysis["end"], current_votes, records) + '<div class="kpis">' + "".join(f'<div class="kpi"><b>{n}</b><span>{label}</span></div>' for label, n in kpis)
          + f"<p>Le classi con più case rappresentate sono {coverage}. Le view con data mensile sono riportate nel registro dedicato.</p>"
          + "<p>Gli ID aggiunti includono integrazioni d’archivio. I record con schema anomalo restano consultabili per ID e sono esclusi da matrice e consensus.</p>"),
         ("daily-changes", "Timeline", view_table("dated-views", exact_timeline)
@@ -310,6 +368,8 @@ window.addEventListener('load', () => {{
     check(cards.every((c, i) => !i || cards[i - 1].dataset.publicationDate >= c.dataset.publicationDate), 'card dates');
     check(document.querySelector('#consensus').rows.length === 17, 'consensus');
     check(document.querySelector('#executive #market-view-title').textContent.trim().length > 0
+          && document.querySelector('#market-view-comment').textContent.trim().length > 0
+          && document.querySelector('#market-view-motivations').textContent.trim().length > 0
           && document.querySelector('#market-view-evidence').rows.length === 6, 'market view');
     check(archive.closest('details').open === false, 'archive default');
     check(getComputedStyle(document.querySelector('nav')).position === 'sticky', 'navigation');
