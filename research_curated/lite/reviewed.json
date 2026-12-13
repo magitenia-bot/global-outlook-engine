@@ -2492,6 +2492,18 @@
       ],
       "deduplication": "URL and existing Capital Group asset/date records checked; archive write verified",
       "notes": "Archivio riletto e verificato; due indicazioni stesso team, nessun peso numerico. Monitor non modificato; percorso non risolto."
+    },
+    "inbox:30a9acaf1194d476ea6b16d9e8687ba63e7f0ec6e40c33854a78e2e2907cb4b6": {
+      "manager": "Goldman Sachs Asset Management",
+      "document_title": "Market Pulse: 10 for 2027",
+      "publication_date": "2026-12-08",
+      "source_url": "https://am.gs.com/en-hk/institutions/insights/article/market-pulse",
+      "read_at": "2026-12-13T16:34:15+01:00",
+      "full_document_read": true,
+      "outcome": "no_view",
+      "view_ids": [],
+      "no_view_reason": "Medesima edizione, titolo, data e autori del documento registrato nel reviewed con ID 474–481; non replicare le stance tramite variante regionale HK. Ulteriori dettagli tematici da confrontare separatamente con archivio prima di eventuale ammissione.",
+      "archive_sha256": "f370220d748884af342c25a3cf7aa11c93478a9ff7bc410f639c3a4dc8354858"
     }
   },
   "manager_checks": {
