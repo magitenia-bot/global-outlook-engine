@@ -1,0 +1,81 @@
+{
+  "manager": "J.P. Morgan Asset Management",
+  "source_url": "https://am.jpmorgan.com/us/en/asset-management/adv/about-us/media/press-releases/jp-morgan-2027-alternative-investments-outlook-highlighting-selectivity-and-exptertise-as-private-and-public-market-converge/",
+  "publication_date": "2026-12-07",
+  "team": "Jed Laskowitz; Anton Pil; Global Alternatives",
+  "document_title": "2027 Alternative Investments Outlook — official press release",
+  "full_document_read": true,
+  "checked_at": "2026-12-13",
+  "views": [
+    {
+      "asset": "Immobiliare commerciale",
+      "micro": "Immobiliare",
+      "evidence": "Ripresa ciclica, valutazioni iniziali favorevoli e maggiore liquidità.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Infrastrutture",
+      "micro": "Infrastrutture",
+      "evidence": "Domanda energetica e vincoli di capacità favoriscono asset esistenti.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Trasporti",
+      "micro": "Trasporti",
+      "evidence": "Offerta limitata e rinnovo delle flotte sostengono opportunità selettive.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Capitale naturale",
+      "micro": "Capitale naturale",
+      "evidence": "Potenziale in terreni produttivi e risorse forestali.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Private equity",
+      "micro": "Private equity",
+      "evidence": "Potenziale di crescita operativa nelle imprese piccole e medie.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Private credit selettivo",
+      "micro": "Private credit",
+      "evidence": "Opportunità in finanziamenti garantiti da asset durevoli, con selezione rigorosa.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    },
+    {
+      "asset": "Hedge fund",
+      "micro": "Hedge fund",
+      "evidence": "Dispersione e incertezza favoriscono opportunità di alpha.",
+      "macro": "Alternativi",
+      "stance": "positive",
+      "method": "Q",
+      "frequency": "Annuale",
+      "horizon": "12–18 mesi"
+    }
+  ]
+}
