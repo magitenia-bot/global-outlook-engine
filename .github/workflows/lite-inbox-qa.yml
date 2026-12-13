@@ -1,0 +1,41 @@
+name: Lite inbox QA
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - research_curated/lite/integrate_inbox.py
+      - research_curated/lite/inbox/**
+      - .github/workflows/lite-inbox-qa.yml
+permissions:
+  contents: read
+concurrency:
+  group: lite-inbox-qa
+  cancel-in-progress: false
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate archive without writes
+        run: python3 research_curated/lite/integrate_inbox.py
+      - name: Test quoted fields and replay
+        run: |
+          python3 - <<'PY'
+          import sys, csv, io
+          sys.path.insert(0,'research_curated/lite')
+          from integrate_inbox import HEADER, parse, integrate
+          b=io.StringIO(newline='')
+          w=csv.writer(b,delimiter=';',quoting=csv.QUOTE_ALL)
+          w.writerow(HEADER)
+          w.writerow(['487','BlackRock','2026-12-07','','A;B','positive','Q','Equity','A','https://example.org','Quoted "text"\nsecond line','Team','Horizon',''])
+          w.writerow(['488','legacy'])
+          raw=b.getvalue().encode()
+          assert parse(raw)[1:]==({'487','488'},['488'])
+          d={'manager':'BlackRock','publication_date':'2026-12-08','source_url':'https://example.org/new','team':'Team','document_title':'Test','full_document_read':True,'views':[{'asset':'B','stance':'positive','method':'Q','macro':'Equity','micro':'B','frequency':'Weekly','evidence':'Synthetic test','horizon':'12 months','semantic_review':'distinct_verified','semantic_review_note':'Synthetic test'}]}
+          out,qa=integrate(raw,[('test.json',d)],['487','488'])
+          assert qa['added']==1 and out.startswith(raw)
+          out2,qa2=integrate(out,[('test.json',d)],['487','488'])
+          assert out2==out and qa2['added']==0
+          print('Synthetic QA passed')
+          PY
