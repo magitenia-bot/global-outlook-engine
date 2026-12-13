@@ -31,7 +31,7 @@ jobs:
             receipt="research_curated/lite/receipts/${GITHUB_RUN_ID}.json"
             python3 research_curated/lite/integrate_inbox.py --apply > "$receipt"
             cat "$receipt"
-            git add research_curated/current_views.csv "$receipt"
+            git add research_curated/current_views.csv research_curated/lite/reviewed.json "$receipt"
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Integrate inbox and record receipt"
             if git push origin HEAD:main; then
