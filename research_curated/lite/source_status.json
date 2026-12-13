@@ -2,8 +2,8 @@
   "src-blackrock-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-    "checked_at": "2026-12-12T14:42:08.520351+00:00",
-    "hash": "acece335e23e3eb10bc41ee7ed02ba4d37ad6b46f2166fd36b7f5fc17595f983",
+    "checked_at": "2026-12-13T06:22:52.103690+00:00",
+    "hash": "dfb0b3dbc2a3d325ab18165e7c9b2901ab4cbcd48115dd59b15f2bc69fe9ad9e",
     "status": "candidate_requires_reading",
     "links": [
       "https://brokercheck.finra.org/",
@@ -372,14 +372,19 @@
         "detected_at": "2026-12-12T14:42:08.520351+00:00",
         "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
         "new_links": []
+      },
+      "dfb0b3dbc2a3d325ab18165e7c9b2901ab4cbcd48115dd59b15f2bc69fe9ad9e": {
+        "detected_at": "2026-12-13T06:22:52.103690+00:00",
+        "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-monthly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/global-investment-views",
-    "checked_at": "2026-12-12T14:42:08.521036+00:00",
-    "hash": "e6a5df3410ef5be31cee17bddeaa57933d2fdf215e29bf54fa815de92752141a",
+    "checked_at": "2026-12-13T06:22:52.104625+00:00",
+    "hash": "f076ad2a270f23af9ccc3a1d54c2509719a404f0cae2160ef7a7b4c2dab4b32d",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -606,15 +611,20 @@
         "detected_at": "2026-12-12T14:42:08.521036+00:00",
         "url": "https://research-center.amundi.com/publications/global-investment-views",
         "new_links": []
+      },
+      "f076ad2a270f23af9ccc3a1d54c2509719a404f0cae2160ef7a7b4c2dab4b32d": {
+        "detected_at": "2026-12-13T06:22:52.104625+00:00",
+        "url": "https://research-center.amundi.com/publications/global-investment-views",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-12T14:42:08.521425+00:00",
-    "hash": "0edf9c8b6ea7552787f82c0dc3f3d115642c32fe55f90f06cb5851cfefa33024",
-    "status": "unchanged",
+    "checked_at": "2026-12-13T06:22:52.105421+00:00",
+    "hash": "925b8ae7c87bbb2f080114cb508522ec98457daacb7677c6548659917a5d9107",
+    "status": "candidate_requires_reading",
     "links": [
       "http://www.chase.com/",
       "http://www.jpmorganchase.com/",
@@ -702,14 +712,19 @@
         "detected_at": "2026-12-11T23:17:28.113879+00:00",
         "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
         "new_links": []
+      },
+      "925b8ae7c87bbb2f080114cb508522ec98457daacb7677c6548659917a5d9107": {
+        "detected_at": "2026-12-13T06:22:52.105421+00:00",
+        "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+        "new_links": []
       }
     }
   },
   "src-pimco-outlook": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-    "checked_at": "2026-12-12T14:42:08.521879+00:00",
-    "hash": "9ebe8d49852fc62ae589ebe2be74e5f4a49b3dc87e855389c17e2523af93f525",
+    "checked_at": "2026-12-13T06:22:52.106320+00:00",
+    "hash": "cf378497a95f5cacf25c61feb1b2f653548360e59c8667a4ecde03397faecae3",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -896,13 +911,18 @@
         "detected_at": "2026-12-12T14:42:08.521879+00:00",
         "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
         "new_links": []
+      },
+      "cf378497a95f5cacf25c61feb1b2f653548360e59c8667a4ecde03397faecae3": {
+        "detected_at": "2026-12-13T06:22:52.106320+00:00",
+        "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+        "new_links": []
       }
     }
   },
   "src-schroders-outlook": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-12T14:42:08.522504+00:00",
+    "checked_at": "2026-12-13T06:22:52.108968+00:00",
     "hash": "461059b31bbe16f1976ff64fd5685849817c20deeb3b122f7af436fab638635b",
     "status": "unchanged",
     "links": [
@@ -1025,8 +1045,8 @@
   "src-capitalgroup-outlook": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-    "checked_at": "2026-12-12T14:42:08.924291+00:00",
-    "hash": "b690987593cb0f39a8d94648f9ec0469264feb7aa892b72f3f7d722b62f63fd9",
+    "checked_at": "2026-12-13T06:22:52.490726+00:00",
+    "hash": "5affa68ab2348cca72f500091de5d13ec95375a6051779d60b383bad51b0b1cd",
     "status": "candidate_requires_reading",
     "links": [
       "https://capitalgroup.ondemand.goldcast.io/on-demand/2bf84e6a-aad4-4e4f-b38d-2bafaf6dda55",
@@ -1300,14 +1320,19 @@
         "detected_at": "2026-12-12T14:42:08.924291+00:00",
         "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
         "new_links": []
+      },
+      "5affa68ab2348cca72f500091de5d13ec95375a6051779d60b383bad51b0b1cd": {
+        "detected_at": "2026-12-13T06:22:52.490726+00:00",
+        "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+        "new_links": []
       }
     }
   },
   "src-statestreet-markets": {
     "manager": "State Street Investment Management",
     "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-    "checked_at": "2026-12-12T14:42:09.061944+00:00",
-    "hash": "83c6d8063e0bbc39b9f5dd6de8d19f74e425a9e1d4b98628446c732c613bcce5",
+    "checked_at": "2026-12-13T06:22:52.739170+00:00",
+    "hash": "ae35fbbdbcefe787685f37a633cb73642818bf8bea2205a22e3aa3c1cc8d4ff4",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.finra.org/",
@@ -1381,14 +1406,19 @@
         "detected_at": "2026-12-12T14:42:09.061944+00:00",
         "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
         "new_links": []
+      },
+      "ae35fbbdbcefe787685f37a633cb73642818bf8bea2205a22e3aa3c1cc8d4ff4": {
+        "detected_at": "2026-12-13T06:22:52.739170+00:00",
+        "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+        "new_links": []
       }
     }
   },
   "src-vanguard-forecast": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-12T14:42:09.578586+00:00",
-    "hash": "0db8a34162bb57c452f041ba9d81471d8044cffde72b7a699b766a3407be1798",
+    "checked_at": "2026-12-13T06:22:52.905006+00:00",
+    "hash": "2d5d56ce6046564c9618370af2b76c9f4d57d989977d8f8a4a2efdca06510d73",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -1511,13 +1541,18 @@
         "detected_at": "2026-12-12T14:42:09.578586+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "2d5d56ce6046564c9618370af2b76c9f4d57d989977d8f8a4a2efdca06510d73": {
+        "detected_at": "2026-12-13T06:22:52.905006+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-ubs-quarterly": {
     "manager": "UBS Asset Management",
     "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
-    "checked_at": "2026-12-12T14:42:09.793192+00:00",
+    "checked_at": "2026-12-13T06:22:52.968874+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -1527,8 +1562,8 @@
   "src-gsam-monthly": {
     "manager": "Goldman Sachs Asset Management",
     "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
-    "checked_at": "2026-12-12T14:42:09.825993+00:00",
-    "hash": "95139efec8c78354b29e1dacdd7f939ffe906689b432d4f72c26ca3651fa7e9a",
+    "checked_at": "2026-12-13T06:22:53.093549+00:00",
+    "hash": "b9065554b9d0aeb647aed317d23b7f21fdf68f11a2e522da1e12d05c6b578db5",
     "status": "candidate_requires_reading",
     "links": [
       "https://am.gs.com/",
@@ -1659,14 +1694,19 @@
         "detected_at": "2026-12-12T14:42:09.825993+00:00",
         "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
         "new_links": []
+      },
+      "b9065554b9d0aeb647aed317d23b7f21fdf68f11a2e522da1e12d05c6b578db5": {
+        "detected_at": "2026-12-13T06:22:53.093549+00:00",
+        "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/publications/weekly-market-directions",
-    "checked_at": "2026-12-12T14:42:09.890364+00:00",
-    "hash": "7611a53254e1d1147b8fafdaad85231d83cacdecb938e45baa2673cee7edbaf2",
+    "checked_at": "2026-12-13T06:22:53.162429+00:00",
+    "hash": "f034ba61b6b78b3b4aefb51871131db32a3d7ac9cf0f0af5a41425e6176b5914",
     "status": "candidate_requires_reading",
     "links": [
       "https://jobs.amundi.com",
@@ -1893,15 +1933,20 @@
         "detected_at": "2026-12-12T14:42:09.890364+00:00",
         "url": "https://research-center.amundi.com/publications/weekly-market-directions",
         "new_links": []
+      },
+      "f034ba61b6b78b3b4aefb51871131db32a3d7ac9cf0f0af5a41425e6176b5914": {
+        "detected_at": "2026-12-13T06:22:53.162429+00:00",
+        "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-jpm-weekly-brief": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
-    "checked_at": "2026-12-12T14:42:10.270224+00:00",
+    "checked_at": "2026-12-13T06:22:53.409888+00:00",
     "hash": "c57fdffbb6b7a29eb3f51fb629ab920da6350f7c41d5547079cc4f134915c92a",
-    "status": "candidate_requires_reading",
+    "status": "unchanged",
     "links": [
       "https://am.jpmorgan.com/authe/login?ref=&countryCode=gb&languageCode=en&roleCode=liq",
       "https://am.jpmorgan.com/authe/logout",
@@ -1981,7 +2026,7 @@
   "src-jpm-weekly-us": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
-    "checked_at": "2026-12-12T14:42:10.393856+00:00",
+    "checked_at": "2026-12-13T06:22:53.537381+00:00",
     "hash": "956df7b461c6bc9f99ba47a90e6aad648a7823e71630e99175388792d7572bb9",
     "status": "unchanged",
     "links": [
@@ -2079,8 +2124,8 @@
   "src-blackrock-corporate-weekly": {
     "manager": "BlackRock",
     "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-    "checked_at": "2026-12-12T14:42:10.482164+00:00",
-    "hash": "3cd3d0ff907ec6f0f450251d377dad3508b53898178bb4d6c867e517b58a6645",
+    "checked_at": "2026-12-13T06:22:53.601594+00:00",
+    "hash": "6b3b8bb19f530d37ab274f50be19c300f636b94294bc8809ccfac4665e5dd988",
     "status": "candidate_requires_reading",
     "links": [
       "https://alumni.blackrock.com/",
@@ -2317,14 +2362,19 @@
         "detected_at": "2026-12-12T14:42:10.482164+00:00",
         "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
         "new_links": []
+      },
+      "6b3b8bb19f530d37ab274f50be19c300f636b94294bc8809ccfac4665e5dd988": {
+        "detected_at": "2026-12-13T06:22:53.601594+00:00",
+        "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-de": {
     "manager": "Amundi",
     "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
-    "checked_at": "2026-12-12T14:42:10.597854+00:00",
-    "hash": "9259313d7f80dfe66d188a5415580c01bc83b13af0afb7eeddff234224d8f2d8",
+    "checked_at": "2026-12-13T06:22:53.651250+00:00",
+    "hash": "2fd85fc5f69351d7b1e79425c3e8435f9a53f0f091bea7f3229c60764dcef87e",
     "status": "candidate_requires_reading",
     "links": [
       "https://www.amundi.de/institutional",
@@ -2595,14 +2645,19 @@
         "detected_at": "2026-12-12T14:42:10.597854+00:00",
         "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
         "new_links": []
+      },
+      "2fd85fc5f69351d7b1e79425c3e8435f9a53f0f091bea7f3229c60764dcef87e": {
+        "detected_at": "2026-12-13T06:22:53.651250+00:00",
+        "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+        "new_links": []
       }
     }
   },
   "src-amundi-weekly-fr": {
     "manager": "Amundi",
     "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-    "checked_at": "2026-12-12T14:42:10.794020+00:00",
-    "hash": "64f62160084217a809f1be1feab2e727496cc3f4c82ab8f24b37c8a27dee8108",
+    "checked_at": "2026-12-13T06:22:53.852301+00:00",
+    "hash": "e4f135d7add45e21b8c9498f20f315d86e0ad05f4b1c9d39142e2dd27e8310c0",
     "status": "candidate_requires_reading",
     "links": [
       "https://epargnant.amundi-ee.com",
@@ -2858,13 +2913,18 @@
         "detected_at": "2026-12-12T14:42:10.794020+00:00",
         "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
         "new_links": []
+      },
+      "e4f135d7add45e21b8c9498f20f315d86e0ad05f4b1c9d39142e2dd27e8310c0": {
+        "detected_at": "2026-12-13T06:22:53.852301+00:00",
+        "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+        "new_links": []
       }
     }
   },
   "src-allianz-week-ahead": {
     "manager": "Allianz Global Investors",
     "url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
-    "checked_at": "2026-12-12T14:42:10.945725+00:00",
+    "checked_at": "2026-12-13T06:22:53.925756+00:00",
     "status": "access_error",
     "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
     "hash": null,
@@ -2874,8 +2934,8 @@
   "src-fidelity-markets-weekly": {
     "manager": "Fidelity International",
     "url": "https://www.fidelity.co.uk/markets-insights/markets/",
-    "checked_at": "2026-12-12T14:42:11.790937+00:00",
-    "hash": "87ef4df346c59bc83c94fe2dc83a8c3d5f7cc07188d71735697fbcaabfda355b",
+    "checked_at": "2026-12-13T06:22:54.326831+00:00",
+    "hash": "f02ebb4d244ab9179d8a1db23b6d3850b5ad90026ca5e99e4c8475b419b546fd",
     "status": "candidate_requires_reading",
     "links": [
       "https://adviserservices.fidelity.co.uk/?intref=site_selector_PI_Fundsnetwork",
@@ -3530,13 +3590,18 @@
         "detected_at": "2026-12-12T14:42:11.790937+00:00",
         "url": "https://www.fidelity.co.uk/markets-insights/markets/",
         "new_links": []
+      },
+      "f02ebb4d244ab9179d8a1db23b6d3850b5ad90026ca5e99e4c8475b419b546fd": {
+        "detected_at": "2026-12-13T06:22:54.326831+00:00",
+        "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+        "new_links": []
       }
     }
   },
   "src-pictet-barometer": {
     "manager": "Pictet Asset Management",
     "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
-    "checked_at": "2026-12-12T14:42:12.827248+00:00",
+    "checked_at": "2026-12-13T06:22:55.131678+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -3546,8 +3611,8 @@
   "src-capital-2026-cma": {
     "manager": "Capital Group",
     "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-    "checked_at": "2026-12-12T14:42:12.998136+00:00",
-    "hash": "9f9ac1998e4a62fe10a770414f717e63aa8317e31147fb938a9ed22c76b7a876",
+    "checked_at": "2026-12-13T06:22:55.231495+00:00",
+    "hash": "ae91a93faea6f411f217fa28e55e95c42a78fa12e30f8ca416588d6b1ef4b47f",
     "status": "candidate_requires_reading",
     "links": [
       "https://www.capitalgroup.com/about-us/careers.html",
@@ -3807,14 +3872,19 @@
         "detected_at": "2026-12-12T14:42:12.998136+00:00",
         "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
         "new_links": []
+      },
+      "ae91a93faea6f411f217fa28e55e95c42a78fa12e30f8ca416588d6b1ef4b47f": {
+        "detected_at": "2026-12-13T06:22:55.231495+00:00",
+        "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-01": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
-    "checked_at": "2026-12-12T14:42:13.072847+00:00",
-    "hash": "1dabfc873011b86f68be14b1f1a5d8664fcd281fc8899945373cb1d923c9df12",
+    "checked_at": "2026-12-13T06:22:55.251107+00:00",
+    "hash": "bc876f40cdd792961c1ade0511470c7b1e14c6279250934d3d0bbe125c8e630a",
     "status": "candidate_requires_reading",
     "links": [
       "http://www.linkedin.com/company/pimco",
@@ -4011,14 +4081,19 @@
         "detected_at": "2026-12-12T14:42:13.072847+00:00",
         "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
         "new_links": []
+      },
+      "bc876f40cdd792961c1ade0511470c7b1e14c6279250934d3d0bbe125c8e630a": {
+        "detected_at": "2026-12-13T06:22:55.251107+00:00",
+        "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+        "new_links": []
       }
     }
   },
   "src-tranche3-02": {
     "manager": "Vanguard",
     "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
-    "checked_at": "2026-12-12T14:42:13.602802+00:00",
-    "hash": "400217fef600786ae48402d5f89c2bb2f70642fc089bf1b0757b5888f182128b",
+    "checked_at": "2026-12-13T06:22:55.678921+00:00",
+    "hash": "4f3dff459b6fc87044003b8eb0a34cad151f6204a770c00ddebf6cbd01d4f034",
     "status": "candidate_requires_reading",
     "links": [
       "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
@@ -4141,13 +4216,18 @@
         "detected_at": "2026-12-12T14:42:13.602802+00:00",
         "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
         "new_links": []
+      },
+      "4f3dff459b6fc87044003b8eb0a34cad151f6204a770c00ddebf6cbd01d4f034": {
+        "detected_at": "2026-12-13T06:22:55.678921+00:00",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+        "new_links": []
       }
     }
   },
   "src-tranche3-08": {
     "manager": "Schroders",
     "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-    "checked_at": "2026-12-12T14:42:13.907509+00:00",
+    "checked_at": "2026-12-13T06:22:55.698440+00:00",
     "hash": "461059b31bbe16f1976ff64fd5685849817c20deeb3b122f7af436fab638635b",
     "status": "unchanged",
     "links": [
@@ -4270,8 +4350,8 @@
   "src-tranche4-04": {
     "manager": "Wellington Management",
     "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-    "checked_at": "2026-12-12T14:42:13.927018+00:00",
-    "hash": "c3dab11e5b6c2ecd0a31665ab25c9dc0dd099eaa7bc2c92e8f52f9a410ffa29a",
+    "checked_at": "2026-12-13T06:22:55.774816+00:00",
+    "hash": "829dbfd022881c97f3a527ea1c0a5af855ea9ce4573914c2c51dc7fd03ee2342",
     "status": "candidate_requires_reading",
     "links": [
       "https://engage.wellington.com/preferences.html?lang=it",
@@ -4496,13 +4576,18 @@
         "detected_at": "2026-12-12T14:42:13.927018+00:00",
         "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
         "new_links": []
+      },
+      "829dbfd022881c97f3a527ea1c0a5af855ea9ce4573914c2c51dc7fd03ee2342": {
+        "detected_at": "2026-12-13T06:22:55.774816+00:00",
+        "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+        "new_links": []
       }
     }
   },
   "src-tranche4-05": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/Themes/outlooks",
-    "checked_at": "2026-12-12T14:42:14.289137+00:00",
+    "checked_at": "2026-12-13T06:22:55.795566+00:00",
     "hash": "0dde9e0f87f5f93c5ea5ad26e979877f2ee6e9edfdf4804230bea05ef16eeeb4",
     "status": "unchanged",
     "links": [
@@ -4739,7 +4824,7 @@
   "src-validated-20261122-am": {
     "manager": "Amundi",
     "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
-    "checked_at": "2026-12-12T14:42:14.595965+00:00",
+    "checked_at": "2026-12-13T06:22:56.013601+00:00",
     "hash": "1e01b1092ac04fbd1fc3f4311a907120d98210fa57554ce407c1461c21faaa58",
     "status": "unchanged",
     "links": [],
@@ -4755,7 +4840,7 @@
   "src-validated-20261122-ms": {
     "manager": "Morgan Stanley Investment Management",
     "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-    "checked_at": "2026-12-12T14:42:14.831315+00:00",
+    "checked_at": "2026-12-13T06:22:56.534393+00:00",
     "status": "access_error",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
@@ -4765,7 +4850,7 @@
   "src-validated-20261122-pi": {
     "manager": "PIMCO",
     "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
-    "checked_at": "2026-12-12T14:42:14.916836+00:00",
+    "checked_at": "2026-12-13T06:22:56.613421+00:00",
     "hash": "ded2eb529260574a51c8a7e435772c76889b62f331a69ef728c4dcb695348b57",
     "status": "unchanged",
     "links": [],
@@ -4781,8 +4866,8 @@
   "src-validated-20261122-al": {
     "manager": "Allianz Global Investors",
     "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-    "checked_at": "2026-12-12T14:42:15.254604+00:00",
-    "hash": "104e987bcca6e3f308f7fe5fc84a14e0f0754ade88d4908dae569f69b2462cd0",
+    "checked_at": "2026-12-13T06:22:56.947462+00:00",
+    "hash": "f134beb797fa920333b679763b62e56f660fe95c8e9727fb6805ffd87423064e",
     "status": "candidate_requires_reading",
     "links": [
       "https://careers.allianz.com/global/en/search-results?keywords=Allianz%20Global%20Investors",
@@ -4837,7 +4922,9 @@
       "https://www.allianzgi.com/en/sustainability/policies-and-reporting",
       "https://www.allianzgi.com/en/sustainability/sustainability-report-2025",
       "https://www.allianzgi.com/en/sustainability/sustainable-investing",
-      "https://www.allianzgi.com/en/terms-of-use"
+      "https://www.allianzgi.com/en/terms-of-use",
+      "https://www.linkedin.com/company/allianz-global-investors",
+      "https://www.youtube.com/user/internetteamagi?feature=results_main"
     ],
     "final_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
     "pending": {
@@ -5017,15 +5104,23 @@
         "detected_at": "2026-12-12T14:42:15.254604+00:00",
         "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
         "new_links": []
+      },
+      "f134beb797fa920333b679763b62e56f660fe95c8e9727fb6805ffd87423064e": {
+        "detected_at": "2026-12-13T06:22:56.947462+00:00",
+        "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+        "new_links": [
+          "https://www.linkedin.com/company/allianz-global-investors",
+          "https://www.youtube.com/user/internetteamagi?feature=results_main"
+        ]
       }
     }
   },
   "src-jpm-yearahead-2027": {
     "manager": "J.P. Morgan Asset Management",
     "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-    "checked_at": "2026-12-12T14:42:16.126587+00:00",
-    "hash": "2787e4af237db8ee18da9c31c114d68cf9e668c3895be91dff5e542d55d9afcf",
-    "status": "unchanged",
+    "checked_at": "2026-12-13T06:22:57.651351+00:00",
+    "hash": "200b8e135da823268187a1338baa24fe66e2fbc5f230d9a70f98559f81c22033",
+    "status": "candidate_requires_reading",
     "links": [
       "http://www.chase.com/",
       "http://www.jpmorganchase.com/",
@@ -5107,7 +5202,7 @@
         "new_links": []
       },
       "200b8e135da823268187a1338baa24fe66e2fbc5f230d9a70f98559f81c22033": {
-        "detected_at": "2026-12-11T05:47:14.569465+00:00",
+        "detected_at": "2026-12-13T06:22:57.651351+00:00",
         "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
         "new_links": []
       },
