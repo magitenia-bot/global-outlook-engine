@@ -1,0 +1,17 @@
+{
+  "manager": "Allianz Global Investors",
+  "source_url": "https://hk.allianzgi.com/en-hk/retirement/insights/investment-insights",
+  "publication_date": "2026-11-24",
+  "team": "Investment leadership",
+  "document_title": "Outlook 2027: Raising the bar — discovery recheck",
+  "full_document_read": false,
+  "views": [],
+  "checked_at": "2026-12-13T19:32:00+01:00",
+  "urls_read": [
+    "https://hk.allianzgi.com/en-hk/retirement/insights/investment-insights",
+    "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House+View+%26+Outlooks"
+  ],
+  "outcome": "partial_review_no_new_verified_view",
+  "note": "Official index confirms November 24 outlook already recorded in reviewed.json IDs 461–469. Only summary and partial PDF retrieved, not full document. Combined aggregator search did not identify new attributable evidence. sources.csv requested path returned 404; inbox and receipts directory reads failed; rotation based on previous cycle, not independently certified.",
+  "next_manager": "Schroders"
+}
