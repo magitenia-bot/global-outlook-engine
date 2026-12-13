@@ -1,47 +1,278 @@
-"""Deterministic standalone report; no publication side effects."""
-import datetime as dt, html, json, pathlib, sys, hashlib
-from integrate_inbox import parse, HEADER
-from strategic_45d import run, TOP, GROUPS
+"""Build the standalone Global Outlook Lite edition from a frozen CSV."""
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
-ROOT=pathlib.Path(__file__).resolve().parents[1]
-def build(raw, baseline, now):
-    rows,ids,bad=parse(raw)
-    missing=set(map(str,baseline))-ids
-    if missing: raise ValueError("Missing historical IDs")
-    records=[dict(zip(HEADER,r)) for r in rows if len(r)==14]
-    eligible=[r for r in records if r["manager"] in TOP and r["evidence"].strip() and r["url"].startswith("https://") and r["stance"] in ("positive","neutral","negative")]
-    # Exclude known editorial duplicates, retain all archive IDs.
-    eligible=[r for r in eligible if r["id"] not in ("310","319")]
-    analysis=run(eligible,now.date())
-    e=lambda x:html.escape(str(x),quote=True)
-    colors={"positive":"pos","neutral":"neu","negative":"neg"}
-    def table(headers,body):
-        return "<table><thead><tr>"+ "".join("<th>"+e(h)+"</th>" for h in headers)+"</tr></thead><tbody>"+body+"</tbody></table>"
-    def tr(cells): return "<tr>"+"".join("<td>"+e(c)+"</td>" for c in cells)+"</tr>"
-    matrix=""
-    for m in TOP:
-        matrix+="<tr><th>"+e(m)+"</th>"
-        for k in GROUPS:
-            v=analysis["consensus"][k]["votes"].get(m)
-            refs=analysis["consensus"][k]["ids"].get(m,[])
-            dates=[r["date"] for r in eligible if r["id"] in refs]
-            matrix+='<td class="'+colors.get(v,"na")+'">'+e(v or "n.d.")+"<br>"+e(max(dates,default=""))+"</td>"
-        matrix+="</tr>"
-    consensus=table(["Asset class","+","=","−","n.d.","Net %","Copertura"],"".join(tr([k,v["positive"],v["neutral"],v["negative"],v["missing"],v["net"] if v["net"] is not None else "n.d.",v["coverage_status"]]) for k,v in analysis["consensus"].items()))
-    def views(rs): return table(["ID","Gestore","Data","Asset","Stance","Fonte","Evidenza"],"".join(tr([r["id"],r["manager"],r["date"],r["asset"],r["stance"],r["url"],r["evidence"]]) for r in rs))
-    houses="".join("<details><summary>"+e(m)+"</summary>"+views(sorted([r for r in eligible if r["manager"]==m],key=lambda r:r["date"],reverse=True))+"</details>" for m in TOP)
-    archive=table(["ID","Gestore","Data","Asset","Stance","Fonte","Stato"],"".join('<tr data-id="'+e(r[0])+'">'+ "".join("<td>"+e(r[i] if len(r)==14 else (r[0] if i==0 else "n.d."))+"</td>" for i in (0,1,2,4,5,9))+"<td>"+("Schema regolare" if len(r)==14 else "Anomalia: escluso")+"</td></tr>" for r in rows))
-    sha=hashlib.sha256(raw).hexdigest()
-    added=ids-set(map(str,baseline))
-    sections=[("Sintesi",f"<p>Snapshot {e(sha)}. {len(ids)} ID, {len(added)} aggiuntivi, {len(bad)} anomalie escluse. {len(eligible)} record con evidenza e fonte; verifica semantica non certificata automaticamente.</p><p>Consensus limitato alle view giornaliere mappate degli ultimi 45 giorni. Nessuna inferenza da record mancanti.</p>"),("Timeline",views(sorted([r for r in eligible if r["id"] in added],key=lambda r:r["date"],reverse=True))),("Case",houses),("Matrice 15 × 16",table(["Gestore",*GROUPS],matrix)),("Consensus 45D",consensus),("Archivio storico",archive)]
-    out='<!doctype html><html lang="it"><meta charset="utf-8"><title>Global Outlook '+str(now.date())+'</title><style>body{margin:0;background:#f2f6f8;color:#233e53;font:14px/1.6 system-ui}main{max-width:1450px;margin:auto;padding:24px}header{background:#123752;color:white;padding:32px;border-radius:12px}nav{position:sticky;top:0;background:#123752;padding:12px;z-index:5}nav a{color:white;margin:8px}section{background:white;margin:20px 0;padding:20px;border-radius:10px;overflow:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #dae6ec;padding:7px;vertical-align:top;overflow-wrap:anywhere}th{background:#e8eff4;position:sticky;top:0}.pos{background:#dff1e5}.neg{background:#f9e5e7}.neu{background:#fff0cf}.na{background:#eee}details{border:1px solid #dae6ec;padding:10px;margin:8px}h1,h2{font-family:Georgia,serif}</style><main><header><h1>Global Outlook — edizione tecnica</h1><p>'+e(now.isoformat())+' · Non approvata per consegna</p></header><nav>'+ "".join(f'<a href="#s{i}">{e(t)}</a>' for i,(t,b) in enumerate(sections))+'</nav>'+ "".join(f'<section id="s{i}"><h2>{e(t)}</h2>{b}</section>' for i,(t,b) in enumerate(sections))+'</main></html>'
-    assert out.count('data-id="')==len(ids)
-    assert len(TOP)==15 and len(GROUPS)==16
-    return out,{"snapshot_sha256":sha,"ids":len(ids),"added":len(added),"anomalies":len(bad),"eligible":len(eligible),"45d":analysis,"status":"technical_preview"}
-if __name__=="__main__":
-    raw=(ROOT/"current_views.csv").read_bytes()
-    baseline=json.loads((ROOT/"latest_report_baseline.json").read_text())["view_ids"]
-    out,qa=build(raw,baseline,dt.datetime.now(ZoneInfo("Europe/Rome")))
-    dest=pathlib.Path(sys.argv[1]);dest.mkdir(parents=True,exist_ok=True)
-    (dest/"report.html").write_text(out,encoding="utf-8")
-    (dest/"qa.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2),encoding="utf-8")
+
+from integrate_inbox import HEADER, parse
+from strategic_45d import GROUPS, TOP, run
+
+ASSETS = Path(__file__).parent
+ROOT = ASSETS.parent
+ROME = ZoneInfo("Europe/Rome")
+SIGNALS = {"positive": ("pos", "Positivo"), "neutral": ("neu", "Neutrale"), "negative": ("neg", "Negativo")}
+DUPLICATES = {"310": "406", "319": "409"}
+MONTHS = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+
+
+def escape(value):
+    return html.escape(str(value), quote=True)
+
+
+def valid_date(value, today):
+    try:
+        if len(value) == 7:
+            return dt.date.fromisoformat(value + "-01") <= today
+        return len(value) == 10 and dt.date.fromisoformat(value) <= today
+    except ValueError:
+        return False
+
+
+def source(url):
+    try:
+        if urlsplit(url).scheme == "https" and urlsplit(url).hostname:
+            return f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">Fonte</a>'
+    except ValueError:
+        pass
+    return "n.d."
+
+
+def signal(value):
+    css, label = SIGNALS.get(value, ("na", "n.d."))
+    return f'<span class="lite-signal {css}">{label}</span>'
+
+
+def table(key, headers, body):
+    head = "".join(f"<th>{escape(h)}</th>" for h in headers)
+    return f'<div class="lite-scroll"><table id="{key}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def row(*cells, attrs=""):
+    return f"<tr{attrs}>" + "".join(f"<td>{cell}</td>" for cell in cells) + "</tr>"
+
+
+def build(raw, baseline, now, prior=None):
+    rows, ids, anomalies = parse(raw)
+    baseline_ids = set(map(str, baseline))
+    if not baseline_ids <= ids:
+        raise ValueError("ID storici mancanti: " + ", ".join(sorted(baseline_ids - ids)))
+    now = now.astimezone(ROME)
+    records = {r[0]: dict(zip(HEADER, r)) for r in rows if len(r) == len(HEADER)}
+    archive_managers = {r[1] for r in rows if len(r) > 1 and r[1].strip()}
+    previous_managers = {r[1] for r in rows if r[0] in baseline_ids and len(r) > 1 and r[1].strip()}
+    eligible = [
+        r for key, r in records.items()
+        if key not in DUPLICATES and r["manager"] in TOP
+        and valid_date(r["date"], now.date()) and r["evidence"].strip()
+        and source(r["url"]) != "n.d." and r["stance"] in SIGNALS
+    ]
+    exact = [r for r in eligible if len(r["date"]) == 10]
+    analytical_day = dt.date.fromisoformat(max(r["date"] for r in exact))
+    analysis = run(eligible, analytical_day)
+    current_votes = analysis["consensus"]
+    added = ids - baseline_ids
+    added_managers = archive_managers - previous_managers
+    prior = prior or {}
+    history = list(prior.get("edition_additions_history", []))
+    if prior and added:
+        history.append({
+            "date": now.date().isoformat(),
+            "edition": now.strftime("%d/%m/%Y · %H:%M"),
+            "comparison": prior.get("generated_at_rome", prior["report_date"]),
+            "managers_added": len(added_managers), "views_added": len(added),
+        })
+
+    def details(r):
+        return row(escape(r["date"]), escape(r["manager"]), escape(r["asset"]), signal(r["stance"]),
+                   escape(r["limits"] or "n.d."), source(r["url"]), escape(r["evidence"]))
+
+    def view_table(key, data):
+        return table(key, ("Data fonte", "Gestore", "Asset", "View", "Orizzonte / limiti", "Fonte", "Evidenza"),
+                     "".join(details(r) for r in data))
+
+    def view_date(r):
+        return r["date"], int(r["id"])
+
+    def cell(group, manager):
+        vote = current_votes[group]["votes"].get(manager)
+        refs = [records[key] for key in current_votes[group]["ids"].get(manager, [])]
+        labels = []
+        for r in refs:
+            labels.append(f'<small><time>{escape(r["date"])}</time> · {source(r["url"])}'
+                          f'<br>{escape(r["limits"] or "Orizzonte n.d.")}</small>')
+        if not vote and manager in current_votes[group]["conflicts"]:
+            labels.append("<small>View discordanti alla stessa data</small>")
+        return signal(vote) + "".join(labels)
+
+    matrix_rows = []
+    for manager in TOP:
+        matrix_rows.append(
+            f'<tr data-manager="{escape(manager)}"><th scope="row">{escape(manager)}</th>'
+            + "".join(f"<td>{cell(group, manager)}</td>" for group in GROUPS) + "</tr>"
+        )
+    filters = ('<div class="mx-controls"><label>Casa <select id="mx-manager"><option value="">Tutte</option>'
+               + "".join(f"<option>{escape(m)}</option>" for m in TOP)
+               + '</select></label><label>Famiglia <select id="mx-family"><option value="">Tutte</option>'
+               + "".join(f"<option>{escape(f)}</option>" for f in dict.fromkeys(v[0] for v in GROUPS.values()))
+               + "</select></label></div>")
+    logos = json.loads((ASSETS / "editorial_logos.json").read_text(encoding="utf-8"))
+    by_manager = {m: sorted([r for r in eligible if r["manager"] == m], key=view_date, reverse=True) for m in TOP}
+    houses = []
+    for i, manager in enumerate(sorted(TOP, key=lambda m: max((r["date"] for r in by_manager[m]), default=""), reverse=True)):
+        own = by_manager[manager]
+        date = own[0]["date"] if own else ""
+        recent = " ".join(f'<p><b>{escape(r["asset"])}</b> {signal(r["stance"])} · {escape(r["evidence"])} {source(r["url"])}</p>' for r in own[:3])
+        badges = "".join(f'<div>{escape(g)} {signal(current_votes[g]["votes"][manager])}</div>'
+                         for g in GROUPS if manager in current_votes[g]["votes"])
+        houses.append(
+            f'<details class="lite-house" data-house-manager="{escape(manager)}" data-publication-date="{escape(date)}">'
+            f'<summary><img class="lite-logo" src="{escape(logos[manager])}" alt="">'
+            f'<b>{escape(manager)}</b><time>{escape(date or "n.d.")}</time></summary>'
+            f'<div class="lite-house-body">{recent or "<p>Nessuna view con evidenza utilizzabile.</p>"}'
+            f'<div class="lite-badges">{badges}</div>{view_table(f"house-{i}", own)}</div></details>'
+        )
+
+    def consensus_row(group, v):
+        n = len(TOP) - v["missing"]
+        bar = '<div class="lite-bar" aria-hidden="true">' + "".join(
+            f'<span class="{SIGNALS[key][0]}" style="width:{v[key] / len(TOP):.2%}"></span>' for key in SIGNALS
+        ) + "</div>"
+        coverage = {"adequate": "Adeguata", "limited": "Limitata", "insufficient": "Insufficiente"}
+        return row(escape(group), v["positive"], v["neutral"], v["negative"], f"{n}/{len(TOP)}",
+                   escape(v["net"] if v["net"] is not None else "n.d."), coverage[v["coverage_status"]], bar)
+
+    def archive_row(r):
+        key = r[0]
+        if key in anomalies:
+            status = "Schema anomalo · escluso dai calcoli"
+        elif key in DUPLICATES:
+            status = f"Duplicato editoriale di {DUPLICATES[key]}"
+        else:
+            status = "Archivio"
+        safe = records.get(key, {})
+        return row(key, escape(r[1] if len(r) > 1 else ""), escape(r[2] if len(r) > 2 else ""),
+                   escape(safe.get("asset", "")), signal(safe.get("stance")), source(safe.get("url", "")),
+                   status, attrs=f' data-id="{key}"')
+
+    archive = table("archive", ("ID", "Gestore", "Data", "Asset", "View", "Fonte", "Stato"),
+                    "".join(archive_row(r) for r in sorted(rows, key=lambda r: int(r[0]))))
+    exact_timeline = sorted([r for r in exact if analysis["start"] <= r["date"] <= analysis["end"]], key=view_date, reverse=True)
+    monthly = sorted([r for r in eligible if len(r["date"]) == 7 and analysis["start"][:7] <= r["date"] <= analysis["end"][:7]], key=view_date, reverse=True)
+    increments = table("edition-history", ("Edizione", "Precedente", "Gestori aggiunti", "ID aggiunti"),
+                       "".join(row(escape(h["edition"]), escape(h["comparison"]), h["managers_added"], h["views_added"])
+                               for h in reversed(history)))
+    kpis = (("ID in archivio", len(ids)), ("ID aggiunti", len(added)),
+            ("Righe anomale escluse", len(anomalies)), ("Case nel perimetro", len(TOP)))
+    analytical_label = f"{analytical_day.day} {MONTHS[analytical_day.month - 1]} {analytical_day.year}"
+    title = f"Global Outlook 4.0 Lite — {analytical_label}"
+    coverage = ", ".join(f"{escape(group)} ({len(TOP) - v['missing']}/{len(TOP)})"
+                         for group, v in sorted(current_votes.items(), key=lambda item: item[1]["missing"])[:4])
+    sections = [
+        ("executive", "Sintesi", '<div class="kpis">' + "".join(f'<div class="kpi"><b>{n}</b><span>{label}</span></div>' for label, n in kpis)
+         + f"<p>Le classi con più case rappresentate sono {coverage}. Le view con data mensile sono riportate nel registro dedicato.</p>"
+         + "<p>Gli ID aggiunti includono integrazioni d’archivio. I record con schema anomalo restano consultabili per ID e sono esclusi da matrice e consensus.</p>"),
+        ("daily-changes", "Timeline", view_table("dated-views", exact_timeline)
+         + '<details class="archive"><summary>Registro a precisione mensile</summary>'
+         + view_table("monthly-views", monthly) + "</details><h3>Aggiunte per edizione</h3>" + increments),
+        ("houses", "House Views", '<div class="lite-houses">' + "".join(houses) + "</div>"),
+        ("asset-allocation-matrix", "Matrice 15 × 16", filters + table("matrix", ("Gestore", *GROUPS), "".join(matrix_rows))),
+        ("cross-reading", "Consensus", f'<p>Finestra dal {analysis["start"]} al {analysis["end"]}. Una posizione per casa e classe, sulla data esatta più recente. Le indicazioni discordanti alla stessa data restano senza voto.</p>'
+         + table("consensus", ("Asset class", "+", "=", "−", "Case", "Saldo %", "Copertura", "Distribuzione"),
+                 "".join(consensus_row(g, v) for g, v in current_votes.items()))),
+        ("archive-section", "Archivio storico", f'<details class="archive"><summary>Apri tutte le {len(ids)} view per ID</summary>{archive}</details>'),
+    ]
+    meta = {
+        "format": "editorial-2.2-lite-15", "view-count": len(ids), "previous-view-count": len(baseline_ids),
+        "new-view-count": len(added), "date": analytical_day, "generated-at": now.isoformat(),
+    }
+    meta_tags = "".join(f'<meta name="global-outlook-{k}" content="{escape(v)}">' for k, v in meta.items())
+    navigation = "".join(f'<a href="#{key}">{label}</a>' for key, label, _ in sections)
+    panels = "".join(f'<section class="section" id="{key}"><h2>{label}</h2>{body}</section>' for key, label, body in sections)
+    css = (ASSETS / "editorial_22.css").read_text(encoding="utf-8")
+    script = f"""
+const families = {json.dumps([v[0] for v in GROUPS.values()], ensure_ascii=False)};
+const manager = document.querySelector('#mx-manager');
+const family = document.querySelector('#mx-family');
+function filterMatrix() {{
+  for (const row of document.querySelector('#matrix').rows) {{
+    row.hidden = Boolean(row.dataset.manager && manager.value && row.dataset.manager !== manager.value);
+    families.forEach((value, i) => row.cells[i + 1].hidden = Boolean(family.value && value !== family.value));
+  }}
+}}
+manager.addEventListener('change', filterMatrix);
+family.addEventListener('change', filterMatrix);
+window.addEventListener('load', () => {{
+  if (location.hash !== '#collaudo') return;
+  const matrix = document.querySelector('#matrix');
+  const cards = [...document.querySelectorAll('.lite-house')];
+  const archive = document.querySelector('#archive');
+  const report = document.documentElement;
+  const check = (condition, name) => {{ if (!condition) throw new Error(name); }};
+  try {{
+    check(matrix.rows.length === 16 && [...matrix.rows].every(r => r.cells.length === 17), 'matrix');
+    check(cards.length === 15 && cards.every(c => c.querySelector('img').naturalWidth > 0) &&
+          new Set(cards.map(c => c.dataset.houseManager)).size === 15, 'cards and logos');
+    check(cards.every((c, i) => !i || cards[i - 1].dataset.publicationDate >= c.dataset.publicationDate), 'card dates');
+    check(document.querySelector('#consensus').rows.length === 17, 'consensus');
+    check(archive.closest('details').open === false, 'archive default');
+    check(getComputedStyle(document.querySelector('nav')).position === 'sticky', 'navigation');
+    check(getComputedStyle(matrix.rows[0].cells[0]).position === 'sticky', 'matrix header');
+    check(getComputedStyle(matrix.rows[1].cells[0]).position === 'sticky', 'manager column');
+    manager.selectedIndex = 1;
+    manager.dispatchEvent(new Event('change'));
+    check([...matrix.tBodies[0].rows].filter(r => !r.hidden).length === 1, 'manager filter');
+    family.selectedIndex = 1;
+    family.dispatchEvent(new Event('change'));
+    check([...matrix.rows[0].cells].some(c => c.hidden), 'family filter');
+    cards[0].querySelector('summary').click();
+    check(cards[0].open, 'card controls');
+    cards[0].open = false;
+    report.dataset.browserQa = 'passed';
+  }} catch (error) {{
+    report.dataset.browserQa = error.message;
+  }} finally {{
+    manager.selectedIndex = 0;
+    family.selectedIndex = 0;
+    filterMatrix();
+  }}
+}});
+"""
+    document = (f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+                f'<meta name="robots" content="noindex,nofollow">{meta_tags}<title>{escape(title)}</title><style>{css}</style></head>'
+                f'<body><main><header><span class="eyebrow">Global Outlook 4.0 Lite</span><h1>{escape(analytical_label)}</h1>'
+                f'<p>Posizionamento documentato di 15 gestori internazionali</p><div class="meta">Generato il '
+                f'{now.strftime("%d/%m/%Y alle %H:%M")} · Europe/Rome</div></header>'
+                f'<nav class="sticky-nav" aria-label="Sezioni">{navigation}</nav>{panels}</main><script>{script}</script></body></html>')
+    qa = {
+        "snapshot_sha256": hashlib.sha256(raw).hexdigest(),
+        "snapshot_git_blob": hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest(),
+        "html_sha256": hashlib.sha256(document.encode()).hexdigest(),
+        "view_ids": sorted(ids, key=int), "added_ids": sorted(added, key=int), "anomaly_ids": anomalies,
+        "eligible": len(eligible), "analytical_day": analytical_day.isoformat(), "generated_at": now.isoformat(),
+        "managers": list(TOP), "manager_count": len(archive_managers), "added_manager_count": len(added_managers),
+        "asset_classes": list(GROUPS), "eligible_source_count": len({r["url"] for r in eligible}),
+        "daily_ids": [r["id"] for r in exact_timeline], "monthly_ids": [r["id"] for r in monthly],
+        "edition_additions_history": history, "consensus": current_votes,
+    }
+    return document, qa
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("destination", type=Path)
+    parser.add_argument("--pointer", type=Path)
+    args = parser.parse_args()
+    base = json.loads((ROOT / "latest_report_baseline.json").read_text(encoding="utf-8"))
+    prior = json.loads(args.pointer.read_text(encoding="utf-8")) if args.pointer else None
+    document, qa = build((ROOT / "current_views.csv").read_bytes(), base["view_ids"], dt.datetime.now(ROME), prior)
+    args.destination.mkdir(parents=True, exist_ok=True)
+    (args.destination / "report.html").write_text(document, encoding="utf-8")
+    (args.destination / "qa.json").write_text(json.dumps(qa, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
