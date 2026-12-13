@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "status": "staged_not_active",
+  "inbox": "research_curated/lite/inbox",
+  "archive": "research_curated/current_views.csv",
+  "baseline": "research_curated/latest_report_baseline.json",
+  "required_document_fields": [
+    "manager",
+    "source_url",
+    "publication_date",
+    "team",
+    "document_title",
+    "views"
+  ],
+  "required_view_fields": [
+    "asset",
+    "stance",
+    "method",
+    "macro",
+    "micro",
+    "frequency",
+    "evidence",
+    "horizon"
+  ],
+  "rules": [
+    "Research writes immutable document batches without assigning IDs",
+    "Integrator uses Python csv.reader strict semicolon quoting",
+    "Preserve original archive bytes and historical IDs; quarantine malformed widths",
+    "Reject missing evidence and invalid dates; never infer weights",
+    "Deduplicate document aliases and semantic candidates; ambiguous cases remain pending",
+    "Allocate IDs only after fresh archive read; serialize writes and verify readback",
+    "Baseline comparison is read-only; publication and 45D consume same snapshot",
+    "Reviewed only after verified integration or documented no-view"
+  ],
+  "activation_gate": [
+    "Implement integrator",
+    "Run tests on pinned and current blobs",
+    "Verify idempotency and concurrent write protection",
+    "Verify existing report consumers",
+    "Only then change research automation"
+  ]
+}
