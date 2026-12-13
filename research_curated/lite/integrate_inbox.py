@@ -21,7 +21,7 @@ def integrate(raw, batches, baseline):
     missing = set(map(str,baseline))-ids
     if missing: raise ValueError("Missing baseline IDs: "+str(sorted(missing)))
     valid = [r for r in rows if len(r)==14]
-    keys = {key(r) for r in valid}
+    keys = {key(r): r[0] for r in valid}
     new, outcomes = [], []
     next_id = max(map(int,ids),default=0)+1
     for name,d in batches:
@@ -36,14 +36,14 @@ def integrate(raw, batches, baseline):
                 if v["stance"] not in ("positive","neutral","negative") or v["method"]!="Q": raise ValueError("Only qualitative directional views supported")
                 row=["",d["manager"],date,v["frequency"],v["asset"],v["stance"],"Q",v["macro"],v["micro"],d["source_url"],v["evidence"],d["team"]+" | "+d["document_title"],"Horizon: "+v["horizon"]+"; qualitative; no numeric weight",name]
                 if key(row) in keys:
-                    outcomes.append([name,v["asset"],"exact_duplicate"]); continue
+                    outcomes.append([name,v["asset"],"exact_duplicate",keys[key(row)]]); continue
                 # Never auto-resolve potentially equivalent translations or overlapping views.
                 if v.get("semantic_review")!="distinct_verified" or not v.get("semantic_review_note"):
                     outcomes.append([name,v["asset"],"pending_semantic_review"]); continue
                 if any(norm(r[1])==norm(row[1]) and r[2]==date and norm(r[8])==norm(row[8]) for r in valid+new):
                     outcomes.append([name,v["asset"],"pending_overlap"]); continue
                 row[0]=str(next_id); next_id+=1
-                new.append(row); keys.add(key(row)); outcomes.append([name,v["asset"],"accepted",row[0]])
+                new.append(row); keys[key(row)]=row[0]; outcomes.append([name,v["asset"],"accepted",row[0]])
         except (ValueError,KeyError,TypeError,AttributeError) as e:
             outcomes.append([name,"invalid",str(e)])
     buf=io.StringIO(newline="")
@@ -66,5 +66,19 @@ def main():
             f.write(result); temp=f.name
         os.replace(temp,archive)
         if archive.read_bytes()!=result: raise RuntimeError("Readback mismatch")
+    if args.apply:
+        ledger=ROOT/"lite/reviewed.json"
+        state=json.loads(ledger.read_text()) if ledger.exists() else {"version":1,"records":{}}
+        records=state.setdefault("records",{})
+        for name,d in batches:
+            outcomes=[o for o in report["outcomes"] if o[0]==name]
+            complete=bool(outcomes) and all(o[2] in ("accepted","exact_duplicate") for o in outcomes) and len(outcomes)==len(d.get("views",[]))
+            no_view=d.get("full_document_read") is True and not d.get("views") and bool(d.get("no_view_reason"))
+            if not (complete or no_view): continue
+            digest=hashlib.sha256(json.dumps(d,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+            k="inbox:"+digest
+            if k not in records:
+                records[k]={"manager":d["manager"],"document_title":d["document_title"],"publication_date":d["publication_date"],"source_url":d["source_url"],"read_at":d.get("checked_at"),"full_document_read":True,"outcome":"integrated" if complete else "no_view","view_ids":[o[3] for o in outcomes if len(o)>3],"no_view_reason":d.get("no_view_reason"),"archive_sha256":report["output_sha256"]}
+        ledger.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=="__main__": main()
