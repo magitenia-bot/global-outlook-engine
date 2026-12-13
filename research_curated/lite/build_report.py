@@ -55,6 +55,96 @@ def row(*cells, attrs=""):
     return f"<tr{attrs}>" + "".join(f"<td>{cell}</td>" for cell in cells) + "</tr>"
 
 
+
+RISK_SLEEVES = {
+    "Azionario": ("Azionario globale", "Azionario USA", "Azionario Europa", "Azionario emergenti"),
+    "Credito a rischio": ("Corporate HY USA", "Corporate HY Euro", "Obbligazionario emergenti"),
+}
+DEFENSIVE_GROUPS = ("Governativi USA MLT", "Governativi Euro MLT", "Oro")
+STANCE_SCORE = {"positive": 1, "neutral": 0, "negative": -1}
+
+
+def direction(values):
+    total = sum(values)
+    return (total > 0) - (total < 0)
+
+
+def summarize_market(consensus):
+    """Use one cross-asset vote per house, based on the canonical consensus."""
+    sleeves = {label: {} for label in RISK_SLEEVES}
+    manager_votes = {}
+    for manager in TOP:
+        for label, groups in RISK_SLEEVES.items():
+            votes = [consensus[g]["votes"][manager] for g in groups if manager in consensus[g]["votes"]]
+            if not votes:
+                continue
+            global_equity = consensus["Azionario globale"]["votes"].get(manager) if label == "Azionario" else None
+            sleeves[label][manager] = STANCE_SCORE[global_equity] if global_equity else direction(STANCE_SCORE[v] for v in votes)
+        available = [votes[manager] for votes in sleeves.values() if manager in votes]
+        if available:
+            manager_votes[manager] = direction(available)
+
+    def totals(votes):
+        values = list(votes.values())
+        return {"positive": values.count(1), "neutral": values.count(0), "negative": values.count(-1), "covered": len(values)}
+
+    counts = totals(manager_votes)
+    sectors = {label: totals(votes) for label, votes in sleeves.items()}
+    defensives = {g: totals({m: STANCE_SCORE[v] for m, v in consensus[g]["votes"].items()}) for g in DEFENSIVE_GROUPS}
+    n = counts["covered"]
+    favored = "positive" if counts["positive"] > counts["negative"] else "negative"
+    dominant = n > 0 and counts[favored] * 3 >= 2 * n
+    agreement = all(s["covered"] >= 3 and s[favored] > s["negative" if favored == "positive" else "positive"]
+                    for s in sectors.values())
+    if n < 4:
+        label, confidence, tone = "View non determinabile", "Copertura insufficiente", "na"
+    elif not dominant:
+        label, confidence, tone = "Posizionamento misto", "Moderata" if n >= 8 else "Limitata", "neu"
+    else:
+        label = "Propensione al rischio" if favored == "positive" else "Prudenza sul rischio"
+        if not agreement:
+            label += " selettiva"
+        confidence = "Alta" if n >= 10 and agreement else "Moderata" if n >= 8 and agreement else "Limitata"
+        tone = "pos" if favored == "positive" else "neg"
+    return {"label": label, "confidence": confidence, "tone": tone, "counts": counts, "sleeves": sectors,
+            "defensives": defensives}
+
+
+def market_panel(view, start, end):
+    c = view["counts"]
+    n = c["covered"]
+    confidence = view["confidence"]
+    badge = confidence if confidence == "Copertura insufficiente" else "Confidenza " + confidence.lower()
+    evidence = {**view["sleeves"], **view["defensives"]}
+    drivers = " · ".join(
+        f'{label} {votes["positive"]} favorevoli e {votes["negative"]} prudenti su {votes["covered"]} case'
+        if votes["covered"] else f"{label} senza indicazioni utilizzabili"
+        for label, votes in view["sleeves"].items()
+    )
+    breakdown = table("market-view-evidence", ("Area", "Favorevoli", "Neutrali", "Sfavorevoli", "Case"),
+                      "".join(row(escape(label), v["positive"], v["neutral"], v["negative"], f"{v['covered']}/{len(TOP)}")
+                              for label, v in evidence.items()))
+    return (
+        f'<article class="thesis" id="market-view" aria-labelledby="market-view-title">'
+        f'<p class="eyebrow">View generale dei gestori</p><h3 id="market-view-title">{escape(view["label"])}</h3>'
+        f'<p><span class="lite-signal {view["tone"]}">{escape(badge)}</span>'
+        f' · {n}/{len(TOP)} gestori con indicazioni utilizzabili</p>'
+        f'<p>{c["positive"]} favorevoli al rischio · {c["neutral"]} neutrali o discordanti · '
+        f'{c["negative"]} prudenti · {len(TOP)-n} senza indicazioni utilizzabili.</p>'
+        f'<p>{escape(drivers)}.</p>'
+        f'<p>Finestra {escape(start)}–{escape(end)}. La tabella mostra il contributo di azionario e credito a rischio'
+        f' e il quadro di governativi a medio-lungo termine e oro.</p>'
+        f'<details><summary>Contributi al giudizio e metodo</summary>{breakdown}'
+        '<p>Un voto per gestore. Nell’azionario prevale la view globale, se disponibile. Le posizioni regionali '
+        'suppliscono in sua assenza. High yield e debito emergente compongono il credito a rischio. I segnali '
+        'opposti tra azionario e credito danno un voto neutrale. Governativi e oro forniscono contesto.</p>'
+        '<p>Servono almeno 4 gestori per esprimere una view direzionale e almeno due terzi dei voti complessivi '
+        'nello stesso verso. La conferma dei due comparti richiede almeno 3 gestori e un saldo coerente in '
+        'ognuno. La confidenza sale a moderata da 8 gestori e ad alta da 10 con la conferma dei comparti. '
+        'Le fonti con precisione mensile sono riportate nel registro dedicato.</p></details></article>'
+    )
+
+
 def build(raw, baseline, now, prior=None):
     rows, ids, anomalies = parse(raw)
     baseline_ids = set(map(str, baseline))
@@ -74,6 +164,7 @@ def build(raw, baseline, now, prior=None):
     analytical_day = dt.date.fromisoformat(max(r["date"] for r in exact))
     analysis = run(eligible, analytical_day)
     current_votes = analysis["consensus"]
+    market_view = summarize_market(current_votes)
     added = ids - baseline_ids
     added_managers = archive_managers - previous_managers
     prior = prior or {}
@@ -172,7 +263,7 @@ def build(raw, baseline, now, prior=None):
     coverage = ", ".join(f"{escape(group)} ({len(TOP) - v['missing']}/{len(TOP)})"
                          for group, v in sorted(current_votes.items(), key=lambda item: item[1]["missing"])[:4])
     sections = [
-        ("executive", "Sintesi", '<div class="kpis">' + "".join(f'<div class="kpi"><b>{n}</b><span>{label}</span></div>' for label, n in kpis)
+        ("executive", "Sintesi", market_panel(market_view, analysis["start"], analysis["end"]) + '<div class="kpis">' + "".join(f'<div class="kpi"><b>{n}</b><span>{label}</span></div>' for label, n in kpis)
          + f"<p>Le classi con più case rappresentate sono {coverage}. Le view con data mensile sono riportate nel registro dedicato.</p>"
          + "<p>Gli ID aggiunti includono integrazioni d’archivio. I record con schema anomalo restano consultabili per ID e sono esclusi da matrice e consensus.</p>"),
         ("daily-changes", "Timeline", view_table("dated-views", exact_timeline)
@@ -218,6 +309,8 @@ window.addEventListener('load', () => {{
           new Set(cards.map(c => c.dataset.houseManager)).size === 15, 'cards and logos');
     check(cards.every((c, i) => !i || cards[i - 1].dataset.publicationDate >= c.dataset.publicationDate), 'card dates');
     check(document.querySelector('#consensus').rows.length === 17, 'consensus');
+    check(document.querySelector('#executive #market-view-title').textContent.trim().length > 0
+          && document.querySelector('#market-view-evidence').rows.length === 6, 'market view');
     check(archive.closest('details').open === false, 'archive default');
     check(getComputedStyle(document.querySelector('nav')).position === 'sticky', 'navigation');
     check(getComputedStyle(matrix.rows[0].cells[0]).position === 'sticky', 'matrix header');
@@ -256,7 +349,7 @@ window.addEventListener('load', () => {{
         "managers": list(TOP), "manager_count": len(archive_managers), "added_manager_count": len(added_managers),
         "asset_classes": list(GROUPS), "eligible_source_count": len({r["url"] for r in eligible}),
         "daily_ids": [r["id"] for r in exact_timeline], "monthly_ids": [r["id"] for r in monthly],
-        "edition_additions_history": history, "consensus": current_votes,
+        "edition_additions_history": history, "consensus": current_votes, "market_view": market_view,
     }
     return document, qa
 
