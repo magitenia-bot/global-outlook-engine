@@ -1,0 +1,93 @@
+{
+  "manager": "Pictet Asset Management",
+  "source_url": "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027",
+  "publication_date": "2026-12-04",
+  "team": "Pictet Asset Management Strategy Unit",
+  "document_title": "Annual Outlook per il 2027",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Global equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Disinflazione",
+      "micro": "Utili robusti",
+      "frequency": "annual",
+      "evidence": "Atteso rendimento azionario globale positivo",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "US equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Crescita stabile",
+      "micro": "Utili IA",
+      "frequency": "annual",
+      "evidence": "Preferenza esplicita per azioni USA",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Gold",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Rischi geopolitici e dollaro debole",
+      "micro": "Copertura",
+      "frequency": "annual",
+      "evidence": "Aumento esposizione oro",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "UK government bonds",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Stretta BoE inferiore alle attese",
+      "micro": "Valutazioni",
+      "frequency": "annual",
+      "evidence": "Gilt considerati opportunità",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Japan government bonds",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Rialzi tassi",
+      "micro": "Valutazioni",
+      "frequency": "annual",
+      "evidence": "Titoli sovrani giapponesi poco attraenti",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Germany government bonds",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Rialzi tassi",
+      "micro": "Valutazioni",
+      "frequency": "annual",
+      "evidence": "Bund poco attraenti",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "EM local currency debt",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Rischi fiscali",
+      "micro": "Spread ridotti",
+      "frequency": "annual",
+      "evidence": "Rapporto rischio rendimento meno interessante",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-13T23:25:39Z",
+  "urls_read": [
+    "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027"
+  ],
+  "outcome": "pending: testo letto, griglia grafica non accessibile; rotazione e deduplicazione non certificate",
+  "next_manager": "BlackRock"
+}
