@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 import tempfile
 import time
 from pathlib import Path
@@ -18,9 +19,10 @@ def verify_http(url, expected, attempts):
             with urlopen(request, timeout=20) as response:
                 if response.status != 200 or response.url != url or response.headers.get_content_type() != "text/html":
                     raise ValueError(f"Unexpected HTTP response: {response.status}, {response.headers.get_content_type()}")
-                if hashlib.sha256(response.read()).hexdigest() != expected:
+                body = response.read()
+                if hashlib.sha256(body).hexdigest() != expected:
                     raise ValueError("The live edition differs from the verified HTML bytes")
-                return
+                return body
         except (URLError, ValueError, TimeoutError):
             if attempt + 1 == attempts:
                 raise
@@ -57,13 +59,27 @@ def main():
     report = (args.directory / "report.html").resolve()
     if hashlib.sha256(report.read_bytes()).hexdigest() != qa["html_sha256"]:
         raise ValueError("Local HTML digest mismatch")
+    viewports = ("1365,900", "430,932")
+    browser_mode = "local_build"
     if args.url:
-        verify_http(args.url, qa["html_sha256"], args.attempts)
-    uri = (args.url or report.as_uri()) + "#collaudo"
-    for viewport in ("1365,900", "430,932"):
-        verify_browser(args.browser, uri, qa, viewport)
+        live_body = verify_http(args.url, qa["html_sha256"], args.attempts)
+        try:
+            for viewport in viewports:
+                verify_browser(args.browser, args.url + "#collaudo", qa, viewport)
+            browser_mode = "direct_url"
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+            with tempfile.TemporaryDirectory() as work:
+                response_file = Path(work) / "render-response.html"
+                response_file.write_bytes(live_body)
+                for viewport in viewports:
+                    verify_browser(args.browser, response_file.as_uri() + "#collaudo", qa, viewport)
+            browser_mode = "verified_http_response"
+            print(f"Direct Chrome navigation unavailable: {type(exc).__name__}", file=sys.stderr)
+    else:
+        for viewport in viewports:
+            verify_browser(args.browser, report.as_uri() + "#collaudo", qa, viewport)
     print(json.dumps({
-        "http_status": 200 if args.url else None, "browser_verified": True,
+        "http_status": 200 if args.url else None, "browser_verified": True, "browser_mode": browser_mode,
         "matrix": [len(qa["managers"]), len(qa["asset_classes"])], "archive_ids": len(qa["view_ids"]),
         "html_sha256": qa["html_sha256"], "analytical_day": qa["analytical_day"], "generated_at": qa["generated_at"],
     }))
