@@ -2,7 +2,7 @@
   "version": 12,
   "date": "2026-12-10",
   "edition": "global-outlook-4.0-lite-15-managers-2.2",
-  "produced_at_local": "2026-12-13T16:25:36.638074+01:00",
+  "produced_at_local": "2026-12-13T16:39:56.433274+01:00",
   "scope": [
     "BlackRock",
     "J.P. Morgan Asset Management",
@@ -828,7 +828,7 @@
     "date": "2026-12-09",
     "total_views": 481
   },
-  "report_html_blob_sha": "a2f77a2ac9c90cfb672f0308284a5b5d3591e561",
+  "report_html_blob_sha": "b394eb8f306cf872d9357258d4e6481cfe1dcc66",
   "report_data_sha": "62268884c951b54b11f596830e2596dafc108322",
   "publication_verified": {
     "http_status": 200,
@@ -839,13 +839,14 @@
       16
     ],
     "archive_ids": 519,
-    "html_sha256": "4af1ed59e10e0acec16e3b3df04ee65032be41e2d0042e54adc77b8a352e3326",
+    "html_sha256": "b89c09e978d1c8d546b36ce1f25d3f88d59cb8605a73235ac8674ca32e1ecb71",
     "analytical_day": "2026-12-10",
-    "generated_at": "2026-12-13T16:25:36.638074+01:00",
-    "market_view_title_verified": true,
-    "checked_at_utc": "2026-12-13T15:27:20.936Z",
+    "generated_at": "2026-12-13T16:39:56.433274+01:00",
+    "market_comment_verified": true,
+    "motivation_sources_verified": 6,
+    "checked_at_utc": "2026-12-13T15:41:39.368Z",
     "render_status": "live",
-    "report_commit": "7a6dba88b59f5f38a7a42d21c8c532dd2a52ddc5"
+    "report_commit": "108cadfcc796792f6a675fe576589017f320a9e9"
   },
   "report_source": {
     "publisher_repository": "magitenia-bot/trading-system-professional",
