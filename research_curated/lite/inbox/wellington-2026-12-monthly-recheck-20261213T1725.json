@@ -1,0 +1,138 @@
+{
+  "manager": "Wellington Management",
+  "source_url": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+  "publication_date": "2026-12",
+  "team": "Wellington Solutions",
+  "document_title": "Asset Allocation Outlook — December 2026",
+  "full_document_read": true,
+  "views": [
+    {
+      "asset": "Azioni globali",
+      "stance": "positive",
+      "macro": "Azionario",
+      "micro": "Azionario globale",
+      "evidence": "Sovrappeso confermato; utili resilienti.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azioni USA",
+      "stance": "neutral",
+      "macro": "Azionario",
+      "micro": "USA generale",
+      "evidence": "Valutazioni migliorate, ma incertezza sui ritorni dell'IA.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azioni UK",
+      "stance": "negative",
+      "macro": "Azionario",
+      "micro": "Regno Unito",
+      "evidence": "Crescita degli utili relativamente debole.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azioni emergenti",
+      "stance": "positive",
+      "macro": "Azionario",
+      "micro": "Mercati emergenti",
+      "evidence": "Revisioni degli utili favorevoli in Asia.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Duration globale",
+      "stance": "positive",
+      "macro": "Obbligazionario",
+      "micro": "Duration governativi globali",
+      "evidence": "Sovrappeso moderato confermato.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi Germania",
+      "stance": "negative",
+      "macro": "Obbligazionario",
+      "micro": "Governativi Germania",
+      "evidence": "Sottopeso europeo espresso tramite Germania.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi Francia",
+      "stance": "neutral",
+      "macro": "Obbligazionario",
+      "micro": "Governativi Francia",
+      "evidence": "Rischi fiscali bilanciati dal sostegno istituzionale.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi UK",
+      "stance": "positive",
+      "macro": "Obbligazionario",
+      "micro": "Governativi UK",
+      "evidence": "Preferenza relativa rafforzata.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi Giappone",
+      "stance": "neutral",
+      "macro": "Obbligazionario",
+      "micro": "Governativi Giappone",
+      "evidence": "Carry bilancia rischio rialzo rendimenti.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Credito IG globale",
+      "stance": "neutral",
+      "macro": "Obbligazionario",
+      "micro": "IG globale",
+      "evidence": "Spread contenuti e offerta elevata attesa.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Petrolio",
+      "stance": "neutral",
+      "macro": "Materie prime",
+      "micro": "Petrolio",
+      "evidence": "Geopolitica induce attendismo.",
+      "method": "Q",
+      "frequency": "monthly",
+      "horizon": "non specificato per singola view",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-13T17:25:54+01:00",
+  "urls_read": [
+    "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook"
+  ],
+  "outcome": "pending_date_and_semantic_review",
+  "note": "Edizione dicembre indicizzata, dati a novembre 2026; pagina espone anche data archivio futura 2027-12-31, da chiarire. ID 500–506 già presenti per sette stance, esclusi dal batch. Restanti candidati includono conferme di novembre e specificità non ancora validate. Nessuna approvazione semantica.",
+  "next_manager": "Allianz Global Investors"
+}
