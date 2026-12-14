@@ -1,0 +1,183 @@
+{
+  "before": 519,
+  "after": 519,
+  "added": 0,
+  "duplicates": 0,
+  "missing_baseline": 0,
+  "anomaly_ids": [
+    "233",
+    "234",
+    "236",
+    "239",
+    "399",
+    "400",
+    "401",
+    "402",
+    "403",
+    "404",
+    "429",
+    "430",
+    "431",
+    "432",
+    "433",
+    "434",
+    "435",
+    "436",
+    "437",
+    "438",
+    "439",
+    "440",
+    "441",
+    "442",
+    "443",
+    "444",
+    "445",
+    "446",
+    "447",
+    "448",
+    "449",
+    "450",
+    "451",
+    "452",
+    "453",
+    "454",
+    "455",
+    "456",
+    "457",
+    "458",
+    "459",
+    "460",
+    "461",
+    "462",
+    "463",
+    "464",
+    "465",
+    "466",
+    "467",
+    "468",
+    "469",
+    "470",
+    "471",
+    "472",
+    "473",
+    "476",
+    "477",
+    "478",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487"
+  ],
+  "outcomes": [
+    [
+      "allianzgi-20261213T1932-recheck.json",
+      "invalid",
+      "Unverified manager/document"
+    ],
+    [
+      "blackrock-2026-12-07-weekly-recheck-20261214T0134.json",
+      "invalid",
+      "Unverified manager/document"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Immobiliare commerciale",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Infrastrutture",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Trasporti",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Capitale naturale",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Private equity",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Private credit selettivo",
+      "pending_semantic_review"
+    ],
+    [
+      "jpm-2026-12-07-alternatives-press-release.json",
+      "Hedge fund",
+      "pending_semantic_review"
+    ],
+    [
+      "pictet-2026-12-04-annual-outlook-20261214T0025.json",
+      "invalid",
+      "Unverified manager/document"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Azioni globali",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Azioni USA",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Azioni UK",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Azioni emergenti",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Duration globale",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Governativi Germania",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Governativi Francia",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Governativi UK",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Governativi Giappone",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Credito IG globale",
+      "pending_semantic_review"
+    ],
+    [
+      "wellington-2026-12-monthly-recheck-20261213T1725.json",
+      "Petrolio",
+      "pending_semantic_review"
+    ]
+  ],
+  "input_sha256": "f370220d748884af342c25a3cf7aa11c93478a9ff7bc410f639c3a4dc8354858",
+  "output_sha256": "f370220d748884af342c25a3cf7aa11c93478a9ff7bc410f639c3a4dc8354858",
+  "baseline_available": true
+}
