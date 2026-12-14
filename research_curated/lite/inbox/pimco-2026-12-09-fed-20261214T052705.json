@@ -1,0 +1,16 @@
+{
+  "manager": "PIMCO",
+  "source_url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy",
+  "publication_date": "2026-12-09",
+  "team": "Tiffany Wilding",
+  "document_title": "A Hawkish Fed Meets a Peaking Economy?",
+  "full_document_read": false,
+  "views": [],
+  "checked_at": "2026-12-14T05:27:05+01:00",
+  "urls_read": [
+    "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+  ],
+  "outcome": "partial_read_no_explicit_asset_stance",
+  "esito": "Estratto macro: atteso rialzo Fed a gennaio, rischio marzo; nessuna stance esplicita verificata nell'estratto. Non certificare assenza nel documento completo.",
+  "next_manager": "Goldman Sachs Asset Management"
+}
