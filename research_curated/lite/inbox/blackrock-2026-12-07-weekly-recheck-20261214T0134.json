@@ -1,0 +1,95 @@
+{
+  "manager": "BlackRock",
+  "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+  "publication_date": "2026-12-07",
+  "team": "BlackRock Investment Institute",
+  "document_title": "2027 Outlook: A consequential juncture — Global weekly commentary",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "US equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "AI adoption broadens earnings opportunities",
+      "micro": "Improved entry point after correction",
+      "frequency": "weekly",
+      "evidence": "AI adoption broadens earnings opportunities; Improved entry point after correction",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Emerging market equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Broadening AI adoption",
+      "micro": "Explicit overweight in portfolio positioning",
+      "frequency": "weekly",
+      "evidence": "Broadening AI adoption; Explicit overweight in portfolio positioning",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "US short-term government bonds",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Higher starting yields",
+      "micro": "Income relative to duration risk",
+      "frequency": "weekly",
+      "evidence": "Higher starting yields; Income relative to duration risk",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "US long-term government bonds",
+      "stance": "neutral",
+      "method": "Q",
+      "macro": "Two-sided yield outlook",
+      "micro": "Explicit neutral positioning",
+      "frequency": "weekly",
+      "evidence": "Two-sided yield outlook; Explicit neutral positioning",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Investment grade credit",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Selective opportunities as issuance widens spreads",
+      "micro": "Broad underweight despite preference for quality",
+      "frequency": "weekly",
+      "evidence": "Selective opportunities as issuance widens spreads; Broad underweight despite preference for quality",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Euro area government bonds",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Higher structural rates",
+      "micro": "Explicit underweight",
+      "frequency": "weekly",
+      "evidence": "Higher structural rates; Explicit underweight",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Inflation-linked bonds",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Supply scarcity and inflation risks",
+      "micro": "Explicit overweight",
+      "frequency": "weekly",
+      "evidence": "Supply scarcity and inflation risks; Explicit overweight",
+      "horizon": "6–12 months or cross-horizon positioning; precise horizon pending",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-14T01:34:29+01:00",
+  "urls_read": [
+    "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+    "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf?cid=synd%3ASA%3A2027OutlookAConsequentialJuncture#page=3"
+  ],
+  "result": "pending; text and positioning excerpt read; full PDF and interactive tables not verified; rotation and receipts inaccessible; combined aggregator search no relevant results",
+  "next_manager": "Amundi",
+  "semantic_review": "pending"
+}
