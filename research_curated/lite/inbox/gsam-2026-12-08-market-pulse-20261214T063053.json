@@ -1,0 +1,72 @@
+{
+  "manager": "Goldman Sachs Asset Management",
+  "source_url": "https://am.gs.com/en-hk/institutions/insights/article/market-pulse",
+  "publication_date": "2026-12-08",
+  "team": "Strategic Advisory Solutions — James Ashley, Simona Gambarini, Adrien Forrest",
+  "document_title": "Market Pulse: 10 for 2027",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Azionario USA",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Investimenti AI e crescita USA resiliente",
+      "micro": "Potenziale di crescita degli utili",
+      "frequency": "monthly",
+      "evidence": "Il team individua potenziale di crescita nelle azioni USA",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azionario emergente",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Espansione asiatica e investimenti AI",
+      "micro": "Utili emergenti attesi in crescita del 26%",
+      "frequency": "monthly",
+      "evidence": "Potenziale azionario emergente esplicitamente favorevole",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi breve termine",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Rischi bidirezionali sui tassi",
+      "micro": "Carry e minore duration",
+      "frequency": "monthly",
+      "evidence": "Preferenza per rendimenti a breve scadenza",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Investment grade breve termine",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Spread compressi",
+      "micro": "Reddito per unità di rischio interessante",
+      "frequency": "monthly",
+      "evidence": "Preferenza esplicita per IG a breve scadenza",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "EUR/USD",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Rischio elezioni francesi",
+      "micro": "Flussi di capitale AI a favore USD",
+      "frequency": "monthly",
+      "evidence": "Euro sotto pressione e dollaro sostenuto",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-14T05:30:53Z",
+  "urls_read": [
+    "https://am.gs.com/en-hk/institutions/insights/article/market-pulse"
+  ],
+  "outcome": "candidate_views_pending; testo disponibile letto, grafici originali non ispezionati",
+  "next_manager": "Morgan Stanley Investment Management",
+  "rotation_verified": false
+}
