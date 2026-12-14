@@ -1,0 +1,105 @@
+{
+  "manager": "Amundi",
+  "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+  "publication_date": "2026-12-01",
+  "team": "Francesco Sandrini; John O’Toole — Multi-Asset",
+  "document_title": "Global Investment Views - December 2026",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "EM local currency debt",
+      "stance": "neutral",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "EM local currency debt",
+      "frequency": "monthly",
+      "evidence": "Tactical downgrade after recent gains",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "UK government bonds short term",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "UK government bonds short term",
+      "frequency": "monthly",
+      "evidence": "Market pricing implies excessive BoE tightening",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Italy government bonds",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "Italy government bonds",
+      "frequency": "monthly",
+      "evidence": "Improving fiscal outlook and stable domestic demand",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Euro investment grade credit",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "Euro investment grade credit",
+      "frequency": "monthly",
+      "evidence": "Resilient corporate fundamentals",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "US equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "US equities",
+      "frequency": "monthly",
+      "evidence": "Technology correction improved valuations",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Japan equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "Japan equities",
+      "frequency": "monthly",
+      "evidence": "Positive earnings revisions",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "EM equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "EM equities",
+      "frequency": "monthly",
+      "evidence": "Latin American domestic demand and valuations",
+      "horizon": "tactical / monthly outlook",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Gold",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Multi-asset allocation",
+      "micro": "Gold",
+      "frequency": "monthly",
+      "evidence": "Central bank demand and elevated public debt",
+      "horizon": "long term",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-14T03:29:52Z",
+  "urls_read": [
+    "https://research-center.amundi.com/article/global-investment-views-december-2026",
+    "https://www.amundi.com/globaldistributor/article/global-investment-views-december-2026?trk=public_post_comment-text"
+  ],
+  "outcome": "candidate_pending; text read, graphical matrices not independently inspected; rotation provisional",
+  "next_manager": "PIMCO"
+}
