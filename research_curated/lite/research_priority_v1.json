@@ -1,0 +1,50 @@
+{
+  "version": "4.1-lite",
+  "scope": 30,
+  "tiers": [
+    {
+      "days": 1,
+      "managers": [
+        "BlackRock",
+        "Amundi",
+        "Invesco",
+        "J.P. Morgan Asset Management",
+        "Morgan Stanley Investment Management",
+        "Goldman Sachs Asset Management",
+        "BNP Paribas Asset Management",
+        "Pictet Asset Management",
+        "Wellington Management",
+        "PIMCO"
+      ]
+    },
+    {
+      "days": 3,
+      "managers": [
+        "Fidelity International",
+        "Schroders",
+        "Allianz Global Investors",
+        "HSBC Asset Management",
+        "Janus Henderson Investors",
+        "DWS",
+        "T. Rowe Price",
+        "Robeco",
+        "Vontobel Asset Management",
+        "Franklin Templeton"
+      ]
+    },
+    {
+      "days": 7,
+      "selection": "remaining ten canonical managers from original 30-manager contract; verify roster before activation"
+    }
+  ],
+  "selection": "highest overdue ratio elapsed days / target days; oldest check breaks ties; missing checks first; batch multiple managers per cycle as needed",
+  "consensus": "one vote per manager per asset and comparable horizon; research frequency never a weight",
+  "status": "research_policy_only",
+  "preserve": [
+    "archive",
+    "baseline",
+    "publication",
+    "delivery",
+    "existing schedules"
+  ]
+}
