@@ -1,0 +1,28 @@
+{
+  "manager": "Fidelity International",
+  "source_url": "https://www.focusrisparmio.com/news/fidelity-international-investire-nel-2027-ripensando-le-fonti-di-diversificazione",
+  "publication_date": "2026-12-04",
+  "team": "Global Macro & Strategic Asset Allocation / Fixed Income",
+  "document_title": "Fidelity International, investire nel 2027 ripensando le fonti di diversificazione",
+  "full_document_read": true,
+  "checked_at": "2026-12-14T19:34:46+01:00",
+  "urls_read": [
+    "https://www.focusrisparmio.com/news/fidelity-international-investire-nel-2027-ripensando-le-fonti-di-diversificazione"
+  ],
+  "outcome": "candidate_pending",
+  "next_manager": "Wellington Management",
+  "semantic_review": "pending",
+  "views": [
+    {
+      "asset": "Global short-duration credit",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Persistent inflation and higher structural yields",
+      "micro": "Carry preferred to premature duration extension",
+      "frequency": "annual",
+      "evidence": "FocusRisparmio, 4 December 2026, fixed income section: attributes preference for short-maturity credit carry to Fidelity International.",
+      "horizon": "2027",
+      "semantic_review": "pending"
+    }
+  ]
+}
