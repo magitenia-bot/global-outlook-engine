@@ -1,0 +1,141 @@
+{
+  "manager": "Invesco",
+  "publication_date": "2026-12-09",
+  "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+  "team": "Invesco Solutions and Custom Strategies",
+  "document_title": "Tactical Asset Allocation – Monthly Update",
+  "full_document_read": false,
+  "checked_at": "2026-12-15",
+  "urls_read": [
+    "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html"
+  ],
+  "outcome": "evidence_verified_pending_integrator",
+  "views": [
+    {
+      "asset": "Azionario globale rispetto a obbligazioni",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario globale rispetto a obbligazioni",
+      "frequency": "Mensile",
+      "evidence": "Modest overweight to equities over fixed income",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Synopsis",
+        "source_excerpt": "Modest overweight to equities over fixed income",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    },
+    {
+      "asset": "Credito obbligazionario globale",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito globale",
+      "frequency": "Mensile",
+      "evidence": "underweight to credit",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Synopsis",
+        "source_excerpt": "underweight to credit",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    },
+    {
+      "asset": "Duration obbligazionaria globale",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Duration globale",
+      "frequency": "Mensile",
+      "evidence": "overweight to duration",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Synopsis",
+        "source_excerpt": "overweight to duration",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    },
+    {
+      "asset": "Azionario USA rispetto a sviluppati ex USA",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "USA rispetto a sviluppati ex USA",
+      "frequency": "Mensile",
+      "evidence": "preference for the US relative to developed ex-US markets",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Investment positioning",
+        "source_excerpt": "preference for the US relative to developed ex-US markets",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    },
+    {
+      "asset": "Azionario emergenti rispetto a sviluppati",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "EM rispetto a sviluppati",
+      "frequency": "Mensile",
+      "evidence": "developed relative to emerging markets",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Investment positioning",
+        "source_excerpt": "developed relative to emerging markets",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    },
+    {
+      "asset": "Dollaro USA",
+      "stance": "neutral",
+      "method": "Q",
+      "macro": "Valute",
+      "micro": "Dollaro USA",
+      "frequency": "Mensile",
+      "evidence": "neutral stance on the US dollar",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": true,
+        "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+        "locator": "Investment positioning",
+        "source_excerpt": "neutral stance on the US dollar",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    }
+  ]
+}
