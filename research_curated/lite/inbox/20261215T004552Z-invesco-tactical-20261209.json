@@ -1,0 +1,83 @@
+{
+  "manager": "Invesco",
+  "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+  "publication_date": "2026-12-09",
+  "team": "Invesco Solutions and Custom Strategies",
+  "document_title": "Tactical Asset Allocation – Monthly Update",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Azionario globale rispetto a obbligazioni",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario globale rispetto a obbligazioni",
+      "frequency": "monthly",
+      "evidence": "Moderato sovrappeso relativo",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Credito obbligazionario globale",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito obbligazionario globale",
+      "frequency": "monthly",
+      "evidence": "Compenso degli spread giudicato insufficiente rispetto al rischio",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Duration obbligazionaria",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Duration obbligazionaria",
+      "frequency": "monthly",
+      "evidence": "Preferenza per duration come copertura del rischio di rallentamento",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azionario USA rispetto a sviluppati ex USA",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario USA rispetto a sviluppati ex USA",
+      "frequency": "monthly",
+      "evidence": "Preferenza regionale moderata per USA",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azionario emergenti rispetto a sviluppati",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario emergenti rispetto a sviluppati",
+      "frequency": "monthly",
+      "evidence": "Preferenza relativa per mercati sviluppati",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Dollaro USA",
+      "stance": "neutral",
+      "method": "Q",
+      "macro": "Valute",
+      "micro": "Dollaro USA",
+      "frequency": "monthly",
+      "evidence": "Posizione neutrale esplicita",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-15T00:45:52Z",
+  "urls_read": [
+    "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+    "https://www.invesco.com/content/dam/invesco/emea/en/pdf/tactical-asset-allocation-dec2026.pdf#page=6"
+  ],
+  "outcome": "candidate_pending; testo di posizionamento letto, documento completo e deduplicazione non certificati",
+  "next_manager": "Amundi (provvisorio; rotazione non verificata)"
+}
