@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-15",
+  "scope": [
+    "Amundi",
+    "Invesco",
+    "Allianz Global Investors"
+  ],
+  "status": "provisional_semantic_review",
+  "counts": {
+    "candidate_rows": 18,
+    "duplicate_rows": 11,
+    "pending_directional": 6,
+    "pending_explicit_neutral": 1,
+    "context_only_documents": 1,
+    "archive_added": 0
+  },
+  "duplicates": [
+    {
+      "manager": "Amundi",
+      "asset": "US HY",
+      "historical_ids": [
+        313,
+        408
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "asset": "EM LC",
+      "historical_ids": [
+        319,
+        409
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "asset": "BTP",
+      "historical_ids": [
+        315
+      ]
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "historical_ids": [
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "asset": "equity versus fixed income",
+      "reason": "same document and relative preference in two inbox batches"
+    }
+  ],
+  "pending": [
+    {
+      "manager": "Amundi",
+      "asset": "UK short-end government bonds",
+      "stance": "positive"
+    },
+    {
+      "manager": "Invesco",
+      "asset": "global equity versus bonds",
+      "stance": "positive",
+      "relative": true
+    },
+    {
+      "manager": "Invesco",
+      "asset": "global credit",
+      "stance": "negative"
+    },
+    {
+      "manager": "Invesco",
+      "asset": "bond duration",
+      "stance": "positive"
+    },
+    {
+      "manager": "Invesco",
+      "asset": "US equity versus developed ex-US",
+      "stance": "positive",
+      "relative": true
+    },
+    {
+      "manager": "Invesco",
+      "asset": "EM equity versus developed",
+      "stance": "negative",
+      "relative": true
+    },
+    {
+      "manager": "Invesco",
+      "asset": "USD",
+      "stance": "neutral",
+      "explicit_neutral": true
+    }
+  ],
+  "context_only": {
+    "manager": "Amundi",
+    "document": "The Fed remains focused on inflation",
+    "publication_date": "2026-12-14",
+    "reason": "No explicit allocation in inspected text; charts not fully verified"
+  },
+  "consensus_policy": "No new official votes until full document verification and semantic clearance; explicit neutrality separate from context-only; preserve relative scope and team/horizon; do not overwrite archive or baseline.",
+  "official_consensus_changed": false
+}
