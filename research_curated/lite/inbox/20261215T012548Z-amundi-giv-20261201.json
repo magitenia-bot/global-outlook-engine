@@ -1,0 +1,61 @@
+{
+  "manager": "Amundi",
+  "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+  "publication_date": "2026-12-01",
+  "team": "Amundi Investment Institute / Global CIOs; fixed income and multi-asset teams distinguished in evidence",
+  "document_title": "Global Investment Views - December 2026",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "EM local currency bonds",
+      "stance": "neutral",
+      "method": "Q",
+      "macro": "Fixed income",
+      "micro": "EM LC",
+      "frequency": "monthly",
+      "evidence": "Multi-asset team reduced its tactical exposure after strong performance.",
+      "horizon": "tactical; exact duration not specified",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "US high yield",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Fixed income",
+      "micro": "US HY",
+      "frequency": "monthly",
+      "evidence": "Credit team remains cautious, although less so after spreads widened.",
+      "horizon": "tactical; exact duration not specified",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "UK short-end government bonds",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Fixed income",
+      "micro": "UK short duration",
+      "frequency": "monthly",
+      "evidence": "Multi-asset team sees excessive tightening priced into short maturities.",
+      "horizon": "tactical; exact duration not specified",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Italian BTP",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Fixed income",
+      "micro": "Italy sovereign",
+      "frequency": "monthly",
+      "evidence": "Multi-asset team expects fiscal improvement and resilient domestic demand.",
+      "horizon": "tactical; exact duration not specified",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-15T01:25:48Z",
+  "urls_read": [
+    "https://research-center.amundi.com/article/global-investment-views-december-2026",
+    "https://www.amundi.com/globaldistributor/article/global-investment-views-december-2026"
+  ],
+  "outcome": "candidate_pending; article text read, graphical matrices and PDF not fully verified",
+  "next_manager": "BlackRock (provisional; rotation not verified)"
+}
