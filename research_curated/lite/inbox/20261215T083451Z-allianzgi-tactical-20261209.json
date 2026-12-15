@@ -1,0 +1,93 @@
+{
+  "manager": "Allianz Global Investors",
+  "source_url": "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-december-2026",
+  "publication_date": "2026-12-09",
+  "team": "Multi Asset – Gregor Hirt",
+  "document_title": "Multi Asset Tactical View: December 2026",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Rendimenti obbligazionari elevati",
+      "micro": "Utili resilienti",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: Rendimenti obbligazionari elevati; Utili resilienti",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azionario Giappone",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "n.d.",
+      "micro": "Utili",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: n.d.; Utili",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Azionario Eurozona",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Politica fiscale favorevole",
+      "micro": "n.d.",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: Politica fiscale favorevole; n.d.",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Treasury USA",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Inflazione e crescita resiliente",
+      "micro": "n.d.",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: Inflazione e crescita resiliente; n.d.",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Governativi UK",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "n.d.",
+      "micro": "Preferenza relativa per gilt",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: n.d.; Preferenza relativa per gilt",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "High Yield USA",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "n.d.",
+      "micro": "Cautela sul segmento",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: n.d.; Cautela sul segmento",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    },
+    {
+      "asset": "Oro",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Tassi reali elevati",
+      "micro": "Debolezza recente",
+      "frequency": "monthly",
+      "evidence": "Sintesi del paragrafo Our take: Tassi reali elevati; Debolezza recente",
+      "horizon": "short-term tactical",
+      "semantic_review": "pending"
+    }
+  ],
+  "checked_at": "2026-12-15T08:34:51Z",
+  "urls_read": [
+    "https://www.allianzgi.com/en/insights/multi-asset-tactical-view-december-2026"
+  ],
+  "outcome": "candidate_pending; testo disponibile, matrice grafica non verificata",
+  "next_manager": "da determinare dopo verifica registro"
+}
