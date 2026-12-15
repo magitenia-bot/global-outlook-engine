@@ -1,0 +1,28 @@
+{
+  "manager": "Invesco",
+  "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+  "publication_date": "2026-12-09",
+  "team": "Invesco Solutions and Custom Strategies",
+  "document_title": "Tactical Asset Allocation – Monthly Update",
+  "full_document_read": false,
+  "checked_at": "2026-12-15T11:27:57Z",
+  "urls_read": [
+    "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+    "https://www.invesco.com/content/dam/invesco/emea/en/pdf/tactical-asset-allocation-dec2026.pdf#page=1"
+  ],
+  "outcome": "candidate_pending",
+  "next_manager": "State Street Investment Management",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Crescita resiliente ma propensione al rischio in calo",
+      "micro": "Preferenza per fattori difensivi",
+      "frequency": "monthly",
+      "evidence": "Modesto sovrappeso azionario rispetto al reddito fisso nella sintesi ufficiale",
+      "horizon": "6 mesi–3 anni",
+      "semantic_review": "pending"
+    }
+  ]
+}
