@@ -1,0 +1,30 @@
+{
+  "manager": "BlackRock",
+  "source_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+  "publication_date": "2026-12-14",
+  "team": "BlackRock Investment Institute",
+  "document_title": "The next phase of the AI revolution",
+  "full_document_read": false,
+  "checked_at": "2026-12-15T03:26:50Z",
+  "urls_read": [
+    "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf#page=1",
+    "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf#page=2",
+    "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf#page=3",
+    "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary"
+  ],
+  "outcome": "pending_partial_read_and_semantic_review",
+  "next_manager": "J.P. Morgan Asset Management",
+  "views": [
+    {
+      "asset": "US equities",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Persistent inflation and competing supply and demand narratives",
+      "micro": "Broader AI adoption and improved valuations after sell-off",
+      "frequency": "weekly",
+      "evidence": "Official commentary explicitly describes a return to overweight US equities; PDF page 3 confirms overweight.",
+      "horizon": "tactical; exact duration not verified in this run",
+      "semantic_review": "pending"
+    }
+  ]
+}
