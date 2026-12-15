@@ -1,0 +1,36 @@
+{
+  "manager": "Amundi",
+  "publication_date": "2026-12-01",
+  "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+  "team": "Multi-Asset – Francesco Sandrini / John O’Toole",
+  "document_title": "Global Investment Views - December 2026",
+  "full_document_read": false,
+  "checked_at": "2026-12-15",
+  "urls_read": [
+    "https://research-center.amundi.com/article/global-investment-views-december-2026"
+  ],
+  "outcome": "evidence_verified_pending_integrator",
+  "views": [
+    {
+      "asset": "Governativi UK a breve",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "UK breve termine",
+      "frequency": "Mensile",
+      "evidence": "turned positive on the short end",
+      "horizon": "Tattico",
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Confronto archivio corrente fino a ID 519: nessuna stessa view del documento con identico ambito; mantenuto comparatore e team. Batch precedenti non integrati.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+        "locator": "Multi-Asset",
+        "source_excerpt": "turned positive on the short end",
+        "review_note": "Testo ufficiale verificato il 15 dicembre; nessun peso numerico inferito."
+      }
+    }
+  ]
+}
