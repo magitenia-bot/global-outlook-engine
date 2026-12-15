@@ -1,0 +1,73 @@
+{
+  "manager": "T. Rowe Price",
+  "source_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+  "publication_date": "2026-12",
+  "team": "Europe and UK Regional Investment Committees; Matt Bance",
+  "document_title": "Monthly Asset Allocation Update – December 2026",
+  "full_document_read": false,
+  "checked_at": "2026-12-15T21:26:29Z",
+  "urls_read": [
+    "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html"
+  ],
+  "outcome": "pending_semantic_review",
+  "next_manager": "Eurizon",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Globale",
+      "frequency": "Mensile",
+      "evidence": "an overweight to equities",
+      "horizon": "Tattico; posizionamento al 30 novembre 2026",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+        "locator": "Transcript, opening positioning paragraphs and economic cycle paragraph",
+        "source_excerpt": "an overweight to equities",
+        "review_note": "Explicit positioning in official transcript; preserve relative comparator; prior Inbox comparison not completed."
+      }
+    },
+    {
+      "asset": "Credito globale",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito",
+      "frequency": "Mensile",
+      "evidence": "limited overweight positions in credit",
+      "horizon": "Tattico; posizionamento al 30 novembre 2026",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+        "locator": "Transcript, opening positioning paragraphs and economic cycle paragraph",
+        "source_excerpt": "limited overweight positions in credit",
+        "review_note": "Explicit positioning in official transcript; preserve relative comparator; prior Inbox comparison not completed."
+      }
+    },
+    {
+      "asset": "Azionario USA large cap rispetto a small cap",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "USA large cap vs small cap",
+      "frequency": "Mensile",
+      "evidence": "reduced our exposure to US small caps in favour of US large caps",
+      "horizon": "Tattico; posizionamento al 30 novembre 2026",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.troweprice.com/financial-intermediary/be/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+        "locator": "Transcript, opening positioning paragraphs and economic cycle paragraph",
+        "source_excerpt": "reduced our exposure to US small caps in favour of US large caps",
+        "review_note": "Explicit positioning in official transcript; preserve relative comparator; prior Inbox comparison not completed."
+      }
+    }
+  ]
+}
