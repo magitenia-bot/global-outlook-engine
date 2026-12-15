@@ -34,7 +34,18 @@
     },
     {
       "days": 7,
-      "selection": "remaining ten canonical managers from original 30-manager contract; verify roster before activation"
+      "managers": [
+        "Vanguard",
+        "Fidelity Investments",
+        "Capital Group",
+        "State Street Investment Management",
+        "UBS Asset Management",
+        "PGIM",
+        "M&G Investments",
+        "Ninety One",
+        "Nomura Asset Management",
+        "Eurizon"
+      ]
     }
   ],
   "selection": "highest overdue ratio elapsed days / target days; oldest check breaks ties; missing checks first; batch multiple managers per cycle as needed",
