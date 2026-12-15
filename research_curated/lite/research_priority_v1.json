@@ -57,5 +57,20 @@
     "publication",
     "delivery",
     "existing schedules"
-  ]
+  ],
+  "autonomous_recovery": {
+    "authorized": true,
+    "scope": "research engine, roster, check ledger, Inbox integrator",
+    "instructions": "On every research cycle diagnose errors, apply targeted reversible fixes autonomously, test in isolation before promoting code, retry failed operations and verify readback and receipts. Continue other managers when blocked. Record commits, tests and residual blockers. Request user intervention only for mandatory authorization or unsafe/unresolvable failures.",
+    "preserve": [
+      "current_views.csv (no direct research writes)",
+      "baseline",
+      "source_status",
+      "publication",
+      "delivery",
+      "schedules",
+      "other automations"
+    ],
+    "quality": "Never bypass semantic review, invent evidence or use paid services. Preserve historical bytes and IDs; verify idempotency, concurrency and consumer compatibility before integrator changes."
+  }
 }
