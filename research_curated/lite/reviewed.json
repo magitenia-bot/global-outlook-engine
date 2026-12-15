@@ -2504,6 +2504,41 @@
       "view_ids": [],
       "no_view_reason": "Medesima edizione, titolo, data e autori del documento registrato nel reviewed con ID 474–481; non replicare le stance tramite variante regionale HK. Ulteriori dettagli tematici da confrontare separatamente con archivio prima di eventuale ammissione.",
       "archive_sha256": "f370220d748884af342c25a3cf7aa11c93478a9ff7bc410f639c3a4dc8354858"
+    },
+    "inbox:9913aed6db02d2c141a87c25038e0df16089af2916ce2f1a45fdd4898c3ff1d8": {
+      "manager": "Amundi",
+      "document_title": "Global Investment Views - December 2026",
+      "publication_date": "2026-12-01",
+      "source_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "read_at": "2026-12-15",
+      "full_document_read": false,
+      "evidence_level_review": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "520"
+      ],
+      "no_view_reason": null,
+      "archive_sha256": "2050def0d117913318963b82fdf923af242657055f99b28f8571b5c5dfb45e18"
+    },
+    "inbox:2fc1abc8997b6c101bc3b64d82c0bbc7f46e9832f36d957862641d9be654b5eb": {
+      "manager": "Invesco",
+      "document_title": "Tactical Asset Allocation – Monthly Update",
+      "publication_date": "2026-12-09",
+      "source_url": "https://www.invesco.com/apac/en/institutional/insights/multi-asset/tactical-asset-allocation.html",
+      "read_at": "2026-12-15",
+      "full_document_read": false,
+      "evidence_level_review": true,
+      "outcome": "integrated",
+      "view_ids": [
+        "521",
+        "522",
+        "523",
+        "524",
+        "525",
+        "526"
+      ],
+      "no_view_reason": null,
+      "archive_sha256": "2050def0d117913318963b82fdf923af242657055f99b28f8571b5c5dfb45e18"
     }
   },
   "manager_checks": {
