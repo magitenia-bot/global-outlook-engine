@@ -26,13 +26,22 @@ def integrate(raw, batches, baseline):
     next_id = max(map(int,ids),default=0)+1
     for name,d in batches:
         try:
-            if d["manager"] not in TOP or d.get("full_document_read") is not True: raise ValueError("Unverified manager/document")
+            if not isinstance(d.get("manager"), str) or not d["manager"].strip(): raise ValueError("Unverified manager")
+            if d["manager"] not in TOP and d["manager"] != "Invesco": raise ValueError("Manager outside approved scope")
             date=d["publication_date"]
             if not re.fullmatch(r"\d{4}-\d{2}(-\d{2})?",date): raise ValueError("Invalid date")
             datetime.date.fromisoformat(date if len(date)==10 else date+"-01")
             if not d["source_url"].startswith("https://") or not d["team"].strip() or not d["document_title"].strip(): raise ValueError("Missing source attribution")
             for v in d["views"]:
                 if not all(isinstance(v.get(k),str) and v[k].strip() for k in ("asset","stance","method","macro","micro","frequency","evidence","horizon")): raise ValueError("Missing view fields")
+                if v.get("evidence_type") == "context_only":
+                    outcomes.append([name,v["asset"],"context_only"]); continue
+                if d.get("full_document_read") is not True:
+                    ev = v.get("evidence_validation", {})
+                    if not (ev.get("verified") is True and ev.get("explicit_stance") is True and all(isinstance(ev.get(k),str) and ev[k].strip() for k in ("source_url","locator","source_excerpt","review_note")) and ev["source_url"].startswith("https://") and ev["source_url"] in d.get("urls_read", []) + [d["source_url"]]):
+                        outcomes.append([name,v["asset"],"pending_evidence_validation"]); continue
+                    if v["stance"] == "neutral" and ev.get("explicit_neutral") is not True:
+                        outcomes.append([name,v["asset"],"pending_neutral_validation"]); continue
                 if v["stance"] not in ("positive","neutral","negative") or v["method"]!="Q": raise ValueError("Only qualitative directional views supported")
                 row=["",d["manager"],date,v["frequency"],v["asset"],v["stance"],"Q",v["macro"],v["micro"],d["source_url"],v["evidence"],d["team"]+" | "+d["document_title"],"Horizon: "+v["horizon"]+"; qualitative; no numeric weight",name]
                 if key(row) in keys:
@@ -78,7 +87,7 @@ def main():
             digest=hashlib.sha256(json.dumps(d,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
             k="inbox:"+digest
             if k not in records:
-                records[k]={"manager":d["manager"],"document_title":d["document_title"],"publication_date":d["publication_date"],"source_url":d["source_url"],"read_at":d.get("checked_at"),"full_document_read":True,"outcome":"integrated" if complete else "no_view","view_ids":[o[3] for o in outcomes if len(o)>3],"no_view_reason":d.get("no_view_reason"),"archive_sha256":report["output_sha256"]}
+                records[k]={"manager":d["manager"],"document_title":d["document_title"],"publication_date":d["publication_date"],"source_url":d["source_url"],"read_at":d.get("checked_at"),"full_document_read":d.get("full_document_read") is True,"evidence_level_review":d.get("full_document_read") is not True,"outcome":"integrated" if complete else "no_view","view_ids":[o[3] for o in outcomes if len(o)>3],"no_view_reason":d.get("no_view_reason"),"archive_sha256":report["output_sha256"]}
         ledger.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=="__main__": main()
