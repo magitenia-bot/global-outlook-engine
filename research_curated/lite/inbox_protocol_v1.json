@@ -30,7 +30,9 @@
     "Deduplicate document aliases and semantic candidates; ambiguous cases remain pending",
     "Allocate IDs only after fresh archive read; serialize writes and verify readback",
     "Baseline comparison is read-only; publication and 45D consume same snapshot",
-    "Reviewed only after verified integration or documented no-view"
+    "Reviewed only after verified integration or documented no-view",
+    "Accept partial documents only when individual evidence is verified with explicit stance, source excerpt and locator; keep full_document_read truthful",
+    "Research must record actual evidence and never infer allocation from macro commentary"
   ],
   "activation_gate": [
     "Implement integrator",
@@ -38,5 +40,21 @@
     "Verify idempotency and concurrent write protection",
     "Verify existing report consumers",
     "Only then change research automation"
-  ]
+  ],
+  "evidence_validation": {
+    "mode": "individual_evidence_or_full_document",
+    "partial_document_required_fields": [
+      "verified",
+      "explicit_stance",
+      "source_url",
+      "locator",
+      "source_excerpt",
+      "review_note"
+    ],
+    "neutral_requires": "explicit_neutral=true for partial documents; no inference from context",
+    "context_only": "exclude from numeric consensus",
+    "ambiguous": "retry at most twice; then exclude from active queue, preserve audit",
+    "relative_scope": "preserve comparator and horizon; no absolute mapping",
+    "immutable_batches": "write new evidence batch rather than modifying original"
+  }
 }
