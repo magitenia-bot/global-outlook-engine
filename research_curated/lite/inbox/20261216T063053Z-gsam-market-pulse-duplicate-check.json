@@ -1,0 +1,18 @@
+{
+  "manager": "Goldman Sachs Asset Management",
+  "source_url": "https://am.gs.com/en-hk/institutions/insights/article/market-pulse",
+  "publication_date": "2026-12-08",
+  "team": "Strategic Advisory Solutions — James Ashley, Simona Gambarini, Adrien Forrest",
+  "document_title": "Market Pulse: 10 for 2027",
+  "full_document_read": false,
+  "checked_at": "2026-12-16T06:30:53Z",
+  "urls_read": [
+    "https://am.gs.com/en-hk/institutions/insights/article/market-pulse",
+    "https://am.gs.com/en-fr/institutions/insights/article/market-pulse",
+    "https://am.gs.com/en-se/institutions/insights/article/market-pulse"
+  ],
+  "outcome": "duplicate",
+  "review_note": "Estratti ufficiali confrontati con current_views.csv: documento già rappresentato nelle righe 474–481. Tassi brevi e IG breve già presenti; nessuna nuova view certificata in questo controllo parziale.",
+  "next_manager": null,
+  "views": []
+}
