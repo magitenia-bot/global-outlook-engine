@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-16T13:24:41.556049+00:00",
+  "utc": "2026-12-16T15:21:39.740610+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -14,13 +14,6 @@
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "manager": "Allianz Global Investors",
-      "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-      "category": "other_error",
-      "http_code": 502,
-      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "manager": "PIMCO",
@@ -39,9 +32,9 @@
     {
       "manager": "Allianz Global Investors",
       "source_url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
-      "category": "other_error",
-      "http_code": null,
-      "message": "Remote end closed connection without response"
+      "category": "redirect_error",
+      "http_code": 302,
+      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
     },
     {
       "manager": "Eurizon",
