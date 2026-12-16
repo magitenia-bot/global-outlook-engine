@@ -1,0 +1,56 @@
+{
+  "manager": "Morgan Stanley Investment Management",
+  "source_url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/the-beat/43274.pdf?1777680000142=#page=5",
+  "publication_date": "2026-12-03",
+  "team": "Portfolio Solutions Group",
+  "document_title": "The BEAT — Q4 2026 December",
+  "full_document_read": false,
+  "checked_at": "2026-12-16T04:29:28Z",
+  "urls_read": [
+    "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/the-beat/43274.pdf?1777680000142=#page=5",
+    "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html"
+  ],
+  "outcome": "candidate_pending_semantic_review",
+  "next_manager": null,
+  "views": [
+    {
+      "asset": "Azionario globale rispetto a obbligazioni",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Crescita nominale resiliente",
+      "micro": "Utili e produttività AI",
+      "frequency": "quarterly",
+      "evidence": "O/W Global Equities vs. Fixed Income",
+      "horizon": "tactical",
+      "comparator": "Fixed Income",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/the-beat/43274.pdf?1777680000142=#page=5",
+        "locator": "p. 5, Top Active Views, item 1",
+        "source_excerpt": "O/W Global Equities vs. Fixed Income",
+        "review_note": "Sovrappeso relativo esplicito; data verificata nell'indice ufficiale."
+      }
+    },
+    {
+      "asset": "Azionario USA",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Crescita resiliente",
+      "micro": "AI",
+      "frequency": "quarterly",
+      "evidence": "O/W U.S. Equities",
+      "horizon": "tactical",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/the-beat/43274.pdf?1777680000142=#page=5",
+        "locator": "p. 5, Top Active Views, item 2",
+        "source_excerpt": "O/W U.S. Equities",
+        "review_note": "Sovrappeso esplicito."
+      }
+    }
+  ]
+}
