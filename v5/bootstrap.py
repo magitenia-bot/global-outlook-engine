@@ -12,17 +12,18 @@ def rebuild(root, target):
     header=next(reader)
     if header[0]!="id": raise ValueError("Invalid archive header")
     rows=list(reader)
-    if any(len(row)!=len(header) for row in rows): raise ValueError("Malformed archive width")
+    malformed=[row for row in rows if len(row)!=len(header)]
+    if any(not row for row in rows): raise ValueError("Empty historical row")
     ids=[int(row[0]) for row in rows]
     if len(set(ids))!=len(ids): raise ValueError("Duplicate historical IDs")
     with sqlite3.connect(target) as db:
         db.executescript("CREATE TABLE IF NOT EXISTS legacy(id INTEGER PRIMARY KEY, payload TEXT NOT NULL); CREATE TABLE IF NOT EXISTS roster(manager TEXT PRIMARY KEY, days INTEGER NOT NULL); CREATE TABLE IF NOT EXISTS metadata(key TEXT PRIMARY KEY,value TEXT NOT NULL);")
         db.execute("DELETE FROM legacy")
         db.execute("DELETE FROM roster")
-        db.executemany("INSERT INTO legacy VALUES (?,?)", [(i,json.dumps(dict(zip(header,row)),ensure_ascii=False)) for i,row in zip(ids,rows)])
+        db.executemany("INSERT INTO legacy VALUES (?,?)", [(i,json.dumps({"fields":dict(zip(header,row)) if len(row)==len(header) else None,"raw_fields":row,"quarantined":len(row)!=len(header)},ensure_ascii=False)) for i,row in zip(ids,rows)])
         db.executemany("INSERT INTO roster VALUES (?,?)",roster)
         db.execute("INSERT OR REPLACE INTO metadata VALUES (?,?)",("archive_sha256",hashlib.sha256(raw).hexdigest()))
-    return {"legacy_rows":len(rows),"roster":len(roster),"archive_sha256":hashlib.sha256(raw).hexdigest()}
+    return {"legacy_rows":len(rows),"quarantined_rows":len(malformed),"quarantined_ids":[row[0] for row in malformed],"roster":len(roster),"archive_sha256":hashlib.sha256(raw).hexdigest()}
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
