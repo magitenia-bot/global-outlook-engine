@@ -1,0 +1,74 @@
+{
+  "manager": "J.P. Morgan Asset Management",
+  "source_url": "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/us/en/institutional/insights/portfolio-insights/asset-class-views/fixed-income.html",
+  "publication_date": "2026-12-15",
+  "team": "GFICC — Bob Michele",
+  "document_title": "Global Fixed Income Views 1Q 2027",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Credito corporate a breve duration",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito corporate a breve duration",
+      "frequency": "Trimestrale",
+      "evidence": "Preferenza esplicita tra le migliori idee del team GFICC; non equivale a sovrappeso quantitativo.",
+      "horizon": "3–6 mesi",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/us/en/institutional/insights/portfolio-insights/asset-class-views/fixed-income.html",
+        "locator": "In brief, quarto punto",
+        "source_excerpt": "Our best ideas include short duration corporate and securitized credit deals and agency mortgage-backed securities.",
+        "review_note": "Confrontato archivio JPM; elenco Inbox non accessibile, pertanto revisione semantica pendente."
+      }
+    },
+    {
+      "asset": "Credito cartolarizzato a breve duration",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito cartolarizzato a breve duration",
+      "frequency": "Trimestrale",
+      "evidence": "Preferenza esplicita tra le migliori idee del team GFICC; non equivale a sovrappeso quantitativo.",
+      "horizon": "3–6 mesi",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/us/en/institutional/insights/portfolio-insights/asset-class-views/fixed-income.html",
+        "locator": "In brief, quarto punto",
+        "source_excerpt": "Our best ideas include short duration corporate and securitized credit deals and agency mortgage-backed securities.",
+        "review_note": "Confrontato archivio JPM; elenco Inbox non accessibile, pertanto revisione semantica pendente."
+      }
+    },
+    {
+      "asset": "Agency MBS",
+      "stance": "positive",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Agency MBS",
+      "frequency": "Trimestrale",
+      "evidence": "Preferenza esplicita tra le migliori idee del team GFICC; non equivale a sovrappeso quantitativo.",
+      "horizon": "3–6 mesi",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/us/en/institutional/insights/portfolio-insights/asset-class-views/fixed-income.html",
+        "locator": "In brief, quarto punto",
+        "source_excerpt": "Our best ideas include short duration corporate and securitized credit deals and agency mortgage-backed securities.",
+        "review_note": "Confrontato archivio JPM; elenco Inbox non accessibile, pertanto revisione semantica pendente."
+      }
+    }
+  ],
+  "checked_at": "2026-12-16T15:34:41Z",
+  "urls_read": [
+    "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/us/en/institutional/insights/portfolio-insights/asset-class-views/fixed-income.html"
+  ],
+  "outcome": "pending_semantic_review",
+  "next_manager": null,
+  "review_note": "Data indicata come ieri dalla fonte il 16 dicembre. Grafici non letti. Duration di qualità non riproposta per sovrapposizione con archivio. Priorità non certificabile."
+}
