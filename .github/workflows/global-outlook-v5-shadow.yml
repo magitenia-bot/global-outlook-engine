@@ -1,0 +1,22 @@
+name: Global Outlook v5 shadow QA
+on:
+  push:
+    branches: [global-outlook-5-rebuild]
+    paths: ['v5/**', '.github/workflows/global-outlook-v5-shadow.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s v5 -p 'test_*.py' -v
+      - run: python v5/qa.py > shadow-qa.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shadow-qa
+          path: shadow-qa.json
