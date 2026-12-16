@@ -1,0 +1,17 @@
+{
+  "manager": "BNP Paribas Asset Management",
+  "source_url": "https://www.bnpparibas-am.com/en-dk/2026/11/30/multi-asset-investment-views-under-pressure/",
+  "publication_date": "2026-11-30",
+  "team": "Multi-Asset — Laurent Clavel",
+  "document_title": "Multi-Asset Investment Views: Under Pressure",
+  "full_document_read": false,
+  "views": [],
+  "checked_at": "2026-12-16T10:29:00Z",
+  "urls_read": [
+    "https://www.bnpparibas-am.com/en-dk/2026/11/30/multi-asset-investment-views-under-pressure/",
+    "https://wealthmanagement.bnpparibas.com/en/insights/market-strategy/investment-strategy-focus-december-2026.html"
+  ],
+  "outcome": "duplicate",
+  "review_note": "Confronto con current_views.csv: documento alias della fonte viewpoint già archiviata, righe 338–349. Documento Wealth Management escluso per attribuzione. Nessuna nuova view certificata; controllo parziale, non esaurisce le fonti del gestore.",
+  "next_manager": null
+}
