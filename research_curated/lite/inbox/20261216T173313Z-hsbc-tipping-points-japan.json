@@ -1,0 +1,36 @@
+{
+  "manager": "HSBC Asset Management",
+  "source_url": "https://www.assetmanagement.hsbc.co.uk/en/intermediary/news-and-insights/investment-monthly-december-2026",
+  "publication_date": "2026-12-02",
+  "team": "HSBC Asset Management House View",
+  "document_title": "Investment Monthly — Tipping Points",
+  "full_document_read": false,
+  "views": [
+    {
+      "asset": "Governativi giapponesi",
+      "stance": "negative",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Governativi giapponesi",
+      "frequency": "Mensile",
+      "evidence": "Sottopeso esplicito sui governativi giapponesi in presenza di rialzi BoJ.",
+      "horizon": ">12 mesi",
+      "semantic_review": "pending",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.assetmanagement.hsbc.co.uk/en/intermediary/news-and-insights/investment-monthly-december-2026",
+        "locator": "House View — Government bonds",
+        "source_excerpt": "staying underweight Japanese bonds as the BoJ raises rates",
+        "review_note": "Archivio HSBC del 2 dicembre contiene sei view ma non questa; elenco Inbox e reviewed non accessibili."
+      }
+    }
+  ],
+  "checked_at": "2026-12-16T17:33:13Z",
+  "urls_read": [
+    "https://www.assetmanagement.hsbc.co.uk/en/intermediary/news-and-insights/investment-monthly-december-2026"
+  ],
+  "outcome": "pending_semantic_review",
+  "next_manager": null,
+  "review_note": "Altre sei indicazioni già rappresentate nell’archivio 385–390; non riproposte. Priorità non certificabile."
+}
