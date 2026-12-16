@@ -18,6 +18,8 @@ jobs:
       - run: python v5/qa.py > shadow-qa.json
       - run: python v5/audit.py > shadow-audit.json
       - run: python v5/report.py --output shadow-report.html
+      - run: python v5/bootstrap.py --db shadow.sqlite
+      - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
       - uses: actions/upload-artifact@v4
         with:
           name: shadow-qa
@@ -25,3 +27,4 @@ jobs:
             shadow-qa.json
             shadow-audit.json
             shadow-report.html
+            shadow-consensus.json
