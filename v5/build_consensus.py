@@ -3,6 +3,7 @@ import argparse,json,sqlite3
 from pathlib import Path
 from consensus import consensus
 from evidence import validate
+from ingest import ingest
 def run(db_path, directory):
     with sqlite3.connect(db_path) as db:
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
@@ -11,6 +12,7 @@ def run(db_path, directory):
         try:
             doc=json.loads(p.read_text(encoding="utf-8"))
             key=validate(doc,roster)
+            ingest(db_path,doc)
             if key in seen: continue
             seen.add(key)
             for v in doc["views"]:
