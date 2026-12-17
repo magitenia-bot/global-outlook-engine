@@ -2,7 +2,7 @@
 import argparse,json,sqlite3
 from pathlib import Path
 from consensus import consensus
-from evidence import validate
+from evidence import validate, validate_view
 from ingest import ingest
 def run(db_path, directory):
     with sqlite3.connect(db_path) as db:
@@ -24,7 +24,12 @@ def run(db_path, directory):
             key=validate(doc,roster)
             if key in seen: continue
             seen.add(key)
-            for v in doc["views"]:
+            for ordinal, v in enumerate(doc["views"]):
+                try:
+                    validate_view(doc,v)
+                except (ValueError,TypeError,KeyError,AttributeError) as e:
+                    errors.append({"document":stored_key,"ordinal":ordinal,"error":str(e)})
+                    continue
                 if v.get("semantic_review")!="distinct_verified" or not v.get("semantic_review_note"):
                     pending+=1
                     continue
