@@ -13,6 +13,15 @@ def run(db_path, directory):
             doc=json.loads(p.read_text(encoding="utf-8"))
             key=validate(doc,roster)
             ingest(db_path,doc)
+        except (ValueError,TypeError,KeyError,OSError) as e:
+            errors.append({"file":p.name,"error":str(e)})
+    with sqlite3.connect(db_path) as db:
+        db.execute("CREATE TABLE IF NOT EXISTS documents(hash TEXT PRIMARY KEY,payload TEXT NOT NULL)")
+        stored=db.execute("SELECT hash,payload FROM documents ORDER BY hash").fetchall()
+    for stored_key,payload in stored:
+        try:
+            doc=json.loads(payload)
+            key=validate(doc,roster)
             if key in seen: continue
             seen.add(key)
             for v in doc["views"]:
@@ -21,7 +30,7 @@ def run(db_path, directory):
                     continue
                 views.append(dict(v,manager=doc["manager"],team=doc["team"],publication_date=doc["publication_date"],explicit_neutral=v.get("explicit_neutral") is True or v.get("evidence_validation",{}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
-            errors.append({"file":p.name,"error":str(e)})
+            errors.append({"document":stored_key,"error":str(e)})
     return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"legacy_included":False}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
