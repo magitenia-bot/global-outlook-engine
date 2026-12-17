@@ -6,9 +6,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: global-outlook-v5-shadow
+  cancel-in-progress: false
 jobs:
   qa:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,9 +21,20 @@ jobs:
       - run: python -m unittest discover -s v5 -p 'test_*.py' -v
       - run: python v5/qa.py > shadow-qa.json
       - run: python v5/audit.py > shadow-audit.json
+      - uses: actions/cache/restore@v4
+        with:
+          path: shadow.sqlite
+          key: global-outlook-v5-shadow-db-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            global-outlook-v5-shadow-db-
       - run: python v5/bootstrap.py --db shadow.sqlite
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
       - run: python v5/report.py --output shadow-report.html --consensus shadow-consensus.json
+      - run: python -c "import sqlite3; db=sqlite3.connect('shadow.sqlite'); assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'"
+      - uses: actions/cache/save@v4
+        with:
+          path: shadow.sqlite
+          key: global-outlook-v5-shadow-db-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         with:
           name: shadow-qa
@@ -28,3 +43,4 @@ jobs:
             shadow-audit.json
             shadow-report.html
             shadow-consensus.json
+            shadow.sqlite
