@@ -17,9 +17,9 @@ jobs:
       - run: python -m unittest discover -s v5 -p 'test_*.py' -v
       - run: python v5/qa.py > shadow-qa.json
       - run: python v5/audit.py > shadow-audit.json
-      - run: python v5/report.py --output shadow-report.html
       - run: python v5/bootstrap.py --db shadow.sqlite
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
+      - run: python v5/report.py --output shadow-report.html --consensus shadow-consensus.json
       - uses: actions/upload-artifact@v4
         with:
           name: shadow-qa
