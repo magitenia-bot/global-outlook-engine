@@ -18,4 +18,6 @@ def validate(doc, roster):
             e=v.get("evidence_validation",{})
             if e.get("verified") is not True or e.get("explicit_stance") is not True or any(not e.get(k) for k in ("source_url","locator","source_excerpt","review_note")): raise ValueError("Unverified partial evidence")
             if v["stance"]=="neutral" and e.get("explicit_neutral") is not True: raise ValueError("Neutrality not explicit")
-    return hashlib.sha256(json.dumps(doc,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    # Observation timestamps and outcomes are not document identity.
+    identity = {k: v for k, v in doc.items() if k not in ("checked_at", "outcome")}
+    return hashlib.sha256(json.dumps(identity,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
