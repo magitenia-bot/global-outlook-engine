@@ -1,0 +1,29 @@
+{
+  "manager": "UBS Asset Management",
+  "source_url": "https://www.ubs.com/au/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+  "publication_date": "2026-12-17",
+  "team": "Investment Solutions Macro Asset Allocation Strategy",
+  "document_title": "Are bonds a hedge to equities again?",
+  "checked_at": "2026-12-18T09:05:21+01:00",
+  "full_document_read": false,
+  "outcome": "validated",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "horizon": "3-12 months",
+      "view_kind": "relative",
+      "comparator": "UBS asset allocation neutral weight",
+      "evidence": "Global equities | Overweight",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.ubs.com/au/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+        "locator": "Asset class views, Global equities row",
+        "source_excerpt": "We remain overweight global equities",
+        "review_note": "Explicit relative weight in official table; as-of date 11 December, not publication day."
+      },
+      "as_of_date": "2026-12-11"
+    }
+  ]
+}
