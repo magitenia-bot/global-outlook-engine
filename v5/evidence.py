@@ -18,8 +18,8 @@ def validate(doc, roster):
 
 def validate_view(doc, v):
     if not isinstance(v, dict): raise ValueError("Invalid view object")
-    if any(not v.get(k) for k in ("asset","stance","method","macro","micro","frequency","evidence","horizon")): raise ValueError("Incomplete view")
-    if v["stance"] not in ("positive","neutral","negative") or v["method"]!="Q": raise ValueError("Invalid classification")
+    if any(not v.get(k) for k in ("asset","stance","evidence","horizon")): raise ValueError("Incomplete view")
+    if v["stance"] not in ("positive","neutral","negative"): raise ValueError("Invalid classification")
     if not doc["full_document_read"]:
         e=v.get("evidence_validation",{})
         if e.get("verified") is not True or e.get("explicit_stance") is not True or any(not e.get(k) for k in ("source_url","locator","source_excerpt","review_note")): raise ValueError("Unverified partial evidence")
