@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-18T18:52:01.437710+00:00",
+  "utc": "2026-12-18T23:40:43.044929+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -11,13 +11,6 @@
     {
       "manager": "Ninety One",
       "source_url": "https://ninetyone.com/en/insights/2026-investment-views",
-      "category": "access_restricted",
-      "http_code": 403,
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "manager": "UBS Asset Management",
-      "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
