@@ -18,6 +18,9 @@ def run(db_path, directory):
     with sqlite3.connect(db_path) as db:
         db.execute("CREATE TABLE IF NOT EXISTS documents(hash TEXT PRIMARY KEY,payload TEXT NOT NULL)")
         stored=db.execute("SELECT hash,payload FROM documents ORDER BY hash").fetchall()
+        db.execute("CREATE TABLE IF NOT EXISTS checks(manager TEXT PRIMARY KEY,checked_at TEXT NOT NULL,outcome TEXT NOT NULL)")
+        checks={m: {"checked_at": t, "outcome": o} for m,t,o in db.execute("SELECT manager,checked_at,outcome FROM checks")}
+    coverage=[dict(manager=m, **checks.get(m, {"checked_at": None, "outcome": "not_checked"})) for m in sorted(roster)]
     for stored_key,payload in stored:
         try:
             doc=json.loads(payload)
@@ -40,7 +43,7 @@ def run(db_path, directory):
                 views.append(dict(v,manager=doc["manager"],team=doc["team"],publication_date=doc["publication_date"],explicit_neutral=v.get("explicit_neutral") is True or v.get("evidence_validation",{}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})
-    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"legacy_included":False}
+    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"legacy_included":False,"coverage":coverage}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--db",type=Path,required=True)
