@@ -34,3 +34,24 @@ class ConsensusTest(unittest.TestCase):
             self.assertEqual(run(db,inbox),first)
             p.unlink()
             self.assertEqual(run(db,inbox),first)
+
+    def test_explicit_partial_evidence_without_manual_review(self):
+        import tempfile, sqlite3, json
+        from pathlib import Path
+        from build_consensus import run
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            db=root/"shadow.sqlite"
+            with sqlite3.connect(db) as c:
+                c.execute("CREATE TABLE roster(manager TEXT PRIMARY KEY)")
+                c.execute("INSERT INTO roster VALUES ('A')")
+            ev=dict(verified=True,explicit_stance=True,source_url="https://example.com/fixture",locator="allocation",source_excerpt="We expect equities to rise",review_note="synthetic regression fixture")
+            good=dict(asset="Equity",stance="positive",evidence=ev["source_excerpt"],horizon="12m",view_kind="directional",evidence_validation=ev)
+            doc=dict(manager="A",source_url=ev["source_url"],publication_date="2026-12-16",team="CIO",document_title="fixture",views=[good,dict(good,stance="neutral"),dict(good,view_kind="relative"),dict(good,context_only=True)],checked_at="2026-12-18T05:00:00+00:00",full_document_read=False)
+            (root/"fixture.json").write_text(json.dumps(doc),encoding="utf-8")
+            out=run(db,root)
+            self.assertEqual(out["reviewed_candidates"],1)
+            self.assertEqual(out["consensus"][0]["votes"],1)
+            self.assertEqual(out["pending"],2)
+            self.assertEqual(len(out["errors"]),1)
+            self.assertEqual(run(db,root),out)
