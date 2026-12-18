@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-18T08:01:58.947480+00:00",
+  "utc": "2026-12-18T12:38:15.740472+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -16,6 +16,13 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "manager": "Robeco",
+      "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "category": "access_restricted",
+      "http_code": 403,
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
       "manager": "PIMCO",
       "source_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
       "category": "other_error",
@@ -25,6 +32,13 @@
     {
       "manager": "Pictet Asset Management",
       "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+      "category": "access_restricted",
+      "http_code": 403,
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "manager": "Robeco",
+      "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
