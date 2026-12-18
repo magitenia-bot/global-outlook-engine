@@ -2,7 +2,7 @@ name: Global Outlook v5 shadow QA
 on:
   push:
     branches: [global-outlook-5-rebuild]
-    paths: ['v5/**', '.github/workflows/global-outlook-v5-shadow.yml']
+    paths: ['v5/**', 'research_curated/lite/inbox/**', '.github/workflows/global-outlook-v5-shadow.yml']
   workflow_dispatch:
 permissions:
   contents: read
