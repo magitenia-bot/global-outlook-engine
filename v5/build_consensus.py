@@ -30,6 +30,10 @@ def run(db_path, directory):
                 except (ValueError,TypeError,KeyError,AttributeError) as e:
                     errors.append({"document":stored_key,"ordinal":ordinal,"error":str(e)})
                     continue
+                e = v.get("evidence_validation") or {}
+                explicit = (isinstance(e, dict) and e.get("verified") is True and e.get("explicit_stance") is True and all(isinstance(e.get(k), str) and e[k].strip() for k in ("source_url","locator","source_excerpt","review_note")) and e["source_url"].startswith("https://") and v.get("view_kind") in ("directional","relative") and (v.get("view_kind") != "relative" or bool(v.get("comparator"))) and (v.get("view_kind") != "directional" or not v.get("comparator")) and (v["stance"] != "neutral" or e.get("explicit_neutral") is True))
+                if explicit and not v.get("semantic_review") and not v.get("context_only"):
+                    v = dict(v, semantic_review="distinct_verified", semantic_review_note=e["review_note"])
                 if v.get("semantic_review")!="distinct_verified" or not v.get("semantic_review_note"):
                     pending+=1
                     continue
