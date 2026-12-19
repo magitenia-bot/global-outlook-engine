@@ -1,0 +1,142 @@
+{
+  "run_id": "50494674880-1",
+  "managers": [
+    {
+      "manager": "Janus Henderson Investors",
+      "checked_at": "2026-12-19T13:45:11.534658+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:45:08.088826+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            },
+            {
+              "at": "2026-12-19T13:45:09.252635+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:45:09.552609+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            },
+            {
+              "at": "2026-12-19T13:45:10.837319+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Robeco",
+      "checked_at": "2026-12-19T13:45:12.023521+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "resolved_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:45:11.534681+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
+          "bytes": 236758,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/2026-investment-outlook",
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights",
+            "https://www.robeco.com/en-int/insights/market-view-outlook",
+            "https://www.robeco.com/en-int/insights/monthly-newsletter",
+            "https://www.robeco.com/en-int/insights/top-stories",
+            "https://www.robeco.com/en-int/insights/webinars-events"
+          ]
+        },
+        {
+          "url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "resolved_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:45:11.815700+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "bytes": 329097,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/2026-investment-outlook",
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/2025/12/credit-outlook-beauty-in-the-ai-of-the-bondholder",
+            "https://www.robeco.com/en-int/insights/2025/12/the-strange-case-of-dr-equity-and-mr-hy-de",
+            "https://www.robeco.com/en-int/insights/2026/01/equity-outlook-a-positive-set-up",
+            "https://www.robeco.com/en-int/insights/2026/02/shiny-objects-solid-returns",
+            "https://www.robeco.com/en-int/insights/2026/03/credit-outlook-halo-is-it-me-youre-looking-for",
+            "https://www.robeco.com/en-int/insights/2026/03/fixed-income-outlook-flashback",
+            "https://www.robeco.com/en-int/insights/2026/03/the-achilles-heel-for-the-everything-rally-a-dollar-comeback",
+            "https://www.robeco.com/en-int/insights/2026/06/credit-outlook-when-pollyanna-met-cassandra",
+            "https://www.robeco.com/en-int/insights/2026/06/equity-outlook-reaching-for-the-stars",
+            "https://www.robeco.com/en-int/insights/2026/06/fixed-income-outlook-unlocked",
+            "https://www.robeco.com/en-int/insights/2026/06/why-markets-are-watching-rising-defense-spending",
+            "https://www.robeco.com/en-int/insights/2026/07/the-new-scarcity-diversification",
+            "https://www.robeco.com/en-int/insights/2026/09/5-year-expected-returns-the-great-rewiring",
+            "https://www.robeco.com/en-int/insights/2026/11/us-stock-market-rotation-broadens-beyond-ai-after-democratic-sweep",
+            "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Schroders",
+      "checked_at": "2026-12-19T13:45:13.422391+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:45:12.023540+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c6f60e782aec25d8313b0266d4b108c9c3c6b89d857556d31d52d16d63279534",
+          "bytes": 357791,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/"
+          ]
+        }
+      ]
+    }
+  ]
+}
