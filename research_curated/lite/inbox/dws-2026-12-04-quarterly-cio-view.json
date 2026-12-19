@@ -1,0 +1,75 @@
+{
+  "manager": "DWS",
+  "source_url": "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4#page=1",
+  "publication_date": "2026-12-04",
+  "team": "CIO View Quarterly — DWS Investment GmbH",
+  "document_title": "Market Outlook Q4 2026 — A year of norm-AI-lisation",
+  "checked_at": "2026-12-19T12:51:23+01:00",
+  "full_document_read": false,
+  "outcome": "validated",
+  "urls_read": [
+    "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4#page=1"
+  ],
+  "scope_note": "Lettura della sezione finanziaria p. 2 del PDF ufficiale; non certifica la copertura di tutte le fonti DWS. Confrontato con snapshot legacy 526 righe e inbox shadow 24 documenti: nessun documento DWS con questo URL. Mandato non ricostruito; osservazioni isolate da altri mandati.",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "horizon": "2027",
+      "view_kind": "directional",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario globale",
+      "frequency": "Trimestrale",
+      "evidence": "Il CIO prevede rendimenti azionari globali positivi nel 2027, soprattutto sostenuti dalla crescita degli utili; è una previsione direzionale, non un sovrappeso.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4#page=1",
+        "locator": "p. 2, For equities in particular",
+        "source_excerpt": "remain constructive on equities",
+        "review_note": "Previsione di rendimenti globali a doppia cifra nel passaggio immediatamente successivo; documento distinto dallo storico DWS. Nessun peso dedotto."
+      }
+    },
+    {
+      "asset": "Credito investment grade",
+      "stance": "positive",
+      "horizon": "2027",
+      "view_kind": "relative",
+      "comparator": "Credito corporate di qualità inferiore",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito IG vs credito di qualità inferiore",
+      "frequency": "Trimestrale",
+      "evidence": "Preferenza esplicita per l'investment grade, con minore attrattiva del premio di rischio dei crediti di qualità inferiore.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4#page=1",
+        "locator": "p. 2, sezione capital-market forecasts, paragrafo corporate bonds",
+        "source_excerpt": "we prefer investment grade",
+        "review_note": "Preferenza relativa all'interno del credito, chiarita dalla frase sui crediti di qualità inferiore. Non equiparare a un sovrappeso assoluto."
+      }
+    },
+    {
+      "asset": "Credito Europa",
+      "stance": "positive",
+      "horizon": "2027",
+      "view_kind": "relative",
+      "comparator": "Credito USA",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Credito Europa vs USA",
+      "frequency": "Trimestrale",
+      "evidence": "Nel credito, DWS preferisce l'Europa rispetto agli Stati Uniti. Il giudizio è geografico e relativo, non un peso assoluto né una posizione IG Euro specifica.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4#page=1",
+        "locator": "p. 2, sezione capital-market forecasts, paragrafo corporate bonds",
+        "source_excerpt": "Europe over the U.S.",
+        "review_note": "Comparatore esplicito nella frase riferita al credito; medesimo documento, distinta dimensione geografica, non voto aggiuntivo sul credito globale."
+      }
+    }
+  ]
+}
