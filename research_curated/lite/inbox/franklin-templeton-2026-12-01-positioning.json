@@ -1,0 +1,77 @@
+{
+  "manager": "Franklin Templeton",
+  "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+  "publication_date": "2026-12-01",
+  "team": "Franklin Templeton Investment Solutions",
+  "mandate": "FTIS dynamic positioning",
+  "document_title": "Timely Investment Positioning from FTIS — December 2026",
+  "checked_at": "2026-12-19T14:37:50+01:00",
+  "full_document_read": false,
+  "outcome": "validated",
+  "scope_note": "Verificata la sezione Timely Investment Positioning datata 1 dicembre con orizzonte esplicito 6–12 mesi. Una fonte ufficiale; la verifica non certifica l'intero universo documentale del gestore. Confronto con CSV storico e inbox shadow: nessun documento identico.",
+  "views": [
+    {
+      "asset": "Azionario complessivo",
+      "stance": "positive",
+      "horizon": "6-12 mesi",
+      "view_kind": "relative",
+      "comparator": "Neutralità sulla scala di posizionamento FTIS",
+      "method": "Q",
+      "macro": "Azionario",
+      "micro": "Azionario complessivo",
+      "frequency": "Mensile",
+      "evidence": "Posizionamento leggermente favorevole, attenuato rispetto al mese precedente.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+        "locator": "Timely Investment Positioning — Azionario complessivo",
+        "source_excerpt": "Slightly bullish positioning",
+        "review_note": "Classificazione del posizionamento esplicitamente dichiarato; non equivale a una previsione assoluta dei rendimenti né a un peso numerico."
+      }
+    },
+    {
+      "asset": "Obbligazionario complessivo",
+      "stance": "negative",
+      "horizon": "6-12 mesi",
+      "view_kind": "relative",
+      "comparator": "Neutralità sulla scala di posizionamento FTIS",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Obbligazionario complessivo",
+      "frequency": "Mensile",
+      "evidence": "Posizionamento leggermente sfavorevole; preferenza per l'azionario.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": false,
+        "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+        "locator": "Timely Investment Positioning — Obbligazionario complessivo",
+        "source_excerpt": "slightly bearish on fixed income overall",
+        "review_note": "Classificazione del posizionamento esplicitamente dichiarato; non equivale a una previsione assoluta dei rendimenti né a un peso numerico."
+      }
+    },
+    {
+      "asset": "Liquidità",
+      "stance": "neutral",
+      "horizon": "6-12 mesi",
+      "view_kind": "relative",
+      "comparator": "Neutralità sulla scala di posizionamento FTIS",
+      "method": "Q",
+      "macro": "Liquidità",
+      "micro": "Liquidità",
+      "frequency": "Mensile",
+      "evidence": "Liquidità neutrale sulla scala di posizionamento; nessuna variazione.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "explicit_neutral": true,
+        "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+        "locator": "Timely Investment Positioning — Liquidità",
+        "source_excerpt": "Neutral positioning at the center of the scale",
+        "review_note": "Classificazione del posizionamento esplicitamente dichiarato; non equivale a una previsione assoluta dei rendimenti né a un peso numerico."
+      }
+    }
+  ]
+}
