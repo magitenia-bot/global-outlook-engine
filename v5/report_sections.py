@@ -50,7 +50,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     recent=sum(1 for c in coverage if c.get("checked_at"))
     executive=('<p>Consensus comparabile non determinabile: nessun gruppo raggiunge tre gestori indipendenti omogenei.</p>'
                if not valid_groups else f'<p>{len(valid_groups)} gruppi comparabili con almeno tre gestori; non aggregati tra mandati o orizzonti diversi.</p>')
-    executive+=f'<p>Copertura delle view attive: {len(by_manager)}/{len(roster)} gestori · verifiche documentali recenti registrate: {recent}/{len(roster)}. La fotografia descrittiva non equivale a consensus comparabile.</p>'
+    executive+=f'<p>Copertura delle view attive: {len(by_manager)}/{len(roster)} gestori · verifiche documentali registrate: {recent}/{len(roster)}. La fotografia descrittiva non equivale a consensus comparabile.</p>'
     def label(v):
         return KINDS.get(v.get("view_kind"),"Non classificata")+" · "+str(v.get("horizon","non specificato"))+" · "+str(v.get("mandate") or "mandato n.d.")
     def detail(v):
@@ -102,7 +102,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         history.append(row(esc(r["id"]),esc(r["manager"]),esc(r["date"]),esc(r["asset"]),badge(r["stance"]),esc(r["evidence"]),source(r["url"])))
     for v in new_archive:
         history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),esc(v["evidence"]),source(v["source_url"])))
-    kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(len(by_manager),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
+    kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(sum(bool(v) for v in by_manager.values()),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
     return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
 <section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div></section>
 <section id="gestori" class="section"><h2>Le 30 case di gestione</h2><p>Ultime indicazioni documentate; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
