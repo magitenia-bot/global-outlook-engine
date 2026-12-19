@@ -7,7 +7,7 @@ from ingest import ingest
 def run(db_path, directory):
     with sqlite3.connect(db_path) as db:
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
-    views=[]; errors=[]; seen=set(); pending=0
+    views=[]; errors=[]; seen=set(); pending=0; view_keys=set()
     for p in sorted(directory.glob("*.json")):
         try:
             doc=json.loads(p.read_text(encoding="utf-8"))
@@ -44,10 +44,19 @@ def run(db_path, directory):
                 mandate = v.get("mandate") or doc.get("mandate")
                 if not isinstance(mandate, str) or not mandate.strip():
                     mandate = None
-                views.append(dict(v,manager=doc["manager"],team=doc["team"],mandate=mandate,publication_date=doc["publication_date"],explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
+                # Separate distinct documented claims from rechecks and aliases.
+                claim=(doc["manager"],doc["publication_date"],doc["team"],mandate,
+                       v["asset"],v["horizon"],v["stance"],v.get("view_kind"),v.get("comparator"))
+                if claim in view_keys:
+                    continue
+                view_keys.add(claim)
+                views.append(dict(v,manager=doc["manager"],team=doc["team"],mandate=mandate,
+                                  publication_date=doc["publication_date"],source_url=doc["source_url"],
+                                  document_title=doc["document_title"],document_hash=stored_key,
+                                  explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})
-    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"legacy_included":False,"coverage":coverage}
+    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"reviewed_views":views,"legacy_included":False,"coverage":coverage}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--db",type=Path,required=True)

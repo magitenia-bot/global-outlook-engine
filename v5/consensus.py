@@ -24,5 +24,5 @@ def consensus(views):
     result=[]
     for key in sorted(set(buckets)|set(conflicts)):
         c=buckets[key]; n=sum(c.values())
-        result.append(dict(asset=key[0],horizon=key[1],comparator=key[2],team=key[3],positive=c["positive"],neutral=c["neutral"],negative=c["negative"],votes=n,conflicts=conflicts[key],balance=(c["positive"]-c["negative"])/n if n else None))
+        result.append(dict(asset=key[0],horizon=key[1],comparator=key[2],team=key[3],positive=c["positive"],neutral=c["neutral"],negative=c["negative"],votes=n,conflicts=conflicts[key],status="comparable_consensus" if n>=3 else "insufficient_sample",balance=(c["positive"]-c["negative"])/n if n>=3 else None))
     return result

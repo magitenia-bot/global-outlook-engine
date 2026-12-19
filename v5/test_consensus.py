@@ -5,7 +5,13 @@ class ConsensusTest(unittest.TestCase):
         v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",mandate="global-multi-asset",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
         out=consensus([v,v,dict(v,manager="B",team="Strategy",stance="negative"),dict(v,manager="C",stance="neutral")])
         self.assertEqual(out[0]["votes"],2)
-        self.assertEqual(out[0]["balance"],0)
+        self.assertIsNone(out[0]["balance"])
+        self.assertEqual(out[0]["status"],"insufficient_sample")
+        third=dict(v,manager="C",stance="neutral",explicit_neutral=True)
+        actual=consensus([v,dict(v,manager="B",stance="negative"),third])[0]
+        self.assertEqual(actual["votes"],3)
+        self.assertEqual(actual["balance"],0)
+        self.assertEqual(actual["status"],"comparable_consensus")
     def test_conflict(self):
         v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
         self.assertEqual(consensus([v,dict(v,stance="negative")])[0]["conflicts"],1)
