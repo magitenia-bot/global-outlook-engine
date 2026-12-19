@@ -1,0 +1,164 @@
+{
+  "run_id": "50552381740-1",
+  "managers": [
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-19T23:13:48.542629+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "resolved_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:13:45.002544+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "97555fa0d14cca85cef44f7ae73e1a48ea32c7e891c79ca02e9a81cb84c8a7f7",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "resolved_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:13:47.658371+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c37fde7c83c56d07b5b7add903753aa04b4a7b7303f4e94474a6374c76ea9998",
+          "bytes": 234356,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/it/it/insights",
+            "https://www.pimco.com/it/it/insights/active-vs-passive-why-fixed-income-and-equities-tell-different-stories",
+            "https://www.pimco.com/it/it/insights/chairman-warshs-jackson-hole-speech-emphasizes-price-stability",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/it/it/insights/europes-quiet-convergence",
+            "https://www.pimco.com/it/it/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/it/it/insights/how-a-k-shaped-economy-affects-opportunities-in-asset-based-finance",
+            "https://www.pimco.com/it/it/insights/old-fashioned-bond-math-for-a-new-fashioned-fed",
+            "https://www.pimco.com/it/it/insights/tariffs-technology-and-transition",
+            "https://www.pimco.com/it/it/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/it/it/insights/welcome-back-balanced-portfolio",
+            "https://www.pimco.com/it/it/insights/whats-pushing-long-term-bond-yields-higher",
+            "https://www.pimco.com/it/it/investment-strategies/emerging-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2026-12-19T23:13:49.404546+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:13:48.542646+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "2a16d5acdd35c4b105b455a5bcfe849a2db2cbe632ea428f29ef4880d2ec8aff",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/",
+            "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+            "https://www.fidelity.co.uk/markets-insights/markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/2022-revisited",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "BlackRock",
+      "checked_at": "2026-12-19T23:13:50.863781+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:13:49.404567+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "6580a7e0d3cab9d7ea36a6da5a139c81cf1b74123f02207c9d35c0b0d6aee1c7",
+          "bytes": 163141,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/us/individual/insights",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
+            "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
+            "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
+            "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund"
+          ]
+        },
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:13:50.558876+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "884428d916e754126afa76809865003c667072abbef2d329b4fe32774733767a",
+          "bytes": 338124,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ]
+        }
+      ]
+    }
+  ]
+}
