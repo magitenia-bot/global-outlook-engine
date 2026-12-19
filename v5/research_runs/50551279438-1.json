@@ -1,0 +1,135 @@
+{
+  "run_id": "50551279438-1",
+  "managers": [
+    {
+      "manager": "M&G Investments",
+      "checked_at": "2026-12-19T23:02:43.343659+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "resolved_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:02:42.934991+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "7166325cbcb44a686cb81cad29836343bb06d91ca832a33b2d82e0eff638885d",
+          "bytes": 390578,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.mandg.com/adviser/about/weekly-market-updates",
+            "https://www.mandg.com/adviser/services/insights",
+            "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+            "https://www.mandg.com/adviser/services/insights/on-demand-events",
+            "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+            "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "checked_at": "2026-12-19T23:02:44.617013+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "resolved_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:02:43.343683+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
+          "bytes": 42020,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
+            "https://www.nomura-am.co.jp/corporate/service/fund-review/",
+            "https://www.nomura-am.co.jp/market/",
+            "https://www.nomura-am.co.jp/market/area_africa.html",
+            "https://www.nomura-am.co.jp/market/area_asia.html",
+            "https://www.nomura-am.co.jp/market/area_eu.html",
+            "https://www.nomura-am.co.jp/market/area_japan.html",
+            "https://www.nomura-am.co.jp/market/area_southamerica.html",
+            "https://www.nomura-am.co.jp/market/area_us.html",
+            "https://www.nomura-am.co.jp/market/kawase.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/",
+            "https://www.nomura-am.co.jp/market/marketcomment/event/",
+            "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
+            "https://www.nomura-am.co.jp/market/marketcomment/report/",
+            "https://www.nomura-am.co.jp/market/reit.html",
+            "https://www.nomura-am.co.jp/market/report/",
+            "https://www.nomura-am.co.jp/market/weekly.php",
+            "https://www.nomura-am.co.jp/market/world.html",
+            "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "PGIM",
+      "checked_at": "2026-12-19T23:02:45.089372+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "resolved_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:02:44.617038+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "resolved_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-19T23:02:44.898741+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "fd937709299560d090fdc5665a94cad6f51fe392cbeb9db694ac1b78588456ff",
+          "bytes": 244523,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+            "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+            "https://www.pgim.com/us/en/individual/about-us/overview",
+            "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/allocating-to-commodities-for-long-run",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/expecting-unexpected-real-assets",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/guided-spending-rates-rethinking-safe-initial-withdrawal-rates",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk"
+          ]
+        }
+      ]
+    }
+  ]
+}
