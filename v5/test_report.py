@@ -11,9 +11,9 @@ class ReportTest(unittest.TestCase):
         v=dict(manager="A",publication_date="2026-12-19",asset="Equity",horizon="12m",stance="positive",
                team="CIO",evidence="verified observation",source_url="https://example.com/new")
         text=sections(["A","B"],[record],[v],[{"votes":1}],[{"manager":"A","checked_at":"2026-12-19"}])
-        for section in ("sintesi","matrice","gestori","timeline","archivio","metodo"):
+        for section in ("sintesi","matrice","gestori","archivio","metodo"):
             self.assertIn('id="'+section+'"',text)
-        self.assertIn("Consensus non determinabile",text)
+        self.assertIn("Consensus comparabile non determinabile",text)
         self.assertIn("1/2 gestori",text)
         self.assertIn("historical record",text)
         self.assertIn("verified observation",text)

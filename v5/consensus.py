@@ -1,28 +1,27 @@
-"""Conservative consensus for explicitly reviewed comparable views."""
+"""Static consensus: one current independent vote per comparable dimension."""
 from collections import defaultdict, Counter
+from static_views import select_active,dimension
+
 def consensus(views):
-    groups=defaultdict(list)
-    for v in views:
-        if v.get("semantic_review")!="distinct_verified" or v.get("context_only"): continue
-        if not all(v.get(k) for k in ("manager","asset","horizon","publication_date","stance")): continue
-        if v["stance"] not in ("positive","neutral","negative"): continue
-        if v["stance"]=="neutral" and v.get("explicit_neutral") is not True: continue
-        mandate=v.get("mandate")
-        # Unclassified legacy teams remain isolated; never infer a mandate.
-        scope=("mandate:"+mandate) if isinstance(mandate,str) and mandate.strip() else ("unclassified:"+v["manager"]+":"+v.get("team",""))
-        groups[(v["asset"],v["horizon"],v.get("comparator",""),scope,v["manager"])].append(v)
+    # Keep historical classifications separate from directional/relative votes.
+    active,_=select_active(views)
     buckets=defaultdict(Counter)
-    conflicts=defaultdict(int)
-    for (asset,horizon,comparator,team,manager),items in groups.items():
-        key=(asset,horizon,comparator,team)
-        latest=max(v["publication_date"] for v in items)
-        stances={v["stance"] for v in items if v["publication_date"]==latest}
-        if len(stances)!=1:
-            conflicts[key]+=1
+    conflicts=defaultdict(set)
+    for v in active:
+        asset,horizon,mandate,kind,comparator=dimension(v)
+        comparable=v.get("comparable",False)
+        scope=("mandate:"+mandate) if comparable else ("unclassified:"+v["manager"]+":"+str(v.get("team") or ""))
+        key=(asset,horizon,comparator,scope,kind)
+        if v.get("active_conflict"):
+            conflicts[key].add(v["manager"])
             continue
-        buckets[key][next(iter(stances))]+=1
+        buckets[key][v["stance"]]+=1
     result=[]
     for key in sorted(set(buckets)|set(conflicts)):
         c=buckets[key]; n=sum(c.values())
-        result.append(dict(asset=key[0],horizon=key[1],comparator=key[2],team=key[3],positive=c["positive"],neutral=c["neutral"],negative=c["negative"],votes=n,conflicts=conflicts[key],status="comparable_consensus" if n>=3 else "insufficient_sample",balance=(c["positive"]-c["negative"])/n if n>=3 else None))
+        agrees=n>=3 and key[3].startswith("mandate:")
+        result.append(dict(asset=key[0],horizon=key[1],comparator=key[2],team=key[3],view_kind=key[4],
+                           positive=c["positive"],neutral=c["neutral"],negative=c["negative"],votes=n,conflicts=len(conflicts[key]),
+                           status="comparable_consensus" if agrees else "insufficient_sample",
+                           balance=(c["positive"]-c["negative"])/n if agrees else None))
     return result

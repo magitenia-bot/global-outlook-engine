@@ -2,7 +2,7 @@ import unittest
 from consensus import consensus
 class ConsensusTest(unittest.TestCase):
     def test_equal_votes(self):
-        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",mandate="global-multi-asset",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
+        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",mandate="global-multi-asset",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified",view_kind="directional")
         out=consensus([v,v,dict(v,manager="B",team="Strategy",stance="negative"),dict(v,manager="C",stance="neutral")])
         self.assertEqual(out[0]["votes"],2)
         self.assertIsNone(out[0]["balance"])
@@ -13,7 +13,7 @@ class ConsensusTest(unittest.TestCase):
         self.assertEqual(actual["balance"],0)
         self.assertEqual(actual["status"],"comparable_consensus")
     def test_conflict(self):
-        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
+        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified",view_kind="directional")
         self.assertEqual(consensus([v,dict(v,stance="negative")])[0]["conflicts"],1)
 
     def test_mixed_document_persistence_and_isolation(self):
@@ -63,6 +63,6 @@ class ConsensusTest(unittest.TestCase):
             self.assertEqual(run(db,root),out)
 
     def test_unclassified_and_distinct_mandates_are_isolated(self):
-        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
+        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified",view_kind="directional")
         self.assertEqual(len(consensus([v,dict(v,manager="B")])),2)
         self.assertEqual(len(consensus([dict(v,mandate="USD"),dict(v,mandate="EUR")])),2)

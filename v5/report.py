@@ -24,13 +24,14 @@ def report(root,output,consensus_path=None):
             for v in data["consensus"]:
                 if v["votes"] != v["positive"]+v["neutral"]+v["negative"]:
                     raise ValueError("Consensus incoerente")
-                cells.append("<tr>"+"".join("<td>"+html.escape(str(v[k]))+"</td>" for k in ("asset","horizon","comparator","team","positive","neutral","negative","votes","conflicts"))+("<td>Consensus</td>" if v["votes"]>=3 else "<td>Campione insufficiente</td>")+"</tr>")
-            summary=f"<h2>Osservazioni e consensus shadow</h2><p>Documenti: {data['documents']} — candidati revisionati: {data['reviewed_candidates']} — in attesa: {data['pending']} — errori: {len(data['errors'])}. Archivio storico escluso dal consensus.</p>"
-            summary+="<table><thead><tr><th>Asset</th><th>Orizzonte</th><th>Comparatore</th><th>Team</th><th>Positivi</th><th>Neutrali</th><th>Negativi</th><th>Voti</th><th>Conflitti</th><th>Esito</th></tr></thead><tbody>"+"".join(cells)+"</tbody></table>" if cells else "<p>Nessun voto comparabile disponibile.</p>"
+                if v.get("status")!="comparable_consensus": continue
+                cells.append("<tr>"+"".join("<td>"+html.escape(str(v[k]))+"</td>" for k in ("asset","horizon","comparator","team","view_kind","positive","neutral","negative","votes","conflicts"))+("<td>Consensus</td>" if v["votes"]>=3 else "<td>Campione insufficiente</td>")+"</tr>")
+            summary=f"<h2>Osservazioni e consensus shadow</h2><p>Documenti: {data['documents']} — candidati revisionati: {data['reviewed_candidates']} — in attesa: {data['pending']} — errori: {len(data['errors'])}. Modello statico: le classificazioni storiche utilizzabili sono riutilizzate; le non comparabili non producono consensus.</p>"
+            summary+="<table><thead><tr><th>Asset</th><th>Orizzonte</th><th>Comparatore</th><th>Mandato</th><th>Tipo</th><th>Positivi</th><th>Neutrali</th><th>Negativi</th><th>Voti</th><th>Conflitti</th><th>Esito</th></tr></thead><tbody>"+"".join(cells)+"</tbody></table>" if cells else "<p>Nessun voto comparabile disponibile.</p>"
             coverage=data.get("coverage", [])
             if len(coverage)!=len(roster) or {v["manager"] for v in coverage}!=set(roster):
                 raise ValueError("Copertura gestori incoerente")
-            panels=sections(roster,records,data.get("reviewed_views",[]),data["consensus"],coverage)
+            panels=sections(roster,records,data.get("active_views",[]),data["consensus"],coverage,data.get("reviewed_views",[]))
             today=datetime.now(ZoneInfo("Europe/Rome")).date()
             coverage_rows=[]
             for v in coverage:

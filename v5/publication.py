@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 
-SECTIONS={"sintesi","matrice","gestori","timeline","archivio","metodo"}
+SECTIONS={"sintesi","matrice","gestori","archivio","metodo"}
 class Structure(HTMLParser):
     def __init__(self): super().__init__();self.ids=set()
     def handle_starttag(self,tag,attrs):

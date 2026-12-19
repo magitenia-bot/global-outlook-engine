@@ -4,6 +4,7 @@ from datetime import datetime,timezone
 from plan import recorded_attempts
 from pathlib import Path
 from consensus import consensus
+from static_views import legacy_records, select_active
 from evidence import validate, validate_view
 from ingest import ingest
 def run(db_path, directory):
@@ -23,6 +24,7 @@ def run(db_path, directory):
         db.execute("CREATE TABLE IF NOT EXISTS checks(manager TEXT PRIMARY KEY,checked_at TEXT NOT NULL,outcome TEXT NOT NULL)")
         checks={m: {"checked_at": t, "outcome": o} for m,t,o in db.execute("SELECT manager,checked_at,outcome FROM checks")}
         attempts=recorded_attempts(db,datetime.now(timezone.utc))
+        historical=[json.loads(p) for p, in db.execute("SELECT payload FROM legacy ORDER BY id")] if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='legacy'").fetchone() else []
     coverage=[dict(manager=m, **checks.get(m, {"checked_at": None, "outcome": "not_checked"}),last_attempt=attempts[m][0].isoformat() if m in attempts else None,attempt_outcome=attempts[m][1] if m in attempts else "not_attempted") for m in sorted(roster)]
     for stored_key,payload in stored:
         try:
@@ -59,7 +61,11 @@ def run(db_path, directory):
                                   explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})
-    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"reviewed_views":views,"legacy_included":False,"coverage":coverage}
+    legacy,archive_audit=legacy_records(historical,roster)
+    active,superseded=select_active([*legacy,*views])
+    return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,
+            "consensus":consensus(active),"reviewed_views":views,"active_views":active,"static_model":True,
+            "legacy_included":bool(legacy),"archive_audit":archive_audit,"superseded":superseded,"coverage":coverage}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--db",type=Path,required=True)
