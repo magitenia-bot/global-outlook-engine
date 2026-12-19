@@ -1,0 +1,124 @@
+{
+  "run_id": "50537418327-1",
+  "managers": [
+    {
+      "manager": "Pictet Asset Management",
+      "checked_at": "2026-12-19T20:43:18.749971+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:43:18.411492+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-19T20:43:18.688360+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-19T20:43:21.811166+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "resolved_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:43:18.749990+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "97555fa0d14cca85cef44f7ae73e1a48ea32c7e891c79ca02e9a81cb84c8a7f7",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "resolved_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:43:20.465450+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "ce125e4913ab97c21e2568f7490d99c161bd07522b61e1f199ae30f146f47bb7",
+          "bytes": 234356,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/it/it/insights",
+            "https://www.pimco.com/it/it/insights/active-vs-passive-why-fixed-income-and-equities-tell-different-stories",
+            "https://www.pimco.com/it/it/insights/chairman-warshs-jackson-hole-speech-emphasizes-price-stability",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/it/it/insights/europes-quiet-convergence",
+            "https://www.pimco.com/it/it/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/it/it/insights/how-a-k-shaped-economy-affects-opportunities-in-asset-based-finance",
+            "https://www.pimco.com/it/it/insights/old-fashioned-bond-math-for-a-new-fashioned-fed",
+            "https://www.pimco.com/it/it/insights/tariffs-technology-and-transition",
+            "https://www.pimco.com/it/it/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/it/it/insights/welcome-back-balanced-portfolio",
+            "https://www.pimco.com/it/it/insights/whats-pushing-long-term-bond-yields-higher",
+            "https://www.pimco.com/it/it/investment-strategies/emerging-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2026-12-19T20:43:22.379897+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:43:21.811186+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "929ee2d1c8ddc4aabeebef8d0dd1e6fa7f5ca762c7d9b2b9e956db5b4d40e976",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/",
+            "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+            "https://www.fidelity.co.uk/markets-insights/markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/2022-revisited",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry"
+          ]
+        }
+      ]
+    }
+  ]
+}
