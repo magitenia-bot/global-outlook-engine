@@ -1,0 +1,150 @@
+{
+  "run_id": "50494943466-1",
+  "managers": [
+    {
+      "manager": "Capital Group",
+      "checked_at": "2026-12-19T13:47:49.426812+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "resolved_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:47:48.547323+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "df374d0d182a6c5da6858ae0a60ab9befce24684004afa286d7bef89bdfdfd01",
+          "bytes": 211560,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/institutional/insights.html",
+            "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
+            "https://www.capitalgroup.com/institutional/insights/podcast.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/white-papers.html",
+            "https://www.capitalgroup.com/institutional/investments/emerging-markets.html"
+          ]
+        },
+        {
+          "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "resolved_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:47:48.669677+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d639a072ded835390528d05e81eda1b96ef24d8e14189c56ddbcc35ee7fec6b8",
+          "bytes": 240496,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/content/dam/cgc/tenants/eacg/documents/insights/it/2026/q2/ii-2026-midyear-outlook.pdf",
+            "https://www.capitalgroup.com/identity/profile/view",
+            "https://www.capitalgroup.com/intermediaries/it/en/insights/articles/2026-midyear-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/a-wider-pitch-lessons-from-the-largest-football-world-cup-in-history.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/bond-outlook-strong-yields-offer-upside-as-risks-linger.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-ai-is-reshaping-us-equity-markets.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-the-iran-war-changes-the-economic-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/looking-beyond-conflict-viewing-volatility-as-opportunity.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/macro-outlook-growth-hinges-on-iran-war-ai-rollout.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-3-themes-for-the-second-half-of-2026.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/top-esg-investment-themes-and-more.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-could-japan-learn-from-capital-allocation-across-asia.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/capital-learning.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/equity.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/esg.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/markets-economy.html"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity Investments",
+      "checked_at": "2026-12-19T13:47:49.744680+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "resolved_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:47:49.426830+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "eb4edb67a28257d0d25e8a4e0b8cc7f7e0e9c37231fd470b6fb28f0ce9dc7cd4",
+          "bytes": 134260,
+          "truncated": false,
+          "candidate_urls": [
+            "https://institutional.fidelity.com/advisors/insights",
+            "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
+            "https://institutional.fidelity.com/advisors/insights/series",
+            "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/spotlights",
+            "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
+            "https://institutional.fidelity.com/advisors/insights/topics",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/webinars",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9883196&renditionType=PDF",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9889110&renditionType=pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "M&G Investments",
+      "checked_at": "2026-12-19T13:47:50.152438+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "resolved_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-19T13:47:49.744698+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "99d6291c9105616c0e3e256cc277c26b760f710bd3e4beb3af3c8de162228588",
+          "bytes": 390581,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.mandg.com/adviser/about/weekly-market-updates",
+            "https://www.mandg.com/adviser/services/insights",
+            "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+            "https://www.mandg.com/adviser/services/insights/on-demand-events",
+            "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+            "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}
