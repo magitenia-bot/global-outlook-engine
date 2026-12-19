@@ -1,5 +1,5 @@
 """Static current-view dashboard using the existing canonical CSS."""
-import html,json
+import html,json,re
 from pathlib import Path
 from collections import defaultdict, Counter
 from datetime import datetime
@@ -10,6 +10,23 @@ from assessment import classify, overview
 
 def esc(value):
     return html.escape(str(value if value is not None else "n.d."), quote=True)
+
+# Highlight only the exact terms present in the source text; escape before inserting markup.
+# Never alter the original evidence or infer a new stance from a keyword.
+KEYWORDS=re.compile(r"\b(?:crescita(?: economica)?|growth|inflazion[ei]|inflation|disinflazione|tassi(?: di interesse)?|interest rates?|rendiment[io]|yields?|duration|durata finanziaria|spread|credit[oi]|investment grade|high yield|debito emergente|utili|earnings|valutazioni|valuations|fondamentali|liquidit[àa]|volatilit[àa]|volatility|rischi?[oa]?|risk|recessione|recession|rallentamento|diversificazione|coperture|dollaro|dollar|euro|oro|gold|petrolio|oil|Brent|azionario(?: globale| USA| Europa| emergenti)?|azioni|equities|obbligazionario|obbligazioni|bonds|governativi(?: USA| Euro)?|Treasury|Bund|Fed|BCE|ECB|banche centrali|central banks|AI|intelligenza artificiale|sovrappeso|overweight|sottopeso|underweight|neutrale|neutralità|favorevole|prudenza|prudente|costruttiv[oa]|selettiv[oa]|convergenza|divergenze|discordanti|eterogeneo|copertura insufficiente|non comparabile|consensus comparabile)\b",re.IGNORECASE)
+def highlight(value):
+    text=str(value if value is not None else "n.d.")
+    chunks=[];start=0
+    for m in KEYWORDS.finditer(text):
+        chunks.append(esc(text[start:m.start()]))
+        chunks.append("<strong>"+esc(m.group())+"</strong>")
+        start=m.end()
+    chunks.append(esc(text[start:]))
+    return "".join(chunks)
+
+def judgment_badge(signal, label):
+    css={"positive":"up","negative":"down","neutral":"flat","mixed":"mixed","missing":"mixed"}.get(signal,"mixed")
+    return '<span class="go-pill '+css+'" data-judgment="'+esc(signal)+'">'+esc(label)+'</span>'
 
 def source(url):
     try:
@@ -84,7 +101,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
             chosen=next(((m,v) for m,v in examples if v["stance"]==stance),None)
             if chosen:evidence.append(chosen)
         profiles.append(dict(asset=asset,counts=c,judgment=judgment,signal=signal,evidence=evidence))
-        motivation=''.join('<li><b>'+esc(m)+'</b> '+badge(v["stance"])+' · '+esc(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in examples[:3])
+        motivation=''.join('<li><b>'+esc(m)+'</b> '+badge(v["stance"])+' · '+highlight(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in examples[:3])
         chart_rows.append('<div class="mx-chart-row"><span>'+esc(asset)+'</span><div class="mx-bar" role="img" aria-label="'+esc(', '.join(str(c[k])+' '+k for k in ("positive","neutral","negative","mixed","missing")))+'">'+''.join(f'<i style="width:{100*c[k]/max(len(roster),1):.2f}%;background:{color}"></i>' for k,color in (("positive","#33856a"),("neutral","#d7a852"),("negative","#bc6870"),("mixed","#8da5b6"),("missing","#dfe6eb")))+'</div><b>'+str(c["positive"]+c["neutral"]+c["negative"]+c["mixed"])+'/'+str(len(roster))+' case con orientamento</b></div>')
         descriptive.append(row(esc(asset),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
     executive+='<h3>Orientamenti riportati — una casa per asset</h3><p>Conteggio descrittivo, non consensus: i giudizi con mandati e orizzonti diversi restano distinti nella matrice; case discordanti sono conteggiate a parte, senza neutralità implicita.</p>'+table(["Asset class","Positive","Neutrali","Negative","Discordanti","n.d.","Evidenze"],descriptive)
@@ -93,11 +110,15 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     for p in profiles:
         c=p["counts"]
         n=sum(c[k] for k in ("positive","neutral","negative","mixed"))
-        reasons="".join('<li><strong>'+esc(m)+'</strong> · '+badge(v["stance"])+' · '+esc(v["publication_date"])+' · '+esc(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in p["evidence"])
+        reasons="".join('<li><strong>'+esc(m)+'</strong> · '+badge(v["stance"])+' · '+esc(v["publication_date"])+' · '+highlight(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in p["evidence"])
         coverage_note=f'{n}/{len(roster)} case · {c["positive"]} positive, {c["neutral"]} neutrali, {c["negative"]} negative, {c["mixed"]} discordanti'
-        assessment_rows.append(row(esc(p["asset"]),'<b>'+esc(p["judgment"])+'</b><small>'+esc(coverage_note)+'</small>',
-            '<details><summary>Motivazioni documentate</summary><ul>'+reasons+'</ul></details>' if reasons else "n.d."))
-    editorial='<div class="thesis" id="valutazione"><h3>La mia valutazione complessiva</h3><p><strong>'+esc(overall)+'</strong></p>'+''.join('<p>'+esc(s)+'</p>' for s in notes)+'</div><h3>Valutazione per asset class</h3><p>Le motivazioni sono estratte dalle view attive rappresentative, non aggiunte come nuovi fatti. Per il quadro completo consultare le schede delle case.</p>'+table(["Asset class","Giudizio e copertura","Motivazioni delle case"],assessment_rows)
+        assessment_rows.append(row('<strong>'+esc(p["asset"])+'</strong>',judgment_badge(p["signal"],p["judgment"])+'<p><strong>'+str(n)+'/'+str(len(roster))+'</strong> case con indicazioni</p><small>'+esc(coverage_note.partition(" · ")[2])+'</small>',
+            '<ul class="analytical-reasons">'+reasons+'</ul>' if reasons else '<span class="go-nd">Nessuna motivazione direzionale disponibile</span>'))
+    signals=Counter(p["signal"] for p in profiles)
+    signal_labels=(("positive","Favorevoli"),("negative","Prudenti"),("neutral","Neutralità esplicita"),("mixed","Eterogenee"),("missing","Copertura insufficiente"))
+    signal_summary='<div class="go-legend">'+''.join(judgment_badge(k,str(signals[k])+" "+label) for k,label in signal_labels)+'</div>'
+    assessment_legend='<div class="go-legend">'+''.join(judgment_badge(k,label) for k,label in signal_labels)+'</div>'
+    editorial='<div class="thesis" id="valutazione"><h3>La mia valutazione complessiva</h3><p><strong>'+esc(overall)+'</strong></p>'+signal_summary+''.join('<p>'+highlight(s)+'</p>' for s in notes)+'</div><h3>Valutazione per asset class</h3><p><strong>Semafori descrittivi:</strong> prevalenza assoluta su almeno tre case; grigio = quadro eterogeneo o copertura insufficiente, non neutralità. Le motivazioni rappresentano giudizi attribuiti alle case, non un nuovo consensus.</p>'+assessment_legend+table(["Asset class","Giudizio e copertura","Motivazioni documentate delle case"],assessment_rows)
     chart='<div class="mx-chart"><h3>Distribuzione descrittiva per asset class</h3><div class="go-legend"><span class="go-pill up">Positiva</span><span class="go-pill flat">Neutrale</span><span class="go-pill down">Negativa</span><span class="go-pill mixed">Discordanti</span><span>Grigio chiaro: n.d.</span></div>'+''.join(chart_rows)+'</div>'
     matrix_rows=[]
     for m in roster:
@@ -111,8 +132,9 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     cards=[]
     for m in sorted(roster,key=lambda m:(max((v["publication_date"] for v in by_manager[m]),default=""),m),reverse=True):
         vs=sorted(by_manager[m],key=lambda v:v["publication_date"],reverse=True)
-        items=''.join('<li><b>'+esc(v["asset"])+'</b> · '+detail(v)+'<p>'+esc(v["evidence"])+'</p></li>' for v in vs)
-        flags=''.join('<span class="go-card-flag">'+badge(v["stance"])+' <small>'+esc(v["publication_date"])+'</small></span>' for v in vs[:4])
+        items=''.join('<li><strong>'+esc(v["asset"])+'</strong> · '+detail(v)+'<p><strong>Motivazione:</strong> '+highlight(v["evidence"])+'</p></li>' for v in vs)
+        house_counts=Counter(v["stance"] for v in vs)
+        flags=''.join('<span class="go-card-flag">'+badge(k)+' <strong>'+str(house_counts[k])+'</strong> <small>'+esc(max(v["publication_date"] for v in vs if v["stance"]==k))+'</small></span>' for k in ("positive","neutral","negative") if house_counts[k])
         cards.append('<details class="go-card"><summary>'+logo(m)+'<span class="go-card-title"><strong>'+esc(m)+'</strong><span>'+str(len(vs))+' osservazioni attive · '+esc(vs[0]["publication_date"] if vs else "n.d.")+'</span></span><span class="go-card-expand" aria-hidden="true"></span><span class="go-card-flags">'+flags+'</span></summary><div class="go-card-body">'+('<ul>'+items+'</ul>' if vs else '<p>Indicazioni disponibili: n.d.</p>')+'</div></details>')
     history=[]
     for record in records:
@@ -120,7 +142,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         r=record["fields"]
         history.append(row(esc(r["id"]),esc(r["manager"]),esc(r["date"]),esc(r["asset"]),badge(r["stance"]),esc(r["evidence"]),source(r["url"])))
     for v in new_archive:
-        history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),esc(v["evidence"]),source(v["source_url"])))
+        history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),highlight(v["evidence"]),source(v["source_url"])))
     kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(sum(bool(v) for v in by_manager.values()),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
     return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
 <section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div>{editorial}</section>
@@ -128,5 +150,5 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
 <section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2><p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
 <section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{chart}<h3>{executive.partition('<h3>')[2]}</section>
 <section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2><p>Solo consultazione manuale. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
-<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti.</p></section>
+<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti. I semafori verdi indicano prevalenza favorevole, rossi prudente, gialli neutralità esplicita, grigi dissenso o copertura insufficiente. Nelle schede i semafori riportano il numero di osservazioni per giudizio, non voti comparabili.</p></section>
 <script>document.querySelector('#archive-search').addEventListener('input',function(){{const q=this.value.trim().toLocaleLowerCase('it');document.querySelectorAll('#archivio tbody tr').forEach(r=>{{r.hidden=!r.textContent.toLocaleLowerCase('it').includes(q)}});}});</script>'''

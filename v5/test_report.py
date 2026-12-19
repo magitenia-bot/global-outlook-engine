@@ -49,3 +49,16 @@ class ReportTest(unittest.TestCase):
         self.assertIn("16 classi",text)
         self.assertIn("Copertura insufficiente",text)
         self.assertNotIn("Orientamento favorevole",text)
+
+    def test_analytic_highlighting_and_signal_separation(self):
+        from report_sections import highlight, judgment_badge
+        self.assertEqual(highlight("Inflazione < rischio & crescita"), "<strong>Inflazione</strong> &lt; <strong>rischio</strong> &amp; <strong>crescita</strong>")
+        self.assertIn('data-judgment="missing"',judgment_badge("missing","Copertura insufficiente"))
+        self.assertIn('data-judgment="mixed"',judgment_badge("mixed","Quadro eterogeneo"))
+        self.assertIn('go-pill flat',judgment_badge("neutral","Neutralità esplicita"))
+        self.assertIn('go-pill up',judgment_badge("positive","Orientamento favorevole"))
+        self.assertIn('go-pill down',judgment_badge("negative","Orientamento prudente"))
+        text=sections(["A","B","C"],[],[],[],[])
+        self.assertIn('data-judgment="missing"',text)
+        self.assertIn('16 Copertura insufficiente',text)
+        self.assertIn('Semafori descrittivi',text)
