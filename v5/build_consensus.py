@@ -40,7 +40,11 @@ def run(db_path, directory):
                 if v.get("semantic_review")!="distinct_verified" or not v.get("semantic_review_note"):
                     pending+=1
                     continue
-                views.append(dict(v,manager=doc["manager"],team=doc["team"],publication_date=doc["publication_date"],explicit_neutral=v.get("explicit_neutral") is True or v.get("evidence_validation",{}).get("explicit_neutral") is True))
+                # Only an explicitly recorded document mandate may fill a missing view mandate.
+                mandate = v.get("mandate") or doc.get("mandate")
+                if not isinstance(mandate, str) or not mandate.strip():
+                    mandate = None
+                views.append(dict(v,manager=doc["manager"],team=doc["team"],mandate=mandate,publication_date=doc["publication_date"],explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})
     return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,"consensus":consensus(views),"legacy_included":False,"coverage":coverage}
