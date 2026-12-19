@@ -2,8 +2,8 @@ import unittest
 from consensus import consensus
 class ConsensusTest(unittest.TestCase):
     def test_equal_votes(self):
-        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
-        out=consensus([v,v,dict(v,manager="B",stance="negative"),dict(v,manager="C",stance="neutral")])
+        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",mandate="global-multi-asset",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
+        out=consensus([v,v,dict(v,manager="B",team="Strategy",stance="negative"),dict(v,manager="C",stance="neutral")])
         self.assertEqual(out[0]["votes"],2)
         self.assertEqual(out[0]["balance"],0)
     def test_conflict(self):
@@ -55,3 +55,8 @@ class ConsensusTest(unittest.TestCase):
             self.assertEqual(out["pending"],2)
             self.assertEqual(len(out["errors"]),1)
             self.assertEqual(run(db,root),out)
+
+    def test_unclassified_and_distinct_mandates_are_isolated(self):
+        v=dict(manager="A",asset="Equity",horizon="12m",team="CIO",publication_date="2026-12-16",stance="positive",semantic_review="distinct_verified")
+        self.assertEqual(len(consensus([v,dict(v,manager="B")])),2)
+        self.assertEqual(len(consensus([dict(v,mandate="USD"),dict(v,mandate="EUR")])),2)
