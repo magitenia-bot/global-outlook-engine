@@ -50,18 +50,14 @@ jobs:
       - name: Validate exact HTML edition
         run: python v5/publication.py prepare --report shadow-report.html --consensus shadow-consensus.json --destination v5/shadow_site --edition "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-manifest.json
       - name: Stage and verify isolated shadow edition
-        if: vars.SHADOW_RENDER_BASE_URL != ''
         env:
-          SHADOW_RENDER_BASE_URL: ${{ vars.SHADOW_RENDER_BASE_URL }}
+          SHADOW_RENDER_BASE_URL: ${{ vars.SHADOW_RENDER_BASE_URL || 'https://global-outlook-v5-shadow.onrender.com' }}
         run: |
           git add "v5/shadow_site/editions/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.html"
           git commit -m "shadow: immutable report ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git pull --rebase origin global-outlook-5-rebuild
           git push origin HEAD:refs/heads/global-outlook-5-rebuild
           python v5/publication.py verify --base "$SHADOW_RENDER_BASE_URL" --manifest shadow-manifest.json > shadow-publication.json
-      - name: Record missing shadow endpoint honestly
-        if: vars.SHADOW_RENDER_BASE_URL == ''
-        run: printf '{"status":"not_configured","acceptance":false}\n' > shadow-publication.json
       - uses: actions/cache/save@v4
         with:
           path: shadow.sqlite
