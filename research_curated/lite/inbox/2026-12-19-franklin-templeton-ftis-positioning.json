@@ -1,0 +1,43 @@
+{
+  "manager": "Franklin Templeton",
+  "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+  "publication_date": "2026-12-01",
+  "team": "Franklin Templeton Investment Solutions",
+  "mandate": "multi-asset dynamic positioning",
+  "document_title": "Timely Investment Positioning from FTIS",
+  "views": [
+    {
+      "asset": "Global Equity",
+      "stance": "positive",
+      "evidence": "Equities: Slightly bullish positioning, shifting more bearish.",
+      "horizon": "6-12 months",
+      "view_kind": "directional",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+        "locator": "Timely Investment Positioning Heading — December 1, 2026",
+        "source_excerpt": "Equities: Slightly bullish positioning, shifting more bearish.",
+        "review_note": "Explicit FTIS positioning; broad asset class, not regional or duration-specific."
+      }
+    },
+    {
+      "asset": "Global Fixed Income",
+      "stance": "negative",
+      "evidence": "Fixed Income: Slightly bearish positioning, with no change.",
+      "horizon": "6-12 months",
+      "view_kind": "directional",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.franklintempleton.com/investments/model-portfolios/insights-and-advisor-resources",
+        "locator": "Timely Investment Positioning Heading — December 1, 2026",
+        "source_excerpt": "Fixed Income: Slightly bearish positioning, with no change.",
+        "review_note": "Explicit FTIS positioning; broad asset class, not regional or duration-specific."
+      }
+    }
+  ],
+  "checked_at": "2026-12-19T17:04:34+01:00",
+  "full_document_read": false,
+  "outcome": "validated"
+}
