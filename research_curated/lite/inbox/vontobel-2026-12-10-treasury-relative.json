@@ -1,0 +1,33 @@
+{
+  "manager": "Vontobel Asset Management",
+  "source_url": "https://am.vontobel.com/en/insights/curtain-up-on-the-final-act",
+  "publication_date": "2026-12-10",
+  "team": "Fixed Income Boutique",
+  "document_title": "Curtain up on the final act",
+  "checked_at": "2026-12-19T14:47:28+01:00",
+  "full_document_read": false,
+  "outcome": "validated",
+  "scope_note": "Lettura della sezione sul Tesoro americano. Fonte ufficiale distinta da storico e inbox; giudizio del team Fixed Income Boutique.",
+  "views": [
+    {
+      "asset": "Treasury USA 2 anni",
+      "stance": "positive",
+      "horizon": "Fine 2027",
+      "view_kind": "relative",
+      "comparator": "Treasury USA a scadenze più lunghe",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Treasury 2 anni vs scadenze più lunghe",
+      "frequency": "Trimestrale",
+      "evidence": "Il team prevede che i Treasury a 2 anni possano sovraperformare le scadenze più lunghe verso la fase finale del 2027, con esaurimento del ciclo dei rialzi.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://am.vontobel.com/en/insights/curtain-up-on-the-final-act",
+        "locator": "Key takeaways; US Federal Reserve",
+        "source_excerpt": "2-year Treasuries may outperform longer-dated maturities",
+        "review_note": "Preferenza relativa esplicita, non previsione assoluta né sovrappeso. Non duplicata con la strategia di irripidimento della curva."
+      }
+    }
+  ]
+}

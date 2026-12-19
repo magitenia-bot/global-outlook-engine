@@ -29,3 +29,18 @@ class ResearchTest(unittest.TestCase):
             self.assertEqual([x["manager"] for x in q],["B","A"])
             self.assertIsNone(q[1]["last_check"])
             self.assertEqual(q[1]["attempt_outcome"],"candidate_review_required")
+
+    def test_failed_urls_are_isolated_across_runs(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); db=root/"test.sqlite"
+            with sqlite3.connect(db) as c:
+                c.execute("CREATE TABLE roster(manager TEXT PRIMARY KEY,days INTEGER)")
+                c.execute("INSERT INTO roster VALUES ('A',1)")
+            (root/"sources.csv").write_text("institution_name,source_url,status,priority\nA,https://example.com/old,active,1\n")
+            def failed(url): raise TimeoutError("fixture")
+            self.assertEqual(scan(root,db,"first",1,failed)["managers"][0]["outcome"],"research_failed")
+            self.assertEqual(scan(root,db,"second",1,failed)["managers"],[])
+            (root/"v5/research_sources.json").write_text(json.dumps({"A":["https://example.com/new"]}))
+            def fetched(url): return b"document",url,"text/html",False
+            receipt=scan(root,db,"third",1,fetched)
+            self.assertEqual(receipt["managers"][0]["sources"][0]["url"],"https://example.com/new")

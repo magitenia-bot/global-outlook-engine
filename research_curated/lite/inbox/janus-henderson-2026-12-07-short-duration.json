@@ -1,0 +1,32 @@
+{
+  "manager": "Janus Henderson Investors",
+  "source_url": "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
+  "publication_date": "2026-12-07",
+  "team": "Global Short Duration & Liquidity Group",
+  "document_title": "Shorter-duration global bonds as a prescription for concentrated and volatile markets?",
+  "checked_at": "2026-12-19T14:47:28+01:00",
+  "full_document_read": false,
+  "outcome": "validated",
+  "scope_note": "Fonte ufficiale alternativa dopo i 404 registrati nella ricevuta 50494674880-1. Letta la sezione rilevante; documento assente in CSV e inbox. Valutazione del team, non posizione dell'intera casa.",
+  "views": [
+    {
+      "asset": "Duration obbligazionaria USA 1–3 anni",
+      "stance": "positive",
+      "horizon": "2027",
+      "view_kind": "directional",
+      "method": "Q",
+      "macro": "Obbligazionario",
+      "micro": "Duration USA 1–3 anni",
+      "frequency": "Outlook annuale",
+      "evidence": "Il team esprime una valutazione moderatamente favorevole sulla duration statunitense, in particolare sulle scadenze 1–3 anni, perché ritiene che il mercato sconti troppi rialzi.",
+      "evidence_validation": {
+        "verified": true,
+        "explicit_stance": true,
+        "source_url": "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
+        "locator": "The rise of fiscal dominance",
+        "source_excerpt": "moderately constructive on U.S. duration",
+        "review_note": "Giudizio qualitativo esplicito, non sovrappeso né peso percentuale. Il perimetro del team e il 2027 sono indicati nell'articolo."
+      }
+    }
+  ]
+}

@@ -20,7 +20,7 @@ class Links(HTMLParser):
             href=dict(attrs).get("href")
             if href:self.urls.append(href)
 
-def read_sources(path):
+def read_sources(path,extra=None):
     out={}
     with path.open(encoding="utf-8-sig",newline="") as stream:
         for r in csv.DictReader(stream):
@@ -28,6 +28,11 @@ def read_sources(path):
             u=r["source_url"]
             if r["status"]=="active" and urlsplit(u).scheme=="https" and urlsplit(u).hostname:
                 out.setdefault(m,{})[u]=r.get("priority","9")
+    if extra and extra.exists():
+        for m, urls in json.loads(extra.read_text(encoding="utf-8")).items():
+            for url in urls:
+                if urlsplit(url).scheme!="https" or not urlsplit(url).hostname: raise ValueError("Invalid source override")
+                out.setdefault(m,{})[url]="0"
     return {m:sorted(values,key=lambda u:(int(values[u]) if values[u].isdigit() else 9,u)) for m,values in out.items()}
 
 def fetch(url):
@@ -79,18 +84,27 @@ def store_receipt(db_path, receipt):
 
 def scan(root,db_path,run_id,limit=3,fetcher=fetch):
     state=root/"v5/research_runs"
+    blocked=set()
     for p in sorted(state.glob("*.json")):
-        store_receipt(db_path,json.loads(p.read_text(encoding="utf-8")))
+        previous=json.loads(p.read_text(encoding="utf-8"))
+        store_receipt(db_path,previous)
+        for manager in previous["managers"]:
+            for source in manager["sources"]:
+                if source["status"]=="research_failed" and len(source["attempts"])>=2:
+                    blocked.add((manager["manager"],source["url"]))
     receipt_path=state/(run_id+".json")
     if receipt_path.exists(): return json.loads(receipt_path.read_text(encoding="utf-8"))
-    sources=read_sources(root/"sources.csv")
+    sources=read_sources(root/"sources.csv",root/"v5/research_sources.json")
     with sqlite3.connect(db_path) as db:
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
     if not roster<=set(sources): raise ValueError("Missing source registry coverage: "+str(sorted(roster-set(sources))))
     receipt={"run_id":run_id,"managers":[]}
-    for r in plan(db_path,limit):
+    for r in plan(db_path,30):
+        if len(receipt["managers"])>=limit: break
         m=r["manager"]
-        results=[check(u,fetcher) for u in sources[m][:2]]
+        available=[u for u in sources[m] if (m,u) not in blocked]
+        if not available: continue
+        results=[check(u,fetcher) for u in available[:2]]
         outcome="candidate_review_required" if any(x["status"]=="candidate_review_required" for x in results) else "research_failed"
         receipt["managers"].append({"manager":m,"checked_at":datetime.now(timezone.utc).isoformat(),"outcome":outcome,"sources":results})
     state.mkdir(parents=True,exist_ok=True)
