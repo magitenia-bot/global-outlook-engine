@@ -34,3 +34,18 @@ class ReportTest(unittest.TestCase):
         self.assertIn('archive-search',content)
         self.assertNotIn('id="daily-changes"',content)
         self.assertNotIn('id="edition-additions"',content)
+
+    def test_editorial_summary_respects_coverage_and_conflicts(self):
+        from assessment import classify, overview
+        from collections import Counter
+        self.assertEqual(classify(Counter(positive=2,missing=28))[1],"missing")
+        self.assertEqual(classify(Counter(positive=3,negative=2,mixed=1))[1],"mixed")
+        self.assertEqual(classify(Counter(positive=3,negative=1))[1],"positive")
+        self.assertEqual(classify(Counter(negative=3,neutral=1))[1],"negative")
+        self.assertEqual(classify(Counter(neutral=3))[1],"neutral")
+        text=sections(["A","B","C"],[],[],[],[])
+        self.assertIn('id="valutazione"',text)
+        self.assertIn("La mia valutazione complessiva",text)
+        self.assertIn("16 classi",text)
+        self.assertIn("Copertura insufficiente",text)
+        self.assertNotIn("Orientamento favorevole",text)

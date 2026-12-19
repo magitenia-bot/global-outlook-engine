@@ -6,6 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 from static_views import ASSETS, canonical, period
+from assessment import classify, overview
 
 def esc(value):
     return html.escape(str(value if value is not None else "n.d."), quote=True)
@@ -60,7 +61,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         except (ValueError,TypeError): freshness=""
         return badge(v["stance"])+' <small>'+esc(v["publication_date"]+freshness)+' · '+esc(label(v))+' · '+source(v["source_url"])+('</small> · conflitto non risolto' if v.get("active_conflict") else '</small>')+('<small> · storico curato</small>' if v.get("origin")=="legacy" else '')+('<small> · non comparabile</small>' if not v.get("comparable") else '')
     # One descriptive observation per house/asset, no double weighting. If scopes disagree, mark mixed.
-    descriptive=[]; chart_rows=[]
+    descriptive=[]; chart_rows=[]; profiles=[]
     for asset in ASSETS:
         c=Counter();examples=[]
         for m in roster:
@@ -75,10 +76,28 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
                 chosen=max(eligible,key=lambda v:v["publication_date"])
                 examples.append((m,chosen))
         examples.sort(key=lambda t:(t[1]["publication_date"],t[0]),reverse=True)
+        judgment,signal=classify(c)
+        # Representative evidence from every explicit stance, with dates and source.
+        # All eligible active views feed the distribution; only excerpted reasons are displayed.
+        evidence=[]
+        for stance in ("positive","negative","neutral"):
+            chosen=next(((m,v) for m,v in examples if v["stance"]==stance),None)
+            if chosen:evidence.append(chosen)
+        profiles.append(dict(asset=asset,counts=c,judgment=judgment,signal=signal,evidence=evidence))
         motivation=''.join('<li><b>'+esc(m)+'</b> '+badge(v["stance"])+' · '+esc(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in examples[:3])
         chart_rows.append('<div class="mx-chart-row"><span>'+esc(asset)+'</span><div class="mx-bar" role="img" aria-label="'+esc(', '.join(str(c[k])+' '+k for k in ("positive","neutral","negative","mixed","missing")))+'">'+''.join(f'<i style="width:{100*c[k]/max(len(roster),1):.2f}%;background:{color}"></i>' for k,color in (("positive","#33856a"),("neutral","#d7a852"),("negative","#bc6870"),("mixed","#8da5b6"),("missing","#dfe6eb")))+'</div><b>'+str(c["positive"]+c["neutral"]+c["negative"]+c["mixed"])+'/'+str(len(roster))+' case con orientamento</b></div>')
         descriptive.append(row(esc(asset),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
     executive+='<h3>Orientamenti riportati — una casa per asset</h3><p>Conteggio descrittivo, non consensus: i giudizi con mandati e orizzonti diversi restano distinti nella matrice; case discordanti sono conteggiate a parte, senza neutralità implicita.</p>'+table(["Asset class","Positive","Neutrali","Negative","Discordanti","n.d.","Evidenze"],descriptive)
+    overall,notes=overview(profiles,len(roster),len(valid_groups))
+    assessment_rows=[]
+    for p in profiles:
+        c=p["counts"]
+        n=sum(c[k] for k in ("positive","neutral","negative","mixed"))
+        reasons="".join('<li><strong>'+esc(m)+'</strong> · '+badge(v["stance"])+' · '+esc(v["publication_date"])+' · '+esc(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in p["evidence"])
+        coverage_note=f'{n}/{len(roster)} case · {c["positive"]} positive, {c["neutral"]} neutrali, {c["negative"]} negative, {c["mixed"]} discordanti'
+        assessment_rows.append(row(esc(p["asset"]),'<b>'+esc(p["judgment"])+'</b><small>'+esc(coverage_note)+'</small>',
+            '<details><summary>Motivazioni documentate</summary><ul>'+reasons+'</ul></details>' if reasons else "n.d."))
+    editorial='<div class="thesis" id="valutazione"><h3>La mia valutazione complessiva</h3><p><strong>'+esc(overall)+'</strong></p>'+''.join('<p>'+esc(s)+'</p>' for s in notes)+'</div><h3>Valutazione per asset class</h3><p>Le motivazioni sono estratte dalle view attive rappresentative, non aggiunte come nuovi fatti. Per il quadro completo consultare le schede delle case.</p>'+table(["Asset class","Giudizio e copertura","Motivazioni delle case"],assessment_rows)
     chart='<div class="mx-chart"><h3>Distribuzione descrittiva per asset class</h3><div class="go-legend"><span class="go-pill up">Positiva</span><span class="go-pill flat">Neutrale</span><span class="go-pill down">Negativa</span><span class="go-pill mixed">Discordanti</span><span>Grigio chiaro: n.d.</span></div>'+''.join(chart_rows)+'</div>'
     matrix_rows=[]
     for m in roster:
@@ -104,10 +123,10 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),esc(v["evidence"]),source(v["source_url"])))
     kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(sum(bool(v) for v in by_manager.values()),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
     return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
-<section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div></section>
+<section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div>{editorial}</section>
 <section id="gestori" class="section"><h2>Le 30 case di gestione</h2><p>Ultime indicazioni documentate; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
 <section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2><p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
 <section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{chart}<h3>{executive.partition('<h3>')[2]}</section>
 <section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2><p>Solo consultazione manuale. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
-<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita.</p></section>
+<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti.</p></section>
 <script>document.querySelector('#archive-search').addEventListener('input',function(){{const q=this.value.trim().toLocaleLowerCase('it');document.querySelectorAll('#archivio tbody tr').forEach(r=>{{r.hidden=!r.textContent.toLocaleLowerCase('it').includes(q)}});}});</script>'''
