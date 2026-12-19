@@ -1,0 +1,130 @@
+{
+  "run_id": "50508710012-1",
+  "managers": [
+    {
+      "manager": "Ninety One",
+      "checked_at": "2026-12-19T16:05:24.918114+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://ninetyone.com/en/insights/2026-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-19T16:05:24.718723+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-19T16:05:24.885898+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "checked_at": "2026-12-19T16:05:25.918978+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "resolved_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "attempts": [
+            {
+              "at": "2026-12-19T16:05:24.918132+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
+          "bytes": 42020,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
+            "https://www.nomura-am.co.jp/corporate/service/fund-review/",
+            "https://www.nomura-am.co.jp/market/",
+            "https://www.nomura-am.co.jp/market/area_africa.html",
+            "https://www.nomura-am.co.jp/market/area_asia.html",
+            "https://www.nomura-am.co.jp/market/area_eu.html",
+            "https://www.nomura-am.co.jp/market/area_japan.html",
+            "https://www.nomura-am.co.jp/market/area_southamerica.html",
+            "https://www.nomura-am.co.jp/market/area_us.html",
+            "https://www.nomura-am.co.jp/market/kawase.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/",
+            "https://www.nomura-am.co.jp/market/marketcomment/event/",
+            "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
+            "https://www.nomura-am.co.jp/market/marketcomment/report/",
+            "https://www.nomura-am.co.jp/market/reit.html",
+            "https://www.nomura-am.co.jp/market/report/",
+            "https://www.nomura-am.co.jp/market/weekly.php",
+            "https://www.nomura-am.co.jp/market/world.html",
+            "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "PGIM",
+      "checked_at": "2026-12-19T16:05:28.412665+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "resolved_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "attempts": [
+            {
+              "at": "2026-12-19T16:05:25.918996+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "resolved_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-19T16:05:26.664122+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "34cbed69bd7a441e0248d7df314b80572ce55b5a9a4490cc0a13963a5bfab9f9",
+          "bytes": 244520,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+            "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+            "https://www.pgim.com/us/en/individual/about-us/overview",
+            "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/allocating-to-commodities-for-long-run",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/expecting-unexpected-real-assets",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/guided-spending-rates-rethinking-safe-initial-withdrawal-rates",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk"
+          ]
+        }
+      ]
+    }
+  ]
+}
