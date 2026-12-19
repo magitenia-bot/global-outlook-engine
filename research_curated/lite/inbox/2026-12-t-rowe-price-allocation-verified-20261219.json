@@ -1,0 +1,23 @@
+{
+  "manager": "T. Rowe Price",
+  "source_url": "https://www.troweprice.com/financial-intermediary/nl/en/thinking/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+  "publication_date": "2026-12",
+  "team": "Matt Bance, Solutions Strategist",
+  "document_title": "Monthly Asset Allocation Update – December 2026",
+  "mandate": "multi-asset",
+  "checked_at": "2026-12-19T22:37:26.672Z",
+  "full_document_read": true,
+  "outcome": "new_view",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "evidence": "Nel posizionamento di fine anno il gestore dichiara una preferenza per le azioni, sostenuta da utili resilienti e investimenti nell'AI; si tratta di sovrappeso di portafoglio, non di previsione di rendimento.",
+      "horizon": "fine 2026",
+      "view_kind": "allocation",
+      "comparable": false,
+      "semantic_review": "distinct_verified",
+      "semantic_review_note": "Trascrizione pubblica del documento, sezione Transcript, dicembre 2026: sovrappeso esplicito delle azioni. Nessun benchmark identificato; solo fotografia descrittiva, non voto comparabile."
+    }
+  ]
+}
