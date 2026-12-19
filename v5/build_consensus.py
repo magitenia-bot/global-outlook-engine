@@ -1,5 +1,7 @@
 """Build shadow consensus from explicitly reviewed immutable documents."""
 import argparse,json,sqlite3
+from datetime import datetime,timezone
+from plan import recorded_attempts
 from pathlib import Path
 from consensus import consensus
 from evidence import validate, validate_view
@@ -20,7 +22,8 @@ def run(db_path, directory):
         stored=db.execute("SELECT hash,payload FROM documents ORDER BY hash").fetchall()
         db.execute("CREATE TABLE IF NOT EXISTS checks(manager TEXT PRIMARY KEY,checked_at TEXT NOT NULL,outcome TEXT NOT NULL)")
         checks={m: {"checked_at": t, "outcome": o} for m,t,o in db.execute("SELECT manager,checked_at,outcome FROM checks")}
-    coverage=[dict(manager=m, **checks.get(m, {"checked_at": None, "outcome": "not_checked"})) for m in sorted(roster)]
+        attempts=recorded_attempts(db,datetime.now(timezone.utc))
+    coverage=[dict(manager=m, **checks.get(m, {"checked_at": None, "outcome": "not_checked"}),last_attempt=attempts[m][0].isoformat() if m in attempts else None,attempt_outcome=attempts[m][1] if m in attempts else "not_attempted") for m in sorted(roster)]
     for stored_key,payload in stored:
         try:
             doc=json.loads(payload)

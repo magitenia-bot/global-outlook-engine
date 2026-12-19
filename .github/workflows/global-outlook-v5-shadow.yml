@@ -5,16 +5,20 @@ on:
     paths: ['v5/**', 'research_curated/lite/inbox/**', '.github/workflows/global-outlook-v5-shadow.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: global-outlook-v5-shadow
   cancel-in-progress: false
 jobs:
   qa:
+    if: github.ref == 'refs/heads/global-outlook-5-rebuild'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: global-outlook-5-rebuild
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -29,13 +33,41 @@ jobs:
             global-outlook-v5-shadow-db-
       - run: python v5/bootstrap.py --db shadow.sqlite
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
+      - name: Discover next sources and persist receipt
+        run: |
+          python v5/research.py --db shadow.sqlite --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
+          git config user.name "global-outlook-shadow[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          if ! git diff --cached --quiet; then
+            git commit -m "shadow: research receipt ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            git pull --rebase origin global-outlook-5-rebuild
+            git push origin HEAD:refs/heads/global-outlook-5-rebuild
+          fi
+      - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
       - run: python v5/report.py --output shadow-report.html --consensus shadow-consensus.json
       - run: python -c "import sqlite3; db=sqlite3.connect('shadow.sqlite'); assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'"
+      - name: Validate exact HTML edition
+        run: python v5/publication.py prepare --report shadow-report.html --consensus shadow-consensus.json --destination v5/shadow_site --edition "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-manifest.json
+      - name: Stage and verify isolated shadow edition
+        if: vars.SHADOW_RENDER_BASE_URL != ''
+        env:
+          SHADOW_RENDER_BASE_URL: ${{ vars.SHADOW_RENDER_BASE_URL }}
+        run: |
+          git add "v5/shadow_site/editions/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.html"
+          git commit -m "shadow: immutable report ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git pull --rebase origin global-outlook-5-rebuild
+          git push origin HEAD:refs/heads/global-outlook-5-rebuild
+          python v5/publication.py verify --base "$SHADOW_RENDER_BASE_URL" --manifest shadow-manifest.json > shadow-publication.json
+      - name: Record missing shadow endpoint honestly
+        if: vars.SHADOW_RENDER_BASE_URL == ''
+        run: printf '{"status":"not_configured","acceptance":false}\n' > shadow-publication.json
       - uses: actions/cache/save@v4
         with:
           path: shadow.sqlite
           key: global-outlook-v5-shadow-db-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: shadow-qa
           path: |
@@ -43,4 +75,7 @@ jobs:
             shadow-audit.json
             shadow-report.html
             shadow-consensus.json
+            shadow-research.json
+            shadow-manifest.json
+            shadow-publication.json
             shadow.sqlite

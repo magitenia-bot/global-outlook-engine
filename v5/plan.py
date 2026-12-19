@@ -37,6 +37,12 @@ def recorded_attempts(c, now):
                     result[m]=candidate
             except (ValueError,TypeError,AttributeError):
                 continue
+    if c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='research_attempts'").fetchone():
+        for key,m,checked,outcome in c.execute("SELECT run_id,manager,checked_at,outcome FROM research_attempts"):
+            stamp=aware(checked)
+            if stamp is None or stamp>now: continue
+            candidate=(stamp,key,outcome)
+            if m not in result or candidate[:2]>result[m][:2]: result[m]=candidate
     return {m:(v[0],v[2]) for m,v in result.items()}
 
 def plan(db, limit=15, now=None):
