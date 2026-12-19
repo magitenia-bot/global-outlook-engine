@@ -1,5 +1,6 @@
 """Static current-view dashboard using the existing canonical CSS."""
-import html
+import html,json
+from pathlib import Path
 from collections import defaultdict, Counter
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -17,10 +18,18 @@ def source(url):
         pass
     return "n.d."
 
+LAYOUT=json.loads((Path(__file__).with_name("layout_20261205.json")).read_text(encoding="utf-8"))
+GROUPS=("Azioni","Governativi","Credito e debito emergente","Valute e materie prime")
+GROUP_IDS=(0,0,0,0,1,1,1,1,2,2,2,2,2,3,3,3)
+def logo(manager):
+    src=LAYOUT["logos"].get(manager)
+    return '<span class="go-card-logo">'+(f'<img src="{esc(src)}" alt="Logo {esc(manager)}" width="136" height="44" loading="lazy">' if src else esc(manager))+'</span>'
+
 def badge(stance):
-    labels={"positive":"Positiva","negative":"Negativa","neutral":"Neutrale"}
+    labels={"positive":("up","Positiva"),"negative":("down","Negativa"),"neutral":("flat","Neutrale")}
     if stance not in labels: return '<span class="go-nd">n.d.</span>'
-    return '<span class="stance '+stance+'">'+labels[stance]+'</span>'
+    css,label=labels[stance]
+    return '<span class="go-pill '+css+'">'+label+'</span>'
 
 def table(headers, rows, css="tablewrap"):
     return '<div class="'+css+'"><table><thead><tr>'+''.join('<th>'+esc(x)+'</th>' for x in headers)+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
@@ -51,7 +60,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         except (ValueError,TypeError): freshness=""
         return badge(v["stance"])+' <small>'+esc(v["publication_date"]+freshness)+' · '+esc(label(v))+' · '+source(v["source_url"])+('</small> · conflitto non risolto' if v.get("active_conflict") else '</small>')+('<small> · storico curato</small>' if v.get("origin")=="legacy" else '')+('<small> · non comparabile</small>' if not v.get("comparable") else '')
     # One descriptive observation per house/asset, no double weighting. If scopes disagree, mark mixed.
-    descriptive=[]
+    descriptive=[]; chart_rows=[]
     for asset in ASSETS:
         c=Counter();examples=[]
         for m in roster:
@@ -67,21 +76,25 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
                 examples.append((m,chosen))
         examples.sort(key=lambda t:(t[1]["publication_date"],t[0]),reverse=True)
         motivation=''.join('<li><b>'+esc(m)+'</b> '+badge(v["stance"])+' · '+esc(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in examples[:3])
+        chart_rows.append('<div class="mx-chart-row"><span>'+esc(asset)+'</span><div class="mx-bar" role="img" aria-label="'+esc(', '.join(str(c[k])+' '+k for k in ("positive","neutral","negative","mixed","missing")))+'">'+''.join(f'<i style="width:{100*c[k]/max(len(roster),1):.2f}%;background:{color}"></i>' for k,color in (("positive","#33856a"),("neutral","#d7a852"),("negative","#bc6870"),("mixed","#8da5b6"),("missing","#dfe6eb")))+'</div><b>'+str(c["positive"]+c["neutral"]+c["negative"]+c["mixed"])+'/'+str(len(roster))+' case con orientamento</b></div>')
         descriptive.append(row(esc(asset),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
     executive+='<h3>Orientamenti riportati — una casa per asset</h3><p>Conteggio descrittivo, non consensus: i giudizi con mandati e orizzonti diversi restano distinti nella matrice; case discordanti sono conteggiate a parte, senza neutralità implicita.</p>'+table(["Asset class","Positive","Neutrali","Negative","Discordanti","n.d.","Evidenze"],descriptive)
+    chart='<div class="mx-chart"><h3>Distribuzione descrittiva per asset class</h3><div class="go-legend"><span class="go-pill up">Positiva</span><span class="go-pill flat">Neutrale</span><span class="go-pill down">Negativa</span><span class="go-pill mixed">Discordanti</span><span>Grigio chiaro: n.d.</span></div>'+''.join(chart_rows)+'</div>'
     matrix_rows=[]
     for m in roster:
         cells=[]
         for asset in ASSETS:
             items=sorted(by_asset[m,asset],key=lambda v:v["publication_date"],reverse=True)
             cells.append('<br>'.join(detail(v) for v in items) if items else '<span class="go-nd">n.d.</span>')
-        matrix_rows.append(row(esc(m),*cells))
-    matrix=table(["Gestore",*ASSETS],matrix_rows,"go-scroll")
+        matrix_rows.append('<tr data-go-manager="'+esc(m)+'"><th scope="row">'+esc(m)+'</th>'+''.join('<td data-go-group="'+str(g)+'">'+cell+'</td>' for g,cell in zip(GROUP_IDS,cells))+'</tr>')
+    group_opts='<option value="all">Tutte</option>'+''.join(f'<option value="{i}">{esc(g)}</option>' for i,g in enumerate(GROUPS))
+    matrix='<div class="go-legend"><span class="go-pill up">Positiva</span><span class="go-pill flat">Neutrale esplicita</span><span class="go-pill down">Negativa</span><span class="go-nd">n.d.</span></div><div class="go-controls" hidden><label>Cerca una casa<input type="search" id="go-matrix-search" placeholder="Es. Amundi"></label><label>Famiglia di asset<select id="go-matrix-group">'+group_opts+'</select></label><span id="go-matrix-count" role="status"></span></div><div class="go-scroll"><table class="mx-table go-grid"><thead><tr><th>Gestore</th>'+''.join('<th data-go-group="'+str(g)+'">'+esc(a)+'<small>'+esc(GROUPS[g])+'</small></th>' for g,a in zip(GROUP_IDS,ASSETS))+'</tr></thead><tbody>'+''.join(matrix_rows)+'</tbody></table></div><p id="go-matrix-empty" hidden>Nessun gestore corrispondente.</p>'+LAYOUT["matrix_script"]
     cards=[]
     for m in sorted(roster,key=lambda m:(max((v["publication_date"] for v in by_manager[m]),default=""),m),reverse=True):
         vs=sorted(by_manager[m],key=lambda v:v["publication_date"],reverse=True)
         items=''.join('<li><b>'+esc(v["asset"])+'</b> · '+detail(v)+'<p>'+esc(v["evidence"])+'</p></li>' for v in vs)
-        cards.append('<details class="go-card"><summary><strong>'+esc(m)+'</strong><span>'+str(len(vs))+' osservazioni attive</span></summary><div class="go-card-body">'+('<ul>'+items+'</ul>' if vs else '<p>Indicazioni disponibili: n.d.</p>')+'</div></details>')
+        flags=''.join('<span class="go-card-flag">'+badge(v["stance"])+' <small>'+esc(v["publication_date"])+'</small></span>' for v in vs[:4])
+        cards.append('<details class="go-card"><summary>'+logo(m)+'<span class="go-card-title"><strong>'+esc(m)+'</strong><span>'+str(len(vs))+' osservazioni attive · '+esc(vs[0]["publication_date"] if vs else "n.d.")+'</span></span><span class="go-card-expand" aria-hidden="true"></span><span class="go-card-flags">'+flags+'</span></summary><div class="go-card-body">'+('<ul>'+items+'</ul>' if vs else '<p>Indicazioni disponibili: n.d.</p>')+'</div></details>')
     history=[]
     for record in records:
         if record["quarantined"]: continue
@@ -89,9 +102,12 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         history.append(row(esc(r["id"]),esc(r["manager"]),esc(r["date"]),esc(r["asset"]),badge(r["stance"]),esc(r["evidence"]),source(r["url"])))
     for v in new_archive:
         history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),esc(v["evidence"]),source(v["source_url"])))
-    return f'''<nav class="section-nav"><a href="#sintesi">Sintesi</a><a href="#matrice">Matrice</a><a href="#gestori">30 gestori</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
-<section id="sintesi" class="section"><h2>Fotografia strategica attuale</h2>{executive}</section>
-<section id="matrice" class="mx-section"><h2>Matrice statica 30 × 16</h2><p>Ultima osservazione disponibile per ambito comparabile, con data e fonte. Nessuna variazione storica; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
-<section id="gestori" class="section"><h2>30 gestori — view attive</h2><div class="go-cards">{''.join(cards)}</div></section>
-<section id="archivio" class="section"><h2>Archivio per consultazione manuale</h2><p>Lo storico rimane conservato, comprese le anomalie in quarantena. Non si elaborano confronti, variazioni o momentum.</p><details><summary>Apri registro storico e documenti ammessi</summary>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
-<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. La riclassificazione automatica della direzione è vietata; le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti. Le informazioni non comparabili sono indicate separatamente; non vengono inventati giorni o neutralità. Nessuna modifica alla produzione.</p></section>'''
+    kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(len(by_manager),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
+    return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
+<section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div></section>
+<section id="gestori" class="section"><h2>Le 30 case di gestione</h2><p>Ultime indicazioni documentate; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
+<section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2><p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
+<section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{chart}<h3>{executive.partition('<h3>')[2]}</section>
+<section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2><p>Solo consultazione manuale. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
+<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita.</p></section>
+<script>document.querySelector('#archive-search').addEventListener('input',function(){{const q=this.value.trim().toLocaleLowerCase('it');document.querySelectorAll('#archivio tbody tr').forEach(r=>{{r.hidden=!r.textContent.toLocaleLowerCase('it').includes(q)}});}});</script>'''

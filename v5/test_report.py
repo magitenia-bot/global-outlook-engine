@@ -18,3 +18,19 @@ class ReportTest(unittest.TestCase):
         self.assertIn("historical record",text)
         self.assertIn("verified observation",text)
         self.assertIn("n.d.",text)
+
+    def test_december5_presentation_contract(self):
+        from report_sections import LAYOUT
+        self.assertEqual(LAYOUT['source_commit'], 'ce85d459024e42d2d5d1026c6176d389c6702584')
+        roster=list(LAYOUT['logos'])
+        self.assertEqual(len(roster),30)
+        content=sections(roster,[],[],[],[])
+        self.assertEqual(content.count('<details class="go-card">'),30)
+        self.assertEqual(content.count('<img src="data:'),30)
+        self.assertEqual(content.count('<tr data-go-manager='),30)
+        for group in range(4):
+            self.assertIn(f'data-go-group="{group}"',content)
+        self.assertIn('go-matrix-search',content)
+        self.assertIn('archive-search',content)
+        self.assertNotIn('id="daily-changes"',content)
+        self.assertNotIn('id="edition-additions"',content)
