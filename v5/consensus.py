@@ -4,10 +4,13 @@ def consensus(views):
     groups=defaultdict(list)
     for v in views:
         if v.get("semantic_review")!="distinct_verified" or v.get("context_only"): continue
-        if not all(v.get(k) for k in ("manager","asset","horizon","team","publication_date","stance")): continue
+        if not all(v.get(k) for k in ("manager","asset","horizon","publication_date","stance")): continue
         if v["stance"] not in ("positive","neutral","negative"): continue
         if v["stance"]=="neutral" and v.get("explicit_neutral") is not True: continue
-        groups[(v["asset"],v["horizon"],v.get("comparator",""),v["team"],v["manager"])].append(v)
+        mandate=v.get("mandate")
+        # Unclassified legacy teams remain isolated; never infer a mandate.
+        scope=("mandate:"+mandate) if isinstance(mandate,str) and mandate.strip() else ("unclassified:"+v["manager"]+":"+v.get("team",""))
+        groups[(v["asset"],v["horizon"],v.get("comparator",""),scope,v["manager"])].append(v)
     buckets=defaultdict(Counter)
     conflicts=defaultdict(int)
     for (asset,horizon,comparator,team,manager),items in groups.items():
