@@ -1,0 +1,167 @@
+{
+  "run_id": "50537837697-1",
+  "managers": [
+    {
+      "manager": "BlackRock",
+      "checked_at": "2026-12-19T20:47:34.263087+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:47:32.953600+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "b2533245922ca424ade0cc1a68188d68a1f85ade9fc677701361b7cbfa4c0942",
+          "bytes": 163143,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/us/individual/insights",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
+            "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
+            "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
+            "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund"
+          ]
+        },
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:47:33.909372+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "283d24b17caef348c06534a4c9ef123bbf014fcfab5ce274c07174f509d43d05",
+          "bytes": 338126,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "checked_at": "2026-12-19T20:47:43.634417+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "resolved_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:47:34.263107+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "397bdfbaf41edd942272c5e21e9003b702f5d5dc04f1bbf321583975fefad3c5",
+          "bytes": 154742,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.allianzgi.com/en/capability-landing/private-markets",
+            "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+            "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+            "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+            "https://www.allianzgi.com/en/insights/sustainability-blog",
+            "https://www.allianzgi.com/en/insights/the-china-briefing",
+            "https://www.allianzgi.com/en/insights/the-india-briefing",
+            "https://www.allianzgi.com/en/insights/two-minute-tech",
+            "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing"
+          ]
+        },
+        {
+          "url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:47:36.085734+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+            },
+            {
+              "at": "2026-12-19T20:47:40.212032+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "checked_at": "2026-12-19T20:47:45.064661+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "resolved_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-19T20:47:43.634437+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "af7c0e7c1dacf46f1099071941c36061538f444fb82f277aa27646c401cd4977",
+          "bytes": 539034,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+            "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+            "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+            "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+            "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+            "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+            "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+            "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+            "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+            "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+            "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+            "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+            "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview"
+          ]
+        }
+      ]
+    }
+  ]
+}
