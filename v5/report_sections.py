@@ -144,11 +144,22 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     for v in new_archive:
         history.append(row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),highlight(v["evidence"]),source(v["source_url"])))
     kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(sum(bool(v) for v in by_manager.values()),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
-    return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
+    # Optional projection only: neither import nor rendering failures can stop the main edition.
+    try:
+        from sector_views import render as render_sectors
+        sectors=render_sectors(roster,views,esc=esc,highlight=highlight,source=source,
+                               badge=badge,judgment_badge=judgment_badge,table=table,row=row)
+    except Exception as exc:
+        import sys
+        print("Optional sector section unavailable: "+type(exc).__name__,file=sys.stderr)
+        sectors='<details class="archive" id="settori"><summary>Azionario — analisi settoriale</summary><p>Modulo temporaneamente non disponibile. Il report principale resta invariato.</p></details>'
+    return f'''<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#settori">Settori</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
 <section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div>{editorial}</section>
 <section id="gestori" class="section"><h2>Le 30 case di gestione</h2><p>Ultime indicazioni documentate; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
 <section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2><p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
 <section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{chart}<h3>{executive.partition('<h3>')[2]}</section>
+{sectors}
 <section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2><p>Solo consultazione manuale. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
 <section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti. I semafori verdi indicano prevalenza favorevole, rossi prudente, gialli neutralità esplicita, grigi dissenso o copertura insufficiente. Nelle schede i semafori riportano il numero di osservazioni per giudizio, non voti comparabili.</p></section>
 <script>document.querySelector('#archive-search').addEventListener('input',function(){{const q=this.value.trim().toLocaleLowerCase('it');document.querySelectorAll('#archivio tbody tr').forEach(r=>{{r.hidden=!r.textContent.toLocaleLowerCase('it').includes(q)}});}});</script>'''
+
