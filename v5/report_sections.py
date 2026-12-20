@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 from static_views import ASSETS, canonical, period
 from assessment import classify, overview
+from freshness import bar as freshness_bar, STYLE as FRESHNESS_STYLE
 
 def esc(value):
     return html.escape(str(value if value is not None else "n.d."), quote=True)
@@ -79,6 +80,9 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     by_manager=defaultdict(list)
     by_asset=defaultdict(list)
     today=datetime.now(ZoneInfo("Europe/Rome")).date()
+    def fresh(items, *, compact=False, label="Freschezza delle view"):
+        return freshness_bar((v.get("publication_date") for v in items),today,compact=compact,label=label)
+    all_fresh=fresh(views)
     for v in views:
         by_manager[v["manager"]].append(v)
         k=v.get("canonical_asset") or canonical(v)
@@ -86,6 +90,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
     # Ordered once; source data and the 30×16 taxonomy are unchanged.
     ordered_managers=sorted(roster,key=lambda m:(max((v["publication_date"] for v in by_manager.get(m,())),default=""),m),reverse=True)
     asset_recent={a:[v for m in roster for v in by_asset[m,a]] for a in ASSETS}
+    mapped_views=[v for a in ASSETS for v in asset_recent[a]]
     latest=recent_houses(views,3)
     latest_panel='<div class="thesis"><h3>Rilevazioni più recenti per casa</h3>'+(''.join('<p><strong>'+esc(v["manager"])+'</strong> · '+esc(v["publication_date"])+' · '+esc(v["asset"])+' · '+badge(v["stance"])+' · '+highlight(v["evidence"])+' · '+source(v["source_url"])+'</p>' for v in latest) if latest else '<p>n.d.</p>')+'<p><small>Ordine per data di pubblicazione registrata; nel mese senza giorno noto, la posizione non determina la cronologia effettiva. Non sono variazioni rispetto a edizioni precedenti.</small></p></div>'
     valid_groups=[g for g in groups if g.get("status")=="comparable_consensus"]
@@ -127,7 +132,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         profiles.append(dict(asset=asset,counts=c,judgment=judgment,signal=signal,evidence=sorted(evidence,key=lambda x:recency_key(x[1]),reverse=True)))
         motivation=''.join('<li><b>'+esc(m)+'</b> '+badge(v["stance"])+' · '+esc(v["publication_date"])+' · '+highlight(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in examples[:3])
         chart_rows.append('<div class="mx-chart-row"><span>'+esc(asset)+'</span><div class="mx-bar" role="img" aria-label="'+esc(', '.join(str(c[k])+' '+k for k in ("positive","neutral","negative","mixed","missing")))+'">'+''.join(f'<i style="width:{100*c[k]/max(len(roster),1):.2f}%;background:{color}"></i>' for k,color in (("positive","#33856a"),("neutral","#d7a852"),("negative","#bc6870"),("mixed","#8da5b6"),("missing","#dfe6eb")))+'</div><b>'+str(c["positive"]+c["neutral"]+c["negative"]+c["mixed"])+'/'+str(len(roster))+' case con orientamento'+recency_line(asset_recent[asset],1)+'</b></div>')
-        descriptive.append(row(esc(asset)+recency_line(asset_recent[asset]),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
+        descriptive.append(row(esc(asset)+recency_line(asset_recent[asset])+fresh(asset_recent[asset],compact=True),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
     executive+='<h3>Orientamenti riportati — una casa per asset</h3><p>Conteggio descrittivo, non consensus: i giudizi con mandati e orizzonti diversi restano distinti nella matrice; case discordanti sono conteggiate a parte, senza neutralità implicita.</p>'+table(["Asset class","Positive","Neutrali","Negative","Discordanti","n.d.","Evidenze"],descriptive)
     overall,notes=overview(profiles,len(roster),len(valid_groups))
     assessment_rows=[]
@@ -136,7 +141,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         n=sum(c[k] for k in ("positive","neutral","negative","mixed"))
         reasons="".join('<li><strong>'+esc(m)+'</strong> · '+badge(v["stance"])+' · '+esc(v["publication_date"])+' · '+highlight(v["evidence"])+' · '+source(v["source_url"])+'</li>' for m,v in p["evidence"])
         coverage_note=f'{n}/{len(roster)} case · {c["positive"]} positive, {c["neutral"]} neutrali, {c["negative"]} negative, {c["mixed"]} discordanti'
-        assessment_rows.append(row('<strong>'+esc(p["asset"])+'</strong>'+recency_line(asset_recent[p["asset"]]),judgment_badge(p["signal"],p["judgment"])+'<p><strong>'+str(n)+'/'+str(len(roster))+'</strong> case con indicazioni</p><small>'+esc(coverage_note.partition(" · ")[2])+'</small>',
+        assessment_rows.append(row('<strong>'+esc(p["asset"])+'</strong>'+recency_line(asset_recent[p["asset"]])+fresh(asset_recent[p["asset"]],compact=True),judgment_badge(p["signal"],p["judgment"])+'<p><strong>'+str(n)+'/'+str(len(roster))+'</strong> case con indicazioni</p><small>'+esc(coverage_note.partition(" · ")[2])+'</small>',
             '<ul class="analytical-reasons">'+reasons+'</ul>' if reasons else '<span class="go-nd">Nessuna motivazione direzionale disponibile</span>'))
     signals=Counter(p["signal"] for p in profiles)
     signal_labels=(("positive","Favorevoli"),("negative","Prudenti"),("neutral","Neutralità esplicita"),("mixed","Eterogenee"),("missing","Copertura insufficiente"))
@@ -159,7 +164,7 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         items=''.join('<li><strong>'+esc(v["asset"])+'</strong> · '+detail(v)+'<p><strong>Motivazione:</strong> '+highlight(v["evidence"])+'</p></li>' for v in vs)
         house_counts=Counter(v["stance"] for v in vs)
         flags=''.join('<span class="go-card-flag">'+badge(k)+' <strong>'+str(house_counts[k])+'</strong> <small>'+esc(max(v["publication_date"] for v in vs if v["stance"]==k))+'</small></span>' for k in ("positive","neutral","negative") if house_counts[k])
-        cards.append('<details class="go-card"><summary>'+logo(m)+'<span class="go-card-title"><strong>'+esc(m)+'</strong><span>'+str(len(vs))+' osservazioni attive · '+esc(vs[0]["publication_date"] if vs else "n.d.")+'</span></span><span class="go-card-expand" aria-hidden="true"></span><span class="go-card-flags">'+flags+'</span></summary><div class="go-card-body">'+('<ul>'+items+'</ul>' if vs else '<p>Indicazioni disponibili: n.d.</p>')+'</div></details>')
+        cards.append('<details class="go-card"><summary>'+logo(m)+'<span class="go-card-title"><strong>'+esc(m)+'</strong><span>'+str(len(vs))+' osservazioni attive · '+esc(vs[0]["publication_date"] if vs else "n.d.")+'</span></span><span class="go-card-expand" aria-hidden="true"></span><span class="go-card-flags">'+flags+'</span></summary><div class="go-card-body">'+fresh(vs,compact=True)+('<ul>'+items+'</ul>' if vs else '<p>Indicazioni disponibili: n.d.</p>')+'</div></details>')
     history=[]
     for record in records:
         if record["quarantined"]: continue
@@ -167,25 +172,27 @@ def sections(roster, records, views, groups, coverage, new_archive=()):
         history.append((r["date"],row(esc(r["id"]),esc(r["manager"]),esc(r["date"]),esc(r["asset"]),badge(r["stance"]),esc(r["evidence"]),source(r["url"]))))
     for v in new_archive:
         history.append((v["publication_date"],row(esc(v.get("document_hash","nuovo")[:12]),esc(v["manager"]),esc(v["publication_date"]),esc(v["asset"]),badge(v["stance"]),highlight(v["evidence"]),source(v["source_url"]))))
+    history_fresh=freshness_bar((d for d,_ in history),today,label="Età dei record storici (solo archivio)",unit="record")
     history=[html_row for _,html_row in sorted(history,key=lambda item:item[0] or "",reverse=True)]
     kpis='<div class="kpis">'+''.join(f'<div class="kpi"><b>{n}</b><span>{esc(label)}</span></div>' for n,label in ((len(views),"View attive"),(sum(bool(v) for v in by_manager.values()),"Case con view attive"),(len(roster),"Case monitorate"),(len(valid_groups),"Gruppi comparabili"),(len(history),"Archivio consultabile")))+'</div>'
     # Optional projection only: neither import nor rendering failures can stop the main edition.
     try:
         from sector_views import render as render_sectors
         sectors=render_sectors(roster,views,esc=esc,highlight=highlight,source=source,
-                               badge=badge,judgment_badge=judgment_badge,table=table,row=row,recency_line=recency_line)
+                               badge=badge,judgment_badge=judgment_badge,table=table,row=row,recency_line=recency_line,fresh=fresh)
     except Exception as exc:
         import sys
         print("Optional sector section unavailable: "+type(exc).__name__,file=sys.stderr)
-        sectors='<details class="archive" id="settori"><summary>Azionario — analisi settoriale</summary><p>Modulo temporaneamente non disponibile. Il report principale resta invariato.</p></details>'
-    return f'''{MATRIX_HEADER_STYLE}<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#settori">Settori</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
-<section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div>{latest_panel}{editorial}</section>
-<section id="gestori" class="section"><h2>Le 30 case di gestione</h2><p>Case ordinate dalla data di pubblicazione più recente; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
-<section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2><p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Case ordinate per ultima data registrata; intestazioni con l’ultima data per asset. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
-<section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{chart}<h3>{executive.partition('<h3>')[2]}</section>
+        sectors='<details class="archive" id="settori"><summary>Azionario — analisi settoriale</summary><p>Modulo temporaneamente non disponibile. Il report principale resta invariato.</p>'+fresh([],label="Freschezza settoriale non disponibile")+'</details>'
+    return f'''{MATRIX_HEADER_STYLE}{FRESHNESS_STYLE}<nav class="section-nav" aria-label="Indice"><a href="#sintesi">Sintesi</a><a href="#gestori">House Views</a><a href="#matrice">Matrice 30 × 16</a><a href="#lettura">Lettura trasversale</a><a href="#settori">Settori</a><a href="#archivio">Archivio</a><a href="#metodo">Metodo</a></nav>
+<section id="sintesi" class="section"><h2>Global Outlook — fotografia strategica attuale</h2>{all_fresh}{kpis}<div class="thesis">{executive.split('<h3>')[0]}</div>{latest_panel}{editorial}</section>
+<section id="gestori" class="section"><h2>Le 30 case di gestione</h2>{all_fresh}<p>Case ordinate dalla data di pubblicazione più recente; apri una scheda per visualizzare asset, data, fonte e motivazione.</p><div class="go-cards">{''.join(cards)}</div></section>
+<section id="matrice" class="mx-section"><h2>Matrice delle 30 case per asset class</h2>{fresh(mapped_views)}<p class="go-intro">Ultima osservazione disponibile per ambito comparabile, con data e fonte. Case ordinate per ultima data registrata; intestazioni con l’ultima data per asset. Quattro famiglie selezionabili; n.d. non significa neutralità. Le date mensili restano mensili.</p>{matrix}</section>
+<section id="lettura" class="section"><h2>Convergenze, divergenze e consensus</h2>{fresh(mapped_views)}{chart}<h3>{executive.partition('<h3>')[2]}</section>
 {sectors}
-<section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2><p>Solo consultazione manuale, in ordine di data registrata decrescente. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
-<section id="metodo" class="section"><h2>Metodo e limiti</h2><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti. I semafori verdi indicano prevalenza favorevole, rossi prudente, gialli neutralità esplicita, grigi dissenso o copertura insufficiente. Nelle schede i semafori riportano il numero di osservazioni per giudizio, non voti comparabili.</p></section>
+<section id="archivio" class="section"><h2>Archivio storico e copertura delle fonti</h2>{history_fresh}<p>Solo consultazione manuale, in ordine di data registrata decrescente. I record anomali restano esclusi; nessun confronto automatico con la storia.</p><details class="archive"><summary>Apri registro storico e documenti ammessi</summary><label>Cerca nell'archivio<input type="search" id="archive-search" placeholder="Gestore, asset, data"></label>{table(["ID","Gestore","Data","Asset","Stance storica","Evidenza","Fonte"],history)}</details></section>
+<section id="metodo" class="section"><h2>Metodo e limiti</h2>{all_fresh}<p><strong>Freschezza:</strong> giorni di calendario dalla pubblicazione alla data del report (Europe/Rome); percentuali sul numero di view incluse nel perimetro della sezione, non sui voti o sulle case. Date mensili assegnate solo se l’intervallo fino alla data del report ricade in una sola fascia; date mancanti, future o ambigue restano in data incerta. Colori della freschezza distinti dai semafori direzionali. Nessuna scadenza automatica o modifica del consensus.</p><p>Ultima view per casa, categoria, orizzonte, mandato e tipo. Solo gruppi con almeno tre gestori comparabili generano consensus. Le classificazioni storiche documentate sono riutilizzate senza rileggere i documenti; le informazioni non comparabili sono indicate separatamente. Nessuna variazione storica o neutralità inferita. La valutazione editoriale distingue prevalenza descrittiva (maggioranza assoluta delle case con indicazioni, almeno tre) da consenso comparabile; non attribuisce una direzione ai segmenti scarsamente coperti. I semafori verdi indicano prevalenza favorevole, rossi prudente, gialli neutralità esplicita, grigi dissenso o copertura insufficiente. Nelle schede i semafori riportano il numero di osservazioni per giudizio, non voti comparabili.</p></section>
 <script>document.querySelector('#archive-search').addEventListener('input',function(){{const q=this.value.trim().toLocaleLowerCase('it');document.querySelectorAll('#archivio tbody tr').forEach(r=>{{r.hidden=!r.textContent.toLocaleLowerCase('it').includes(q)}});}});</script>'''
+
 
 

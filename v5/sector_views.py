@@ -88,7 +88,7 @@ def project(roster, views):
                          selective=distribution(scopes["selective"])))
     return rows
 
-def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,recency_line):
+def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,recency_line,fresh):
     rows=project(roster,views)
     count=lambda c:sum(c[k] for k in ("positive","neutral","negative","mixed"))
     def stat(c):
@@ -109,7 +109,7 @@ def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,re
                 info=esc(v["publication_date"])+" · "+esc(v["sector_region"])+" · "+esc(v.get("horizon") or "orizzonte n.d.")+" · "+esc(v.get("mandate") or "mandato n.d.")
                 evidence.append('<li><strong>'+esc(v["manager"])+'</strong> · '+esc(label2)+' · '+badge(v["stance"])+' · '+esc(v["asset"])+' <small>'+info+' · '+source(v["source_url"])+'</small><p>'+highlight(v["evidence"])+'</p></li>')
         details='<details><summary>Motivazioni e fonti ('+str(len(evidence))+')</summary><ul>'+''.join(evidence)+'</ul></details>' if evidence else 'n.d.'
-        result.append(row('<strong>'+esc(p["sector"])+'</strong>'+recency_line([v for v,_ in observations]),
+        result.append(row('<strong>'+esc(p["sector"])+'</strong>'+recency_line([v for v,_ in observations])+fresh([v for v,_ in observations],compact=True),
              judgment_badge(signal,label)+'<p>'+esc(stat(c))+'</p>',
              judgment_badge(ssignal,slabel)+'<p>'+esc(stat(sub))+'</p>', details))
     n=sum(bool(p["scopes"]["sector"] or p["scopes"]["selective"] or p["scopes"]["relative"]) for p in rows)
@@ -119,5 +119,6 @@ def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,re
     if select_prudent: lead+=' Prudenza sui comparti selettivi: '+', '.join(select_prudent)+'.'
     if not any(classify(p["broad"])[1] in ("positive","negative","neutral") for p in rows):
         lead+=' La copertura non permette un giudizio direzionale prevalente sull’intero settore; non estendo alle componenti non citate le opportunità selettive.'
-    return '<details class="archive" id="settori"><summary>Azionario — analisi settoriale ('+str(n)+'/11)</summary><p><strong>Valutazione:</strong> '+highlight(lead)+'</p><p>Estrazione dalle sole view attive già documentate; nessuna ricerca aggiuntiva. Una casa per settore e ambito. I semafori descrittivi richiedono almeno tre case e maggioranza assoluta; non sono consensus. Le preferenze relative restano solo tra le evidenze. I comparti selettivi non sono voti sull’intero settore.</p>'+table(["Settore","Intero settore","Comparti / aree selettive","Motivazioni e fonti"],result)+'</details>'
+    return '<details class="archive" id="settori"><summary>Azionario — analisi settoriale ('+str(n)+'/11)</summary>'+fresh([v for p in rows for vs in p['scopes'].values() for v in vs])+'<p><strong>Valutazione:</strong> '+highlight(lead)+'</p><p>Estrazione dalle sole view attive già documentate; nessuna ricerca aggiuntiva. Una casa per settore e ambito. I semafori descrittivi richiedono almeno tre case e maggioranza assoluta; non sono consensus. Le preferenze relative restano solo tra le evidenze. I comparti selettivi non sono voti sull’intero settore.</p>'+table(["Settore","Intero settore","Comparti / aree selettive","Motivazioni e fonti"],result)+'</details>'
+
 
