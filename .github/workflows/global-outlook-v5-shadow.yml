@@ -45,7 +45,14 @@ jobs:
             git push origin HEAD:refs/heads/global-outlook-5-rebuild
           fi
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
-      - run: python v5/report.py --output shadow-report.html --consensus shadow-consensus.json
+      - name: Render with the previous official view baseline
+        run: |
+          baseline="$(mktemp)"
+          if git fetch --no-tags origin refs/heads/main; then
+            git show FETCH_HEAD:research_curated/latest_report_baseline.json > "$baseline" || : > "$baseline"
+          fi
+          python v5/report.py --output shadow-report.html --consensus shadow-consensus.json --previous-baseline "$baseline"
+          rm -f "$baseline"
       - run: python -c "import sqlite3; db=sqlite3.connect('shadow.sqlite'); assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'"
       - name: Validate exact HTML edition
         run: python v5/publication.py prepare --report shadow-report.html --consensus shadow-consensus.json --destination v5/shadow_site --edition "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-manifest.json
