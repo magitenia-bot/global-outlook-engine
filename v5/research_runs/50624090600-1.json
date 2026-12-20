@@ -1,0 +1,168 @@
+{
+  "run_id": "50624090600-1",
+  "managers": [
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "checked_at": "2026-12-20T12:18:25.932264+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "resolved_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-20T12:18:25.571726+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "7e721f04988a888b41492908ce083a9ab35f002b1cc78dbfb6fc9f54ee993115",
+          "bytes": 301069,
+          "truncated": false,
+          "candidate_urls": [
+            "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/capitalizing-on-prime-money-market-funds/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/"
+          ]
+        },
+        {
+          "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "resolved_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "attempts": [
+            {
+              "at": "2026-12-20T12:18:25.838792+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
+          "bytes": 139448,
+          "truncated": false,
+          "candidate_urls": [
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/esg-resources-for-liquidity-investors/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-investing-in-asia/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/artificial-intelligence/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/oim-apac/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/",
+            "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/currency/"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "checked_at": "2026-12-20T12:18:27.048520+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "resolved_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "attempts": [
+            {
+              "at": "2026-12-20T12:18:25.932283+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "758c1dceca07d22818e39e61ea9678e434aff9f2d13189c5835881c0be99087d",
+          "bytes": 121063,
+          "truncated": false,
+          "candidate_urls": [
+            "https://mena.assetmanagement.hsbc.com/-/media/Files/attachments/common/news-and-articles/articles/am-investment-weekly-06-11-26.pdf",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/investment-insights",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/videos-and-webinars",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/-/media/images/news-and-articles/articles/investment-weekly-6-november-2026-chart",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights?filterurl=article",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/global-investment-outlook-2025",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/responsible-investment-review"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Schroders",
+      "checked_at": "2026-12-20T12:18:29.178386+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "attempts": [
+            {
+              "at": "2026-12-20T12:18:27.048539+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "b942b6cd6bd1f89cc5eb028dd20dac6a9db6c4642aa7ad98c4cbecbdf5496ba5",
+          "bytes": 348779,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/"
+          ]
+        },
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-20T12:18:28.178994+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c6f60e782aec25d8313b0266d4b108c9c3c6b89d857556d31d52d16d63279534",
+          "bytes": 357791,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/"
+          ]
+        }
+      ]
+    }
+  ]
+}
