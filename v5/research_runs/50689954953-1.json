@@ -1,0 +1,90 @@
+{
+  "run_id": "50689954953-1",
+  "managers": [
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-20T22:41:26.437013+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2026-12-20T22:41:25.997907+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "431b5b914ae3313bae2c79513ac3f73a99b5c4ce21657b2d379deb2b510d2310",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/us/en/institutional/insights/the-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Vanguard",
+      "checked_at": "2026-12-20T22:41:26.544060+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "attempts": [
+            {
+              "at": "2026-12-20T22:41:26.437035+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-20T22:41:26.522043+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Wellington Management",
+      "checked_at": "2026-12-20T22:41:26.706387+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "resolved_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "attempts": [
+            {
+              "at": "2026-12-20T22:41:26.544080+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
+          "bytes": 291177,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook"
+          ]
+        }
+      ]
+    }
+  ]
+}
