@@ -119,6 +119,7 @@ def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,re
     if select_prudent: lead+=' Prudenza sui comparti selettivi: '+', '.join(select_prudent)+'.'
     if not any(classify(p["broad"])[1] in ("positive","negative","neutral") for p in rows):
         lead+=' La copertura non permette un giudizio direzionale prevalente sull’intero settore; non estendo alle componenti non citate le opportunità selettive.'
-    return '<details class="archive" id="settori"><summary>Azionario — analisi settoriale ('+str(n)+'/11)</summary>'+fresh([v for p in rows for vs in p['scopes'].values() for v in vs])+'<p><strong>Valutazione:</strong> '+highlight(lead)+'</p><p>Estrazione dalle sole view attive già documentate; nessuna ricerca aggiuntiva. Una casa per settore e ambito. I semafori descrittivi richiedono almeno tre case e maggioranza assoluta; non sono consensus. Le preferenze relative restano solo tra le evidenze. I comparti selettivi non sono voti sull’intero settore.</p>'+table(["Settore","Intero settore","Comparti / aree selettive","Motivazioni e fonti"],result)+'</details>'
+    return '<section class="section" id="settori"><h2>Azionario — analisi settoriale ('+str(n)+'/11)</h2>'+fresh([v for p in rows for vs in p['scopes'].values() for v in vs])+'<p><strong>Valutazione:</strong> '+highlight(lead)+'</p><p>Estrazione dalle sole view attive già documentate; nessuna ricerca aggiuntiva. Una casa per settore e ambito. I semafori descrittivi richiedono almeno tre case e maggioranza assoluta; non sono consensus. Le preferenze relative restano solo tra le evidenze. I comparti selettivi non sono voti sull’intero settore.</p>'+table(["Settore","Intero settore","Comparti / aree selettive","Motivazioni e fonti"],result)+'</section>'
+
 
 

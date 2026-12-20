@@ -1,13 +1,16 @@
 """Build shadow consensus from explicitly reviewed immutable documents."""
 import argparse,json,sqlite3
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
+from zoneinfo import ZoneInfo
+from collections import Counter
 from plan import recorded_attempts
 from pathlib import Path
 from consensus import consensus
-from static_views import legacy_records, select_active
+from static_views import legacy_records, select_active, window_status, MAX_VIEW_AGE_DAYS
 from evidence import validate, validate_view
 from ingest import ingest
-def run(db_path, directory):
+def run(db_path, directory,today=None):
+    today=today or datetime.now(ZoneInfo("Europe/Rome")).date()
     with sqlite3.connect(db_path) as db:
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
     views=[]; errors=[]; seen=set(); pending=0; view_keys=set()
@@ -61,10 +64,12 @@ def run(db_path, directory):
                                   explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})
-    legacy,archive_audit=legacy_records(historical,roster)
-    active,superseded=select_active([*legacy,*views])
+    legacy,archive_audit=legacy_records(historical,roster,today=today)
+    candidates=[*legacy,*views]
+    age_audit=Counter(window_status(v.get("publication_date"),today) for v in candidates)
+    active,superseded=select_active(candidates,today=today)
     return {"documents":len(seen),"pending":pending,"reviewed_candidates":len(views),"errors":errors,
-            "consensus":consensus(active),"reviewed_views":views,"active_views":active,"static_model":True,
+            "consensus":consensus(active,today=today),"analysis_as_of":today.isoformat(),"analysis_cutoff":(today-timedelta(days=MAX_VIEW_AGE_DAYS)).isoformat(),"max_view_age_days":MAX_VIEW_AGE_DAYS,"age_audit":dict(age_audit),"reviewed_views":views,"active_views":active,"static_model":True,
             "legacy_included":bool(legacy),"archive_audit":archive_audit,"superseded":superseded,"coverage":coverage}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
@@ -72,3 +77,4 @@ if __name__=="__main__":
     p.add_argument("--inbox",type=Path,required=True)
     a=p.parse_args()
     print(json.dumps(run(a.db,a.inbox),ensure_ascii=False,indent=2))
+

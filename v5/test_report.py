@@ -2,7 +2,10 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from report_sections import sections
+from report_sections import sections as _sections
+from datetime import date
+from functools import partial
+sections=partial(_sections,today=date(2026,12,20))
 
 class ReportTest(unittest.TestCase):
     def test_partial_report_keeps_observations_and_archive_separate(self):
@@ -67,7 +70,7 @@ class ReportTest(unittest.TestCase):
     def test_recency_order_and_matrix_contrast(self):
         def v(m,d):
             return dict(manager=m,publication_date=d,asset="Azionario USA",canonical_asset="Azionario USA",horizon="12m",stance="positive",view_kind="qualitative",evidence="Test evidence",source_url="https://example.com/doc")
-        text=sections(["Old","New","Missing"],[],[v("Old","2026-11"),v("New","2026-12-19")],[],[])
+        text=sections(["Old","New","Missing"],[],[v("Old","2026-12"),v("New","2026-12-19")],[],[])
         self.assertIn("2/3 gestori",text)
         self.assertIn('id="go-matrix-contrast"',text)
         self.assertIn("color:#102f49;background:#e4edf4",text)
@@ -75,5 +78,6 @@ class ReportTest(unittest.TestCase):
         self.assertLess(text.index('data-go-manager="New"'),text.index('data-go-manager="Old"'))
         self.assertLess(text.index('data-go-manager="Old"'),text.index('data-go-manager="Missing"'))
         self.assertIn("Ultima data: 2026-12-19",text)
-        self.assertIn("New <time>2026-12-19</time> · Old <time>2026-11</time>",text)
-        self.assertNotIn("2026-11-01",text)
+        self.assertIn("New <time>2026-12-19</time> · Old <time>2026-12</time>",text)
+        self.assertNotIn("2026-12-01",text)
+

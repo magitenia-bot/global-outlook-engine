@@ -2,7 +2,10 @@ from collections import Counter
 import unittest
 from unittest.mock import patch
 from sector_views import project,SECTORS
-from report_sections import sections
+from report_sections import sections as _sections
+from datetime import date
+from functools import partial
+sections=partial(_sections,today=date(2026,12,20))
 
 def view(manager,micro,stance="positive",**kw):
     return dict(manager=manager,macro="Azionario",micro=micro,asset=micro,
@@ -47,3 +50,4 @@ class SectorTest(unittest.TestCase):
         self.assertIn("Modulo temporaneamente non disponibile",fallback)
         self.assertIn('id="matrice"',fallback)
         self.assertIn('id="archivio"',fallback)
+

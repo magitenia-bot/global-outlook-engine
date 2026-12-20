@@ -7,7 +7,7 @@ judgments remain distinct. Missing scope never becomes a comparable vote.
 import calendar
 import re
 from collections import defaultdict, Counter
-from datetime import date,datetime
+from datetime import date,datetime,timedelta
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 
@@ -44,6 +44,21 @@ def period(s):
         return date(year,month,1),date(year,month,calendar.monthrange(year,month)[1])
     d=date.fromisoformat(s)
     return d,d
+
+MAX_VIEW_AGE_DAYS=40
+
+def window_status(value,today):
+    """The entire possible publication interval must be within the rolling window."""
+    cutoff=today-timedelta(days=MAX_VIEW_AGE_DAYS)
+    try:
+        lo,hi=period(value)
+    except (ValueError,TypeError,AttributeError,OverflowError):
+        return "invalid_date"
+    if lo>today:return "future_date"
+    if hi<cutoff:return "expired"
+    if lo<cutoff:return "ambiguous_cutoff"
+    return "eligible"
+
 
 def legacy_scope(metadata):
     # Extract only explicit recorded horizon / strategy names. No inferred mandate.
@@ -126,7 +141,7 @@ def select_active(views,today=None):
         if v["stance"]=="neutral" and v.get("explicit_neutral") is not True:continue
         try:
             lo,hi=period(v["publication_date"])
-            if lo>today: continue
+            if window_status(v["publication_date"],today)!="eligible": continue
         except (ValueError,TypeError):continue
         buckets[(v["manager"],*dimension(v))].append((lo,hi,v))
     active=[]; discarded=0
@@ -143,3 +158,4 @@ def select_active(views,today=None):
             active.append(dict(chosen,active_conflict=False,date_overlap=len({v["publication_date"] for lo,hi,v in latest})>1))
             discarded+=len(latest)-1
     return sorted(active,key=lambda v:(v["manager"],dimension(v),v["publication_date"],v["stance"])),discarded
+

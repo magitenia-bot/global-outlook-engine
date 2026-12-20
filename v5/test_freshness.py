@@ -1,13 +1,16 @@
 import unittest
 from datetime import date
 from freshness import bucket,bar
-from report_sections import sections
+from report_sections import sections as _sections
+from datetime import date
+from functools import partial
+sections=partial(_sections,today=date(2026,12,20))
 
 class FreshnessTests(unittest.TestCase):
     def test_exact_boundaries_and_partial_dates(self):
         today=date(2026,12,20)
         pairs={"2026-12-20":"week","2026-12-13":"week","2026-12-12":"month",
-               "2026-11-20":"month","2026-11-19":"quarter","2026-09-21":"quarter",
+               "2026-11-20":"month","2026-11-19":"recent","2026-09-21":"quarter",
                "2026-09-20":"older","2026-11":"unknown","2026-10":"quarter",
                "2026-12":"unknown","2026-12-21":"unknown","2027-01":"unknown",
                "invalid":"unknown",None:"unknown"}
@@ -31,3 +34,14 @@ class FreshnessTests(unittest.TestCase):
             with self.subTest(section=section):
                 self.assertTrue(report.split(f'id="{section}"',1)[1].split('data-view-count=',1)[1].startswith(f'"{count}"'))
         self.assertIn('Età dei record storici (solo archivio)',report)
+
+    def test_filter_and_permanent_sector_section(self):
+        today=date(2026,12,20)
+        v=dict(manager="A",publication_date="2026-12-19",asset="Azionario USA",canonical_asset="Azionario USA",horizon="12m",stance="positive",view_kind="qualitative",evidence="fresh evidence",source_url="https://example.com/doc")
+        expired=dict(v,publication_date="2026-11-09",evidence="EXPIRED_EVIDENCE",macro="Azionario",micro="Sanità",asset="Sanità",canonical_asset=None,semantic_review="distinct_verified")
+        report=sections(["A"],[],[v,expired],[],[],[expired],today=today)
+        self.assertIn('<section class="section" id="settori"><h2>',report)
+        self.assertNotIn('EXPIRED_EVIDENCE',report.split('id="archivio"',1)[0])
+        self.assertIn('EXPIRED_EVIDENCE',report.split('id="archivio"',1)[1])
+        self.assertIn('dal 2026-11-10 al 2026-12-20',report)
+        self.assertIn('data-view-count="1"',report.split('id="sintesi"',1)[1])

@@ -2,9 +2,9 @@
 from collections import defaultdict, Counter
 from static_views import select_active,dimension
 
-def consensus(views):
+def consensus(views,today=None):
     # Keep historical classifications separate from directional/relative votes.
-    active,_=select_active(views)
+    active,_=select_active(views,today=today)
     buckets=defaultdict(Counter)
     conflicts=defaultdict(set)
     for v in active:

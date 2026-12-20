@@ -7,7 +7,8 @@ from static_views import period
 BUCKETS=(
     ("week","0–7 gg","#19734b"),
     ("month","8–30 gg","#82b64b"),
-    ("quarter","31–90 gg","#d4a329"),
+    ("recent","31–40 gg","#d4a329"),
+    ("quarter","41–90 gg","#d18736"),
     ("older",">90 gg","#b45d4c"),
     ("unknown","Data incerta","#84929e"),
 )
@@ -30,6 +31,7 @@ def bucket(value,today):
         if age<0:return "unknown"
         if age<=7:return "week"
         if age<=30:return "month"
+        if age<=40:return "recent"
         if age<=90:return "quarter"
         return "older"
     try:
@@ -43,14 +45,16 @@ def bucket(value,today):
     except (ValueError,TypeError,AttributeError,OverflowError):
         return "unknown"
 
-def bar(dates,today,*,label="Freschezza delle view",compact=False,unit="view"):
+def bar(dates,today,*,label="Freschezza delle view",compact=False,unit="view",active_only=False):
     counts=Counter(bucket(d,today) for d in dates)
     total=sum(counts.values())
+    buckets=[b for b in BUCKETS if not active_only or b[0] not in ("quarter","older") or counts[b[0]]]
     esc=lambda t:html.escape(str(t),quote=True)
     klass="go-freshness"+(" compact" if compact else "")
     top=f'<div class="{klass}" data-view-count="{total}"><div class="go-freshness-title"><strong>{esc(label)}</strong><span>{total} {esc(unit)}</span></div>'
     if not total:return top+'<div class="go-freshness-track"></div><small>Nessuna view disponibile</small></div>'
-    aria="; ".join(f"{name}: {counts[key]} ({100*counts[key]/total:.1f}%)" for key,name,_ in BUCKETS)
-    segments=''.join(f'<i data-age="{key}" style="width:{100*counts[key]/total:.8f}%;background:{color}" title="{esc(name)}: {counts[key]} ({100*counts[key]/total:.1f}%)"></i>' for key,name,color in BUCKETS if counts[key])
-    legend=''.join(f'<span><i style="background:{color}"></i>{esc(name)}: {counts[key]} ({100*counts[key]/total:.1f}%)</span>' for key,name,color in BUCKETS if not compact or counts[key])
+    aria="; ".join(f"{name}: {counts[key]} ({100*counts[key]/total:.1f}%)" for key,name,_ in buckets)
+    segments=''.join(f'<i data-age="{key}" style="width:{100*counts[key]/total:.8f}%;background:{color}" title="{esc(name)}: {counts[key]} ({100*counts[key]/total:.1f}%)"></i>' for key,name,color in buckets if counts[key])
+    legend=''.join(f'<span><i style="background:{color}"></i>{esc(name)}: {counts[key]} ({100*counts[key]/total:.1f}%)</span>' for key,name,color in buckets if not compact or counts[key])
     return top+f'<div class="go-freshness-track" role="img" aria-label="{esc(aria)}">{segments}</div><div class="go-freshness-legend">{legend}</div></div>'
+
