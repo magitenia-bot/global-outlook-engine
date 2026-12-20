@@ -88,7 +88,7 @@ def project(roster, views):
                          selective=distribution(scopes["selective"])))
     return rows
 
-def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row):
+def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row,recency_line):
     rows=project(roster,views)
     count=lambda c:sum(c[k] for k in ("positive","neutral","negative","mixed"))
     def stat(c):
@@ -103,12 +103,13 @@ def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row):
         if ssignal=="positive": select_favorable.append(p["sector"])
         if ssignal=="negative": select_prudent.append(p["sector"])
         evidence=[]
-        for scope,label2 in (("sector","Intero settore"),("selective","Comparto / area selettiva"),("relative","Preferenza relativa — non conteggiata")):
-            for v in p["scopes"][scope]:
+        scope_labels={"sector":"Intero settore","selective":"Comparto / area selettiva","relative":"Preferenza relativa — non conteggiata"}
+        observations=sorted(((v,scope_labels[scope]) for scope in scope_labels for v in p["scopes"][scope]),key=lambda item:(item[0]["publication_date"],item[0]["manager"]),reverse=True)
+        for v,label2 in observations:
                 info=esc(v["publication_date"])+" · "+esc(v["sector_region"])+" · "+esc(v.get("horizon") or "orizzonte n.d.")+" · "+esc(v.get("mandate") or "mandato n.d.")
                 evidence.append('<li><strong>'+esc(v["manager"])+'</strong> · '+esc(label2)+' · '+badge(v["stance"])+' · '+esc(v["asset"])+' <small>'+info+' · '+source(v["source_url"])+'</small><p>'+highlight(v["evidence"])+'</p></li>')
         details='<details><summary>Motivazioni e fonti ('+str(len(evidence))+')</summary><ul>'+''.join(evidence)+'</ul></details>' if evidence else 'n.d.'
-        result.append(row('<strong>'+esc(p["sector"])+'</strong>',
+        result.append(row('<strong>'+esc(p["sector"])+'</strong>'+recency_line([v for v,_ in observations]),
              judgment_badge(signal,label)+'<p>'+esc(stat(c))+'</p>',
              judgment_badge(ssignal,slabel)+'<p>'+esc(stat(sub))+'</p>', details))
     n=sum(bool(p["scopes"]["sector"] or p["scopes"]["selective"] or p["scopes"]["relative"]) for p in rows)
@@ -119,3 +120,4 @@ def render(roster,views,*,esc,highlight,source,badge,judgment_badge,table,row):
     if not any(classify(p["broad"])[1] in ("positive","negative","neutral") for p in rows):
         lead+=' La copertura non permette un giudizio direzionale prevalente sull’intero settore; non estendo alle componenti non citate le opportunità selettive.'
     return '<details class="archive" id="settori"><summary>Azionario — analisi settoriale ('+str(n)+'/11)</summary><p><strong>Valutazione:</strong> '+highlight(lead)+'</p><p>Estrazione dalle sole view attive già documentate; nessuna ricerca aggiuntiva. Una casa per settore e ambito. I semafori descrittivi richiedono almeno tre case e maggioranza assoluta; non sono consensus. Le preferenze relative restano solo tra le evidenze. I comparti selettivi non sono voti sull’intero settore.</p>'+table(["Settore","Intero settore","Comparti / aree selettive","Motivazioni e fonti"],result)+'</details>'
+
