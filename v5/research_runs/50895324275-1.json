@@ -1,0 +1,127 @@
+{
+  "run_id": "50895324275-1",
+  "managers": [
+    {
+      "manager": "Allianz Global Investors",
+      "checked_at": "2026-12-21T20:47:02.686998+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "resolved_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "attempts": [
+            {
+              "at": "2026-12-21T20:47:00.843091+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
+          "bytes": 156339,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.allianzgi.com/en/capability-landing/private-markets",
+            "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+            "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+            "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+            "https://www.allianzgi.com/en/insights/sustainability-blog",
+            "https://www.allianzgi.com/en/insights/the-china-briefing",
+            "https://www.allianzgi.com/en/insights/the-india-briefing",
+            "https://www.allianzgi.com/en/insights/two-minute-tech",
+            "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "checked_at": "2026-12-21T20:47:03.375719+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "resolved_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-21T20:47:02.687018+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
+          "bytes": 538957,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+            "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+            "https://www.invesco.com/us/en/insights/fed-fears-ai-demand-stock-valuations.html",
+            "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+            "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+            "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+            "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+            "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+            "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+            "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+            "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+            "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+            "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "checked_at": "2026-12-21T20:47:35.450373+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+          "attempts": [
+            {
+              "at": "2026-12-21T20:47:03.375741+00:00",
+              "status": "access_error",
+              "error": "URLError: <urlopen error timed out>"
+            },
+            {
+              "at": "2026-12-21T20:47:11.422401+00:00",
+              "status": "access_error",
+              "error": "URLError: <urlopen error timed out>"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        },
+        {
+          "url": "https://research-center.amundi.com/publications/global-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-21T20:47:19.431832+00:00",
+              "status": "access_error",
+              "error": "URLError: <urlopen error timed out>"
+            },
+            {
+              "at": "2026-12-21T20:47:27.441061+00:00",
+              "status": "access_error",
+              "error": "URLError: <urlopen error timed out>"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    }
+  ]
+}
