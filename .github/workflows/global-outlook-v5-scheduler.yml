@@ -1,0 +1,127 @@
+name: Global Outlook 5 - Scheduler repository
+on:
+  schedule:
+    - cron: '7 * * * *'
+    - cron: '47 4,5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/global-outlook-v5-scheduler.yml']
+permissions:
+  contents: write
+concurrency:
+  group: global-outlook-v5-shadow
+  cancel-in-progress: false
+jobs:
+  qa:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Choose hourly research or morning candidate
+        id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          now = datetime.now(ZoneInfo("Europe/Rome"))
+          scheduled = os.environ["EVENT"] == "schedule"
+          hourly = not scheduled or os.environ["CRON"] == "7 * * * *"
+          # Both UTC times cover DST; only the correct local morning slot runs.
+          morning = not scheduled or (not hourly and now.hour == 6)
+          print("run=" + str(hourly or morning).lower())
+          print("research=" + str(hourly).lower())
+          print("candidate=" + str(morning).lower())
+          PY
+      - uses: actions/checkout@v4
+        if: steps.mode.outputs.run == 'true'
+        with:
+          fetch-depth: 0
+          ref: global-outlook-5-rebuild
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.run == 'true'
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s v5 -p 'test_*.py' -v
+        if: steps.mode.outputs.run == 'true'
+      - run: python v5/qa.py > shadow-qa.json
+        if: steps.mode.outputs.candidate == 'true'
+      - run: python v5/audit.py > shadow-audit.json
+        if: steps.mode.outputs.candidate == 'true'
+      - uses: actions/cache/restore@v4
+        if: steps.mode.outputs.run == 'true'
+        with:
+          path: shadow.sqlite
+          key: global-outlook-v5-shadow-db-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            global-outlook-v5-shadow-db-
+      - run: python v5/bootstrap.py --db shadow.sqlite
+        if: steps.mode.outputs.run == 'true'
+      - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
+        if: steps.mode.outputs.run == 'true'
+      - name: Discover next sources and persist receipt
+        if: steps.mode.outputs.research == 'true'
+        run: |
+          python v5/research.py --db shadow.sqlite --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
+          git config user.name "global-outlook-shadow[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          if ! git diff --cached --quiet; then
+            git commit -m "shadow: research receipt ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            git pull --rebase origin global-outlook-5-rebuild
+            git push origin HEAD:refs/heads/global-outlook-5-rebuild
+          fi
+      - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
+        if: steps.mode.outputs.run == 'true'
+      - name: Render with the previous official view baseline
+        if: steps.mode.outputs.candidate == 'true'
+        run: |
+          baseline="$(mktemp)"
+          if git fetch --no-tags origin refs/heads/main; then
+            git show FETCH_HEAD:research_curated/latest_report_baseline.json > "$baseline" || : > "$baseline"
+          fi
+          python v5/report.py --output shadow-report.html --consensus shadow-consensus.json --previous-baseline "$baseline"
+          rm -f "$baseline"
+      - if: steps.mode.outputs.run == 'true'
+        run: python -c "import sqlite3; db=sqlite3.connect('shadow.sqlite'); assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'"
+      - name: Validate exact HTML edition
+        if: steps.mode.outputs.candidate == 'true'
+        run: python v5/publication.py prepare --report shadow-report.html --consensus shadow-consensus.json --destination v5/shadow_site --edition "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-manifest.json
+      - name: Stage and verify isolated shadow edition
+        if: steps.mode.outputs.candidate == 'true'
+        env:
+          SHADOW_RENDER_BASE_URL: ${{ vars.SHADOW_RENDER_BASE_URL || 'https://global-outlook-v5-shadow.onrender.com' }}
+        run: |
+          git config user.name "global-outlook-shadow[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "v5/shadow_site/editions/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.html"
+          git commit -m "shadow: immutable report ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git pull --rebase origin global-outlook-5-rebuild
+          git push origin HEAD:refs/heads/global-outlook-5-rebuild
+          python v5/publication.py verify --base "$SHADOW_RENDER_BASE_URL" --manifest shadow-manifest.json > shadow-publication.json
+      - name: Prepare GSI compatible release candidate (not official)
+        if: steps.mode.outputs.candidate == 'true'
+        run: python v5/release_candidate.py stage --artifact . --output shadow-release-candidate.json
+      - uses: actions/cache/save@v4
+        if: steps.mode.outputs.run == 'true'
+        with:
+          path: shadow.sqlite
+          key: global-outlook-v5-shadow-db-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.mode.outputs.run == 'true'
+        with:
+          name: shadow-qa
+          path: |
+            shadow-qa.json
+            shadow-audit.json
+            shadow-report.html
+            shadow-consensus.json
+            shadow-research.json
+            shadow-manifest.json
+            shadow-publication.json
+            shadow.sqlite
+            shadow-release-candidate.json
