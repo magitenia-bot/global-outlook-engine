@@ -1,0 +1,123 @@
+{
+  "run_id": "51122676441-1",
+  "managers": [
+    {
+      "manager": "DWS",
+      "checked_at": "2026-12-22T17:26:32.416328+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-22T17:26:31.203860+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c2d28bcb47a146cc33fda630977b52231ddd2ccdb09592d52b024744842af2db",
+          "bytes": 298127,
+          "truncated": false,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-22T17:26:32.064449+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
+          "bytes": 282385,
+          "truncated": false,
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "checked_at": "2026-12-22T17:26:35.546011+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
+          "attempts": [
+            {
+              "at": "2026-12-22T17:26:32.416351+00:00",
+              "status": "access_error",
+              "error": "ValueError: 'site_url' does not appear to be an IPv4 or IPv6 address"
+            },
+            {
+              "at": "2026-12-22T17:26:34.100276+00:00",
+              "status": "access_error",
+              "error": "ValueError: 'site_url' does not appear to be an IPv4 or IPv6 address"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "resolved_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "attempts": [
+            {
+              "at": "2026-12-22T17:26:34.272499+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
+          "bytes": 394662,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+            "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
+            "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
+            "https://www.janushenderson.com/en-ie/advisor/insights",
+            "https://www.janushenderson.com/en-ie/advisor/insights/",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
+            "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
+            "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Vontobel Asset Management",
+      "checked_at": "2026-12-22T17:26:36.467659+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "resolved_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "attempts": [
+            {
+              "at": "2026-12-22T17:26:35.546036+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
+          "bytes": 552770,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
+            "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}
