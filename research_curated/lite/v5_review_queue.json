@@ -27,10 +27,11 @@
     "50961216704-1",
     "51029832452-1",
     "51044418634-1",
-    "51122676441-1"
+    "51122676441-1",
+    "51144959151-1"
   ],
-  "occurrences": 1283,
-  "unique_candidates": 435,
+  "occurrences": 1300,
+  "unique_candidates": 438,
   "source_errors": [
     {
       "manager": "Janus Henderson Investors",
@@ -104,6 +105,329 @@
     }
   ],
   "candidates": [
+    {
+      "id": "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "55630326e07dfea69e316f649d694099d96fc7328a8a10097d693d1ce4713685",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "2e8e946d3608986fa3d6a860abc6038af2f1c7bd76eefde0796f43fa9516edfb"
+    },
+    {
+      "id": "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "a1aa5ab605ccac6d545083c955e5365fe05abdda4b2af37da509360cb195d42a",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook",
+      "first_seen": "2026-12-22T19:08:57.254690+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "51814beb23b16c1a8269b26f0273c6837d8a33209645f836b99edd254c3b93d1",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-22T19:08:57.254690+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:57.254690+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
+    },
+    {
+      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-22T19:08:56.995676+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:56.995676+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "232209d5b870860ff0d32469f6f92eeb3ec959c1600b4d670b2b84e0b83580f2"
+    },
+    {
+      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-22T19:08:56.995676+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:56.995676+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "00914cd798f5d1a76f6064d0d54a5a52c7c4c5d9c6efac567a0e7d9e27f3b15a"
+    },
+    {
+      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-22T19:08:56.995676+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:56.995676+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "00914cd798f5d1a76f6064d0d54a5a52c7c4c5d9c6efac567a0e7d9e27f3b15a"
+    },
+    {
+      "id": "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-22T19:08:56.353216+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:56.353216+00:00",
+          "source_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "source_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "48ca72ed5ec7d4abdf019b947c88cc03a658bdb38634e7c81524b6505267cde4"
+    },
+    {
+      "id": "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-22T19:08:56.353216+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51144959151-1",
+          "checked_at": "2026-12-22T19:08:56.353216+00:00",
+          "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "source_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "04b9df5ee60e3f1aa986c5cd33baba5a185d179e3ce734508fb3d1c638548ca7"
+    },
     {
       "id": "38792ee8f4d145b522f3843feb5bb76b32fcf309e2f6c17bc2c65eab64a560e2",
       "manager": "Vontobel Asset Management",
@@ -6788,177 +7112,6 @@
       "discovery_fingerprint": "6174481802062fb4791800ffeeae38683bdb0f82e2605a92e5c9d3f17bf831b8"
     },
     {
-      "id": "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "55630326e07dfea69e316f649d694099d96fc7328a8a10097d693d1ce4713685",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "b55b9866d61e65140f5a5cfbba0e7c00ae60158691092315f8b1425c79c66caa"
-    },
-    {
-      "id": "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
       "id": "cbdfeae52f228d033debf8f6bccbc18e3dd4f590928f6946789b631574fbd958",
       "manager": "Wellington Management",
       "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook-old",
@@ -6976,101 +7129,6 @@
         }
       ],
       "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "51814beb23b16c1a8269b26f0273c6837d8a33209645f836b99edd254c3b93d1",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-20T22:41:26.706387+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.706387+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "535ed9d67544ec1f82cc84a9de824ee720011dda15eb23efd0f5def0e5761429",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "edf60cc88f903aefaad7cbcfe40934fbd91eb30c0fc14f87a70f7115e2a2e216"
-    },
-    {
-      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-20T22:41:26.437013+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.437013+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "431b5b914ae3313bae2c79513ac3f73a99b5c4ce21657b2d379deb2b510d2310",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "b977a7808529ec37a2a0f91c903d9e09fb1db61bafbf463a66351bebe190c129"
-    },
-    {
-      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-20T22:41:26.437013+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.437013+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "431b5b914ae3313bae2c79513ac3f73a99b5c4ce21657b2d379deb2b510d2310",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c08632da7474408cd4538bdfad6a07ea318c09acb262b844969d697c7930aeb5"
-    },
-    {
-      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-20T22:41:26.437013+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50689954953-1",
-          "checked_at": "2026-12-20T22:41:26.437013+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "431b5b914ae3313bae2c79513ac3f73a99b5c4ce21657b2d379deb2b510d2310",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c08632da7474408cd4538bdfad6a07ea318c09acb262b844969d697c7930aeb5"
     },
     {
       "id": "9b3da00b7e1aa9260e509c30399ea21f5249f06885182542bce674eb183eba75",

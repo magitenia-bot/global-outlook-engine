@@ -1,0 +1,103 @@
+{
+  "run_id": "51144959151-1",
+  "managers": [
+    {
+      "manager": "Franklin Templeton",
+      "checked_at": "2026-12-22T19:08:56.353216+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "resolved_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "attempts": [
+            {
+              "at": "2026-12-22T19:08:55.899948+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
+          "bytes": 3091,
+          "truncated": false,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "resolved_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "attempts": [
+            {
+              "at": "2026-12-22T19:08:56.024905+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "bytes": 66585,
+          "truncated": false,
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-22T19:08:56.995676+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2026-12-22T19:08:56.353245+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/us/en/institutional/insights/the-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Wellington Management",
+      "checked_at": "2026-12-22T19:08:57.254690+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "resolved_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "attempts": [
+            {
+              "at": "2026-12-22T19:08:56.995694+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "8e667beadbd9a8d6ad0475c5341899f5a2a918bb7cb209e3190ba6485057200f",
+          "bytes": 290631,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook"
+          ]
+        }
+      ]
+    }
+  ]
+}
