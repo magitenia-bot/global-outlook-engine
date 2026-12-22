@@ -71,6 +71,12 @@ jobs:
           git config user.name "global-outlook-shadow[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          # Queue is a read-only projection of public discovery, never a release gate.
+          if python research_curated/lite/prepare_v5_review_queue.py --output research_curated/lite/v5_review_queue.json; then
+            git add research_curated/lite/v5_review_queue.json
+          else
+            echo "::warning::Discovery queue unavailable; preserving the raw research receipt."
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "shadow: research receipt ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
             git pull --rebase origin global-outlook-5-rebuild
