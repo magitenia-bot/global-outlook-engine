@@ -1,14 +1,8 @@
 name: Global Outlook Lite monitor
+# Legacy 4.0 diagnostic only. V5 uses the independent repository scheduler.
+# Retain a manual entry point and the historic data; no scheduled/push runs.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'research_curated/lite_monitor.py'
-      - 'research_curated/lite_report.py'
-      - 'research_curated/lite_extract.py'
-      - '.github/workflows/global-outlook-lite-monitor.yml'
-  schedule:
-    - cron: '10 */2 * * *'
 permissions:
   contents: write
 concurrency:
@@ -23,11 +17,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python research_curated/lite_monitor.py
-      - run: pip install beautifulsoup4 pymupdf
-      - run: python research_curated/lite_extract.py
-      - run: python research_curated/lite_report.py
-      - run: |
+      - name: Check legacy baseline compatibility
+        id: legacy
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+          baseline = json.loads(Path("research_curated/latest_report_baseline.json").read_text())
+          compatible = bool(baseline.get("matrix_snapshot")) and "view_ids" in baseline
+          print("compatible=" + str(compatible).lower())
+          PY
+      - name: Historical Lite monitor retired
+        if: steps.legacy.outputs.compatible != 'true'
+        run: echo "Lite 4.0 is archived; the current baseline belongs to the newer release. Use the V5 scheduler."
+      - if: steps.legacy.outputs.compatible == 'true'
+        run: python research_curated/lite_monitor.py
+      - if: steps.legacy.outputs.compatible == 'true'
+        run: pip install beautifulsoup4 pymupdf
+      - if: steps.legacy.outputs.compatible == 'true'
+        run: python research_curated/lite_extract.py
+      - if: steps.legacy.outputs.compatible == 'true'
+        run: python research_curated/lite_report.py
+      - if: steps.legacy.outputs.compatible == 'true'
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research_curated/lite/
