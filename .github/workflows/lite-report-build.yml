@@ -1,15 +1,8 @@
 name: Lite report build
+# Retired Lite 4.0 frozen-snapshot diagnostic; V5 uses shadow-qa artifacts.
+# Retain a manual historical reproduction path, not a recurring build.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - research_curated/lite/build_report.py
-      - research_curated/lite/editorial_22.css
-      - research_curated/lite/editorial_logos.json
-      - research_curated/lite/verify_publication.py
-      - .github/workflows/lite-report-build.yml
-  schedule:
-    - cron: '30 4,5 * * *'
 permissions:
   contents: read
 concurrency:
