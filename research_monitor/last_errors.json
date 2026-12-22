@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-22T06:40:16.319840+00:00",
+  "utc": "2026-12-22T08:44:14.819253+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -14,6 +14,13 @@
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "manager": "PIMCO",
+      "source_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+      "category": "other_error",
+      "http_code": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "manager": "Pictet Asset Management",
