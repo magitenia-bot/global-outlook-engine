@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-23T02:16:12.430257+00:00",
+  "utc": "2026-12-23T08:40:39.556981+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -35,6 +35,13 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "manager": "Franklin Templeton",
+      "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+      "category": "other_error",
+      "http_code": null,
+      "message": "The read operation timed out"
     },
     {
       "manager": "Janus Henderson Investors",
