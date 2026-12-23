@@ -29,10 +29,11 @@
     "51044418634-1",
     "51122676441-1",
     "51144959151-1",
-    "51207069364-1"
+    "51207069364-1",
+    "51272102879-1"
   ],
-  "occurrences": 1363,
-  "unique_candidates": 438,
+  "occurrences": 1424,
+  "unique_candidates": 439,
   "source_errors": [
     {
       "manager": "Janus Henderson Investors",
@@ -106,6 +107,1143 @@
     }
   ],
   "candidates": [
+    {
+      "id": "d4ca569ece4d60eb1fd7d2c7dd89f5a377bcc8301a31b1b9e579d149d8e6ceff",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "7e6296bea7ef9bb459a98efc9ba74fbc7c8f77ce381f78de497ecbc60d72a68c",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e473313a314ff6a0fbb3d65a82ced385d2416e4e76dd500eff6282e0a58a0ef8",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "966474f6f625475cef6a022f3861cf6966cee0c98b69c2a3f8febbd76b6af6e8",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "139eb3591bc9269684102cc3f375a8c9907e0fbc2b1167ef1868d8825a45b60b",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "89496258aba3c30441578eef08ff6731f82c72770b5de37aed729b30ef8c64e2",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "1fcd2880f03dd9f2f808abe07005105b3382eb2623074bb11970c93bb54a0b31",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "9f2074dd539d8249d79764f339af08341f402e94fba03a8b67e78d3a54644c0f",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "0f5bdcee3739c11a8784123d2a96044721e0deb5a01c29d81265b3f2eb309362",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "f20623c7a2c9df0f9d2834d369041c68eb4d6fdd56a84465f61595b0a8108f38",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e03617cb9c4a3f56fbce1c36b6632241eaf4cd1893f2103df4ca239d1dfc9063",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "15fb3117acb496010ae0bbe0db74f5c804198b44f269393c40b84f2556675170",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "863baa865ad4e4de8b164584ccc4c135cc005a385742712d6d0d46c18ef55c78",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "d2baa0d4e03e38c43477d5ee6203f982f04087128894bc11e138e4f41da47b57",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "d4348af1bafa7d3c96a7952b7e74a08f5292192aec7b3dfccc8bdb2686dabb7e",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "600aeeefbca7b62180406b141931da59a46724e801459a6a548aaa93aa16c366",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e"
+    },
+    {
+      "id": "fb3edb8ce097dd5dce35573298347bac4d450b907521a2c5590c65439592bba7",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e0ec693aded5dde270fbaec9f53acefb0ac4c4588b70ccefaae1f44eb70fe08e",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-23T07:04:43.099611+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:43.099611+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "bf14ee81b54662140d5d17ebd1a613a2674c69e3ba7dce5afc8744b756edc16e",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "ef3141955bcd4f56da236b31e2d35c120f1f6b21dc539c0cb16c3fb7a8e5da3f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/two-minute-tech",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "f4e2f85632ed8c3adafb6aec66a77945d14ca44fff3428e4d94bb20babc7f072",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/the-india-briefing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "b6b96aacc79ba073c4d59dfe40557223f42fa5f10ef186e3d6a6540cbebee17d",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/the-china-briefing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "aea464d18b8ac42f8aa22f0629a70ba4c22d1bbb51f813708a9a36e969ce8ef2",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/sustainability-blog",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "2d8ee2111ef832a79b4725f1f4f21df41ae2269db79c5b0f1278b636488400ad"
+    },
+    {
+      "id": "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "3c76443c49614d369ef6790af753cf1dc4e1210b6d52ca1fd57a30c0fc4c77df",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "d23b885c74219bbbab28a6141e46371f356e5d1efbc69c937509c8148c0e0e69",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "dbd44709fc902eaee520bc9b884ec3ffb1af0e921cb4f60ebee7074c3aee5474",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/capability-landing/private-markets",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-23T07:04:41.898419+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:41.898419+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
+    },
+    {
+      "id": "f45df97012e45cc3bda00f1615588c5ef7bb83a728fcc14535dfc32c1ce92726",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "c9b4e6b78d888e00524b76b897238b6b57b3ba0bbe2489d685141626bf7b04d8",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "fa4aeae25e4a2d8523693ee8b89f545e3c617d3c6c5230dc32b168ce55f77185",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "12f9feb5e337877871df43c911675bfa840a261402000ddf0db6376deb3591b4",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "ec2446ad396d58febad1d6c3f912cb1afc02719700ac8360ce9e4799d0281139"
+    },
+    {
+      "id": "1f91d67028dea6613bf91aa351b08509dd920eb87f19b2be1d42577feefc49b2",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "0406bfc2db0aed35ea0ecfa3928befd4bd07f10cdc010b37e8f16e33881877ee",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "aa90c2b47c786c629142727ab64413312052cbcad530a9e2205fbf76f80eb61b",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
+    },
+    {
+      "id": "a4bb82af21b909ee190ad7596d8f92a979886546680c9ab632a29a5ee5a02d57",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "a59b49276edf7d23bb6db7bdc6b96fac1db2692e7f03d1c5d761d638d0c7935b",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "0648f476a1b4abf86165ca527dc0d25d8fe4d4187c6d3e6ac9fba424e3603339",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+      "first_seen": "2026-12-23T07:04:38.018323+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "6be4ecb6c12262fa92e0e6064c0019ac298f3c441b065c4691922074e8176be1",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "4fcae01f505e1b220d003f7947ae675c19ac3e32bcefc24aaecc3271c4cc37d5",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 8,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ce5b491d6bd414891e9d8e98616038c1b9275c17300280d1e9ff9dd925269d1a"
+    },
+    {
+      "id": "ae9a70b8822df9d2a3a6ebaeb5d9aa42a3656a7735814af567d4294e6332f83d",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "4a57513bc02c1477a6671271d9174b4b2b0aa6ab4f1d06d2cadfb6f12b10c52a",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "2d7e4a59bf4523266bd5c010bde2381b7486c46615eb1352be2f43e4b946f002",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "aab40b345903a23921d8ac15930fa95cb354f5ffa01309d99b31a7d19bd649f2",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "0dfcd836de1fc862441e07f7bbedd0b5d113e5c707585eb1b931799c60198782",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "6a3a96cdfaabccd7f4bb180bfb48c5d56fbf2c87806051bd1d6595d634e3ced7",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
+    },
+    {
+      "id": "206352d50f9a76d59bff99c24689510f5f1678f777790ebfd45a44921c13d3f8",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "0f98524d1f94417d0067274bae0d9e0b66f7a04192410437992439c14efacfee"
+    },
+    {
+      "id": "39c08c06214342a7ff5b6ce0ed820bae6d11dc0c632ccf3d4c411a688abac665",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-23T07:04:38.018323+00:00",
+      "occurrences": 8,
+      "sources": [
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51272102879-1",
+          "checked_at": "2026-12-23T07:04:38.018323+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ce5b491d6bd414891e9d8e98616038c1b9275c17300280d1e9ff9dd925269d1a"
+    },
     {
       "id": "c1e9f8c74fd20034f09bda68f44f20dd6b61260cf60c89d934812799a250996a",
       "manager": "Fidelity International",
@@ -6527,310 +7665,6 @@
       "discovery_fingerprint": "903b95da998169887bdb36f132575e930d94681fee71f1c5b35c550a48363b4a"
     },
     {
-      "id": "d4ca569ece4d60eb1fd7d2c7dd89f5a377bcc8301a31b1b9e579d149d8e6ceff",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "7e6296bea7ef9bb459a98efc9ba74fbc7c8f77ce381f78de497ecbc60d72a68c",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "e473313a314ff6a0fbb3d65a82ced385d2416e4e76dd500eff6282e0a58a0ef8",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "966474f6f625475cef6a022f3861cf6966cee0c98b69c2a3f8febbd76b6af6e8",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "139eb3591bc9269684102cc3f375a8c9907e0fbc2b1167ef1868d8825a45b60b",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "89496258aba3c30441578eef08ff6731f82c72770b5de37aed729b30ef8c64e2",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "1fcd2880f03dd9f2f808abe07005105b3382eb2623074bb11970c93bb54a0b31",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/products/view-all-financial-products.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "9f2074dd539d8249d79764f339af08341f402e94fba03a8b67e78d3a54644c0f",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "0f5bdcee3739c11a8784123d2a96044721e0deb5a01c29d81265b3f2eb309362",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "f20623c7a2c9df0f9d2834d369041c68eb4d6fdd56a84465f61595b0a8108f38",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "e03617cb9c4a3f56fbce1c36b6632241eaf4cd1893f2103df4ca239d1dfc9063",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "15fb3117acb496010ae0bbe0db74f5c804198b44f269393c40b84f2556675170",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "863baa865ad4e4de8b164584ccc4c135cc005a385742712d6d0d46c18ef55c78",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "d4348af1bafa7d3c96a7952b7e74a08f5292192aec7b3dfccc8bdb2686dabb7e",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "600aeeefbca7b62180406b141931da59a46724e801459a6a548aaa93aa16c366",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "8998be8be341653cbd5a1c03cca02fc91956b98e83db857820e534aae04916e9"
-    },
-    {
       "id": "ec2c8ba8ec5c00c0b9050e109a1535856d6d36ffae6a37f3dc02ca5278c929e8",
       "manager": "Invesco",
       "url": "https://www.invesco.com/us/en/insights/fed-fears-ai-demand-stock-valuations.html",
@@ -6848,801 +7682,6 @@
         }
       ],
       "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "fb3edb8ce097dd5dce35573298347bac4d450b907521a2c5590c65439592bba7",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "e0ec693aded5dde270fbaec9f53acefb0ac4c4588b70ccefaae1f44eb70fe08e",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-21T20:47:03.375719+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:03.375719+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "095e41dec1caba303ed3669fd05aa59e9f9a33feb49e112cac99b928bff362c7",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c770e53772b085b7909644a71fc11c3a81fda6e46e1d946b41cba3a838eacfc5"
-    },
-    {
-      "id": "bf14ee81b54662140d5d17ebd1a613a2674c69e3ba7dce5afc8744b756edc16e",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "ef3141955bcd4f56da236b31e2d35c120f1f6b21dc539c0cb16c3fb7a8e5da3f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/two-minute-tech",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "f4e2f85632ed8c3adafb6aec66a77945d14ca44fff3428e4d94bb20babc7f072",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/the-india-briefing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "b6b96aacc79ba073c4d59dfe40557223f42fa5f10ef186e3d6a6540cbebee17d",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/the-china-briefing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "aea464d18b8ac42f8aa22f0629a70ba4c22d1bbb51f813708a9a36e969ce8ef2",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/sustainability-blog",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "6b89e3a20102862585a13d5b7b2d036c5db8a489a4bc86aac0e82f33e526d4c9"
-    },
-    {
-      "id": "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "3c76443c49614d369ef6790af753cf1dc4e1210b6d52ca1fd57a30c0fc4c77df",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "d23b885c74219bbbab28a6141e46371f356e5d1efbc69c937509c8148c0e0e69",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "dbd44709fc902eaee520bc9b884ec3ffb1af0e921cb4f60ebee7074c3aee5474",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/capability-landing/private-markets",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-21T20:47:02.686998+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50895324275-1",
-          "checked_at": "2026-12-21T20:47:02.686998+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "26726ca985e0049171cbf57d7ed2a6e4b5f12bfe5d0ed16cb0c78fdecf62870b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00d0989320612c4651fe322c60c7814d9eb68236baf2db9c8fcfd971de8d05b8"
-    },
-    {
-      "id": "f45df97012e45cc3bda00f1615588c5ef7bb83a728fcc14535dfc32c1ce92726",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "c9b4e6b78d888e00524b76b897238b6b57b3ba0bbe2489d685141626bf7b04d8",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "fa4aeae25e4a2d8523693ee8b89f545e3c617d3c6c5230dc32b168ce55f77185",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "12f9feb5e337877871df43c911675bfa840a261402000ddf0db6376deb3591b4",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "9abfd613608fa92afa46f4185735c471c87d753c6dc79d7b42aa3707ab9bfdf3"
-    },
-    {
-      "id": "1f91d67028dea6613bf91aa351b08509dd920eb87f19b2be1d42577feefc49b2",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "0406bfc2db0aed35ea0ecfa3928befd4bd07f10cdc010b37e8f16e33881877ee",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "aa90c2b47c786c629142727ab64413312052cbcad530a9e2205fbf76f80eb61b",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "997a7d4d9eb93d0ca6baa408f37b70734ede49ca064efdbe65628f684b48d537"
-    },
-    {
-      "id": "a4bb82af21b909ee190ad7596d8f92a979886546680c9ab632a29a5ee5a02d57",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "a59b49276edf7d23bb6db7bdc6b96fac1db2692e7f03d1c5d761d638d0c7935b",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "6be4ecb6c12262fa92e0e6064c0019ac298f3c441b065c4691922074e8176be1",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "4fcae01f505e1b220d003f7947ae675c19ac3e32bcefc24aaecc3271c4cc37d5",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 6,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "579098e7527c18b05bd58756300d4e9e33a8d6ead4b9eb0b0a75351e9fdba4d3"
-    },
-    {
-      "id": "ae9a70b8822df9d2a3a6ebaeb5d9aa42a3656a7735814af567d4294e6332f83d",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "4a57513bc02c1477a6671271d9174b4b2b0aa6ab4f1d06d2cadfb6f12b10c52a",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "2d7e4a59bf4523266bd5c010bde2381b7486c46615eb1352be2f43e4b946f002",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "aab40b345903a23921d8ac15930fa95cb354f5ffa01309d99b31a7d19bd649f2",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "0dfcd836de1fc862441e07f7bbedd0b5d113e5c707585eb1b931799c60198782",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "6a3a96cdfaabccd7f4bb180bfb48c5d56fbf2c87806051bd1d6595d634e3ced7",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f8f7cea3e790ab866a0350efdbd4bf7213c2f27d311d67c97350000cd09b63e"
-    },
-    {
-      "id": "206352d50f9a76d59bff99c24689510f5f1678f777790ebfd45a44921c13d3f8",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "dfb23ed34934411a68501d68156cdee1823a4fea3d11c638c298ad5805cc8bad"
-    },
-    {
-      "id": "39c08c06214342a7ff5b6ce0ed820bae6d11dc0c632ccf3d4c411a688abac665",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-20T22:50:13.570396+00:00",
-      "occurrences": 6,
-      "sources": [
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "d4c5a87327acb74cba191932278127cf8a50901b3068ed0b138bb19954a47a40",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50690856328-1",
-          "checked_at": "2026-12-20T22:50:13.570396+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "8d5322f672040fe49e5840f9754606bb1dbc5891a543bb0aaae0502e18b066c4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "579098e7527c18b05bd58756300d4e9e33a8d6ead4b9eb0b0a75351e9fdba4d3"
     },
     {
       "id": "cbdfeae52f228d033debf8f6bccbc18e3dd4f590928f6946789b631574fbd958",
@@ -8175,25 +8214,6 @@
         }
       ],
       "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "d2baa0d4e03e38c43477d5ee6203f982f04087128894bc11e138e4f41da47b57",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-19T23:29:23.325572+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:23.325572+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "6d5c517e3bc183b134bf4c7f15969fe1df0a88c28d3ebb6257bf93a538fedb24",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2fb0d85914e422e2e688d85e9f6e2741507ac3ee9e5d992cf5c0c058dfc89102"
     },
     {
       "id": "a6a01a41ba91bcc879952e4112f4dc1edbdf33ae90266b9caea7e176e9f5720c",
