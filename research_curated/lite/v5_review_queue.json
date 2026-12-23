@@ -31,9 +31,10 @@
     "51144959151-1",
     "51207069364-1",
     "51272102879-1",
-    "51360321037-1"
+    "51360321037-1",
+    "51431894549-1"
   ],
-  "occurrences": 1479,
+  "occurrences": 1534,
   "unique_candidates": 446,
   "source_errors": [
     {
@@ -108,6 +109,1051 @@
     }
   ],
   "candidates": [
+    {
+      "id": "3891f4788d482f63a4798f750a60c7ca6f18b9d7c33afc0c884d348b885d759d",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/responsible-investment-review",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/global-investment-outlook-2025",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "224c3e47d1b638f1417ecc4b4eb38ee2c18ac82a6c57a85a6070f1283ba12822",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights?filterurl=article",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "48cffb4d24729fe4eebb42a1f465e39bb4ccaf4c80b2e5616b08c7c0746d92b5"
+    },
+    {
+      "id": "46502dfe10352efd4c3b7137f534fbb7349ed1c6215895c4b50a1a404431a27a",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/-/media/images/news-and-articles/articles/investment-weekly-6-november-2026-chart",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "d6e9c65d7678a7defd8a7b1c92e826a689f94ee3fda84e48f8a837858a4e2acb",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/videos-and-webinars",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "07558bd71927dc89c53ccf47e97e4d2bd00154cdc86e4ba8286a0aeb9b33a03e",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/investment-insights",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "faefd623d7ba77a0b7fc5ff69d2dd7a6eb02b37e23eb21b8c4b54ceb1a775471",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
+      "manager": "HSBC Asset Management",
+      "url": "https://mena.assetmanagement.hsbc.com/-/media/Files/attachments/common/news-and-articles/articles/am-investment-weekly-06-11-26.pdf",
+      "first_seen": "2026-12-19T22:39:37.155979+00:00",
+      "last_seen": "2026-12-23T20:33:51.941489+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:51.941489+00:00",
+          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "source_sha256": "ec3b2f9ff6d59d28597d5ac08008a4e415146b3c94da2abe61a5e14c09206167",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "621cf7284afc55aa4865d8c1f109c870b991a65ef3b55e1f5556f767b35b88a8"
+    },
+    {
+      "id": "f535101a4d4075ebed7427efc437e0d471a27eafb2e902683e14336af73262c3",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "b9ec1ea367fdda633dda7a7c237db6b5be80b79fce9382dc4f03136b3b8fde60",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "5b810b82927bd085f912b5dddbf6f7bceceecdcdcb7a7d0d3a52a0e3dd728e28",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "0a92c27c706f19f15022c5a7ad9e1d5635aba15db7b6fbca2abcc3d52589ac7d",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "d80b379cb3635134cf8ac836be21665d7fbfe40f117cb0a3538d43dfce1c5c45",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "3c9adee7dee994b4b405ad1c1a2c894ca3ffbc9df018be00b498df4ad9737ca0",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "0bef26f3a2bfb015b391a434cce3598b822d133925d8a6ce35c41ec5517ad574"
+    },
+    {
+      "id": "8144ee0fc558994159392b24a81ca9bd6fa0c3edd1167faae937bb145c799609",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "0d8518ccfbaeffebcd4503fd4b3aa42508eba3601dc276ee4418d80bfcacb2db",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "9d28961948d6c95f16cb3d3a786f19c171bb2f8ec85143454af72d85d39e3859",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "6ebe60c356f43a12fe0a4ab776e184c7db114c924ce9489a981070fa3094fd67",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "1c08c2b853fb37c15a522d9ff08873d7a55cf14cf68675995f2130bbce3edb3f",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "83ed1ba8adc86226941098682cd36e223ee5b4dd648ce4fdb44c7b98e8607d9e",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "d086ad059c33563ca414dbb669a0e503971d268da85c1880ee2609236acd1d6b",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "28f27f192de7c30b7ab0dec084d1a8263574e161bf1db3e92afcdca23f3fe2fb",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "25af4ace1156ec940aa7116f3f20db71390bb8ac639c3df58174f72a2399ac69",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "19d87c3b2f0715f41ae478d6b7c8510abbfcd4c60316c8b3a80220beae5172f3",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "bdc23b528955033a53c37ed4d7462a4ecbf4811c75cf4701922b0e7237d946d1",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "eb47122f87e0bf19644035c000102eb2032050d372e83c329e323a332cdb6af7",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/funds/capitalizing-on-prime-money-market-funds/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "7b212ebce0bb4e81a2ef5885603a44e853bdbd8948dfaa15faad8af57047f58e",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "source_sha256": "74178d67338e9228ec1de4caba12438c61649f9357a36c5d90416a4ae4ade217",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "9c655f22636898240f9eca1d9e227888b41a16ef59924808270c311ad7b513ea"
+    },
+    {
+      "id": "f832952f53faeca39226027389d9d8fe6b6a66aa78f99d0d34dbaf351e6c0e2e",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/currency/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "82fb2820d1fb1533a8930f24e135ae45cb06fc98e1a6d97879b48d12df6cf5fa",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "6e74708ad3f6744ef2e0eefbd197c1dad87debe7f041a7f5499150f456e4e683",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/oim-apac/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "d3940f5729a47b0bd0f12e08b63b8058aac55b5f8f4198abf266dd9fb841b830",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "29a533f14a46a14d50e686ced3a620becae42f1cf8a469f9a089bfddc3a50f17"
+    },
+    {
+      "id": "6eb921b7f53e25017313c66f9b614d7be7c40210b0bbfdd421a9e009608f7ae8",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "ef7da5e990b8adc41e9e2262311023ac4ff553ac8822a10a07f68d69bfbf083f",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/artificial-intelligence/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "0df3d1693cff667628d9113f6829299eabaf13fa8845d21acb79f075e43e8d5b",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "6594fac954d05f70f8047701f05dfe8dfa0bdf0786033558fe9638cab2539e66",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "3def0aebba8eb522373ba37163e22fd6ff0b5b1174367273f1dd0ece3fe3389b",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-investing-in-asia/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "5e976adfe613060f64c0361a3074b7541a38c7d53c6f3030bcb32ff8d72f7523",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "2b883a2f3a653e4c013a4d9205b30825d91b2e904e9460186efbadba75afcacf",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "3b9e1789efbe03e5e46a347c96e0862cafdd1f15fd14aa2ef2bbd8a5bee444ab",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "25b6418c71be3c7276f0630558a716d30ddaed22aaf0a6335a295a36662ec5a7",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "44f0350d97469781f8f224e432aaa9fd5e74c8ea5904530d9a2a722da9eb1730",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/esg-resources-for-liquidity-investors/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "3b459840eeb314517d674620c9bb22d7c0f56d044ef9c9a983954464edef7969",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "e02505bf00a4b0eb2c34ebbd13ae9dad66b10e4062fcbb770aeb18b29257817a",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "0b1ed9bfd93aa5a84a4c9c182ad5c815a5b4d3d39662d5891248e555d793572b",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "15e38c66161fb75a72ce6be2f52f32a52dfb2886fb9a38f5c908f999ba38a7f9",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "18ddc5e9d3eb33797da597e47e8df8c785c21cbc1c9afc409735dc6db00f4cd4",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-23T20:33:50.021735+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:50.021735+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "91f9a28b8eb902e213ea69209550d7cce80320f4f8796bb039806ff9e54f1481",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "2f907bc7425bd65d5b187aa51560c09174c9dac4eefbad7bbc26f87bc57d92b2"
+    },
+    {
+      "id": "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "first_seen": "2026-12-19T22:37:43.480782+00:00",
+      "last_seen": "2026-12-23T20:33:49.150197+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:49.150197+00:00",
+          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+          "source_sha256": "49110e9ba74dcee8f6154ecbc3b18a9b8c54338a2db2e9f7fad5512539c91758",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "652244786d9051cad6f21d8268e71d8f9608520ce5de077901bd51059a6bbbc0"
+    },
+    {
+      "id": "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-outlook-2027-crescita-resilienza-e-diversificazione/",
+      "first_seen": "2026-12-19T22:37:43.480782+00:00",
+      "last_seen": "2026-12-23T20:33:49.150197+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:49.150197+00:00",
+          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+          "source_sha256": "49110e9ba74dcee8f6154ecbc3b18a9b8c54338a2db2e9f7fad5512539c91758",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d8d7b215cdef1a809119884d00a38dab750e33f78650da6cacf5911e16000eb2"
+    },
+    {
+      "id": "04430458216c50c2858a5ef263a7bc7a1bac810b7d2b0c4a73e40e443424ff9e",
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/it-it/insights",
+      "first_seen": "2026-12-19T22:37:43.480782+00:00",
+      "last_seen": "2026-12-23T20:33:49.150197+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51431894549-1",
+          "checked_at": "2026-12-23T20:33:49.150197+00:00",
+          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+          "source_sha256": "49110e9ba74dcee8f6154ecbc3b18a9b8c54338a2db2e9f7fad5512539c91758",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d8d7b215cdef1a809119884d00a38dab750e33f78650da6cacf5911e16000eb2"
+    },
     {
       "id": "7e320860b87560ad8a4cc2d99d39683d479ba7a52408e4d15c8482d93ef03ed6",
       "manager": "Goldman Sachs Asset Management",
@@ -6957,1051 +8003,6 @@
         }
       ],
       "discovery_fingerprint": "3f9d2cb9cbcccd0e93a47bc693773b8a90c380e21f7211109349e7505ab85690"
-    },
-    {
-      "id": "3891f4788d482f63a4798f750a60c7ca6f18b9d7c33afc0c884d348b885d759d",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/responsible-investment-review",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/global-investment-outlook-2025",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "224c3e47d1b638f1417ecc4b4eb38ee2c18ac82a6c57a85a6070f1283ba12822",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights?filterurl=article",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "d4caa68fc87b754a9f32a458af1c2ae77ef8db81c66b8f53852350b1018469eb"
-    },
-    {
-      "id": "46502dfe10352efd4c3b7137f534fbb7349ed1c6215895c4b50a1a404431a27a",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/-/media/images/news-and-articles/articles/investment-weekly-6-november-2026-chart",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "d6e9c65d7678a7defd8a7b1c92e826a689f94ee3fda84e48f8a837858a4e2acb",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/videos-and-webinars",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "07558bd71927dc89c53ccf47e97e4d2bd00154cdc86e4ba8286a0aeb9b33a03e",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/investment-insights",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "faefd623d7ba77a0b7fc5ff69d2dd7a6eb02b37e23eb21b8c4b54ceb1a775471",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
-      "manager": "HSBC Asset Management",
-      "url": "https://mena.assetmanagement.hsbc.com/-/media/Files/attachments/common/news-and-articles/articles/am-investment-weekly-06-11-26.pdf",
-      "first_seen": "2026-12-19T22:39:37.155979+00:00",
-      "last_seen": "2026-12-22T03:14:30.575272+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:30.575272+00:00",
-          "source_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-          "source_sha256": "748ee915bcccc2b8d931cfe61d3dded174289b71c15939f1c84049b6b5b37ffc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "82442d8b287a8957a461269928a20f0af78c53e8359d900a8937ef80ba004fa1"
-    },
-    {
-      "id": "f535101a4d4075ebed7427efc437e0d471a27eafb2e902683e14336af73262c3",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "b9ec1ea367fdda633dda7a7c237db6b5be80b79fce9382dc4f03136b3b8fde60",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "5b810b82927bd085f912b5dddbf6f7bceceecdcdcb7a7d0d3a52a0e3dd728e28",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "0a92c27c706f19f15022c5a7ad9e1d5635aba15db7b6fbca2abcc3d52589ac7d",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "d80b379cb3635134cf8ac836be21665d7fbfe40f117cb0a3538d43dfce1c5c45",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "3c9adee7dee994b4b405ad1c1a2c894ca3ffbc9df018be00b498df4ad9737ca0",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "061ed290751fdfadfbda1eb580422aecff36d5641d00754f80db23eaf852cb6b"
-    },
-    {
-      "id": "8144ee0fc558994159392b24a81ca9bd6fa0c3edd1167faae937bb145c799609",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "0d8518ccfbaeffebcd4503fd4b3aa42508eba3601dc276ee4418d80bfcacb2db",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "9d28961948d6c95f16cb3d3a786f19c171bb2f8ec85143454af72d85d39e3859",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "6ebe60c356f43a12fe0a4ab776e184c7db114c924ce9489a981070fa3094fd67",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "1c08c2b853fb37c15a522d9ff08873d7a55cf14cf68675995f2130bbce3edb3f",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "83ed1ba8adc86226941098682cd36e223ee5b4dd648ce4fdb44c7b98e8607d9e",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "d086ad059c33563ca414dbb669a0e503971d268da85c1880ee2609236acd1d6b",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "28f27f192de7c30b7ab0dec084d1a8263574e161bf1db3e92afcdca23f3fe2fb",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "25af4ace1156ec940aa7116f3f20db71390bb8ac639c3df58174f72a2399ac69",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "19d87c3b2f0715f41ae478d6b7c8510abbfcd4c60316c8b3a80220beae5172f3",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "bdc23b528955033a53c37ed4d7462a4ecbf4811c75cf4701922b0e7237d946d1",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "eb47122f87e0bf19644035c000102eb2032050d372e83c329e323a332cdb6af7",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/funds/capitalizing-on-prime-money-market-funds/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "7b212ebce0bb4e81a2ef5885603a44e853bdbd8948dfaa15faad8af57047f58e",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
-          "source_sha256": "7ffd6efab16c05d056abded6682b069a101a0aa26d541c1c4277593c305932d3",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c176e288c24538e34b24c9caf63e7761197172d3882ef9706e0ed02bd244af57"
-    },
-    {
-      "id": "f832952f53faeca39226027389d9d8fe6b6a66aa78f99d0d34dbaf351e6c0e2e",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/currency/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "82fb2820d1fb1533a8930f24e135ae45cb06fc98e1a6d97879b48d12df6cf5fa",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/portfolio-insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "6e74708ad3f6744ef2e0eefbd197c1dad87debe7f041a7f5499150f456e4e683",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/oim-apac/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "d3940f5729a47b0bd0f12e08b63b8058aac55b5f8f4198abf266dd9fb841b830",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "83d51481838ce2e81aa5ecb4f3402e3707553b8ebe3955cbe87791f7ca527480"
-    },
-    {
-      "id": "6eb921b7f53e25017313c66f9b614d7be7c40210b0bbfdd421a9e009608f7ae8",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "ef7da5e990b8adc41e9e2262311023ac4ff553ac8822a10a07f68d69bfbf083f",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/artificial-intelligence/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "0df3d1693cff667628d9113f6829299eabaf13fa8845d21acb79f075e43e8d5b",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "6594fac954d05f70f8047701f05dfe8dfa0bdf0786033558fe9638cab2539e66",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "3def0aebba8eb522373ba37163e22fd6ff0b5b1174367273f1dd0ece3fe3389b",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/guide-to-investing-in-asia/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "5e976adfe613060f64c0361a3074b7541a38c7d53c6f3030bcb32ff8d72f7523",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "2b883a2f3a653e4c013a4d9205b30825d91b2e904e9460186efbadba75afcacf",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "3b9e1789efbe03e5e46a347c96e0862cafdd1f15fd14aa2ef2bbd8a5bee444ab",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "25b6418c71be3c7276f0630558a716d30ddaed22aaf0a6335a295a36662ec5a7",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "44f0350d97469781f8f224e432aaa9fd5e74c8ea5904530d9a2a722da9eb1730",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/esg-resources-for-liquidity-investors/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "3b459840eeb314517d674620c9bb22d7c0f56d044ef9c9a983954464edef7969",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "e02505bf00a4b0eb2c34ebbd13ae9dad66b10e4062fcbb770aeb18b29257817a",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "0b1ed9bfd93aa5a84a4c9c182ad5c815a5b4d3d39662d5891248e555d793572b",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/case-studies/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "15e38c66161fb75a72ce6be2f52f32a52dfb2886fb9a38f5c908f999ba38a7f9",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "18ddc5e9d3eb33797da597e47e8df8c785c21cbc1c9afc409735dc6db00f4cd4",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-22T03:14:28.682736+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:28.682736+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "5f5b6988f4fae145a4c203a6077e50325b6dad12461448d1668da85372552343",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9464a5ab4642cc977679513f94ab75d51c985c2fb8c76277ed136d48a66992a3"
-    },
-    {
-      "id": "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
-      "manager": "BNP Paribas Asset Management",
-      "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "first_seen": "2026-12-19T22:37:43.480782+00:00",
-      "last_seen": "2026-12-21T21:19:40.844311+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:40.844311+00:00",
-          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-          "source_sha256": "a854810778ddb20f2c1c6f20d8a5d01ea6180ad4d5d0acd5eec44682bec7119b",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "d562f05db0c66f779d1592bd07f8430c9d87ffb451d5576792a87874e2911c7a"
-    },
-    {
-      "id": "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
-      "manager": "BNP Paribas Asset Management",
-      "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-outlook-2027-crescita-resilienza-e-diversificazione/",
-      "first_seen": "2026-12-19T22:37:43.480782+00:00",
-      "last_seen": "2026-12-21T21:19:40.844311+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:40.844311+00:00",
-          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-          "source_sha256": "a854810778ddb20f2c1c6f20d8a5d01ea6180ad4d5d0acd5eec44682bec7119b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cde732c5ed0aaba0b6aaea42545c441e08bdd57e59bc12448c676f8ad12a72a5"
-    },
-    {
-      "id": "04430458216c50c2858a5ef263a7bc7a1bac810b7d2b0c4a73e40e443424ff9e",
-      "manager": "BNP Paribas Asset Management",
-      "url": "https://www.bnpparibas-am.com/it-it/insights",
-      "first_seen": "2026-12-19T22:37:43.480782+00:00",
-      "last_seen": "2026-12-21T21:19:40.844311+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:40.844311+00:00",
-          "source_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-          "source_sha256": "a854810778ddb20f2c1c6f20d8a5d01ea6180ad4d5d0acd5eec44682bec7119b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cde732c5ed0aaba0b6aaea42545c441e08bdd57e59bc12448c676f8ad12a72a5"
     },
     {
       "id": "719a7127022b1c1f65557aa6b048d00521adaf12ba68a71d5fc3f93f2fb06975",
