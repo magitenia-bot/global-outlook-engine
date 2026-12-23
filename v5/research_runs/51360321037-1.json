@@ -1,0 +1,160 @@
+{
+  "run_id": "51360321037-1",
+  "managers": [
+    {
+      "manager": "Amundi",
+      "checked_at": "2026-12-23T14:48:37.645266+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "resolved_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "attempts": [
+            {
+              "at": "2026-12-23T14:48:34.642548+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "bytes": 154714,
+          "truncated": false,
+          "candidate_urls": [
+            "https://research-center.amundi.com/article/2027-investment-outlook",
+            "https://research-center.amundi.com/article/patience-volatile-markets",
+            "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+            "https://research-center.amundi.com/publications/weekly-market-directions",
+            "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
+            "https://research-center.amundi.com/topics/capital-market-assumptions",
+            "https://research-center.amundi.com/topics/economy-markets",
+            "https://research-center.amundi.com/topics/emerging-markets",
+            "https://research-center.amundi.com/topics/global-outlook",
+            "https://research-center.amundi.com/topics/investment-insights",
+            "https://research-center.amundi.com/topics/investment-views",
+            "https://research-center.amundi.com/topics/portfolio-allocation"
+          ]
+        },
+        {
+          "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "resolved_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "attempts": [
+            {
+              "at": "2026-12-23T14:48:36.910973+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "228fed663d2ca1347be25d21adc501d78c74954315051e10e06523545a8afc45",
+          "bytes": 253238,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2026-12-23T14:48:40.848988+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "resolved_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "attempts": [
+            {
+              "at": "2026-12-23T14:48:37.645285+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "bytes": 212020,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/people-and-teams/investment-teams/broad-markets-fixed-income-team.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/msim-deepens-expertise-with-appointment-of-new-specialists-across-europe.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/tales-from-the-emerging-world.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html"
+          ]
+        },
+        {
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "resolved_url": "https://www.morganstanley.com/Themes/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-23T14:48:40.660482+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.morganstanley.com/Themes/outlooks",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+            "https://www.morganstanley.com/insights",
+            "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+            "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+            "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+            "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+            "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+            "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+            "https://www.morganstanley.com/insights/institute",
+            "https://www.morganstanley.com/insights/our-series",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "checked_at": "2026-12-23T14:48:41.089345+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "resolved_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "attempts": [
+            {
+              "at": "2026-12-23T14:48:40.849007+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "3b9dd68c2b7c70374413fda87fe5cbb5bf8dad0a18c8e35d9a625119c3c2e234",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://am.gs.com/en-se/institutions/insights/article/market-pulse"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -30,10 +30,11 @@
     "51122676441-1",
     "51144959151-1",
     "51207069364-1",
-    "51272102879-1"
+    "51272102879-1",
+    "51360321037-1"
   ],
-  "occurrences": 1424,
-  "unique_candidates": 439,
+  "occurrences": 1479,
+  "unique_candidates": 446,
   "source_errors": [
     {
       "manager": "Janus Henderson Investors",
@@ -107,6 +108,1123 @@
     }
   ],
   "candidates": [
+    {
+      "id": "7e320860b87560ad8a4cc2d99d39683d479ba7a52408e4d15c8482d93ef03ed6",
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "first_seen": "2026-12-19T22:37:42.224174+00:00",
+      "last_seen": "2026-12-23T14:48:41.089345+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:41.089345+00:00",
+          "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "source_sha256": "3b9dd68c2b7c70374413fda87fe5cbb5bf8dad0a18c8e35d9a625119c3c2e234",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "2e0ea1ca4638b5e95150d5a6c770fb9000577353bd20808e2e63f856795ee268"
+    },
+    {
+      "id": "51d8f0b7e6620632c31bd2a1c9b61a3bb421eed612056219712bd7765b0b280a",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "fd79c53820926acc38d40bff0c3499b9e08b5286cc328a11ffb5e65c0242a569",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "338f7acdfba1cbbf1f432305726a7421ffde8fc62731bbb607cc0c6dc6760735",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "6b0c5e060dd5fbc75626e4c1cc9563647421069284c8c715587e8762f6d71b9e",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/our-series",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "e414a456935bb436353e5e5d2cd4c77307ec67785a2984004004c34ce8513363",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/institute",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "952fd0f9ed3496474a4c0e07fe3d4c3e2a1c10d644508e7ed97e412d2c49c0db",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "1fcfd596ea1a1cb8bd7d3d9857da32a7d24b2f2b8857ed3c6eed63355e50cb42",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "d77c408171e0bc6e3af9a792440d5b4e5dcec3c0fac55dcce8d3754228e961c4",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "7c1d78b634c5f57682afb9aa39f2859630e3a54e67d0525939a9aa67f2478549",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "05f31de9cf8037907c448dfc23cb7acb3b8c75fdd5b0fcdd0ac523f14efb8458",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "a31fc9cb8beb2b9049e1c05c37bee2a633d4f4d8749a13d380b83b0e6ec41070",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "d68ec5e82f9c1831400bd1f1e0344bf03c491b35a6ee7199b62a4da243464476",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "3476dd4d535e2006d2e389d5fcff3527a366cc6589f46541cc2292d67d8ef555",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "c6776c80bf917820c6c939e17840b42accb8facec232866c2c1b806d539b0583",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "b8716d9d74037acb958c7c1fc2fbbeec3c7f28c95715d99139f76c889e737d89",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "d99afcbc679c5d72a1ebab7a2c584a998230fe224ed21215358b156a46a2d9f1",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "6e9dee0175b37cb04bfea8c0a01fe7c82832e51fcee7857c6f7ec4fe1b036ec2",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "9552b4f822cb364fa2cd0cf4f159dcd3dca3736fd90a43dd8636f0624b9d9aff",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html",
+      "first_seen": "2026-12-23T14:48:40.848988+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "943d0874d40c1a2cceab793b4e1c61dd37a61d9c9a5e79f6b0dce93c040292ad",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/tales-from-the-emerging-world.html",
+      "first_seen": "2026-12-23T14:48:40.848988+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "5fc9d48ad2ecf958e0c146bfa2abcebc9d30d3ce99ce549e2f26389a0d3f4872",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
+      "first_seen": "2026-12-21T21:19:38.557796+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "1a5eb496d7a8c475cd939a418dfda4c9612b4464f8d541de593973c5b27a3d79",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "6170f9e3395ea7792afa5cb64c107f4d87efbc918152e37b89bf274119484a57",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "c68a5b1865abe0c6bc7beba420f0c183ec72828e840d25bdd1890a241906a34a",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "9b5f961f1a1cc9cd260d22a07de22c77093a432a7dd6c9a5d4097834ab0da469",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "9f198325a1eec1d22815998a856891ebd23d49b2545aa359f3f176786996744b",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "403250d1eea3dbf30aff76de1a8be99e4544e8e09da72ffc0bf9e32b6a4d059b",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "1da9bb49a2bd1dc713e744bef3651404b010b5dae7ed9035d9317ae5fa91631a",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "d23f17e64fb269c1abba0e00cb8157743f4a0d34ea8febdf61fd4b2d94dcfa48",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "8abb0cf87fe61fbede86abaf09e5afc1676cd5530074f2659c0f3b8ae6a9d1b4",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "7af179f1fe7746e3df22e8f8303d8fbf658f6500757783e7d6d37860725bd7e8"
+    },
+    {
+      "id": "84876778a3426555971c93945a1f23747eeadb71382e985f0a61753640ba8cf9",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "c78a66af39dd02f844143e2286c4cf0e9a8f7ddd3527093d7a71878d3ca9bcb4",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "90ca4dd3778ca83e33ad5f47a3d0c85649f13ef205131380a19f4c35ed9e4c88",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "96b56d61949104d442b565de28eb9fb225d7f60cfd915475ca5b69040c116ecf",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/msim-deepens-expertise-with-appointment-of-new-specialists-across-europe.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "5b5cd2a8c0c780bed53062b20f78c38f18f74fc84dc25d7531448692adffeb0e",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "919840c87543a7ae4696b7ce241ee5208a5e58bc682b694984e482a979e944eb",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "8632ee3ded67c01626e276546d9a78148ed620d38531d2d587533d5bcf2e38ac",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/people-and-teams/investment-teams/broad-markets-fixed-income-team.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "5e9e9f478bcfce623025e1e32e25365ecd7edca88e0102954fb70227cd9d9637",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "7420ff7a53117b103ef0ac2a94b2908862d6aa2d97dc4c2a2a394cec893e055b",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "898f7094a67967f4b87b6d3a25c28e7a8bf7c6e2a6b7b580016408cff9498272"
+    },
+    {
+      "id": "df295dfc6f00bc1d637364f8bb11d2ff877ac31cf36a2bf3dda2293328b30918",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "source_sha256": "69f98372b8a84770533ee0b06550fe704826d9ee775331b2e02657b19578311e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bd935aacdab715277999cf4ec7ecab55b38ae04d310f3360c3d4aab7ede958af"
+    },
+    {
+      "id": "cc041435375ae90c44c979481124042069cacc530de2cbdd8604ec3df7108b09",
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/Themes/outlooks",
+      "first_seen": "2026-12-19T22:37:41.280684+00:00",
+      "last_seen": "2026-12-23T14:48:40.848988+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:40.848988+00:00",
+          "source_url": "https://www.morganstanley.com/Themes/outlooks",
+          "source_sha256": "2286af7728b576b69875c465ff09f4da688559b2781a00ad80a3244c2407df28",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "1d2f39f9263c23e3dd8bdf228fbd848c232ed130ff1c8b65862f6b81c3b972cb"
+    },
+    {
+      "id": "c42c99d8b30a38e1f64e9adef2e9c9f35f45f39297ff2653d93869946a9ff5b2",
+      "manager": "Amundi",
+      "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "source_sha256": "228fed663d2ca1347be25d21adc501d78c74954315051e10e06523545a8afc45",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "9c0663a40aaae0fad1efc247ecc5e11348f62d34236aa9eeb45ac4f086d358c0"
+    },
+    {
+      "id": "802339048460d5c624b5ba41b034059ce11c4deaf7513c1a5b368184b34b9932",
+      "manager": "Amundi",
+      "url": "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "source_sha256": "228fed663d2ca1347be25d21adc501d78c74954315051e10e06523545a8afc45",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "bdeb533fd4f45ead42c81dae0ce6bef73ef6881f2cc69e93e401dea03f279f67"
+    },
+    {
+      "id": "3397dd3d3cdc5bd9b2340eb9733f4f8fcd5fd729661dd03ac3078d5dce1ece94",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/portfolio-allocation",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "2521307f7a4cac354ad0c67473650954fc45bc8bcf7c052f8fbc0d897570f2fb",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/investment-views",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "9c2383e6dddbc111349f1eb91ee48a1f12016331dab87b7f628254419bede2b0",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/investment-insights",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "31539a2f53f45d23bc626ba5a862acdca2f5c645dd5a6f58f12799590b0bce67",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/global-outlook",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "c10ea46d11cf95344e0af5b838a5a80023c079fc7091aa3211f3aa5ad1b76bb6",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/emerging-markets",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "2dd39b7bf84566d33e1807ed12593f04f38178d75bae14d93ec437a34897952d",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/economy-markets",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "81ed74e5b588d3274e9933095678892e5b71195bd07bb1d3275d2d6b557e192f",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/capital-market-assumptions",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "a26bac3c39476ad646b712b5dd41c7892e0e3f22d66918afd873f46fe116783b",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "aa98de593780b90cae4c719f572c93069018029deed32972a2ed506b0db3ccae"
+    },
+    {
+      "id": "a9715ca301045490b6495a64101e70c5c33e87147f682d53ece231eb72b2f220",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "8b990ac8d6cc24597ef00fd4d014a2c455c8cc1203ac012ebfcfb10e08aa8393"
+    },
+    {
+      "id": "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
+    {
+      "id": "c348388378c9a77982f12b428e1812dc663fba0ee02e7c4e9ba15da8ac87c7da",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/patience-volatile-markets",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "aa98de593780b90cae4c719f572c93069018029deed32972a2ed506b0db3ccae"
+    },
+    {
+      "id": "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/2027-investment-outlook",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-23T14:48:37.645266+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51360321037-1",
+          "checked_at": "2026-12-23T14:48:37.645266+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
+    },
     {
       "id": "d4ca569ece4d60eb1fd7d2c7dd89f5a377bcc8301a31b1b9e579d149d8e6ceff",
       "manager": "Invesco",
@@ -6886,614 +8004,6 @@
       "discovery_fingerprint": "cde732c5ed0aaba0b6aaea42545c441e08bdd57e59bc12448c676f8ad12a72a5"
     },
     {
-      "id": "7e320860b87560ad8a4cc2d99d39683d479ba7a52408e4d15c8482d93ef03ed6",
-      "manager": "Goldman Sachs Asset Management",
-      "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
-      "first_seen": "2026-12-19T22:37:42.224174+00:00",
-      "last_seen": "2026-12-21T21:19:39.740850+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:39.740850+00:00",
-          "source_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
-          "source_sha256": "6b0ce02f34ac9b1e5c9a9500efaabaf2d1f93162f0aaeebf2f27772117242e4f",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "2414e6df55a21c2941daa2e91b3bdf6cfd38b21c583795fbbb90702c2a6636ec"
-    },
-    {
-      "id": "51d8f0b7e6620632c31bd2a1c9b61a3bb421eed612056219712bd7765b0b280a",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "fd79c53820926acc38d40bff0c3499b9e08b5286cc328a11ffb5e65c0242a569",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "338f7acdfba1cbbf1f432305726a7421ffde8fc62731bbb607cc0c6dc6760735",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "6b0c5e060dd5fbc75626e4c1cc9563647421069284c8c715587e8762f6d71b9e",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/our-series",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "e414a456935bb436353e5e5d2cd4c77307ec67785a2984004004c34ce8513363",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/institute",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "952fd0f9ed3496474a4c0e07fe3d4c3e2a1c10d644508e7ed97e412d2c49c0db",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "1fcfd596ea1a1cb8bd7d3d9857da32a7d24b2f2b8857ed3c6eed63355e50cb42",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "d77c408171e0bc6e3af9a792440d5b4e5dcec3c0fac55dcce8d3754228e961c4",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "7c1d78b634c5f57682afb9aa39f2859630e3a54e67d0525939a9aa67f2478549",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "05f31de9cf8037907c448dfc23cb7acb3b8c75fdd5b0fcdd0ac523f14efb8458",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "a31fc9cb8beb2b9049e1c05c37bee2a633d4f4d8749a13d380b83b0e6ec41070",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "d68ec5e82f9c1831400bd1f1e0344bf03c491b35a6ee7199b62a4da243464476",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "3476dd4d535e2006d2e389d5fcff3527a366cc6589f46541cc2292d67d8ef555",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "c6776c80bf917820c6c939e17840b42accb8facec232866c2c1b806d539b0583",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "b8716d9d74037acb958c7c1fc2fbbeec3c7f28c95715d99139f76c889e737d89",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "d99afcbc679c5d72a1ebab7a2c584a998230fe224ed21215358b156a46a2d9f1",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "6e9dee0175b37cb04bfea8c0a01fe7c82832e51fcee7857c6f7ec4fe1b036ec2",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/insights",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "5fc9d48ad2ecf958e0c146bfa2abcebc9d30d3ce99ce549e2f26389a0d3f4872",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
-      "first_seen": "2026-12-21T21:19:38.557796+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "1a5eb496d7a8c475cd939a418dfda4c9612b4464f8d541de593973c5b27a3d79",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "6170f9e3395ea7792afa5cb64c107f4d87efbc918152e37b89bf274119484a57",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "c68a5b1865abe0c6bc7beba420f0c183ec72828e840d25bdd1890a241906a34a",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "9b5f961f1a1cc9cd260d22a07de22c77093a432a7dd6c9a5d4097834ab0da469",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "9f198325a1eec1d22815998a856891ebd23d49b2545aa359f3f176786996744b",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "403250d1eea3dbf30aff76de1a8be99e4544e8e09da72ffc0bf9e32b6a4d059b",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "1da9bb49a2bd1dc713e744bef3651404b010b5dae7ed9035d9317ae5fa91631a",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "d23f17e64fb269c1abba0e00cb8157743f4a0d34ea8febdf61fd4b2d94dcfa48",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "8abb0cf87fe61fbede86abaf09e5afc1676cd5530074f2659c0f3b8ae6a9d1b4",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "a09372c5b64a9d92ca8169f8992f87527ff347b40710db59df7a882384cc795b"
-    },
-    {
-      "id": "84876778a3426555971c93945a1f23747eeadb71382e985f0a61753640ba8cf9",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "c78a66af39dd02f844143e2286c4cf0e9a8f7ddd3527093d7a71878d3ca9bcb4",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "90ca4dd3778ca83e33ad5f47a3d0c85649f13ef205131380a19f4c35ed9e4c88",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "96b56d61949104d442b565de28eb9fb225d7f60cfd915475ca5b69040c116ecf",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/msim-deepens-expertise-with-appointment-of-new-specialists-across-europe.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
       "id": "719a7127022b1c1f65557aa6b048d00521adaf12ba68a71d5fc3f93f2fb06975",
       "manager": "Morgan Stanley Investment Management",
       "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/floating-rate-loans-2027-outlook.html",
@@ -7530,139 +8040,6 @@
         }
       ],
       "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "5b5cd2a8c0c780bed53062b20f78c38f18f74fc84dc25d7531448692adffeb0e",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "919840c87543a7ae4696b7ce241ee5208a5e58bc682b694984e482a979e944eb",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "8632ee3ded67c01626e276546d9a78148ed620d38531d2d587533d5bcf2e38ac",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/people-and-teams/investment-teams/broad-markets-fixed-income-team.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "5e9e9f478bcfce623025e1e32e25365ecd7edca88e0102954fb70227cd9d9637",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "7420ff7a53117b103ef0ac2a94b2908862d6aa2d97dc4c2a2a394cec893e055b",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c5b6f11cc82f8b3d30d808f73bb07dc0e7d500b6ee837d002676c55ee47b581c"
-    },
-    {
-      "id": "df295dfc6f00bc1d637364f8bb11d2ff877ac31cf36a2bf3dda2293328b30918",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-          "source_sha256": "bc2ffd95a3d8c9cc97b9f3a5c93754c7d32ad908bc916e1816672a82301e13ab",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "71ac7446b6d956b61f35e3810e3ce7bfecd168365c789f7b04b797c57322e5fd"
-    },
-    {
-      "id": "cc041435375ae90c44c979481124042069cacc530de2cbdd8604ec3df7108b09",
-      "manager": "Morgan Stanley Investment Management",
-      "url": "https://www.morganstanley.com/Themes/outlooks",
-      "first_seen": "2026-12-19T22:37:41.280684+00:00",
-      "last_seen": "2026-12-21T21:19:38.557796+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50901609544-1",
-          "checked_at": "2026-12-21T21:19:38.557796+00:00",
-          "source_url": "https://www.morganstanley.com/Themes/outlooks",
-          "source_sha256": "20f024cd01a9470655a04c3e2ad308fa91ea709d43c9d71026a7e4a8b3b12299",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "903b95da998169887bdb36f132575e930d94681fee71f1c5b35c550a48363b4a"
     },
     {
       "id": "ec2c8ba8ec5c00c0b9050e109a1535856d6d36ffae6a37f3dc02ca5278c929e8",
@@ -7855,139 +8232,6 @@
       "discovery_fingerprint": "d5846e20488c7939beb0ef8999fe6ba566bc0da0a7ec46d146b963810d6622e1"
     },
     {
-      "id": "3397dd3d3cdc5bd9b2340eb9733f4f8fcd5fd729661dd03ac3078d5dce1ece94",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/portfolio-allocation",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "2521307f7a4cac354ad0c67473650954fc45bc8bcf7c052f8fbc0d897570f2fb",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/investment-views",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "9c2383e6dddbc111349f1eb91ee48a1f12016331dab87b7f628254419bede2b0",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/investment-insights",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "31539a2f53f45d23bc626ba5a862acdca2f5c645dd5a6f58f12799590b0bce67",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/global-outlook",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "c10ea46d11cf95344e0af5b838a5a80023c079fc7091aa3211f3aa5ad1b76bb6",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/emerging-markets",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "2dd39b7bf84566d33e1807ed12593f04f38178d75bae14d93ec437a34897952d",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/economy-markets",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "81ed74e5b588d3274e9933095678892e5b71195bd07bb1d3275d2d6b557e192f",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/capital-market-assumptions",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
       "id": "bd212f03d27c111b04592f95c319dbfeaac18c91cef46a9bd43429afd8054545",
       "manager": "Amundi",
       "url": "https://research-center.amundi.com/publications/global-investment-views?page=1",
@@ -8043,25 +8287,6 @@
         }
       ],
       "discovery_fingerprint": "89e1da4a590afe6e67456af815991a2e855d628ec0395ebe504b2aee331e6807"
-    },
-    {
-      "id": "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
     },
     {
       "id": "880819ecc2db69436c42dd83036e5359ae098b9c923b908614cbf9fc23e9161c",
@@ -8181,25 +8406,6 @@
       "id": "acbd31497eb765d29dd1cd5ac8d3713bb4045534f8e6cda40b857355c94e62b3",
       "manager": "Amundi",
       "url": "https://research-center.amundi.com/article/global-investment-views-august-2026",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-19T23:29:26.375192+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "5b2d5c1ed3f8dfb8a3cf70bfa6606e3cb1aede5bd4d66393068b9c8291306f87"
-    },
-    {
-      "id": "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/article/2027-investment-outlook",
       "first_seen": "2026-12-19T22:35:43.503317+00:00",
       "last_seen": "2026-12-19T23:29:26.375192+00:00",
       "occurrences": 2,
