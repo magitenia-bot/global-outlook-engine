@@ -1,0 +1,100 @@
+{
+  "run_id": "51673902860-1",
+  "managers": [
+    {
+      "manager": "Vontobel Asset Management",
+      "checked_at": "2026-12-24T21:56:05.621621+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "resolved_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "attempts": [
+            {
+              "at": "2026-12-24T21:56:04.032890+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "bytes": 552770,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
+            "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Franklin Templeton",
+      "checked_at": "2026-12-24T21:56:06.095880+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "resolved_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "attempts": [
+            {
+              "at": "2026-12-24T21:56:05.621642+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
+          "bytes": 3091,
+          "truncated": false,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "resolved_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "attempts": [
+            {
+              "at": "2026-12-24T21:56:05.855720+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "bytes": 66585,
+          "truncated": false,
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-24T21:56:06.725615+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2026-12-24T21:56:06.095899+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/us/en/institutional/insights/the-markets"
+          ]
+        }
+      ]
+    }
+  ]
+}

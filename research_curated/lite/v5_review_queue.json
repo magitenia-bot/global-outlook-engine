@@ -35,9 +35,10 @@
     "51431894549-1",
     "51481425609-1",
     "51547705910-1",
-    "51623649814-1"
+    "51623649814-1",
+    "51673902860-1"
   ],
-  "occurrences": 1688,
+  "occurrences": 1703,
   "unique_candidates": 446,
   "source_errors": [
     {
@@ -112,6 +113,291 @@
     }
   ],
   "candidates": [
+    {
+      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-24T21:56:06.725615+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:06.725615+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "cd6f1468284d5a854d05d26bfbf5ce6144f7cf97f62bbeea36a902ec2b927dd9"
+    },
+    {
+      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-24T21:56:06.725615+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:06.725615+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "da0e7fedb0098aa44de78b2ee9a7eef61104a10b19a8339c13b5737440af2db3"
+    },
+    {
+      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-24T21:56:06.725615+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:06.725615+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "da0e7fedb0098aa44de78b2ee9a7eef61104a10b19a8339c13b5737440af2db3"
+    },
+    {
+      "id": "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-24T21:56:06.095880+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:06.095880+00:00",
+          "source_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "source_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "48ca72ed5ec7d4abdf019b947c88cc03a658bdb38634e7c81524b6505267cde4"
+    },
+    {
+      "id": "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-24T21:56:06.095880+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:06.095880+00:00",
+          "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "source_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "04b9df5ee60e3f1aa986c5cd33baba5a185d179e3ce734508fb3d1c638548ca7"
+    },
+    {
+      "id": "38792ee8f4d145b522f3843feb5bb76b32fcf309e2f6c17bc2c65eab64a560e2",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "4592d92c7f2d819d9887d8ecba957fd186e8894a646253238d3c3db88f9f4947"
+    },
+    {
+      "id": "932fdfad45a592bf5a3ed69dd9f03a168f2d530be056aed81c063f6d8ec1081d",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "aebe7bc871350c5fa09ce2f61dd0a17d881130444c8121df2c2e662e12cdd1bd",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "124067a9f7481b49a9a766b0145a408e7e9cb89d1057535834584c43a0722c3b",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "bf1415fcaea3b95d3aa0da84f94811ad554855545d98016df2d391740d98a0bf",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "73f56bb5a36280b2f27991c42b4ffab79ad2fc43f110900a8011621301cce73a",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "1f7419f09b66012e75f0566d3df8d27bf95972f98285b4cf754af66e31d0f292",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "b86e3b195ee6183208fc2abc3df86117378aeb5a3b3dc47034a946af7e4c2aaf",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
+    {
+      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-24T21:56:05.621621+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51673902860-1",
+          "checked_at": "2026-12-24T21:56:05.621621+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
+    },
     {
       "id": "e979ae15b0e48c85476d229e9958f9fc1faab3a90db966f618208c75c0c14909",
       "manager": "Janus Henderson Investors",
@@ -7721,291 +8007,6 @@
         }
       ],
       "discovery_fingerprint": "11728f0563035b76eb3d58415eada8f8e5db485c0351bd80665f1d543b9e2a3f"
-    },
-    {
-      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-22T19:08:56.995676+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51144959151-1",
-          "checked_at": "2026-12-22T19:08:56.995676+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "232209d5b870860ff0d32469f6f92eeb3ec959c1600b4d670b2b84e0b83580f2"
-    },
-    {
-      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-22T19:08:56.995676+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51144959151-1",
-          "checked_at": "2026-12-22T19:08:56.995676+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00914cd798f5d1a76f6064d0d54a5a52c7c4c5d9c6efac567a0e7d9e27f3b15a"
-    },
-    {
-      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-22T19:08:56.995676+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51144959151-1",
-          "checked_at": "2026-12-22T19:08:56.995676+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "1cf3b682c614acd17e2d7659b694f79cbd7832ffda2adcc5a689e7f112883853",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "00914cd798f5d1a76f6064d0d54a5a52c7c4c5d9c6efac567a0e7d9e27f3b15a"
-    },
-    {
-      "id": "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
-      "manager": "Franklin Templeton",
-      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
-      "first_seen": "2026-12-22T19:08:56.353216+00:00",
-      "last_seen": "2026-12-22T19:08:56.353216+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51144959151-1",
-          "checked_at": "2026-12-22T19:08:56.353216+00:00",
-          "source_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
-          "source_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "48ca72ed5ec7d4abdf019b947c88cc03a658bdb38634e7c81524b6505267cde4"
-    },
-    {
-      "id": "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
-      "manager": "Franklin Templeton",
-      "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
-      "first_seen": "2026-12-22T19:08:56.353216+00:00",
-      "last_seen": "2026-12-22T19:08:56.353216+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51144959151-1",
-          "checked_at": "2026-12-22T19:08:56.353216+00:00",
-          "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
-          "source_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "04b9df5ee60e3f1aa986c5cd33baba5a185d179e3ce734508fb3d1c638548ca7"
-    },
-    {
-      "id": "38792ee8f4d145b522f3843feb5bb76b32fcf309e2f6c17bc2c65eab64a560e2",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "261fc1b41db12406bae7eebf81a3ef8f8b39411ac2557195bf9630854e6691e1"
-    },
-    {
-      "id": "932fdfad45a592bf5a3ed69dd9f03a168f2d530be056aed81c063f6d8ec1081d",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "aebe7bc871350c5fa09ce2f61dd0a17d881130444c8121df2c2e662e12cdd1bd",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "124067a9f7481b49a9a766b0145a408e7e9cb89d1057535834584c43a0722c3b",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "bf1415fcaea3b95d3aa0da84f94811ad554855545d98016df2d391740d98a0bf",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "73f56bb5a36280b2f27991c42b4ffab79ad2fc43f110900a8011621301cce73a",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "1f7419f09b66012e75f0566d3df8d27bf95972f98285b4cf754af66e31d0f292",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "b86e3b195ee6183208fc2abc3df86117378aeb5a3b3dc47034a946af7e4c2aaf",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-22T17:26:36.467659+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:36.467659+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4d6a945c4c97ec86adb404246bb3702fe63c8622008ed4964e9cde8935f3072b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
     },
     {
       "id": "30d427ea9884fc7faafac1b08d003a23d7d1a4c83c6cfb7a915588f4281a9d70",
