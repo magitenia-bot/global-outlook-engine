@@ -32,9 +32,10 @@
     "51207069364-1",
     "51272102879-1",
     "51360321037-1",
-    "51431894549-1"
+    "51431894549-1",
+    "51481425609-1"
   ],
-  "occurrences": 1534,
+  "occurrences": 1611,
   "unique_candidates": 446,
   "source_errors": [
     {
@@ -109,6 +110,1429 @@
     }
   ],
   "candidates": [
+    {
+      "id": "8b4396e497f63e95c0117f17c66a8f7c128c5ef50b6f5c379e5a399bb9c70d72",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/markets-economy.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "9c17adad4ea11ebfbc23206abad936f0ad1dc4c4d5e2760117d86487a541f333",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/fixed-income.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "b197a8466464bfc8fc972fc279e1ce39de26c31501ce5550273b201ac8192218",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/esg.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "86aee17b89573a71da9d80c1abfcecb3d445663d07026ab83931678aeca7734f",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/equity.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "5f06118219e690585a9ce6bf6e04b35f10c44224d82700035657ace569268437",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/capital-learning.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "884c7ded4487f2daa9b4148c5f5487feeef77a49cf32cb06525497f8559a3aa7",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-could-japan-learn-from-capital-allocation-across-asia.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "c9a911481a11d2656da3eac43a8e61722bc621631af9034e4e1c3a50b13c450b",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "076cc60647155a9387b8ad1557ec21dbd08ed000f3dece3e9b9c4bcdc597ebbe",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-3-themes-for-the-second-half-of-2026.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "c0d0b33bac130fcf53b6eec8d41419f946d435e7d82080f951fd856634a15990",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/macro-outlook-growth-hinges-on-iran-war-ai-rollout.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "8e493b52056fff6df368c1786ca32b31b5a080bfc38cc652de20790abf981a37",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/looking-beyond-conflict-viewing-volatility-as-opportunity.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "47416aeddd30be3eb884ff1f031660ea72b1eba4b4a0d013fa23e62ef7f065b3",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-the-iran-war-changes-the-economic-outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "44c22e9a76451fba0849d4a185dcb33cde78340c0ff3dfd105efa4bdad8e9159",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-ai-is-reshaping-us-equity-markets.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "7999d448d9de95ab001cccdca1077bec2519faf0c9d3fc092b83c17384647418",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/economic-outlook-ai-and-consumers-power-strong-growth.html",
+      "first_seen": "2026-12-22T10:06:47.933878+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "d00050777cfb832617ed8286ecfd31458fde2d8849cb4b5107eb2ed25559d78b",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/bond-outlook-strong-yields-offer-upside-as-risks-linger.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "9d2d1c66bedf4238de61f977869cb3f7649bc4f7237d7385ad0df6da77c39357",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/a-wider-pitch-lessons-from-the-largest-football-world-cup-in-history.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "86283cd95f349e6114da04a320d701cb7435262cc43bc1b1e41f688378f367aa",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "fa0b9895b9ae8cdd95885f53b37883a6b4ba6525762e689d4210847faaab275c"
+    },
+    {
+      "id": "988b20a9fac0510649b8f793dfd5e6d96959938bb7415e8d93c6f9c39396e4bd",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "95b8443267f68b1f43beb0a9413cd77fa582ad65df56b93f9ac6db7b98d7312a",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/intermediaries/it/en/insights/articles/2026-midyear-outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "6fd9865d0754ea6f7831bb1fd2f366918f59abc3d927b2b2a636e87dbff206a0",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/investments/emerging-markets.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "551636655c1cdc0d586bb42c806afbe4f85e23b5f130fba012fdd5545d32a900",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/white-papers.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "e36b4bc8e3e3a1693551a0e630b5e6016af436be68807afe9e35eb834573e189",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "a918a340ce03a8e9c08410d238075ba7dd109b57c4bd3553a8d7caa4514a6344",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "d6d3a3244a885f3255433c400f422850f3a3574138ce226b781c437a7e70bf15",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "09fcfd4dc329b925defa0481acbb5b95f4f12d8c8676dc724e94e950c42f7117",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/podcast.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "8c3d0e698834d81597fbbf3174a66d0cc86f88d5d0e1608ce21ae5e06462e237",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "ac266c6c51153b43f67bda309ec81be428ddf4a496ef45daa993f1ae9891bb66",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "bac937f953def7fbe6521bed1bc33c511b6321029c6f487725e14bc68a3d0a89",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "40b6557ff0793a9acc82beeb5185debc45803e95d4498918e588ee8284f034c0",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "72797642d91d5ad1f7c1b3d98481c7d7fe34eeaafe5de53a9936ff133113b489",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "89b6d4d72a95787d757ef7433622b0963eca04a95a2019ef556adee077f75b9d",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "aaa16b370f8298fec023a0a80eef7f506cfafc77661826321def8e089f3c9ad7",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "003a5d34b6b1a08bfab34e044ea94a096c2bd0c31a32ef26bba1d86abd84a500",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "85037219d29fc505a87ee842445928c5073a4d31099a0f2d4cc42a854f3da689"
+    },
+    {
+      "id": "302bdc4e6109595f9b98b6a76efa6cc94978763b325a4426821506ee15f9180d",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "e37b455929887adddc6d2cc74d91cc63d60937c01ca5a57149ec7da28af977ca",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights.html",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "source_sha256": "1d3b474bfd21a3b248b0c0e585fdf679dab3a7a983beb079504321485e19c724",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b5012e97150e8a9f022138ce9f31d9faa347ce8787bb50ce37477ddc64c4b81a"
+    },
+    {
+      "id": "174740caa882b0ac087611e60817fdf79d65cc35a08c31272d321da79b1e789e",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/identity/profile/view",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "f0286f46a91773cc191c63c154efab8c7078c7febc77078e9aa301aab44e984f",
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/content/dam/cgc/tenants/eacg/documents/insights/it/2026/q2/ii-2026-midyear-outlook.pdf",
+      "first_seen": "2026-12-19T13:47:49.426812+00:00",
+      "last_seen": "2026-12-24T01:20:32.399263+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.399263+00:00",
+          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "source_sha256": "4b151b07d9150b11766b8d2022242d9b4868acd816312bbf164381d93a5c0977",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "642fc4db836fd5d5c6f3a345bd909ca9887bc23bde985cd56bbbb4582d3011b9"
+    },
+    {
+      "id": "86b5a776cbc7da64a3dc48d6aa447c50852aeb399bd003dcd8351f485c1ca397",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "fef1d8fa397e677c26d34052feb2e2a39d1f7a57d8b05d2aa01b7a4ec4c2f0e9"
+    },
+    {
+      "id": "977fb0603743b0e94d68045ef08d9014ed6ecf289ebc26c4f08da5e429b13586",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/webinars-events",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "8c60fe2d4857462b8f21d6f49514b179b96206fb56c7bcf612518c8ae6736939"
+    },
+    {
+      "id": "f0facd97acc98af25151de5c155232ccb50c6fa6ee136c03e39e38803aa77fe7",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/top-stories",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "8c60fe2d4857462b8f21d6f49514b179b96206fb56c7bcf612518c8ae6736939"
+    },
+    {
+      "id": "17cdf1db50e472cb751d9fa3c9f4d69c6ff5b1dd3f9c89f1a4ccb3383dc2f18a",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/monthly-newsletter",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "8c60fe2d4857462b8f21d6f49514b179b96206fb56c7bcf612518c8ae6736939"
+    },
+    {
+      "id": "679067ea0c30fdf3f94467697aa4a67474f55be98be84172641019da1fa610fe",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/market-view-outlook",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "8c60fe2d4857462b8f21d6f49514b179b96206fb56c7bcf612518c8ae6736939"
+    },
+    {
+      "id": "ad0a087a9396452d8b113ef179372a75c3c68ca056224af8d95cd9bcc02e9636",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/latest-insights",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5e6cdd7ea6eec14a31f6885a32d1c5e9febbc27ca41aa35f5532e4050a8b786b"
+    },
+    {
+      "id": "89ee67e24b0308892d19ad0163cf43a6610dcf4734354056b3a076159c00eacf",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/education",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5e6cdd7ea6eec14a31f6885a32d1c5e9febbc27ca41aa35f5532e4050a8b786b"
+    },
+    {
+      "id": "5e9361662f1b109504a804621bc0a639b3075ffc95ab70901ae15064f5e30b90",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/12/why-ai-and-data-centers-are-reshaping-high-yield-opportunities",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "9a273577fdcd39a25877dfbaa1a7b587d45bd59ef28a94f14aa9e167361e4e33",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": true
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b3fec1c5b629fbdef76ede70c44534ba7c2ee8a0891d475419d12ea6d0113b80"
+    },
+    {
+      "id": "fa50a77c8ae98cbc1cc26a0fa26d5c2a143c1e47094066a3c960d5293acb8c60",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/11/si-debate-is-sovereign-engagement-knocking-on-the-right-door",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "f14de219437b4824e708453fa548d1672b515bbe3ff8ed478811f1327d4f03df",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/11/emerging-markets-real-tech-revenue-macro-resilience-and-attractive-valuations",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "378052d6589d8e04ce6c8de7010f0fb0f9d33ce0febc84ac2c469ebb9c508d64",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/11/2027-investment-outlook-forces-beneath-the-surface",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "3149a915135456b9c4c0862b49f9be56ab98e1f373bad7645326b67ef56337ed",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/10/us-midterm-elections-short-term-turbulence-long-term-opportunity",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "546b79eb55731aa2e25acff348e1b28f8083ec1d39dec16706309ebcf6bc3c82",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/10/private-credit-opportunity-risk-and-selectivity-in-a-maturing-market",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "795f8bda24d6ff2ca111c7007bbc4e1ff063e2c98ed72fef8fb5276b67c9de23",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/10/in-tune-with-the-markets-samba-and-some-stress",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "dde9a54b0e6f29c127b00625df166afad0c1123d111e6baba78fb33b16409f66",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/10/how-dynamic-high-yield-responds-when-spreads-widen",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "ff706cdc6f86e5672731ec928eb8f281a650bb433594fcffd7496e66d3f2e39e",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/10/higher-bond-yields-in-an-era-of-abundant-supply",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "e9ac88dfa6d37ef4d54193f6f8df98c38fd57777fd97ec14619da06644337efd",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/09/systematic-fixed-income-bringing-diversification-benefits-to-credit-portfolios",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "843b3926607c4f4a6e8b3c5dcea4e9d5f9d3b04df73e75feba78dce1ddf1fa86",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/09/podcast-5-year-expected-returns-the-great-rewiring",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "3cea994c0b32fe357df79ad0e141981432aeb083b342b18997b30406117de4bf",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/09/finding-value-in-global-credit-markets",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "0ef764f7dfd1480f82f209dbadb36e104128658dfaee21eb8614efd29b3f4890",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/09/credit-income-amid-interest-rate-uncertainty",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "e8a957963bbf47513585e3747790c7f795be55f04c8116032a6c0ff662de32d2",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/09/ai-in-credit-markets-as-investment-races-ahead-of-corporate-profits",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "e56aa5ff344f1abe6808f0c068362f9ad1c4a83c8a25b889ee87c6586753138e",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights/2026/08/us-treasuries-buyback-and-impact-on-the-fed-and-markets",
+      "first_seen": "2026-12-19T22:56:18.355110+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "319d237c75cd01ea57e9aff7bac550e5d92e72cc8fd10fa3651673e84863625a"
+    },
+    {
+      "id": "b33fdb210e242b572be3bc1a773ae5727abbb7b909c679ef40c2a5aff930b3d4",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/insights",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5e6cdd7ea6eec14a31f6885a32d1c5e9febbc27ca41aa35f5532e4050a8b786b"
+    },
+    {
+      "id": "e27a3ddf4af69c5e42613b1afd1f2dad6c4c75c659a7491310daf717adaa07e8",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "source_sha256": "d3a7d3e317b2878956a7994261dcc18a8225ae976a0744d4325b6d2701306618",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5e6cdd7ea6eec14a31f6885a32d1c5e9febbc27ca41aa35f5532e4050a8b786b"
+    },
+    {
+      "id": "390bfd966d3430c80010965c01d8bdd8653d09bfbe262e2c0a379704899bb900",
+      "manager": "Robeco",
+      "url": "https://www.robeco.com/en-int/2026-investment-outlook",
+      "first_seen": "2026-12-19T13:45:12.023521+00:00",
+      "last_seen": "2026-12-24T01:20:32.100224+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:32.100224+00:00",
+          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "source_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "50494674880-1",
+          "checked_at": "2026-12-19T13:45:12.023521+00:00",
+          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "4d5dfc0463216749520d525f7bcc79e88d0af5ac81fc3e129e1204535c970a3f"
+    },
+    {
+      "id": "65e573cac13e887644bd634d2bcce4f773d4a3da18d34f9ac0e45c4cf8c54363",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/",
+      "first_seen": "2026-12-19T13:45:13.422391+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 9,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "source_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "source_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3077fadeebe602b47d310ba3983e6c4a5093f73cd312770ce5300b431a032ce4"
+    },
+    {
+      "id": "24edfa249af3d70498ee3df2c29471c76c6a5d57e16674cdb6c28bdabc96f0b1",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+      "first_seen": "2026-12-19T13:45:13.422391+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 9,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "source_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "source_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3077fadeebe602b47d310ba3983e6c4a5093f73cd312770ce5300b431a032ce4"
+    },
+    {
+      "id": "c923cb356ea05ce200a29c7935381a61788567ef61dc718e39114040130ae8fe",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+      "first_seen": "2026-12-19T13:45:13.422391+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 9,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "source_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "source_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3077fadeebe602b47d310ba3983e6c4a5093f73cd312770ce5300b431a032ce4"
+    },
+    {
+      "id": "fd1836b695dbd7a67f74c7d1ebfb64303172e7449c7f50d819b66aa4d9fcfe6a",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/",
+      "first_seen": "2026-12-19T22:39:39.232633+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "source_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "c0aaebbf4d35fe958aafc79423a1303aca30b6de78d025ad3676028cc1ca1479"
+    },
+    {
+      "id": "bf7a4574bfec455ce783b37c10c09aefd5484d05a8eb14c541d8cf2ba638163a",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+      "first_seen": "2026-12-19T13:45:13.422391+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "source_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "173836ab575651069fa27a919b0d9c2a9db88af62f1fe3df241e13d53ee380e7"
+    },
+    {
+      "id": "9ca6c84c3287f23fdac8ad1414a9e956522435a1ec30c67fc3e416f50b43b59b",
+      "manager": "Schroders",
+      "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "first_seen": "2026-12-19T13:45:13.422391+00:00",
+      "last_seen": "2026-12-24T01:20:30.756666+00:00",
+      "occurrences": 9,
+      "sources": [
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "source_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "truncated": false,
+          "direct": true
+        },
+        {
+          "receipt": "51481425609-1",
+          "checked_at": "2026-12-24T01:20:30.756666+00:00",
+          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "source_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "351324e181af8b11008d401acf9fc2391f82e2f8893a54ba77512d21a210c7a7"
+    },
     {
       "id": "3891f4788d482f63a4798f750a60c7ca6f18b9d7c33afc0c884d348b885d759d",
       "manager": "HSBC Asset Management",
@@ -6580,1429 +8004,6 @@
         }
       ],
       "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "8b4396e497f63e95c0117f17c66a8f7c128c5ef50b6f5c379e5a399bb9c70d72",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/markets-economy.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "9c17adad4ea11ebfbc23206abad936f0ad1dc4c4d5e2760117d86487a541f333",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/fixed-income.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "b197a8466464bfc8fc972fc279e1ce39de26c31501ce5550273b201ac8192218",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/esg.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "86aee17b89573a71da9d80c1abfcecb3d445663d07026ab83931678aeca7734f",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/equity.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "5f06118219e690585a9ce6bf6e04b35f10c44224d82700035657ace569268437",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/capital-learning.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "884c7ded4487f2daa9b4148c5f5487feeef77a49cf32cb06525497f8559a3aa7",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-could-japan-learn-from-capital-allocation-across-asia.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "c9a911481a11d2656da3eac43a8e61722bc621631af9034e4e1c3a50b13c450b",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "076cc60647155a9387b8ad1557ec21dbd08ed000f3dece3e9b9c4bcdc597ebbe",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-3-themes-for-the-second-half-of-2026.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "c0d0b33bac130fcf53b6eec8d41419f946d435e7d82080f951fd856634a15990",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/macro-outlook-growth-hinges-on-iran-war-ai-rollout.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "8e493b52056fff6df368c1786ca32b31b5a080bfc38cc652de20790abf981a37",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/looking-beyond-conflict-viewing-volatility-as-opportunity.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "47416aeddd30be3eb884ff1f031660ea72b1eba4b4a0d013fa23e62ef7f065b3",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-the-iran-war-changes-the-economic-outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "44c22e9a76451fba0849d4a185dcb33cde78340c0ff3dfd105efa4bdad8e9159",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-ai-is-reshaping-us-equity-markets.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "7999d448d9de95ab001cccdca1077bec2519faf0c9d3fc092b83c17384647418",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/economic-outlook-ai-and-consumers-power-strong-growth.html",
-      "first_seen": "2026-12-22T10:06:47.933878+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "d00050777cfb832617ed8286ecfd31458fde2d8849cb4b5107eb2ed25559d78b",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/bond-outlook-strong-yields-offer-upside-as-risks-linger.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "9d2d1c66bedf4238de61f977869cb3f7649bc4f7237d7385ad0df6da77c39357",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/a-wider-pitch-lessons-from-the-largest-football-world-cup-in-history.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "86283cd95f349e6114da04a320d701cb7435262cc43bc1b1e41f688378f367aa",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "e84e31a17f15f994e63a7a10ac904220996eeff3a9a1839579822db0ce49934c"
-    },
-    {
-      "id": "988b20a9fac0510649b8f793dfd5e6d96959938bb7415e8d93c6f9c39396e4bd",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/it/insights.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "95b8443267f68b1f43beb0a9413cd77fa582ad65df56b93f9ac6db7b98d7312a",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/intermediaries/it/en/insights/articles/2026-midyear-outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "6fd9865d0754ea6f7831bb1fd2f366918f59abc3d927b2b2a636e87dbff206a0",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/investments/emerging-markets.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "551636655c1cdc0d586bb42c806afbe4f85e23b5f130fba012fdd5545d32a900",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/white-papers.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "e36b4bc8e3e3a1693551a0e630b5e6016af436be68807afe9e35eb834573e189",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "a918a340ce03a8e9c08410d238075ba7dd109b57c4bd3553a8d7caa4514a6344",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "d6d3a3244a885f3255433c400f422850f3a3574138ce226b781c437a7e70bf15",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/webinars.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "09fcfd4dc329b925defa0481acbb5b95f4f12d8c8676dc724e94e950c42f7117",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/podcast.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "8c3d0e698834d81597fbbf3174a66d0cc86f88d5d0e1608ce21ae5e06462e237",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "ac266c6c51153b43f67bda309ec81be428ddf4a496ef45daa993f1ae9891bb66",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "bac937f953def7fbe6521bed1bc33c511b6321029c6f487725e14bc68a3d0a89",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "40b6557ff0793a9acc82beeb5185debc45803e95d4498918e588ee8284f034c0",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "72797642d91d5ad1f7c1b3d98481c7d7fe34eeaafe5de53a9936ff133113b489",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "89b6d4d72a95787d757ef7433622b0963eca04a95a2019ef556adee077f75b9d",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "aaa16b370f8298fec023a0a80eef7f506cfafc77661826321def8e089f3c9ad7",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "003a5d34b6b1a08bfab34e044ea94a096c2bd0c31a32ef26bba1d86abd84a500",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "4038d7f0620903007ad89fe27590ceb0b0b2dee7f70a12c151acad0812289086"
-    },
-    {
-      "id": "302bdc4e6109595f9b98b6a76efa6cc94978763b325a4426821506ee15f9180d",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "e37b455929887adddc6d2cc74d91cc63d60937c01ca5a57149ec7da28af977ca",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/institutional/insights.html",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-          "source_sha256": "fe7fca487198b1efda60272e23ea2ece6f2bf26e50904d749c73533be5d0e6e4",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0efabb50fbc242c736e8f4ecd68971cbbe07cadf9429df3859776e4875b8808c"
-    },
-    {
-      "id": "174740caa882b0ac087611e60817fdf79d65cc35a08c31272d321da79b1e789e",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/identity/profile/view",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "f0286f46a91773cc191c63c154efab8c7078c7febc77078e9aa301aab44e984f",
-      "manager": "Capital Group",
-      "url": "https://www.capitalgroup.com/content/dam/cgc/tenants/eacg/documents/insights/it/2026/q2/ii-2026-midyear-outlook.pdf",
-      "first_seen": "2026-12-19T13:47:49.426812+00:00",
-      "last_seen": "2026-12-22T10:06:47.933878+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:47.933878+00:00",
-          "source_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
-          "source_sha256": "27c870339428bb306d32e70d112c81c74c2fb8c8026d4d49872f0a5b09594aa1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "2a03deea9cdd54486247b16a06cfa66131019eda9c074e57b7bf4dc5f100df7f"
-    },
-    {
-      "id": "86b5a776cbc7da64a3dc48d6aa447c50852aeb399bd003dcd8351f485c1ca397",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "a5dec5a604e4fed8138221f2bf8c46d230339bc0b94a04e0465f4a42c334f4bc"
-    },
-    {
-      "id": "977fb0603743b0e94d68045ef08d9014ed6ecf289ebc26c4f08da5e429b13586",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/webinars-events",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cf09eff73fb07661d0d16e582456c96e1d71c15bbcd896714df88320e181370a"
-    },
-    {
-      "id": "f0facd97acc98af25151de5c155232ccb50c6fa6ee136c03e39e38803aa77fe7",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/top-stories",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cf09eff73fb07661d0d16e582456c96e1d71c15bbcd896714df88320e181370a"
-    },
-    {
-      "id": "17cdf1db50e472cb751d9fa3c9f4d69c6ff5b1dd3f9c89f1a4ccb3383dc2f18a",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/monthly-newsletter",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cf09eff73fb07661d0d16e582456c96e1d71c15bbcd896714df88320e181370a"
-    },
-    {
-      "id": "679067ea0c30fdf3f94467697aa4a67474f55be98be84172641019da1fa610fe",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/market-view-outlook",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "cf09eff73fb07661d0d16e582456c96e1d71c15bbcd896714df88320e181370a"
-    },
-    {
-      "id": "ad0a087a9396452d8b113ef179372a75c3c68ca056224af8d95cd9bcc02e9636",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/latest-insights",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0b654386ee93be5ac5c6e335d686a99e7f1425e1b53e6aae8eb279f4b252e791"
-    },
-    {
-      "id": "89ee67e24b0308892d19ad0163cf43a6610dcf4734354056b3a076159c00eacf",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/education",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0b654386ee93be5ac5c6e335d686a99e7f1425e1b53e6aae8eb279f4b252e791"
-    },
-    {
-      "id": "5e9361662f1b109504a804621bc0a639b3075ffc95ab70901ae15064f5e30b90",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/12/why-ai-and-data-centers-are-reshaping-high-yield-opportunities",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "9a273577fdcd39a25877dfbaa1a7b587d45bd59ef28a94f14aa9e167361e4e33",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": true
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "8a859165f39dda4655e1b6a73975c0be8de7a3d2b54f11b952ebb12b5922bc49"
-    },
-    {
-      "id": "fa50a77c8ae98cbc1cc26a0fa26d5c2a143c1e47094066a3c960d5293acb8c60",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/11/si-debate-is-sovereign-engagement-knocking-on-the-right-door",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "f14de219437b4824e708453fa548d1672b515bbe3ff8ed478811f1327d4f03df",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/11/emerging-markets-real-tech-revenue-macro-resilience-and-attractive-valuations",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "378052d6589d8e04ce6c8de7010f0fb0f9d33ce0febc84ac2c469ebb9c508d64",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/11/2027-investment-outlook-forces-beneath-the-surface",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "3149a915135456b9c4c0862b49f9be56ab98e1f373bad7645326b67ef56337ed",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/10/us-midterm-elections-short-term-turbulence-long-term-opportunity",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "546b79eb55731aa2e25acff348e1b28f8083ec1d39dec16706309ebcf6bc3c82",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/10/private-credit-opportunity-risk-and-selectivity-in-a-maturing-market",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "795f8bda24d6ff2ca111c7007bbc4e1ff063e2c98ed72fef8fb5276b67c9de23",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/10/in-tune-with-the-markets-samba-and-some-stress",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "dde9a54b0e6f29c127b00625df166afad0c1123d111e6baba78fb33b16409f66",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/10/how-dynamic-high-yield-responds-when-spreads-widen",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "ff706cdc6f86e5672731ec928eb8f281a650bb433594fcffd7496e66d3f2e39e",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/10/higher-bond-yields-in-an-era-of-abundant-supply",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "e9ac88dfa6d37ef4d54193f6f8df98c38fd57777fd97ec14619da06644337efd",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/09/systematic-fixed-income-bringing-diversification-benefits-to-credit-portfolios",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "843b3926607c4f4a6e8b3c5dcea4e9d5f9d3b04df73e75feba78dce1ddf1fa86",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/09/podcast-5-year-expected-returns-the-great-rewiring",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "3cea994c0b32fe357df79ad0e141981432aeb083b342b18997b30406117de4bf",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/09/finding-value-in-global-credit-markets",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "0ef764f7dfd1480f82f209dbadb36e104128658dfaee21eb8614efd29b3f4890",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/09/credit-income-amid-interest-rate-uncertainty",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "e8a957963bbf47513585e3747790c7f795be55f04c8116032a6c0ff662de32d2",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/09/ai-in-credit-markets-as-investment-races-ahead-of-corporate-profits",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "e56aa5ff344f1abe6808f0c068362f9ad1c4a83c8a25b889ee87c6586753138e",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights/2026/08/us-treasuries-buyback-and-impact-on-the-fed-and-markets",
-      "first_seen": "2026-12-19T22:56:18.355110+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ac4ea9ec3b41b06a9bedac669a31991e563f3f0bb3522740515b2c68c92209a2"
-    },
-    {
-      "id": "b33fdb210e242b572be3bc1a773ae5727abbb7b909c679ef40c2a5aff930b3d4",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/insights",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0b654386ee93be5ac5c6e335d686a99e7f1425e1b53e6aae8eb279f4b252e791"
-    },
-    {
-      "id": "e27a3ddf4af69c5e42613b1afd1f2dad6c4c75c659a7491310daf717adaa07e8",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-          "source_sha256": "61adb50e49fa04fea4cfb6a4dc8bc4452fddaaee299d31f52b221434cef367b0",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0b654386ee93be5ac5c6e335d686a99e7f1425e1b53e6aae8eb279f4b252e791"
-    },
-    {
-      "id": "390bfd966d3430c80010965c01d8bdd8653d09bfbe262e2c0a379704899bb900",
-      "manager": "Robeco",
-      "url": "https://www.robeco.com/en-int/2026-investment-outlook",
-      "first_seen": "2026-12-19T13:45:12.023521+00:00",
-      "last_seen": "2026-12-22T10:06:46.517907+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:46.517907+00:00",
-          "source_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
-          "source_sha256": "26f641230533e3f56c5c0e4c0d84fa02e65495ac142457404ed87cdcaf81f111",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50494674880-1",
-          "checked_at": "2026-12-19T13:45:12.023521+00:00",
-          "source_url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "source_sha256": "2cdc573013677e9a17de03815679996abb9c625a0d6821aa89e3a6cac84c6161",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "706df06ea141e4d71ac9a12e7b9bf1c996b9e26bded3d478a0708d8c82b93f70"
-    },
-    {
-      "id": "65e573cac13e887644bd634d2bcce4f773d4a3da18d34f9ac0e45c4cf8c54363",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/",
-      "first_seen": "2026-12-19T13:45:13.422391+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "source_sha256": "716d3938fad3164f0ba0f75a35d1dad98601e11295d8460942848378f201a6a1",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-          "source_sha256": "750382889a11449d5d611afdbef2710e9ef620996896404e6d472a00ef4c89e8",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "869d0e882438898531ca1116e230b18e056d6e8b6f3e90570f5b759b5283470f"
-    },
-    {
-      "id": "24edfa249af3d70498ee3df2c29471c76c6a5d57e16674cdb6c28bdabc96f0b1",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
-      "first_seen": "2026-12-19T13:45:13.422391+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "source_sha256": "716d3938fad3164f0ba0f75a35d1dad98601e11295d8460942848378f201a6a1",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-          "source_sha256": "750382889a11449d5d611afdbef2710e9ef620996896404e6d472a00ef4c89e8",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "869d0e882438898531ca1116e230b18e056d6e8b6f3e90570f5b759b5283470f"
-    },
-    {
-      "id": "c923cb356ea05ce200a29c7935381a61788567ef61dc718e39114040130ae8fe",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
-      "first_seen": "2026-12-19T13:45:13.422391+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "source_sha256": "716d3938fad3164f0ba0f75a35d1dad98601e11295d8460942848378f201a6a1",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-          "source_sha256": "750382889a11449d5d611afdbef2710e9ef620996896404e6d472a00ef4c89e8",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "869d0e882438898531ca1116e230b18e056d6e8b6f3e90570f5b759b5283470f"
-    },
-    {
-      "id": "fd1836b695dbd7a67f74c7d1ebfb64303172e7449c7f50d819b66aa4d9fcfe6a",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/view/",
-      "first_seen": "2026-12-19T22:39:39.232633+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "source_sha256": "716d3938fad3164f0ba0f75a35d1dad98601e11295d8460942848378f201a6a1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "92f928b6f07e1a4683e03e3735d308ec9eb100abdd942092e5aa8d5a91ada1c9"
-    },
-    {
-      "id": "bf7a4574bfec455ce783b37c10c09aefd5484d05a8eb14c541d8cf2ba638163a",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-      "first_seen": "2026-12-19T13:45:13.422391+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-          "source_sha256": "750382889a11449d5d611afdbef2710e9ef620996896404e6d472a00ef4c89e8",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "2823d4e4d858db84e96674d0a16674767f771420b479e6d2dcfc1c09ca0da2d8"
-    },
-    {
-      "id": "9ca6c84c3287f23fdac8ad1414a9e956522435a1ec30c67fc3e416f50b43b59b",
-      "manager": "Schroders",
-      "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-      "first_seen": "2026-12-19T13:45:13.422391+00:00",
-      "last_seen": "2026-12-22T03:14:32.591765+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "source_sha256": "716d3938fad3164f0ba0f75a35d1dad98601e11295d8460942848378f201a6a1",
-          "truncated": false,
-          "direct": true
-        },
-        {
-          "receipt": "50961216704-1",
-          "checked_at": "2026-12-22T03:14:32.591765+00:00",
-          "source_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
-          "source_sha256": "750382889a11449d5d611afdbef2710e9ef620996896404e6d472a00ef4c89e8",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3f9d2cb9cbcccd0e93a47bc693773b8a90c380e21f7211109349e7505ab85690"
     },
     {
       "id": "719a7127022b1c1f65557aa6b048d00521adaf12ba68a71d5fc3f93f2fb06975",
