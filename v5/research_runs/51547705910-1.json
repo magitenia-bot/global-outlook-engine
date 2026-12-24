@@ -1,0 +1,118 @@
+{
+  "run_id": "51547705910-1",
+  "managers": [
+    {
+      "manager": "Fidelity Investments",
+      "checked_at": "2026-12-24T08:41:09.496896+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "resolved_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "attempts": [
+            {
+              "at": "2026-12-24T08:41:08.567659+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "bytes": 134267,
+          "truncated": false,
+          "candidate_urls": [
+            "https://institutional.fidelity.com/advisors/insights",
+            "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
+            "https://institutional.fidelity.com/advisors/insights/series",
+            "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/spotlights",
+            "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
+            "https://institutional.fidelity.com/advisors/insights/topics",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/webinars",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9883196&renditionType=PDF",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9889110&renditionType=pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "M&G Investments",
+      "checked_at": "2026-12-24T08:41:09.856865+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "resolved_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-24T08:41:09.496917+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "bytes": 390582,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.mandg.com/adviser/about/weekly-market-updates",
+            "https://www.mandg.com/adviser/services/insights",
+            "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+            "https://www.mandg.com/adviser/services/insights/on-demand-events",
+            "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+            "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "checked_at": "2026-12-24T08:41:10.745162+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "resolved_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "attempts": [
+            {
+              "at": "2026-12-24T08:41:09.856886+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "bytes": 41664,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
+            "https://www.nomura-am.co.jp/corporate/service/fund-review/",
+            "https://www.nomura-am.co.jp/market/",
+            "https://www.nomura-am.co.jp/market/area_africa.html",
+            "https://www.nomura-am.co.jp/market/area_asia.html",
+            "https://www.nomura-am.co.jp/market/area_eu.html",
+            "https://www.nomura-am.co.jp/market/area_japan.html",
+            "https://www.nomura-am.co.jp/market/area_southamerica.html",
+            "https://www.nomura-am.co.jp/market/area_us.html",
+            "https://www.nomura-am.co.jp/market/kawase.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/",
+            "https://www.nomura-am.co.jp/market/marketcomment/event/",
+            "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
+            "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
+            "https://www.nomura-am.co.jp/market/marketcomment/report/",
+            "https://www.nomura-am.co.jp/market/reit.html",
+            "https://www.nomura-am.co.jp/market/report/",
+            "https://www.nomura-am.co.jp/market/weekly.php",
+            "https://www.nomura-am.co.jp/market/world.html",
+            "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}

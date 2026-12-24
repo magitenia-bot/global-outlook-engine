@@ -33,9 +33,10 @@
     "51272102879-1",
     "51360321037-1",
     "51431894549-1",
-    "51481425609-1"
+    "51481425609-1",
+    "51547705910-1"
   ],
-  "occurrences": 1611,
+  "occurrences": 1656,
   "unique_candidates": 446,
   "source_errors": [
     {
@@ -110,6 +111,861 @@
     }
   ],
   "candidates": [
+    {
+      "id": "8206ff77b668ae624c6298c0732b0313807a60ea26ce297b46baf0ebd5c64896",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "e3e875908c830d4afe15e3d61eae69df803a36df445f9677e181eb82934cf3fe",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "6843056b0598920c3eaa94e61b7013769d88005733667eb490478efab88e409c"
+    },
+    {
+      "id": "62f694a6c56c400079a4f42863ae07f7964b4704e0cfc3708929b93e273a0450",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/world.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "5a25f8adc53788e1fba3b88f36fd176dbaf71983da0dc45e8fe80623d29d6163",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/weekly.php",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "d8a7eeb5e8ef63b569c05302ffa0a26338257d995ef99f2c515ab6d0bb5b0333",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/report/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "894965a299ee48d3f4717ad8571d8bb97d433b3a946c99582546af664b679e58",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/reit.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "7fd9b980187e62adb323cbc6e7af6151ed4739832cbbf1d1d859c81a26a1ad29",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/report/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "38104dcd8787dbd7ba0dec458e233cd8252994aa157168576dce559a1b4d398e",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "5e49b3ca31b6de323100ea0eabdf1e3a5b46ddfeb162ab090701e39cb3357625",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "2f6c65e8e39dc18208db10a83413eaaa1e868461d23786ccef391074be6a3e53",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/event/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "183b550abadbc6a3db5771ca4705e9d3226998f6df3de8e9081a40cd07ca8c83",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "3fc1249e94d9621cc8b3e9b61090efe1d98e2c2e451f12613c2150e502d7ee38",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/kawase.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "dd7419769cf73ca526aa5f7707f492d875abbb8eca3abe5d6a785c1456316f67",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_us.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "036011f847bb7f185dd03288bda3ea92b498f6592e3367c2501321601986c28b",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_southamerica.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "f8c5a2ec0d18b8af394b436d657d0a12c940cac8d60143719822204e8314d9e4",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_japan.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "c493e8278efc12268a2d91d37a546bf6aeb1426b6f463768965a9ff8dddaab9e",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_eu.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "0d3a5d7d355af7fac49c677b403d4989e8b185d27400e9108565d90a230191d4",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_asia.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "7c253427cb0f36fff4060a6a815e176869ec5c730a120de4feca0897c7a2b702",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_africa.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "b69e4fdb974547e77d7aacab029cf8c1aab3d66e74f864144d6eb61778ebaa94",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "3868674ae18d4f5d451193455cfc51a448c1307d86eaceea2aedb46c9db29444",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/corporate/service/fund-review/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "1bd30fe96250976e05694464aae55c69d96d4ce537f6baee0f706cb55ff6a0e8",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-24T08:41:10.745162+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:10.745162+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "a17e6bfca431ad6d103736e6c798a56d5e73d9578bc5169bda16d93f5a853146",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
+    },
+    {
+      "id": "816941a7d15c090b08cfc7517cea3b07e5e458d22716d25bde5276d46010a5ea",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
+    },
+    {
+      "id": "3f88059884fe233ef945403520c19407fac6e68074af7199331e3cb70117d7fe",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/on-demand-events",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
+    },
+    {
+      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "c13602e36e366d6bb6b5c8b642a3d4c5bed2d667ef82f5b67a7aa2917a53b087"
+    },
+    {
+      "id": "91d6a51c004733f3041bd55363c497b1f71e2ea16621084f7c8b7a75a39329c1",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
+    },
+    {
+      "id": "898ce61a3cb6972f448f17943c9feab886576c723c564f67c67149d5c7b1d378",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/about/weekly-market-updates",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-24T08:41:09.856865+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.856865+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
+    },
+    {
+      "id": "fcfe5a5b1df8f95492a08245f8d108f0b7652414405d18974adddc6fbe23f4ce",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/app/literature/view?itemCode=9889110&renditionType=pdf",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "385acdedba9e9936d279f4e9566743e4f3775ea67b45833e85c987a5b48d343b",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/app/literature/view?itemCode=9883196&renditionType=PDF",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "10094137fa42edd6789941db7ae22315c80c667e7d4a273cb0349aacdd519722",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "d1d4f4fd773f8451d65e96c10ad284b6fd922d5dc033231636c78f8fbbd80e52",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "30318cbbba1b5bdb471e6dcfff12d824cbf47ce9c825dda46b00e3665320af90",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "7293ae543775eb2e209505a68211eae6be7890e03bfa25a393fce9cc8f258c79",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/webinars",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "9296aaaec57866de947c0f671dcfcd2ef383ef97f5a3062d88ca5b3da7d4bc29",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "fd34af0053fec79e79fca10b262a6669596c95ba0a12b024b69a3ff034b0c8c7",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "12de4e96b5843ab33f80b8890c30defd839d89c3751e190cbe14bb1e0e4ace05",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "f01e775304715a42d1e1749ae89d72e6ffecb0cee8948e61aaca5930535696cf",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/topics",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "add5585861637a3c9a008bed156fd3d2c4cf2215e1d0b38aadd3a101b7586a03",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "97c11cbfda51c4f4a3a1f2ac1ede6ba4d6fc0f8e05ad7c5c55da949322f93c58",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/spotlights",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "e65d2cd5ccbd27c31c209382e5738786ac52438281a8fb6ee70473c4a7d4d695",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "1de36e6857fb265a6e5a70236de2c3c4fd5dbf632fbaefdf27cc9bb69c46aac5"
+    },
+    {
+      "id": "f2f50f3ef71ba7d7e3b4f6d09dd8acad586ff5be05573aa1c9449921e3640bbc",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/series",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "dd08a76cc9ecb5779f6cf43b32d6d233f155abaa6ccfdfb78de0957f2a8f3d1e",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "4bed18873fbb248d739b83b09ef7f9e945ec3aa41044997a73d2f33fb5fcf51e",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "049a162ce76d9f4c9bfc8bd7fd8be93882c2f06266d22f2270463742eb4cff15",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
+    {
+      "id": "88ff7152fe3f982c7ff5f20d243ddc9eb8577cab6e3e951e4829196844a9b17f",
+      "manager": "Fidelity Investments",
+      "url": "https://institutional.fidelity.com/advisors/insights",
+      "first_seen": "2026-12-19T13:47:49.744680+00:00",
+      "last_seen": "2026-12-24T08:41:09.496896+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51547705910-1",
+          "checked_at": "2026-12-24T08:41:09.496896+00:00",
+          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "source_sha256": "d9f4626086183452d803272490026618a40d434dbcb39d35ea4f9293d20245c9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "359e0c6a8d665de3341da1bce6ccdac85621c8e757caea45bbeecfcfc9517f78"
+    },
     {
       "id": "8b4396e497f63e95c0117f17c66a8f7c128c5ef50b6f5c379e5a399bb9c70d72",
       "manager": "Capital Group",
@@ -7151,747 +8007,6 @@
       "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af"
     },
     {
-      "id": "8206ff77b668ae624c6298c0732b0313807a60ea26ce297b46baf0ebd5c64896",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "e3e875908c830d4afe15e3d61eae69df803a36df445f9677e181eb82934cf3fe",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "e6d12eac860d3379aefca0f439b388fa9e51dcec844695d9c8051d37cfbd2bd2"
-    },
-    {
-      "id": "62f694a6c56c400079a4f42863ae07f7964b4704e0cfc3708929b93e273a0450",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/world.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "5a25f8adc53788e1fba3b88f36fd176dbaf71983da0dc45e8fe80623d29d6163",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/weekly.php",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "d8a7eeb5e8ef63b569c05302ffa0a26338257d995ef99f2c515ab6d0bb5b0333",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/report/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "894965a299ee48d3f4717ad8571d8bb97d433b3a946c99582546af664b679e58",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/reit.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "7fd9b980187e62adb323cbc6e7af6151ed4739832cbbf1d1d859c81a26a1ad29",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/report/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "38104dcd8787dbd7ba0dec458e233cd8252994aa157168576dce559a1b4d398e",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "5e49b3ca31b6de323100ea0eabdf1e3a5b46ddfeb162ab090701e39cb3357625",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "2f6c65e8e39dc18208db10a83413eaaa1e868461d23786ccef391074be6a3e53",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/event/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "183b550abadbc6a3db5771ca4705e9d3226998f6df3de8e9081a40cd07ca8c83",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "3fc1249e94d9621cc8b3e9b61090efe1d98e2c2e451f12613c2150e502d7ee38",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/kawase.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "dd7419769cf73ca526aa5f7707f492d875abbb8eca3abe5d6a785c1456316f67",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_us.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "036011f847bb7f185dd03288bda3ea92b498f6592e3367c2501321601986c28b",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_southamerica.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "f8c5a2ec0d18b8af394b436d657d0a12c940cac8d60143719822204e8314d9e4",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_japan.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "c493e8278efc12268a2d91d37a546bf6aeb1426b6f463768965a9ff8dddaab9e",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_eu.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "0d3a5d7d355af7fac49c677b403d4989e8b185d27400e9108565d90a230191d4",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_asia.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "7c253427cb0f36fff4060a6a815e176869ec5c730a120de4feca0897c7a2b702",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_africa.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "b69e4fdb974547e77d7aacab029cf8c1aab3d66e74f864144d6eb61778ebaa94",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "3868674ae18d4f5d451193455cfc51a448c1307d86eaceea2aedb46c9db29444",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/corporate/service/fund-review/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "1bd30fe96250976e05694464aae55c69d96d4ce537f6baee0f706cb55ff6a0e8",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-22T11:21:01.607714+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:01.607714+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "fc0337ca625817cc136cf4fc4c0fdce47487e8c7043452051d553ac448499a5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e9d845ac79f07ad5673d2726513b4fb0c51203c31093f8a5fb334b896a8e308d"
-    },
-    {
-      "id": "a17e6bfca431ad6d103736e6c798a56d5e73d9578bc5169bda16d93f5a853146",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c571746edd543fca9b9f76a21a5b87a23486287e855c713691bc9dacb79544c2"
-    },
-    {
-      "id": "816941a7d15c090b08cfc7517cea3b07e5e458d22716d25bde5276d46010a5ea",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c571746edd543fca9b9f76a21a5b87a23486287e855c713691bc9dacb79544c2"
-    },
-    {
-      "id": "3f88059884fe233ef945403520c19407fac6e68074af7199331e3cb70117d7fe",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/on-demand-events",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c571746edd543fca9b9f76a21a5b87a23486287e855c713691bc9dacb79544c2"
-    },
-    {
-      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "ea3a3b3f62f2b001f7f7067636a1b07ef40f9e50f0f82d763752b6374b43d036"
-    },
-    {
-      "id": "91d6a51c004733f3041bd55363c497b1f71e2ea16621084f7c8b7a75a39329c1",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c571746edd543fca9b9f76a21a5b87a23486287e855c713691bc9dacb79544c2"
-    },
-    {
-      "id": "898ce61a3cb6972f448f17943c9feab886576c723c564f67c67149d5c7b1d378",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/about/weekly-market-updates",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-22T11:21:00.720140+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:00.720140+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "0593c905d5d5b27779be649eb241e16f733b68fc75840f44145184b35fde55c1",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "c571746edd543fca9b9f76a21a5b87a23486287e855c713691bc9dacb79544c2"
-    },
-    {
-      "id": "fcfe5a5b1df8f95492a08245f8d108f0b7652414405d18974adddc6fbe23f4ce",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/app/literature/view?itemCode=9889110&renditionType=pdf",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "385acdedba9e9936d279f4e9566743e4f3775ea67b45833e85c987a5b48d343b",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/app/literature/view?itemCode=9883196&renditionType=PDF",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "10094137fa42edd6789941db7ae22315c80c667e7d4a273cb0349aacdd519722",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "d1d4f4fd773f8451d65e96c10ad284b6fd922d5dc033231636c78f8fbbd80e52",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "30318cbbba1b5bdb471e6dcfff12d824cbf47ce9c825dda46b00e3665320af90",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "7293ae543775eb2e209505a68211eae6be7890e03bfa25a393fce9cc8f258c79",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/webinars",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "9296aaaec57866de947c0f671dcfcd2ef383ef97f5a3062d88ca5b3da7d4bc29",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "fd34af0053fec79e79fca10b262a6669596c95ba0a12b024b69a3ff034b0c8c7",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "12de4e96b5843ab33f80b8890c30defd839d89c3751e190cbe14bb1e0e4ace05",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "f01e775304715a42d1e1749ae89d72e6ffecb0cee8948e61aaca5930535696cf",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/topics",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "add5585861637a3c9a008bed156fd3d2c4cf2215e1d0b38aadd3a101b7586a03",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "97c11cbfda51c4f4a3a1f2ac1ede6ba4d6fc0f8e05ad7c5c55da949322f93c58",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/spotlights",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
       "id": "30d427ea9884fc7faafac1b08d003a23d7d1a4c83c6cfb7a915588f4281a9d70",
       "manager": "Fidelity Investments",
       "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update?tagname=qmu",
@@ -7936,63 +8051,6 @@
       "first_seen": "2026-12-22T10:06:48.461208+00:00",
       "last_seen": "2026-12-22T10:06:48.461208+00:00",
       "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "e65d2cd5ccbd27c31c209382e5738786ac52438281a8fb6ee70473c4a7d4d695",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "4e19e1da5e818ce9f7c84aabb7978e10b4509e00f2bb9fc881aeacaae5cd107e"
-    },
-    {
-      "id": "f2f50f3ef71ba7d7e3b4f6d09dd8acad586ff5be05573aa1c9449921e3640bbc",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/series",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51029832452-1",
-          "checked_at": "2026-12-22T10:06:48.461208+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "a49e06892259f28941b2dc34c9f9317a085c6071a05ffbdf32e146f620cec1b0",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "d2bbb9e2fed8adc6e1fafcd2cdc1f94b3a46cc1d6f09cf12c7ad219410706697"
-    },
-    {
-      "id": "88ff7152fe3f982c7ff5f20d243ddc9eb8577cab6e3e951e4829196844a9b17f",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-22T10:06:48.461208+00:00",
-      "occurrences": 4,
       "sources": [
         {
           "receipt": "51029832452-1",
@@ -8137,63 +8195,6 @@
         }
       ],
       "discovery_fingerprint": "796097226a35a83158bca198aeac74868ba049c4c8f54a80804a05fb31a34ec1"
-    },
-    {
-      "id": "dd08a76cc9ecb5779f6cf43b32d6d233f155abaa6ccfdfb78de0957f2a8f3d1e",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-20T13:44:01.542523+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50632864054-1",
-          "checked_at": "2026-12-20T13:44:01.542523+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "ecfb92e56d57c856664253f9e09ddf859ee94b585bcfb46f5c737981f87f7668",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "43ca191257eacb50deff07a4c425d1726554f58c920a8c37bfa29c93c7b0b10e"
-    },
-    {
-      "id": "4bed18873fbb248d739b83b09ef7f9e945ec3aa41044997a73d2f33fb5fcf51e",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-20T13:44:01.542523+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50632864054-1",
-          "checked_at": "2026-12-20T13:44:01.542523+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "ecfb92e56d57c856664253f9e09ddf859ee94b585bcfb46f5c737981f87f7668",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "43ca191257eacb50deff07a4c425d1726554f58c920a8c37bfa29c93c7b0b10e"
-    },
-    {
-      "id": "049a162ce76d9f4c9bfc8bd7fd8be93882c2f06266d22f2270463742eb4cff15",
-      "manager": "Fidelity Investments",
-      "url": "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
-      "first_seen": "2026-12-19T13:47:49.744680+00:00",
-      "last_seen": "2026-12-20T13:44:01.542523+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50632864054-1",
-          "checked_at": "2026-12-20T13:44:01.542523+00:00",
-          "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "source_sha256": "ecfb92e56d57c856664253f9e09ddf859ee94b585bcfb46f5c737981f87f7668",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "43ca191257eacb50deff07a4c425d1726554f58c920a8c37bfa29c93c7b0b10e"
     },
     {
       "id": "cdc056eb75623bbc3303c4267f7a9c0d03e04620fbc29d28bb8dc538cfa6bf23",
