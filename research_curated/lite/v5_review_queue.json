@@ -34,9 +34,10 @@
     "51360321037-1",
     "51431894549-1",
     "51481425609-1",
-    "51547705910-1"
+    "51547705910-1",
+    "51623649814-1"
   ],
-  "occurrences": 1656,
+  "occurrences": 1688,
   "unique_candidates": 446,
   "source_errors": [
     {
@@ -111,6 +112,614 @@
     }
   ],
   "candidates": [
+    {
+      "id": "e979ae15b0e48c85476d229e9958f9fc1faab3a90db966f618208c75c0c14909",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "10938f87987d9f6b51564979b72961e4798e6366ac97594b6b4dbb49b58db2df",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "71ed282deb30002503f9b9dc0ed55718875b0907d3c5cc3f30ef435438437c17",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "6b54477c78a928ce555e2eb65d80b528b07fc2c31a22c0f53ccb93bc47628fa0",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "c7e457a46e5c6a8066d1d527634ee53ad92c1e2f01c58b72ac338bd4e6d0fcb8",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "2bc65e84ec8556c9fadff31f5a1da6d1a543d7310b66e7cbef83c19aaf25a25b",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "bd310273bdf98ededdba1a7b7820df3df2c71fe3d554441aba156b6703845359",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
+    },
+    {
+      "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-24T16:21:16.632404+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:16.632404+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "c04f87a63774737dc2e431ae49b212188916f919070e0f80e5d341557971aede"
+    },
+    {
+      "id": "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
+      "manager": "DWS",
+      "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+      "first_seen": "2026-12-22T17:26:32.416328+00:00",
+      "last_seen": "2026-12-24T16:21:15.284909+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:15.284909+00:00",
+          "source_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "source_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "60bd7f16c96f4814f8cd1fd4b1c6500ff31c05271c85517c4a9f1b615aef6ccd"
+    },
+    {
+      "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
+      "manager": "DWS",
+      "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+      "first_seen": "2026-12-22T17:26:32.416328+00:00",
+      "last_seen": "2026-12-24T16:21:15.284909+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:15.284909+00:00",
+          "source_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "source_sha256": "bfa6d227ed09624f081d2e502bfe61beeba932def6f961d52f386eb8684b38bc",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "d82bb1101b67fe2b9686a44f6f25597e6ac1bab0424d8d65174b95526b2da731"
+    },
+    {
+      "id": "7946faa35dd862ca76d8f5fbb92a859ffec8bfbaa57f96f2f112c75b862dd4b6",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights",
+      "first_seen": "2026-12-22T11:21:02.302678+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
+      "first_seen": "2026-12-22T11:21:02.302678+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "5a28bcdc961d812dba6acb9aab9e0fcd643a053827279917f3a8c5d68d34640a"
+    },
+    {
+      "id": "cd809dbbec2fb50c60863f5cd97a91a5eab374f4cc6f81ba1c5a2ca8bc3d2d8b",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "c0c506d01446aa5017c4e8f33de571250ce7cf01cea6b822a7131d4ab737e409",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "aa55a61685dfe77e60698f2e5e282f965194c7c6c46ba5a5a031b784835e4aac",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "b3f0b50c0853956a621d9f332f42527da67a28f354fb55204491b409726760a0",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "e0cc83b98edcac8ff4c1190da5eec0c4d81a539ecc1b31a1249d59ff2fecf6ac",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "851a4e6b4a64f9cbe9d52d963141e7da88e614ab7b5ded6d08e5c572d85e1994",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "cc530b22467332912ec00946a58c58ac8003231946e15a948a2938b5dd196941",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "256bdbb9956d66abd9a21fb7dcff4f79cd9f15ac63d43353b04cec25e5674974",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "058c9d145617a7f5b5910a6623691bd4e2ea78d3dded809b43b8643e0ab70959",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "52cc8fbe249989008e1d42afdd09ce1bf12fc0e01113875ef302da28b52da11f",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "28fa7a1adc0af790a7842d894a193d756ea9df5f4987ce61cae4a4af66cb29fc",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "9fefb622740253fbbeeb7c1a1f15e03ad8e9152221ae2008debe2475a2e142d6",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "0ef4428044b9ec9c29f704c595c04a714d2de67fc40ad9e94579b0e50e06d075",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/about-us/overview",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "78284777b24f5df06816b9ee49d963ead991416df38b4a1481fd8a4a25fec670",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "734390415cef523852e21373678f569f0dc9a972d522eb5d8b9e526a1af31c1e",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "c7c86a166be25d3cdbcab031abc26d898e8d1af7c1ee3dbdd48c4cdcffa87afa",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "2a410b6e5f3f576f19ba2fe71b822509554af07448f33ab758400baa05dd819e",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
+    },
+    {
+      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-24T16:21:13.554540+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51623649814-1",
+          "checked_at": "2026-12-24T16:21:13.554540+00:00",
+          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af"
+    },
     {
       "id": "8206ff77b668ae624c6298c0732b0313807a60ea26ce297b46baf0ebd5c64896",
       "manager": "Nomura Asset Management",
@@ -7397,614 +8006,6 @@
         }
       ],
       "discovery_fingerprint": "0a401bae731a498f9b4cc0f730b1e88df5ac92c234f06a7051da7feb403ee876"
-    },
-    {
-      "id": "e979ae15b0e48c85476d229e9958f9fc1faab3a90db966f618208c75c0c14909",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "10938f87987d9f6b51564979b72961e4798e6366ac97594b6b4dbb49b58db2df",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "71ed282deb30002503f9b9dc0ed55718875b0907d3c5cc3f30ef435438437c17",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "6b54477c78a928ce555e2eb65d80b528b07fc2c31a22c0f53ccb93bc47628fa0",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "c7e457a46e5c6a8066d1d527634ee53ad92c1e2f01c58b72ac338bd4e6d0fcb8",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "2bc65e84ec8556c9fadff31f5a1da6d1a543d7310b66e7cbef83c19aaf25a25b",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "bd310273bdf98ededdba1a7b7820df3df2c71fe3d554441aba156b6703845359",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4f977056fb170a518549fc96a48135042eccc0845d685e1de31d7b532158bb30"
-    },
-    {
-      "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-22T17:26:35.546011+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:35.546011+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "75718be5aa146e3825b0ac70ef3a95c9864de44fda556c18d29becded34aaef9",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "4549d4c59acd9e68b017554c0410031fe0223cfce898677e42fcde8aab675994"
-    },
-    {
-      "id": "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
-      "manager": "DWS",
-      "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
-      "first_seen": "2026-12-22T17:26:32.416328+00:00",
-      "last_seen": "2026-12-22T17:26:32.416328+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:32.416328+00:00",
-          "source_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
-          "source_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "60bd7f16c96f4814f8cd1fd4b1c6500ff31c05271c85517c4a9f1b615aef6ccd"
-    },
-    {
-      "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
-      "manager": "DWS",
-      "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-      "first_seen": "2026-12-22T17:26:32.416328+00:00",
-      "last_seen": "2026-12-22T17:26:32.416328+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51122676441-1",
-          "checked_at": "2026-12-22T17:26:32.416328+00:00",
-          "source_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-          "source_sha256": "c2d28bcb47a146cc33fda630977b52231ddd2ccdb09592d52b024744842af2db",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "e22bd571e3f79d451adb99ebc94c7ee65610f6001a7bd41f58ea5ad6cd64c80e"
-    },
-    {
-      "id": "7946faa35dd862ca76d8f5fbb92a859ffec8bfbaa57f96f2f112c75b862dd4b6",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights",
-      "first_seen": "2026-12-22T11:21:02.302678+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
-      "first_seen": "2026-12-22T11:21:02.302678+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "7d0dda99828a82b95a60e5f691a96a1c37651e74ee20c1747c45ccc586721d89"
-    },
-    {
-      "id": "cd809dbbec2fb50c60863f5cd97a91a5eab374f4cc6f81ba1c5a2ca8bc3d2d8b",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "c0c506d01446aa5017c4e8f33de571250ce7cf01cea6b822a7131d4ab737e409",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "aa55a61685dfe77e60698f2e5e282f965194c7c6c46ba5a5a031b784835e4aac",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "b3f0b50c0853956a621d9f332f42527da67a28f354fb55204491b409726760a0",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "e0cc83b98edcac8ff4c1190da5eec0c4d81a539ecc1b31a1249d59ff2fecf6ac",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "851a4e6b4a64f9cbe9d52d963141e7da88e614ab7b5ded6d08e5c572d85e1994",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "cc530b22467332912ec00946a58c58ac8003231946e15a948a2938b5dd196941",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "256bdbb9956d66abd9a21fb7dcff4f79cd9f15ac63d43353b04cec25e5674974",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "058c9d145617a7f5b5910a6623691bd4e2ea78d3dded809b43b8643e0ab70959",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "52cc8fbe249989008e1d42afdd09ce1bf12fc0e01113875ef302da28b52da11f",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "28fa7a1adc0af790a7842d894a193d756ea9df5f4987ce61cae4a4af66cb29fc",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "9fefb622740253fbbeeb7c1a1f15e03ad8e9152221ae2008debe2475a2e142d6",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "0ef4428044b9ec9c29f704c595c04a714d2de67fc40ad9e94579b0e50e06d075",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/about-us/overview",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "78284777b24f5df06816b9ee49d963ead991416df38b4a1481fd8a4a25fec670",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "734390415cef523852e21373678f569f0dc9a972d522eb5d8b9e526a1af31c1e",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "c7c86a166be25d3cdbcab031abc26d898e8d1af7c1ee3dbdd48c4cdcffa87afa",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "2a410b6e5f3f576f19ba2fe71b822509554af07448f33ab758400baa05dd819e",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "f47fd56808771e5d6d63f4f4fa13f6dc6722b94ee4d78f90c5533435704ed0bc",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "4b6a8cbf48e50b89ef206db196815efeefd815fa02b947b0127ba16f6ac6eb9f"
-    },
-    {
-      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-22T11:21:02.302678+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51044418634-1",
-          "checked_at": "2026-12-22T11:21:02.302678+00:00",
-          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af"
     },
     {
       "id": "30d427ea9884fc7faafac1b08d003a23d7d1a4c83c6cfb7a915588f4281a9d70",

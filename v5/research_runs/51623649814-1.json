@@ -1,0 +1,132 @@
+{
+  "run_id": "51623649814-1",
+  "managers": [
+    {
+      "manager": "PGIM",
+      "checked_at": "2026-12-24T16:21:13.554540+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "resolved_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "attempts": [
+            {
+              "at": "2026-12-24T16:21:11.622723+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "resolved_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-24T16:21:11.696030+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
+          "bytes": 243273,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+            "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+            "https://www.pgim.com/us/en/individual/about-us/overview",
+            "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
+            "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+            "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
+            "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "DWS",
+      "checked_at": "2026-12-24T16:21:15.284909+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-24T16:21:13.554558+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "bfa6d227ed09624f081d2e502bfe61beeba932def6f961d52f386eb8684b38bc",
+          "bytes": 298095,
+          "truncated": false,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-24T16:21:14.423156+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
+          "bytes": 282385,
+          "truncated": false,
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "checked_at": "2026-12-24T16:21:16.632404+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "resolved_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "attempts": [
+            {
+              "at": "2026-12-24T16:21:15.284928+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
+          "bytes": 394662,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+            "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
+            "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
+            "https://www.janushenderson.com/en-ie/advisor/insights",
+            "https://www.janushenderson.com/en-ie/advisor/insights/",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
+            "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
+            "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/"
+          ]
+        }
+      ]
+    }
+  ]
+}
