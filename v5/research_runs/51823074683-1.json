@@ -1,0 +1,138 @@
+{
+  "run_id": "51823074683-1",
+  "managers": [
+    {
+      "manager": "Allianz Global Investors",
+      "checked_at": "2026-12-25T17:37:47.259848+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "resolved_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "attempts": [
+            {
+              "at": "2026-12-25T17:37:45.540538+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "bytes": 156469,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.allianzgi.com/en/capability-landing/private-markets",
+            "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+            "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+            "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+            "https://www.allianzgi.com/en/insights/sustainability-blog",
+            "https://www.allianzgi.com/en/insights/the-china-briefing",
+            "https://www.allianzgi.com/en/insights/the-india-briefing",
+            "https://www.allianzgi.com/en/insights/two-minute-tech",
+            "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "checked_at": "2026-12-25T17:37:48.598485+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "resolved_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-25T17:37:47.259867+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "bytes": 538872,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+            "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+            "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+            "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+            "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+            "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+            "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+            "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+            "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+            "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+            "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+            "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+            "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "checked_at": "2026-12-25T17:37:52.181840+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "resolved_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "attempts": [
+            {
+              "at": "2026-12-25T17:37:48.598506+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "bytes": 154924,
+          "truncated": false,
+          "candidate_urls": [
+            "https://research-center.amundi.com/article/2027-investment-outlook",
+            "https://research-center.amundi.com/article/patience-volatile-markets",
+            "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+            "https://research-center.amundi.com/publications/weekly-market-directions",
+            "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
+            "https://research-center.amundi.com/topics/capital-market-assumptions",
+            "https://research-center.amundi.com/topics/economy-markets",
+            "https://research-center.amundi.com/topics/emerging-markets",
+            "https://research-center.amundi.com/topics/global-outlook",
+            "https://research-center.amundi.com/topics/investment-insights",
+            "https://research-center.amundi.com/topics/investment-views",
+            "https://research-center.amundi.com/topics/portfolio-allocation"
+          ]
+        },
+        {
+          "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "resolved_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "attempts": [
+            {
+              "at": "2026-12-25T17:37:50.315937+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d2910fcba8bd28c2105c77fd4a7a68f66d7fffb616c7b95a10b663bb1d6b51db",
+          "bytes": 253218,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale"
+          ]
+        }
+      ]
+    }
+  ]
+}

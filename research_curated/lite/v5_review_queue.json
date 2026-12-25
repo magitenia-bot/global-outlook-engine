@@ -38,9 +38,10 @@
     "51623649814-1",
     "51673902860-1",
     "51708906781-1",
-    "51768646552-1"
+    "51768646552-1",
+    "51823074683-1"
   ],
-  "occurrences": 1813,
+  "occurrences": 1862,
   "unique_candidates": 455,
   "source_errors": [
     {
@@ -115,6 +116,1009 @@
     }
   ],
   "candidates": [
+    {
+      "id": "c42c99d8b30a38e1f64e9adef2e9c9f35f45f39297ff2653d93869946a9ff5b2",
+      "manager": "Amundi",
+      "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "source_sha256": "d2910fcba8bd28c2105c77fd4a7a68f66d7fffb616c7b95a10b663bb1d6b51db",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "d593c042238421ac81adf3755b122f2ad0fd29affa02c7f2acc58773f893aac5"
+    },
+    {
+      "id": "802339048460d5c624b5ba41b034059ce11c4deaf7513c1a5b368184b34b9932",
+      "manager": "Amundi",
+      "url": "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+          "source_sha256": "d2910fcba8bd28c2105c77fd4a7a68f66d7fffb616c7b95a10b663bb1d6b51db",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "979bea853ffb2623e9613869e440beebba338ff85ded31d5ddcbf9900bb1db8c"
+    },
+    {
+      "id": "3397dd3d3cdc5bd9b2340eb9733f4f8fcd5fd729661dd03ac3078d5dce1ece94",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/portfolio-allocation",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "2521307f7a4cac354ad0c67473650954fc45bc8bcf7c052f8fbc0d897570f2fb",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/investment-views",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "9c2383e6dddbc111349f1eb91ee48a1f12016331dab87b7f628254419bede2b0",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/investment-insights",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "31539a2f53f45d23bc626ba5a862acdca2f5c645dd5a6f58f12799590b0bce67",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/global-outlook",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "c10ea46d11cf95344e0af5b838a5a80023c079fc7091aa3211f3aa5ad1b76bb6",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/emerging-markets",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "2dd39b7bf84566d33e1807ed12593f04f38178d75bae14d93ec437a34897952d",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/economy-markets",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "81ed74e5b588d3274e9933095678892e5b71195bd07bb1d3275d2d6b557e192f",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/topics/capital-market-assumptions",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "a26bac3c39476ad646b712b5dd41c7892e0e3f22d66918afd873f46fe116783b",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "fe427e273a0d5f2e9ffd76b8b7adc4c8d4a372edf8cb0cc63284d1b8a123436d"
+    },
+    {
+      "id": "a9715ca301045490b6495a64101e70c5c33e87147f682d53ece231eb72b2f220",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "523450e5f47361d17b6fe7ba421fb83c94176bcbc6061cbce0ef5478c3352d27"
+    },
+    {
+      "id": "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "c348388378c9a77982f12b428e1812dc663fba0ee02e7c4e9ba15da8ac87c7da",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/patience-volatile-markets",
+      "first_seen": "2026-12-23T14:48:37.645266+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "fe427e273a0d5f2e9ffd76b8b7adc4c8d4a372edf8cb0cc63284d1b8a123436d"
+    },
+    {
+      "id": "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/2027-investment-outlook",
+      "first_seen": "2026-12-19T22:35:43.503317+00:00",
+      "last_seen": "2026-12-25T17:37:52.181840+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "50553881084-1",
+          "checked_at": "2026-12-19T23:29:26.375192+00:00",
+          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:52.181840+00:00",
+          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "source_sha256": "f4239541628a85c07d322e3f098e9d9c3ae4e4b6b79f0c0717b009ea1bf60aea",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "897cad0eb1fc198fdcf019a3d4e6041fb2d79dab9acc9bad6584a42ac09b14eb"
+    },
+    {
+      "id": "d4ca569ece4d60eb1fd7d2c7dd89f5a377bcc8301a31b1b9e579d149d8e6ceff",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "7e6296bea7ef9bb459a98efc9ba74fbc7c8f77ce381f78de497ecbc60d72a68c",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e473313a314ff6a0fbb3d65a82ced385d2416e4e76dd500eff6282e0a58a0ef8",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "966474f6f625475cef6a022f3861cf6966cee0c98b69c2a3f8febbd76b6af6e8",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "139eb3591bc9269684102cc3f375a8c9907e0fbc2b1167ef1868d8825a45b60b",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "89496258aba3c30441578eef08ff6731f82c72770b5de37aed729b30ef8c64e2",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "1fcd2880f03dd9f2f808abe07005105b3382eb2623074bb11970c93bb54a0b31",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "9f2074dd539d8249d79764f339af08341f402e94fba03a8b67e78d3a54644c0f",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "0f5bdcee3739c11a8784123d2a96044721e0deb5a01c29d81265b3f2eb309362",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "f20623c7a2c9df0f9d2834d369041c68eb4d6fdd56a84465f61595b0a8108f38",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e03617cb9c4a3f56fbce1c36b6632241eaf4cd1893f2103df4ca239d1dfc9063",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "15fb3117acb496010ae0bbe0db74f5c804198b44f269393c40b84f2556675170",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "863baa865ad4e4de8b164584ccc4c135cc005a385742712d6d0d46c18ef55c78",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "d2baa0d4e03e38c43477d5ee6203f982f04087128894bc11e138e4f41da47b57",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "d4348af1bafa7d3c96a7952b7e74a08f5292192aec7b3dfccc8bdb2686dabb7e",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "600aeeefbca7b62180406b141931da59a46724e801459a6a548aaa93aa16c366",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e"
+    },
+    {
+      "id": "fb3edb8ce097dd5dce35573298347bac4d450b907521a2c5590c65439592bba7",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "e0ec693aded5dde270fbaec9f53acefb0ac4c4588b70ccefaae1f44eb70fe08e",
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+      "first_seen": "2026-12-19T20:47:45.064661+00:00",
+      "last_seen": "2026-12-25T17:37:48.598485+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:48.598485+00:00",
+          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
+    },
+    {
+      "id": "bf14ee81b54662140d5d17ebd1a613a2674c69e3ba7dce5afc8744b756edc16e",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "ef3141955bcd4f56da236b31e2d35c120f1f6b21dc539c0cb16c3fb7a8e5da3f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/two-minute-tech",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "f4e2f85632ed8c3adafb6aec66a77945d14ca44fff3428e4d94bb20babc7f072",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/the-india-briefing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "b6b96aacc79ba073c4d59dfe40557223f42fa5f10ef186e3d6a6540cbebee17d",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/the-china-briefing",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "aea464d18b8ac42f8aa22f0629a70ba4c22d1bbb51f813708a9a36e969ce8ef2",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/sustainability-blog",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "8defb4d0a16190f4cad727c7df33b11604a8a7138399c48ed3bf5ea7176e27f4"
+    },
+    {
+      "id": "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "3c76443c49614d369ef6790af753cf1dc4e1210b6d52ca1fd57a30c0fc4c77df",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "d23b885c74219bbbab28a6141e46371f356e5d1efbc69c937509c8148c0e0e69",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
+    {
+      "id": "dbd44709fc902eaee520bc9b884ec3ffb1af0e921cb4f60ebee7074c3aee5474",
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/capability-landing/private-markets",
+      "first_seen": "2026-12-19T20:47:43.634417+00:00",
+      "last_seen": "2026-12-25T17:37:47.259848+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51823074683-1",
+          "checked_at": "2026-12-25T17:37:47.259848+00:00",
+          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+          "source_sha256": "f054822571666e308fbf74e4def60f9050f77152aea73a7195bacb1dcbabd77c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "50d9a81064c7be498973d6f035e60f5796788475b094edf92879f09e89ef0b94"
+    },
     {
       "id": "f45df97012e45cc3bda00f1615588c5ef7bb83a728fcc14535dfc32c1ce92726",
       "manager": "BlackRock",
@@ -7177,1009 +8181,6 @@
         }
       ],
       "discovery_fingerprint": "1d2f39f9263c23e3dd8bdf228fbd848c232ed130ff1c8b65862f6b81c3b972cb"
-    },
-    {
-      "id": "c42c99d8b30a38e1f64e9adef2e9c9f35f45f39297ff2653d93869946a9ff5b2",
-      "manager": "Amundi",
-      "url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-      "first_seen": "2026-12-23T14:48:37.645266+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-          "source_sha256": "228fed663d2ca1347be25d21adc501d78c74954315051e10e06523545a8afc45",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "9c0663a40aaae0fad1efc247ecc5e11348f62d34236aa9eeb45ac4f086d358c0"
-    },
-    {
-      "id": "802339048460d5c624b5ba41b034059ce11c4deaf7513c1a5b368184b34b9932",
-      "manager": "Amundi",
-      "url": "https://www.amundi-ee.com/epargnant/article/comment-optimiser-l-allocation-entre-fonds-en-epargne-salariale",
-      "first_seen": "2026-12-23T14:48:37.645266+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-          "source_sha256": "228fed663d2ca1347be25d21adc501d78c74954315051e10e06523545a8afc45",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "bdeb533fd4f45ead42c81dae0ce6bef73ef6881f2cc69e93e401dea03f279f67"
-    },
-    {
-      "id": "3397dd3d3cdc5bd9b2340eb9733f4f8fcd5fd729661dd03ac3078d5dce1ece94",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/portfolio-allocation",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "2521307f7a4cac354ad0c67473650954fc45bc8bcf7c052f8fbc0d897570f2fb",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/investment-views",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "9c2383e6dddbc111349f1eb91ee48a1f12016331dab87b7f628254419bede2b0",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/investment-insights",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "31539a2f53f45d23bc626ba5a862acdca2f5c645dd5a6f58f12799590b0bce67",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/global-outlook",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "c10ea46d11cf95344e0af5b838a5a80023c079fc7091aa3211f3aa5ad1b76bb6",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/emerging-markets",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "2dd39b7bf84566d33e1807ed12593f04f38178d75bae14d93ec437a34897952d",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/economy-markets",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "81ed74e5b588d3274e9933095678892e5b71195bd07bb1d3275d2d6b557e192f",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/topics/capital-market-assumptions",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "a26bac3c39476ad646b712b5dd41c7892e0e3f22d66918afd873f46fe116783b",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
-      "first_seen": "2026-12-23T14:48:37.645266+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aa98de593780b90cae4c719f572c93069018029deed32972a2ed506b0db3ccae"
-    },
-    {
-      "id": "a9715ca301045490b6495a64101e70c5c33e87147f682d53ece231eb72b2f220",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/publications/weekly-market-directions",
-      "first_seen": "2026-12-23T14:48:37.645266+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "8b990ac8d6cc24597ef00fd4d014a2c455c8cc1203ac012ebfcfb10e08aa8393"
-    },
-    {
-      "id": "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "c348388378c9a77982f12b428e1812dc663fba0ee02e7c4e9ba15da8ac87c7da",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/article/patience-volatile-markets",
-      "first_seen": "2026-12-23T14:48:37.645266+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aa98de593780b90cae4c719f572c93069018029deed32972a2ed506b0db3ccae"
-    },
-    {
-      "id": "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
-      "manager": "Amundi",
-      "url": "https://research-center.amundi.com/article/2027-investment-outlook",
-      "first_seen": "2026-12-19T22:35:43.503317+00:00",
-      "last_seen": "2026-12-23T14:48:37.645266+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "50553881084-1",
-          "checked_at": "2026-12-19T23:29:26.375192+00:00",
-          "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-          "source_sha256": "a001b63f7ba401e09fb4859f23d06b921ce9f2673c04434935ea5c2608779280",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51360321037-1",
-          "checked_at": "2026-12-23T14:48:37.645266+00:00",
-          "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-          "source_sha256": "552227e863a272100757a0b45bb7d89f8f4b54b3d4c82a14f8375064dbdf82ad",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ff77f4b118c7b7f43feca0f1a67485113fec93def9af0ec4e95c714415a6d87f"
-    },
-    {
-      "id": "d4ca569ece4d60eb1fd7d2c7dd89f5a377bcc8301a31b1b9e579d149d8e6ceff",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "7e6296bea7ef9bb459a98efc9ba74fbc7c8f77ce381f78de497ecbc60d72a68c",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "e473313a314ff6a0fbb3d65a82ced385d2416e4e76dd500eff6282e0a58a0ef8",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "966474f6f625475cef6a022f3861cf6966cee0c98b69c2a3f8febbd76b6af6e8",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "139eb3591bc9269684102cc3f375a8c9907e0fbc2b1167ef1868d8825a45b60b",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "89496258aba3c30441578eef08ff6731f82c72770b5de37aed729b30ef8c64e2",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "1fcd2880f03dd9f2f808abe07005105b3382eb2623074bb11970c93bb54a0b31",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/products/view-all-financial-products.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "9f2074dd539d8249d79764f339af08341f402e94fba03a8b67e78d3a54644c0f",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "0f5bdcee3739c11a8784123d2a96044721e0deb5a01c29d81265b3f2eb309362",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "f20623c7a2c9df0f9d2834d369041c68eb4d6fdd56a84465f61595b0a8108f38",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "e03617cb9c4a3f56fbce1c36b6632241eaf4cd1893f2103df4ca239d1dfc9063",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "15fb3117acb496010ae0bbe0db74f5c804198b44f269393c40b84f2556675170",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "863baa865ad4e4de8b164584ccc4c135cc005a385742712d6d0d46c18ef55c78",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "d2baa0d4e03e38c43477d5ee6203f982f04087128894bc11e138e4f41da47b57",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 3,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "d4348af1bafa7d3c96a7952b7e74a08f5292192aec7b3dfccc8bdb2686dabb7e",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "600aeeefbca7b62180406b141931da59a46724e801459a6a548aaa93aa16c366",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e"
-    },
-    {
-      "id": "fb3edb8ce097dd5dce35573298347bac4d450b907521a2c5590c65439592bba7",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "e0ec693aded5dde270fbaec9f53acefb0ac4c4588b70ccefaae1f44eb70fe08e",
-      "manager": "Invesco",
-      "url": "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
-      "first_seen": "2026-12-19T20:47:45.064661+00:00",
-      "last_seen": "2026-12-23T07:04:43.099611+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:43.099611+00:00",
-          "source_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-          "source_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "3da8e1d80b724ea590f0fe02c111416f07293b222069570d172173fc0270663b"
-    },
-    {
-      "id": "bf14ee81b54662140d5d17ebd1a613a2674c69e3ba7dce5afc8744b756edc16e",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "ef3141955bcd4f56da236b31e2d35c120f1f6b21dc539c0cb16c3fb7a8e5da3f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/two-minute-tech",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "f4e2f85632ed8c3adafb6aec66a77945d14ca44fff3428e4d94bb20babc7f072",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/the-india-briefing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "b6b96aacc79ba073c4d59dfe40557223f42fa5f10ef186e3d6a6540cbebee17d",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/the-china-briefing",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "aea464d18b8ac42f8aa22f0629a70ba4c22d1bbb51f813708a9a36e969ce8ef2",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/sustainability-blog",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/outlook-and-commentary",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "2d8ee2111ef832a79b4725f1f4f21df41ae2269db79c5b0f1278b636488400ad"
-    },
-    {
-      "id": "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "3c76443c49614d369ef6790af753cf1dc4e1210b6d52ca1fd57a30c0fc4c77df",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "d23b885c74219bbbab28a6141e46371f356e5d1efbc69c937509c8148c0e0e69",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "dbd44709fc902eaee520bc9b884ec3ffb1af0e921cb4f60ebee7074c3aee5474",
-      "manager": "Allianz Global Investors",
-      "url": "https://www.allianzgi.com/en/capability-landing/private-markets",
-      "first_seen": "2026-12-19T20:47:43.634417+00:00",
-      "last_seen": "2026-12-23T07:04:41.898419+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:41.898419+00:00",
-          "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
-          "source_sha256": "bb4c349f677aa49c5dce2c1ab7b3b54bf628cca465f9bf2056b3ffac7c05b240",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
     },
     {
       "id": "30d427ea9884fc7faafac1b08d003a23d7d1a4c83c6cfb7a915588f4281a9d70",
