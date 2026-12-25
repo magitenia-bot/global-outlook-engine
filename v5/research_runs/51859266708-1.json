@@ -1,0 +1,134 @@
+{
+  "run_id": "51859266708-1",
+  "managers": [
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2026-12-25T22:44:08.154397+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "resolved_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "attempts": [
+            {
+              "at": "2026-12-25T22:44:07.746300+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "30ec16b3d87ec543712f337bd9f966cd9b54700290a5e6211b311b662eab5ced",
+          "bytes": 212082,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/people-and-teams/investment-teams/broad-markets-fixed-income-team.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/consilient-observer/investment-concentration-in-historical-context.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/tales-from-the-emerging-world.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html"
+          ]
+        },
+        {
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "resolved_url": "https://www.morganstanley.com/Themes/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-25T22:44:07.988424+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "5c275454e5d8c81f3c8a6bf63ad44c031af374bf3246e886689d82c5a1a41e5b",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.morganstanley.com/Themes/outlooks",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+            "https://www.morganstanley.com/insights",
+            "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+            "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+            "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+            "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+            "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+            "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+            "https://www.morganstanley.com/insights/institute",
+            "https://www.morganstanley.com/insights/our-series",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "checked_at": "2026-12-25T22:44:08.671527+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "resolved_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "attempts": [
+            {
+              "at": "2026-12-25T22:44:08.154422+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "234691891e8edcbf6440b63b7eb6967705ccc4405c22850259f9cab8b8557d08",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://am.gs.com/en-se/institutions/insights/article/market-pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "checked_at": "2026-12-25T22:44:11.054778+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+          "resolved_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+          "attempts": [
+            {
+              "at": "2026-12-25T22:44:08.671547+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "b90b9b076f79295a7c3e705780a093560dbdeed913966bc80151924cd908479c",
+          "bytes": 435410,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.bnpparibas-am.com/it-it/insights",
+            "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-outlook-2027-crescita-resilienza-e-diversificazione/",
+            "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/"
+          ]
+        }
+      ]
+    }
+  ]
+}
