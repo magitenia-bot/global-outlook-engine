@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-24T19:58:08.981741+00:00",
+  "utc": "2026-12-25T00:12:13.907666+00:00",
   "issues": [
     {
       "manager": "Janus Henderson Investors",
@@ -16,20 +16,6 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "manager": "Amundi",
-      "source_url": "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
-      "category": "other_error",
-      "http_code": null,
-      "message": "<urlopen error timed out>"
-    },
-    {
-      "manager": "Amundi",
-      "source_url": "https://research-center.amundi.com/publications/global-investment-views",
-      "category": "other_error",
-      "http_code": null,
-      "message": "<urlopen error timed out>"
-    },
-    {
       "manager": "Pictet Asset Management",
       "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
       "category": "access_restricted",
@@ -42,27 +28,6 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
-    },
-    {
-      "manager": "Amundi",
-      "source_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-      "category": "other_error",
-      "http_code": null,
-      "message": "<urlopen error timed out>"
-    },
-    {
-      "manager": "Amundi",
-      "source_url": "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
-      "category": "other_error",
-      "http_code": null,
-      "message": "<urlopen error timed out>"
-    },
-    {
-      "manager": "Amundi",
-      "source_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
-      "category": "other_error",
-      "http_code": null,
-      "message": "<urlopen error timed out>"
     },
     {
       "manager": "Eurizon",
