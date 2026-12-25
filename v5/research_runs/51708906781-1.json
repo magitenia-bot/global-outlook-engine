@@ -1,0 +1,159 @@
+{
+  "run_id": "51708906781-1",
+  "managers": [
+    {
+      "manager": "Wellington Management",
+      "checked_at": "2026-12-25T02:23:48.173845+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "resolved_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "attempts": [
+            {
+              "at": "2026-12-25T02:23:47.270620+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
+          "bytes": 290631,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
+            "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "T. Rowe Price",
+      "checked_at": "2026-12-25T02:23:50.557277+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "resolved_url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "attempts": [
+            {
+              "at": "2026-12-25T02:23:48.173865+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "648fb29f4725b0c41d1fecc8fc93c62ce38dabbeba14a77a009c0503aab1c510",
+          "bytes": 113607,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/CA_AB_1305_Disclosure_Final.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Code-of-Ethics-and-Personal-Transactions-External.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Global-Code-of-Conduct-External.pdf",
+            "https://www.troweprice.com/en/investment-institute/insights",
+            "https://www.troweprice.com/en/us/active-management-insights",
+            "https://www.troweprice.com/en/us/artificial-intelligence-insights",
+            "https://www.troweprice.com/en/us/equity-insights",
+            "https://www.troweprice.com/en/us/fixed-income-insights",
+            "https://www.troweprice.com/en/us/insights",
+            "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+            "https://www.troweprice.com/en/us/market-data-disclosures",
+            "https://www.troweprice.com/en/us/market-volatility-insights",
+            "https://www.troweprice.com/en/us/markets-and-economy-insights",
+            "https://www.troweprice.com/en/us/multi-asset-insights",
+            "https://www.troweprice.com/en/us/personal-finance-insights",
+            "https://www.troweprice.com/en/us/retirement-insights"
+          ]
+        },
+        {
+          "url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "resolved_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "attempts": [
+            {
+              "at": "2026-12-25T02:23:48.760295+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "59e36b339e8f14a8c7994f31da319eef92e2b15a774d3ba03490921ae4b2b16a",
+          "bytes": 242265,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/content/dam/tpd/legal-documents/Legal_Information_TPD_EMEA_IT.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPA-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPIM-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/RIIM-Rating-Disclosure-in-Annex-III-order-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/CookiePolicyITA.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/EMEA%20Privacy%20Notice-Italian.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/t-rowe-price-global-website-terms-of-use-033026-it-it.pdf",
+            "https://www.troweprice.com/financial-intermediary/it/it/capabilities/fixed-income/bonds-for-every-market.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/market-volatility.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/thinking/markets-and-economy.html"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-25T02:23:53.197389+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "resolved_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "attempts": [
+            {
+              "at": "2026-12-25T02:23:50.557297+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "97555fa0d14cca85cef44f7ae73e1a48ea32c7e891c79ca02e9a81cb84c8a7f7",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "resolved_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "attempts": [
+            {
+              "at": "2026-12-25T02:23:52.359255+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "e3eb19818316d529e7789125dc08d5dc707034bc946cf612cae3e67f91c68d14",
+          "bytes": 234351,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/it/it/insights",
+            "https://www.pimco.com/it/it/insights/active-vs-passive-why-fixed-income-and-equities-tell-different-stories",
+            "https://www.pimco.com/it/it/insights/chairman-warshs-jackson-hole-speech-emphasizes-price-stability",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/it/it/insights/europes-quiet-convergence",
+            "https://www.pimco.com/it/it/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/it/it/insights/how-a-k-shaped-economy-affects-opportunities-in-asset-based-finance",
+            "https://www.pimco.com/it/it/insights/old-fashioned-bond-math-for-a-new-fashioned-fed",
+            "https://www.pimco.com/it/it/insights/tariffs-technology-and-transition",
+            "https://www.pimco.com/it/it/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/it/it/insights/welcome-back-balanced-portfolio",
+            "https://www.pimco.com/it/it/insights/whats-pushing-long-term-bond-yields-higher",
+            "https://www.pimco.com/it/it/investment-strategies/emerging-markets"
+          ]
+        }
+      ]
+    }
+  ]
+}
