@@ -37,10 +37,11 @@
     "51547705910-1",
     "51623649814-1",
     "51673902860-1",
-    "51708906781-1"
+    "51708906781-1",
+    "51768646552-1"
   ],
-  "occurrences": 1758,
-  "unique_candidates": 446,
+  "occurrences": 1813,
+  "unique_candidates": 455,
   "source_errors": [
     {
       "manager": "Janus Henderson Investors",
@@ -114,6 +115,1029 @@
     }
   ],
   "candidates": [
+    {
+      "id": "f45df97012e45cc3bda00f1615588c5ef7bb83a728fcc14535dfc32c1ce92726",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "c9b4e6b78d888e00524b76b897238b6b57b3ba0bbe2489d685141626bf7b04d8",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "fa4aeae25e4a2d8523693ee8b89f545e3c617d3c6c5230dc32b168ce55f77185",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "12f9feb5e337877871df43c911675bfa840a261402000ddf0db6376deb3591b4",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "60902dd8b510d275b3a41789c8d7ef973ea67654bfa3b94eb16de0d4a58c32c0"
+    },
+    {
+      "id": "1f91d67028dea6613bf91aa351b08509dd920eb87f19b2be1d42577feefc49b2",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "0406bfc2db0aed35ea0ecfa3928befd4bd07f10cdc010b37e8f16e33881877ee",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "aa90c2b47c786c629142727ab64413312052cbcad530a9e2205fbf76f80eb61b",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "718e5f217c70b04efaf046b282c3da6a382a161512f0e2a4ee7751ce0ea33578"
+    },
+    {
+      "id": "a4bb82af21b909ee190ad7596d8f92a979886546680c9ab632a29a5ee5a02d57",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "a59b49276edf7d23bb6db7bdc6b96fac1db2692e7f03d1c5d761d638d0c7935b",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "0648f476a1b4abf86165ca527dc0d25d8fe4d4187c6d3e6ac9fba424e3603339",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+      "first_seen": "2026-12-23T07:04:38.018323+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 2,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "6be4ecb6c12262fa92e0e6064c0019ac298f3c441b065c4691922074e8176be1",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "4fcae01f505e1b220d003f7947ae675c19ac3e32bcefc24aaecc3271c4cc37d5",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "92050936ad6a4805ea7e0809e444425d2653f7c1a04887f94377f038410f5eb3"
+    },
+    {
+      "id": "ae9a70b8822df9d2a3a6ebaeb5d9aa42a3656a7735814af567d4294e6332f83d",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "4a57513bc02c1477a6671271d9174b4b2b0aa6ab4f1d06d2cadfb6f12b10c52a",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "2d7e4a59bf4523266bd5c010bde2381b7486c46615eb1352be2f43e4b946f002",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "aab40b345903a23921d8ac15930fa95cb354f5ffa01309d99b31a7d19bd649f2",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "0dfcd836de1fc862441e07f7bbedd0b5d113e5c707585eb1b931799c60198782",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "6a3a96cdfaabccd7f4bb180bfb48c5d56fbf2c87806051bd1d6595d634e3ced7",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "796ec840fe1abe8c032cc67fb6d680f160a5ce2d8ed721001ef2abae1ca5069d"
+    },
+    {
+      "id": "206352d50f9a76d59bff99c24689510f5f1678f777790ebfd45a44921c13d3f8",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "68c1bfba8c91f9461a0c277ba0d6cdadffab43ed44eec62ed098a6c052fd3513"
+    },
+    {
+      "id": "39c08c06214342a7ff5b6ce0ed820bae6d11dc0c632ccf3d4c411a688abac665",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+      "first_seen": "2026-12-19T20:47:34.263087+00:00",
+      "last_seen": "2026-12-25T10:13:29.266460+00:00",
+      "occurrences": 10,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "source_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "truncated": false,
+          "direct": false
+        },
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:29.266460+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "92050936ad6a4805ea7e0809e444425d2653f7c1a04887f94377f038410f5eb3"
+    },
+    {
+      "id": "c1e9f8c74fd20034f09bda68f44f20dd6b61260cf60c89d934812799a250996a",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "7ece1751c4f857da8da150280d3548725f40659d642f8756362c32dd802b399e",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "5ab5a40c459f7354c7dc97067ab5800d4ed36f22fb2ef12ce563fb30b4e21ff3",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "4a1186d2d889757d035e363923d286e87520646ee54654479bc0009d43b1de86",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "0de68faa8ae2040d6b70a23e345fa907956a6e5227d7db18e6b6860c7ba1b11e",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "eb1a7c808e170dcb6164c6b440ae699987a0b503a782111bbced5265a8358bcf",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "4904673c3a3401a761d2a9d31c2222a42323445b372f202d37c744ae91f00c4f",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "555c16bb6cc73c2feabd407a63f8cdb4fd21009df6238ba93362515fca47c3e2",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "b386053324b6938666fd1e57e1b28c51f138bea67335b22cb49d91e50371dd18",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "1f3ea225cee6b64705aec8ab7a831b7136a19872b9ed2ea161ca0f16cf6624ff",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "d924a88dec6cbf41067a5f68ddd3f49e3ed97292887beb971a158f2aa6ae576d",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "f2c3fbf79d6cff09060480e86eb2b9cc257a4f6c0eaa9e351c1c8b169d57fbcd",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/2022-revisited",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "36555640bb5a7ddd5cb248d62061d3f07fd21be355cbcf4cd566301fe6216ce1",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "e501e5b7cad71b1fa99327362a0033cecd254f19369c89e6a25b56d538d0328d",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "5940bad00d69e27c3a550c6cc6684b0736b5ccbb15ab0772aa8d4e10c6f18928",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "cfeb428bd72ed7437562f51d8a4e3cd291d7b630fb4d9a95a1e4625a8fc68088",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "a1de5107510ed02d531c049519a751c3eb7edbe4bc4a05f6ec90d3aa24a68182",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "00bceb58e8348775c134f2395f04d959cfe37b5e6796572bde2853a1db6ccd49",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "0760c3de5a0690869001c957ee80794ef8607e2c049b4359a452b0134822835d"
+    },
+    {
+      "id": "9cbaf270427e4e354c7bf1f2ca4ec71208fa5c02a1ec3c4c1460daab4aa77a4c",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "b9488d98177af3813154eebd373fa4d348f563afb4407a34f0ba3e3faaa5b3f2",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/",
+      "first_seen": "2026-12-19T20:43:22.379897+00:00",
+      "last_seen": "2026-12-25T10:13:28.531692+00:00",
+      "occurrences": 5,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:28.531692+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6633f3e3d04f34f98d1617351f751d7808be4ca907afc28acb4b9d00dff2f88f"
+    },
+    {
+      "id": "fdb06e524d4e9616f9be103bfc4a1dce1b8654d1bf6c3fe5043dd336200368ea",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/thematic-viewpoints/sustainable-impact-investing.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "6731616cba4854086481c4014bfa800ac5ce714b21e3364e987dad76131977f0",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/thematic-viewpoints/apac-and-emerging.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "a0fcf27d87da63816a15992c4d24866355bd59c16754e93b85077ea81564a30b",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/podcast.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "136947d915de2c38ad38aa31e6704a7a02e8bcffa75e51e7e14fac9f94a7eddb",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026/_jcr_content/root/contentarea/mainpar/gridcontrol_copy_cop/col_1/inner_copy/col_1/linklistnewlook_copy/actionbutton_copy_co.870364018.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9pbnNpZ2h0cy9tYXJrZXQtdXBkYXRlcy9kb2NzL21hY3JvLXF1YXJ0ZXJseS1xdWFydGVyLWZvdXItZW4ucGRm/macro-quarterly-quarter-four-en.pdf",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "e6c4c42664abe685d4621d7c64b5bb7c6324666246c03937f9513a5eec3695e8",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026/_jcr_content/root.1700222032.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9pbnNpZ2h0cy9tYXJrZXQtdXBkYXRlcy9kb2NzL21hY3JvLXF1YXJ0ZXJseS1xdWFydGVyLWZvdXItZW4ucGRm/macro-quarterly-quarter-four-en.pdf",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "383b187195e896c698458bc7e5f1365b0784152b1ce438aaf6d79bde20437f20",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "e4cfd06008ffbafc45b9e7c8699d4447adb3ec33b287ae577bd118b407f04f4a"
+    },
+    {
+      "id": "6cc9f58f250ff98cc71a79e59f6b11ff91109db164060776be69829e2b3ba318",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "358f4da0cca065f6594cae2cbe971785f48abd97606877c99d869b78ea760507",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights/education.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
+    {
+      "id": "0e3cceb6c88cfa06fcd842e612bd45076d56d2d6731611dcf30c5cc9560b211f",
+      "manager": "UBS Asset Management",
+      "url": "https://www.ubs.com/it/it/assetmanagement/insights.html",
+      "first_seen": "2026-12-25T10:13:27.817758+00:00",
+      "last_seen": "2026-12-25T10:13:27.817758+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "51768646552-1",
+          "checked_at": "2026-12-25T10:13:27.817758+00:00",
+          "source_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "source_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7f5c108181e182d5fcb4e729bf0c454f9f56bbaef8474d725967cf47a77852f9"
+    },
     {
       "id": "eb99382b0f7172bacb9968cd858fc5e814ff37aa62d8720d68b54079c03f03ca",
       "manager": "PIMCO",
@@ -7156,858 +8180,6 @@
         }
       ],
       "discovery_fingerprint": "b0435e750e3f90daafb5f0af48cecef4ef9c717aa3cec6cf55d97b1dd535a5de"
-    },
-    {
-      "id": "f45df97012e45cc3bda00f1615588c5ef7bb83a728fcc14535dfc32c1ce92726",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "c9b4e6b78d888e00524b76b897238b6b57b3ba0bbe2489d685141626bf7b04d8",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "fa4aeae25e4a2d8523693ee8b89f545e3c617d3c6c5230dc32b168ce55f77185",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "12f9feb5e337877871df43c911675bfa840a261402000ddf0db6376deb3591b4",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "ec2446ad396d58febad1d6c3f912cb1afc02719700ac8360ce9e4799d0281139"
-    },
-    {
-      "id": "1f91d67028dea6613bf91aa351b08509dd920eb87f19b2be1d42577feefc49b2",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "0406bfc2db0aed35ea0ecfa3928befd4bd07f10cdc010b37e8f16e33881877ee",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "aa90c2b47c786c629142727ab64413312052cbcad530a9e2205fbf76f80eb61b",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "072a7d1e420639e026f66b1811fad70303526ab17ac794588bc0047fb089d60d"
-    },
-    {
-      "id": "a4bb82af21b909ee190ad7596d8f92a979886546680c9ab632a29a5ee5a02d57",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "a59b49276edf7d23bb6db7bdc6b96fac1db2692e7f03d1c5d761d638d0c7935b",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "0648f476a1b4abf86165ca527dc0d25d8fe4d4187c6d3e6ac9fba424e3603339",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
-      "first_seen": "2026-12-23T07:04:38.018323+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "6be4ecb6c12262fa92e0e6064c0019ac298f3c441b065c4691922074e8176be1",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "4fcae01f505e1b220d003f7947ae675c19ac3e32bcefc24aaecc3271c4cc37d5",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ce5b491d6bd414891e9d8e98616038c1b9275c17300280d1e9ff9dd925269d1a"
-    },
-    {
-      "id": "ae9a70b8822df9d2a3a6ebaeb5d9aa42a3656a7735814af567d4294e6332f83d",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "4a57513bc02c1477a6671271d9174b4b2b0aa6ab4f1d06d2cadfb6f12b10c52a",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "2d7e4a59bf4523266bd5c010bde2381b7486c46615eb1352be2f43e4b946f002",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "aab40b345903a23921d8ac15930fa95cb354f5ffa01309d99b31a7d19bd649f2",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "0dfcd836de1fc862441e07f7bbedd0b5d113e5c707585eb1b931799c60198782",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "6a3a96cdfaabccd7f4bb180bfb48c5d56fbf2c87806051bd1d6595d634e3ced7",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39704aaf8a4519d28fe3c00355f4f1026d746ea67ec342173d8cb3e670c05d24"
-    },
-    {
-      "id": "206352d50f9a76d59bff99c24689510f5f1678f777790ebfd45a44921c13d3f8",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "0f98524d1f94417d0067274bae0d9e0b66f7a04192410437992439c14efacfee"
-    },
-    {
-      "id": "39c08c06214342a7ff5b6ce0ed820bae6d11dc0c632ccf3d4c411a688abac665",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
-      "first_seen": "2026-12-19T20:47:34.263087+00:00",
-      "last_seen": "2026-12-23T07:04:38.018323+00:00",
-      "occurrences": 8,
-      "sources": [
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-          "source_sha256": "2d9f4379bf1c3a250370ec92ce3962ac333c7a17f272eb2ee0d58a322cf87b54",
-          "truncated": false,
-          "direct": false
-        },
-        {
-          "receipt": "51272102879-1",
-          "checked_at": "2026-12-23T07:04:38.018323+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "858faf5e4575596607f934eb2bd465d388a9c53975d3197cdc35d30d3d527d5d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "ce5b491d6bd414891e9d8e98616038c1b9275c17300280d1e9ff9dd925269d1a"
-    },
-    {
-      "id": "c1e9f8c74fd20034f09bda68f44f20dd6b61260cf60c89d934812799a250996a",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "7ece1751c4f857da8da150280d3548725f40659d642f8756362c32dd802b399e",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "5ab5a40c459f7354c7dc97067ab5800d4ed36f22fb2ef12ce563fb30b4e21ff3",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "4a1186d2d889757d035e363923d286e87520646ee54654479bc0009d43b1de86",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "0de68faa8ae2040d6b70a23e345fa907956a6e5227d7db18e6b6860c7ba1b11e",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "eb1a7c808e170dcb6164c6b440ae699987a0b503a782111bbced5265a8358bcf",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "4904673c3a3401a761d2a9d31c2222a42323445b372f202d37c744ae91f00c4f",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "555c16bb6cc73c2feabd407a63f8cdb4fd21009df6238ba93362515fca47c3e2",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "b386053324b6938666fd1e57e1b28c51f138bea67335b22cb49d91e50371dd18",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "1f3ea225cee6b64705aec8ab7a831b7136a19872b9ed2ea161ca0f16cf6624ff",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "d924a88dec6cbf41067a5f68ddd3f49e3ed97292887beb971a158f2aa6ae576d",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "f2c3fbf79d6cff09060480e86eb2b9cc257a4f6c0eaa9e351c1c8b169d57fbcd",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/2022-revisited",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "36555640bb5a7ddd5cb248d62061d3f07fd21be355cbcf4cd566301fe6216ce1",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "e501e5b7cad71b1fa99327362a0033cecd254f19369c89e6a25b56d538d0328d",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "5940bad00d69e27c3a550c6cc6684b0736b5ccbb15ab0772aa8d4e10c6f18928",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "cfeb428bd72ed7437562f51d8a4e3cd291d7b630fb4d9a95a1e4625a8fc68088",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "a1de5107510ed02d531c049519a751c3eb7edbe4bc4a05f6ec90d3aa24a68182",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "00bceb58e8348775c134f2395f04d959cfe37b5e6796572bde2853a1db6ccd49",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "c1327d6974f0cb43112bbdddfbda3bc23c4f9c5a2f9734f6d718051dea94b8fd"
-    },
-    {
-      "id": "9cbaf270427e4e354c7bf1f2ca4ec71208fa5c02a1ec3c4c1460daab4aa77a4c",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
-    },
-    {
-      "id": "b9488d98177af3813154eebd373fa4d348f563afb4407a34f0ba3e3faaa5b3f2",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/",
-      "first_seen": "2026-12-19T20:43:22.379897+00:00",
-      "last_seen": "2026-12-23T00:20:47.969950+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "51207069364-1",
-          "checked_at": "2026-12-23T00:20:47.969950+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "579111ed9b22cd621ece15bb07fd2466cffac714b26463f8dc1e7a416b32fcbd",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "aade8cf1b61404d278cffb1799ebde28c672dd42e816fb198cf4fbfc7729ab87"
     },
     {
       "id": "30d427ea9884fc7faafac1b08d003a23d7d1a4c83c6cfb7a915588f4281a9d70",

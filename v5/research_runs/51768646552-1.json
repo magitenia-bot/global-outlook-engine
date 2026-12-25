@@ -1,0 +1,145 @@
+{
+  "run_id": "51768646552-1",
+  "managers": [
+    {
+      "manager": "UBS Asset Management",
+      "checked_at": "2026-12-25T10:13:27.817758+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "resolved_url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "attempts": [
+            {
+              "at": "2026-12-25T10:13:24.708408+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d248858d87e050b5f83ce9c7379744b3fee52acab808a3e04c00ebf03f405dc9",
+          "bytes": 186008,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ubs.com/it/it/assetmanagement/insights.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/education.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/market-updates.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026/_jcr_content/root.1700222032.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9pbnNpZ2h0cy9tYXJrZXQtdXBkYXRlcy9kb2NzL21hY3JvLXF1YXJ0ZXJseS1xdWFydGVyLWZvdXItZW4ucGRm/macro-quarterly-quarter-four-en.pdf",
+            "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026/_jcr_content/root/contentarea/mainpar/gridcontrol_copy_cop/col_1/inner_copy/col_1/linklistnewlook_copy/actionbutton_copy_co.870364018.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9pbnNpZ2h0cy9tYXJrZXQtdXBkYXRlcy9kb2NzL21hY3JvLXF1YXJ0ZXJseS1xdWFydGVyLWZvdXItZW4ucGRm/macro-quarterly-quarter-four-en.pdf",
+            "https://www.ubs.com/it/it/assetmanagement/insights/podcast.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/thematic-viewpoints/apac-and-emerging.html",
+            "https://www.ubs.com/it/it/assetmanagement/insights/thematic-viewpoints/sustainable-impact-investing.html"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2026-12-25T10:13:28.531692+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2026-12-25T10:13:27.817785+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "692d3dfd73bc239a134dc4c5e822859c49c5634550a981d84658674f9e902348",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/",
+            "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+            "https://www.fidelity.co.uk/markets-insights/markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/2022-revisited",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "BlackRock",
+      "checked_at": "2026-12-25T10:13:29.266460+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-25T10:13:28.531714+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0e56c73bd1243e26b1983c13e085087e85352b0c334d2247ee55bb7e5730fcf4",
+          "bytes": 163146,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/us/individual/insights",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+            "https://www.blackrock.com/us/individual/insights/energy-and-the-ai-buildout",
+            "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
+            "https://www.blackrock.com/us/individual/insights?filter-by=portfolio-management-views",
+            "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/us/individual/products/227675/blackrock-global-allocation-class-a-fund"
+          ]
+        },
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-25T10:13:29.017310+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "595a135798680d5fb0a88014561151ef0c988de49efb2620c5ea10abb3e69e74",
+          "bytes": 338363,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ]
+        }
+      ]
+    }
+  ]
+}
