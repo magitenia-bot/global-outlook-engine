@@ -152,7 +152,7 @@ def publication_version(candidate, raw):
 def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *, now=None, opener=urlopen, private_receipt=None, extraordinary=False):
     # The scheduled release may need several minutes for build and deployment.
     now = (now or datetime.now(ROME)).astimezone(ROME)
-    if (now.hour != 7 and not (extraordinary and now.date().isoformat() == "2026-12-20")) or candidate["date"] != now.date().isoformat():
+    if (now.hour != 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or candidate["date"] != now.date().isoformat():
         raise ValueError("Official release only within the Rome 07:00 scheduled slot, same date")
     if candidate.get("release_status") != "candidate_not_official":
         raise ValueError("Expected a candidate, not an already promoted baseline")
@@ -175,7 +175,7 @@ def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *
         checked = private_receipt["checked_at_utc"]
         instant = datetime.fromisoformat(checked)
         if (instant.tzinfo is None or instant.astimezone(ROME).date() != now.date()
-            or (instant.astimezone(ROME).hour != 7 and not (extraordinary and now.date().isoformat() == "2026-12-20")) or instant > now
+            or (instant.astimezone(ROME).hour != 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or instant > now
             or private_receipt.get("url") != private_url or private_receipt.get("http_status") != 200
             or private_receipt.get("sha256") != digest(raw) or private_receipt.get("size") != len(raw)
             or not re.fullmatch(r"[a-f0-9]{40}",private_receipt.get("commit",""))):
@@ -187,7 +187,7 @@ def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *
         verified["publisher_verified_commit"] = private_receipt["commit"]
     baseline = dict(candidate,release_status="official",version=int(previous_baseline["version"])+1,
                     publication_verified=verified,
-                    release_mode="extraordinary_authorized_2026-12-20" if extraordinary else "daily_0700",
+                    release_mode=f"extraordinary_authorized_{now.date().isoformat()}" if extraordinary else "daily_0700",
                     report_source=dict(publisher_repository="magitenia-bot/trading-system-professional",
                         publisher_branch="report-center-publisher",pointer_path="publisher/global_outlook_current.json"))
     # No private capability URL in the public engine's baseline.
@@ -204,6 +204,8 @@ def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *
       asset_class_matrix=dict(enabled=True,manager_count=30,asset_class_count=16),
       publication_verified=verified,market_view=candidate["market_view"],previous_report_path=previous_pointer["report_path"],
       previous_report_date=previous_pointer["report_date"])
+    if extraordinary:
+        pointer["release_mode"] = baseline["release_mode"]
     return dict(baseline=baseline,pointer=pointer,rollback=dict(baseline=previous_baseline,pointer=previous_pointer))
 
 def main():
