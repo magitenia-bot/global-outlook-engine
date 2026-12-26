@@ -1,8 +1,8 @@
 {
-  "analysis_cutoff": "2026-11-10",
-  "analysis_sha256": "caf5072cbf9d8cd2b2072e124dade0fdcb7d18f7110e3440b331b8a3920bbfa8",
+  "analysis_cutoff": "2026-11-16",
+  "analysis_sha256": "f801298194fd930b551263f5974b528b947384d573f85453f7a7d5397665cf16",
   "comparable_groups": [],
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "descriptive_view": {
     "label": "La mia lettura è selettiva: le indicazioni favorevoli non sono generalizzate a tutte le classi di investimento.",
     "notes": [
@@ -221,9 +221,9 @@
       "positive": 8
     }
   },
-  "edition": "50641079316-1",
-  "html_sha256": "71ecaaedef385be401c39efa46df39cc7f62ede23a85df6cbde45e8e8d4620c3",
-  "html_size": 777861,
+  "edition": "52004129352-1",
+  "html_sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
+  "html_size": 775085,
   "market_view": {
     "confidence": "Non determinabile a livello aggregato",
     "counts": {
@@ -241,23 +241,22 @@
     "comparable_group_count": 0,
     "manager_count": 24,
     "scope_manager_count": 30,
-    "view_count": 198
+    "view_count": 195
   },
-  "presentation_transform": "release-labels-only-v1",
-  "produced_at_local": "2026-12-20T16:02:38.441390+01:00",
+  "produced_at_local": "2026-12-26T21:27:48.184553+01:00",
   "publication_verified": {
-    "analytical_day": "2026-12-20",
-    "checked_at_utc": "2026-12-20T22:41:11.081882+00:00",
-    "generated_at": "2026-12-20T16:02:38.441390+01:00",
-    "html_sha256": "71ecaaedef385be401c39efa46df39cc7f62ede23a85df6cbde45e8e8d4620c3",
+    "analytical_day": "2026-12-26",
+    "checked_at_utc": "2026-12-26T20:30:15.788083+00:00",
+    "generated_at": "2026-12-26T21:27:48.184553+01:00",
+    "html_sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "43801da311cf268dc412e2bc1b3c9b7b15935d5f"
+    "publisher_verified_commit": "eaac3240fd5ce03e1eb047745d4831cb63876ea8"
   },
-  "release_mode": "extraordinary_authorized_2026-12-20",
+  "release_mode": "extraordinary_authorized_2026-12-26",
   "release_status": "official",
   "report_source": {
     "pointer_path": "publisher/global_outlook_current.json",
@@ -298,16 +297,15 @@
   ],
   "shadow_publication": {
     "attempts": 2,
-    "date": "2026-12-20",
-    "edition": "50641079316-1",
-    "relative_path": "editions/50641079316-1.html",
-    "sha256": "530237c36057e4a1135cae1a169600adc84fafef28e6d28e9bc2dc25d4265dce",
-    "size": 777786,
+    "date": "2026-12-26",
+    "edition": "52004129352-1",
+    "relative_path": "editions/52004129352-1.html",
+    "sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
+    "size": 775085,
     "status": "verified",
-    "url": "https://global-outlook-v5-shadow.onrender.com/editions/50641079316-1.html"
+    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52004129352-1.html"
   },
-  "source_html_sha256": "530237c36057e4a1135cae1a169600adc84fafef28e6d28e9bc2dc25d4265dce",
-  "version": 13,
+  "version": 14,
   "view_ids": [
     "490",
     "488",
@@ -416,7 +414,6 @@
     "new:4e7fc837dc69312faa13fa1ff074620f83ec4567b64b3e3d808d51fb7d72b6f2:f49ace9016872804804e213bf5d52ba040b8e92b254c23bdf61a46c4eb1acdfb",
     "new:4e7fc837dc69312faa13fa1ff074620f83ec4567b64b3e3d808d51fb7d72b6f2:7dc652067cf176b29b71f2d70a859d4391ee1210137c345c33742af4fe8ceb0e",
     "362",
-    "248",
     "475",
     "322",
     "474",
@@ -496,8 +493,6 @@
     "336",
     "328",
     "329",
-    "169",
-    "170",
     "new:1651491b1f1cdac82d995c747dfccbd55b1fd872f816860749f1b5fd1a1e0f0e:009181237adade8d0a17b22bff501c0b3741a1074133602609741f9e0c3951d0",
     "304",
     "500",
