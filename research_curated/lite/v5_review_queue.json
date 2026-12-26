@@ -43,9 +43,11 @@
     "51859266708-1",
     "51886647985-1",
     "51929728390-1",
-    "51973647006-1"
+    "51973647006-1",
+    "52004129352-1",
+    "52006243500-1"
   ],
-  "occurrences": 2101,
+  "occurrences": 2139,
   "unique_candidates": 456,
   "source_errors": [
     {
@@ -120,6 +122,728 @@
     }
   ],
   "candidates": [
+    {
+      "id": "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "55630326e07dfea69e316f649d694099d96fc7328a8a10097d693d1ce4713685",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "802685707f9b5f0fbf43e0467f5603bcaccce02023dcf2b841a7dfb9a3106ce6"
+    },
+    {
+      "id": "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "a1aa5ab605ccac6d545083c955e5365fe05abdda4b2af37da509360cb195d42a",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook",
+      "first_seen": "2026-12-22T19:08:57.254690+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "51814beb23b16c1a8269b26f0273c6837d8a33209645f836b99edd254c3b93d1",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
+      "manager": "Wellington Management",
+      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+      "first_seen": "2026-12-19T20:34:25.442294+00:00",
+      "last_seen": "2026-12-26T20:45:48.494298+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:48.494298+00:00",
+          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+          "source_sha256": "b9413d3fd6a0b2a14dc52602a23f51d598d7d2eb81527c29dce654e30bc4d971",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7523827e23b19f8e5708cf7b1dd760f7c5db68115340735f8bcced6e7c09db73"
+    },
+    {
+      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-26T20:45:47.592416+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:47.592416+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "b3e239ff15ee3977725296d1e41994aac74559b109ef35907184f0b09201f83a",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "3b9bd4a9475bdae6980e1ef2c9e89250cd2b51f40fba483dd634ceaf1d0c898a"
+    },
+    {
+      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-26T20:45:47.592416+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:47.592416+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "b3e239ff15ee3977725296d1e41994aac74559b109ef35907184f0b09201f83a",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "0ac77da12c398267e5d336aed9c70d5ac74a2679d7b95b1c0834b55c64adcea3"
+    },
+    {
+      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+      "first_seen": "2026-12-19T20:34:24.851448+00:00",
+      "last_seen": "2026-12-26T20:45:47.592416+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:47.592416+00:00",
+          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "source_sha256": "b3e239ff15ee3977725296d1e41994aac74559b109ef35907184f0b09201f83a",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "0ac77da12c398267e5d336aed9c70d5ac74a2679d7b95b1c0834b55c64adcea3"
+    },
+    {
+      "id": "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-26T20:45:47.295169+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:47.295169+00:00",
+          "source_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "source_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "48ca72ed5ec7d4abdf019b947c88cc03a658bdb38634e7c81524b6505267cde4"
+    },
+    {
+      "id": "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+      "first_seen": "2026-12-22T19:08:56.353216+00:00",
+      "last_seen": "2026-12-26T20:45:47.295169+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52006243500-1",
+          "checked_at": "2026-12-26T20:45:47.295169+00:00",
+          "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "source_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "04b9df5ee60e3f1aa986c5cd33baba5a185d179e3ce734508fb3d1c638548ca7"
+    },
+    {
+      "id": "38792ee8f4d145b522f3843feb5bb76b32fcf309e2f6c17bc2c65eab64a560e2",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "a0acee960a763321b84981f5347444b45781405ab30675abb069baa4940f769f"
+    },
+    {
+      "id": "932fdfad45a592bf5a3ed69dd9f03a168f2d530be056aed81c063f6d8ec1081d",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "aebe7bc871350c5fa09ce2f61dd0a17d881130444c8121df2c2e662e12cdd1bd",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "124067a9f7481b49a9a766b0145a408e7e9cb89d1057535834584c43a0722c3b",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "bf1415fcaea3b95d3aa0da84f94811ad554855545d98016df2d391740d98a0bf",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "73f56bb5a36280b2f27991c42b4ffab79ad2fc43f110900a8011621301cce73a",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "1f7419f09b66012e75f0566d3df8d27bf95972f98285b4cf754af66e31d0f292",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "b86e3b195ee6183208fc2abc3df86117378aeb5a3b3dc47034a946af7e4c2aaf",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-26T20:27:46.320072+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:46.320072+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "5c022a75fc273c390dd95456d57a9ff1db2f695939955c9117890d0192eb9836",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "cf70a702b38060211ee68946165f4870a7e957ba22230e0810802b2073b6a400"
+    },
+    {
+      "id": "e979ae15b0e48c85476d229e9958f9fc1faab3a90db966f618208c75c0c14909",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "10938f87987d9f6b51564979b72961e4798e6366ac97594b6b4dbb49b58db2df",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "71ed282deb30002503f9b9dc0ed55718875b0907d3c5cc3f30ef435438437c17",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "6b54477c78a928ce555e2eb65d80b528b07fc2c31a22c0f53ccb93bc47628fa0",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "c7e457a46e5c6a8066d1d527634ee53ad92c1e2f01c58b72ac338bd4e6d0fcb8",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "2bc65e84ec8556c9fadff31f5a1da6d1a543d7310b66e7cbef83c19aaf25a25b",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/insights",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "bd310273bdf98ededdba1a7b7820df3df2c71fe3d554441aba156b6703845359",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "d5c150c2adf10deb15b0ea468d054cd578f0bcd5ff2f2271f7055497ed90877a"
+    },
+    {
+      "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+      "first_seen": "2026-12-22T17:26:35.546011+00:00",
+      "last_seen": "2026-12-26T20:27:45.421940+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:45.421940+00:00",
+          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "source_sha256": "94658f334453eb1c912a51ce0564cefb4c6022411f7b9eb9f446cb5f767b688c",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "04a3ed93f634963fd97573fb04007bf17401fbbecbdf1b62be2187ffb4c27f06"
+    },
+    {
+      "id": "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
+      "manager": "DWS",
+      "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+      "first_seen": "2026-12-22T17:26:32.416328+00:00",
+      "last_seen": "2026-12-26T20:27:44.716054+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:44.716054+00:00",
+          "source_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "source_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "60bd7f16c96f4814f8cd1fd4b1c6500ff31c05271c85517c4a9f1b615aef6ccd"
+    },
+    {
+      "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
+      "manager": "DWS",
+      "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+      "first_seen": "2026-12-22T17:26:32.416328+00:00",
+      "last_seen": "2026-12-26T20:27:44.716054+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "52004129352-1",
+          "checked_at": "2026-12-26T20:27:44.716054+00:00",
+          "source_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "source_sha256": "bfa6d227ed09624f081d2e502bfe61beeba932def6f961d52f386eb8684b38bc",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "d82bb1101b67fe2b9686a44f6f25597e6ac1bab0424d8d65174b95526b2da731"
+    },
     {
       "id": "7946faa35dd862ca76d8f5fbb92a859ffec8bfbaa57f96f2f112c75b862dd4b6",
       "manager": "PGIM",
@@ -7463,728 +8187,6 @@
         }
       ],
       "discovery_fingerprint": "e6daadb4ed5214d390d4eac021d060043c6519a6d432fbe5dbe8c425ee02de7c"
-    },
-    {
-      "id": "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/venture-capital-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/serie/outlook-mensile-sull-asset-allocation",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "55630326e07dfea69e316f649d694099d96fc7328a8a10097d693d1ce4713685",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/strategia-di-portafoglio/asset-allocation",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-e-mercati",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "ebd8f51eb1d821bd6b756cf797c89e8141b8557bd2a3dacbfd404ecb822bc0ec"
-    },
-    {
-      "id": "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-mensile",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-agosto-2026",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/multi-asset-wealth-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "a1aa5ab605ccac6d545083c955e5365fe05abdda4b2af37da509360cb195d42a",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/monthly-asset-allocation-outlook",
-      "first_seen": "2026-12-22T19:08:57.254690+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "51814beb23b16c1a8269b26f0273c6837d8a33209645f836b99edd254c3b93d1",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
-      "manager": "Wellington Management",
-      "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
-      "first_seen": "2026-12-19T20:34:25.442294+00:00",
-      "last_seen": "2026-12-25T02:23:48.173845+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51708906781-1",
-          "checked_at": "2026-12-25T02:23:48.173845+00:00",
-          "source_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-          "source_sha256": "a744f53194c748cfc9cfa4ac1559853ae732bc4516bbedf69c29252f40858979",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "f8196ad1a3360bf9833adada979344ac891a1ef91cbbf10511f05609adb59463"
-    },
-    {
-      "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-24T21:56:06.725615+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:06.725615+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "cd6f1468284d5a854d05d26bfbf5ce6144f7cf97f62bbeea36a902ec2b927dd9"
-    },
-    {
-      "id": "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-24T21:56:06.725615+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:06.725615+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "da0e7fedb0098aa44de78b2ee9a7eef61104a10b19a8339c13b5737440af2db3"
-    },
-    {
-      "id": "066a8be53406dc11bc2330c59e6f312e0e9b3f642e0dc102be963b8eea4da572",
-      "manager": "State Street Investment Management",
-      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
-      "first_seen": "2026-12-19T20:34:24.851448+00:00",
-      "last_seen": "2026-12-24T21:56:06.725615+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:06.725615+00:00",
-          "source_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
-          "source_sha256": "255c16b2524d434dcd202c4a0ee1b1c21aa3b8f283dad5bf27d1cc5ecee5077b",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "da0e7fedb0098aa44de78b2ee9a7eef61104a10b19a8339c13b5737440af2db3"
-    },
-    {
-      "id": "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
-      "manager": "Franklin Templeton",
-      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
-      "first_seen": "2026-12-22T19:08:56.353216+00:00",
-      "last_seen": "2026-12-24T21:56:06.095880+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:06.095880+00:00",
-          "source_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
-          "source_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "48ca72ed5ec7d4abdf019b947c88cc03a658bdb38634e7c81524b6505267cde4"
-    },
-    {
-      "id": "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
-      "manager": "Franklin Templeton",
-      "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
-      "first_seen": "2026-12-22T19:08:56.353216+00:00",
-      "last_seen": "2026-12-24T21:56:06.095880+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:06.095880+00:00",
-          "source_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
-          "source_sha256": "c3d970c5ba096c12bdecff9c2b25bd0ec780ff066953233add6923962beed48f",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "04b9df5ee60e3f1aa986c5cd33baba5a185d179e3ce734508fb3d1c638548ca7"
-    },
-    {
-      "id": "38792ee8f4d145b522f3843feb5bb76b32fcf309e2f6c17bc2c65eab64a560e2",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "4592d92c7f2d819d9887d8ecba957fd186e8894a646253238d3c3db88f9f4947"
-    },
-    {
-      "id": "932fdfad45a592bf5a3ed69dd9f03a168f2d530be056aed81c063f6d8ec1081d",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "aebe7bc871350c5fa09ce2f61dd0a17d881130444c8121df2c2e662e12cdd1bd",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "124067a9f7481b49a9a766b0145a408e7e9cb89d1057535834584c43a0722c3b",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "bf1415fcaea3b95d3aa0da84f94811ad554855545d98016df2d391740d98a0bf",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "73f56bb5a36280b2f27991c42b4ffab79ad2fc43f110900a8011621301cce73a",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "1f7419f09b66012e75f0566d3df8d27bf95972f98285b4cf754af66e31d0f292",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "b86e3b195ee6183208fc2abc3df86117378aeb5a3b3dc47034a946af7e4c2aaf",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-24T21:56:05.621621+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51673902860-1",
-          "checked_at": "2026-12-24T21:56:05.621621+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "c012b5ab4c6bdf2a9ec19f26990e4472afe087b0e62eba2de1cf832eb48b55c2",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1ae69daa6949f6ceffef77b4523b4b5365ddce87e42ac02c27d6f2ff92b1a6c"
-    },
-    {
-      "id": "e979ae15b0e48c85476d229e9958f9fc1faab3a90db966f618208c75c0c14909",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "10938f87987d9f6b51564979b72961e4798e6366ac97594b6b4dbb49b58db2df",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "71ed282deb30002503f9b9dc0ed55718875b0907d3c5cc3f30ef435438437c17",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "6b54477c78a928ce555e2eb65d80b528b07fc2c31a22c0f53ccb93bc47628fa0",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "c7e457a46e5c6a8066d1d527634ee53ad92c1e2f01c58b72ac338bd4e6d0fcb8",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "2bc65e84ec8556c9fadff31f5a1da6d1a543d7310b66e7cbef83c19aaf25a25b",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/insights",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "bd310273bdf98ededdba1a7b7820df3df2c71fe3d554441aba156b6703845359",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "16e9846fbec5e28d1f16b6729532d2ba7d4cb9d303d927c3084eab02d699f596"
-    },
-    {
-      "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-      "first_seen": "2026-12-22T17:26:35.546011+00:00",
-      "last_seen": "2026-12-24T16:21:16.632404+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:16.632404+00:00",
-          "source_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "source_sha256": "b76872f44cffd0e0e3905b47cb236ec013fdfb62ea770125a3204abdbb3f0d09",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "c04f87a63774737dc2e431ae49b212188916f919070e0f80e5d341557971aede"
-    },
-    {
-      "id": "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
-      "manager": "DWS",
-      "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
-      "first_seen": "2026-12-22T17:26:32.416328+00:00",
-      "last_seen": "2026-12-24T16:21:15.284909+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:15.284909+00:00",
-          "source_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
-          "source_sha256": "f7c2d21b7271eff08239c5c8c2b7bec75146e50d544117ac714bca227660c80e",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "60bd7f16c96f4814f8cd1fd4b1c6500ff31c05271c85517c4a9f1b615aef6ccd"
-    },
-    {
-      "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
-      "manager": "DWS",
-      "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-      "first_seen": "2026-12-22T17:26:32.416328+00:00",
-      "last_seen": "2026-12-24T16:21:15.284909+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:15.284909+00:00",
-          "source_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-          "source_sha256": "bfa6d227ed09624f081d2e502bfe61beeba932def6f961d52f386eb8684b38bc",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "d82bb1101b67fe2b9686a44f6f25597e6ac1bab0424d8d65174b95526b2da731"
     },
     {
       "id": "96b56d61949104d442b565de28eb9fb225d7f60cfd915475ca5b69040c116ecf",
