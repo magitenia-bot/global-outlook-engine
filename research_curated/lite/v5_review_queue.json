@@ -42,9 +42,10 @@
     "51823074683-1",
     "51859266708-1",
     "51886647985-1",
-    "51929728390-1"
+    "51929728390-1",
+    "51973647006-1"
   ],
-  "occurrences": 2053,
+  "occurrences": 2101,
   "unique_candidates": 456,
   "source_errors": [
     {
@@ -119,6 +120,918 @@
     }
   ],
   "candidates": [
+    {
+      "id": "7946faa35dd862ca76d8f5fbb92a859ffec8bfbaa57f96f2f112c75b862dd4b6",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights",
+      "first_seen": "2026-12-22T11:21:02.302678+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
+      "first_seen": "2026-12-22T11:21:02.302678+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 3,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "05f01218194cdf9d6364e33f61920630475c10497caeebe2a55118dc236d698b"
+    },
+    {
+      "id": "cd809dbbec2fb50c60863f5cd97a91a5eab374f4cc6f81ba1c5a2ca8bc3d2d8b",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "c0c506d01446aa5017c4e8f33de571250ce7cf01cea6b822a7131d4ab737e409",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "aa55a61685dfe77e60698f2e5e282f965194c7c6c46ba5a5a031b784835e4aac",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "b3f0b50c0853956a621d9f332f42527da67a28f354fb55204491b409726760a0",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "e0cc83b98edcac8ff4c1190da5eec0c4d81a539ecc1b31a1249d59ff2fecf6ac",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "851a4e6b4a64f9cbe9d52d963141e7da88e614ab7b5ded6d08e5c572d85e1994",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "cc530b22467332912ec00946a58c58ac8003231946e15a948a2938b5dd196941",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "256bdbb9956d66abd9a21fb7dcff4f79cd9f15ac63d43353b04cec25e5674974",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "058c9d145617a7f5b5910a6623691bd4e2ea78d3dded809b43b8643e0ab70959",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "52cc8fbe249989008e1d42afdd09ce1bf12fc0e01113875ef302da28b52da11f",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "28fa7a1adc0af790a7842d894a193d756ea9df5f4987ce61cae4a4af66cb29fc",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "9fefb622740253fbbeeb7c1a1f15e03ad8e9152221ae2008debe2475a2e142d6",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "0ef4428044b9ec9c29f704c595c04a714d2de67fc40ad9e94579b0e50e06d075",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/us/en/individual/about-us/overview",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "78284777b24f5df06816b9ee49d963ead991416df38b4a1481fd8a4a25fec670",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "734390415cef523852e21373678f569f0dc9a972d522eb5d8b9e526a1af31c1e",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "c7c86a166be25d3cdbcab031abc26d898e8d1af7c1ee3dbdd48c4cdcffa87afa",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "2a410b6e5f3f576f19ba2fe71b822509554af07448f33ab758400baa05dd819e",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "source_sha256": "7bd337df8d06847b6bfe80c5d4b880568d31a67221885a99b893d933d74dc6d4",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "5f9f06cf2fc9f43ab64a3d07bd778aa7aeeb49bfe4ee743534c7197afd2fe142"
+    },
+    {
+      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-26T16:14:22.181490+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:22.181490+00:00",
+          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af"
+    },
+    {
+      "id": "8206ff77b668ae624c6298c0732b0313807a60ea26ce297b46baf0ebd5c64896",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "e3e875908c830d4afe15e3d61eae69df803a36df445f9677e181eb82934cf3fe",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "6843056b0598920c3eaa94e61b7013769d88005733667eb490478efab88e409c"
+    },
+    {
+      "id": "62f694a6c56c400079a4f42863ae07f7964b4704e0cfc3708929b93e273a0450",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/world.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "5a25f8adc53788e1fba3b88f36fd176dbaf71983da0dc45e8fe80623d29d6163",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/weekly.php",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "d8a7eeb5e8ef63b569c05302ffa0a26338257d995ef99f2c515ab6d0bb5b0333",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/report/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "894965a299ee48d3f4717ad8571d8bb97d433b3a946c99582546af664b679e58",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/reit.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "7fd9b980187e62adb323cbc6e7af6151ed4739832cbbf1d1d859c81a26a1ad29",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/report/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "38104dcd8787dbd7ba0dec458e233cd8252994aa157168576dce559a1b4d398e",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "5e49b3ca31b6de323100ea0eabdf1e3a5b46ddfeb162ab090701e39cb3357625",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "2f6c65e8e39dc18208db10a83413eaaa1e868461d23786ccef391074be6a3e53",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/event/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "183b550abadbc6a3db5771ca4705e9d3226998f6df3de8e9081a40cd07ca8c83",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/marketcomment/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "3fc1249e94d9621cc8b3e9b61090efe1d98e2c2e451f12613c2150e502d7ee38",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/kawase.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "dd7419769cf73ca526aa5f7707f492d875abbb8eca3abe5d6a785c1456316f67",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_us.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "036011f847bb7f185dd03288bda3ea92b498f6592e3367c2501321601986c28b",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_southamerica.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "f8c5a2ec0d18b8af394b436d657d0a12c940cac8d60143719822204e8314d9e4",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_japan.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "c493e8278efc12268a2d91d37a546bf6aeb1426b6f463768965a9ff8dddaab9e",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_eu.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "0d3a5d7d355af7fac49c677b403d4989e8b185d27400e9108565d90a230191d4",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_asia.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "7c253427cb0f36fff4060a6a815e176869ec5c730a120de4feca0897c7a2b702",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/area_africa.html",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "b69e4fdb974547e77d7aacab029cf8c1aab3d66e74f864144d6eb61778ebaa94",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/market/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "3868674ae18d4f5d451193455cfc51a448c1307d86eaceea2aedb46c9db29444",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/corporate/service/fund-review/",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "1bd30fe96250976e05694464aae55c69d96d4ce537f6baee0f706cb55ff6a0e8",
+      "manager": "Nomura Asset Management",
+      "url": "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
+      "first_seen": "2026-12-19T16:05:25.918978+00:00",
+      "last_seen": "2026-12-26T16:14:21.408842+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:21.408842+00:00",
+          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
+    },
+    {
+      "id": "a17e6bfca431ad6d103736e6c798a56d5e73d9578bc5169bda16d93f5a853146",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e7ccd1bab2233c9348fca37886fb1cd37e30b7c660d67423e656e726eb3f34d5"
+    },
+    {
+      "id": "816941a7d15c090b08cfc7517cea3b07e5e458d22716d25bde5276d46010a5ea",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e7ccd1bab2233c9348fca37886fb1cd37e30b7c660d67423e656e726eb3f34d5"
+    },
+    {
+      "id": "3f88059884fe233ef945403520c19407fac6e68074af7199331e3cb70117d7fe",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/on-demand-events",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e7ccd1bab2233c9348fca37886fb1cd37e30b7c660d67423e656e726eb3f34d5"
+    },
+    {
+      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "a1083d26d91ecb939767871f394ae8e3b7408f8451cbefb408d9be5c4ee8f01e"
+    },
+    {
+      "id": "91d6a51c004733f3041bd55363c497b1f71e2ea16621084f7c8b7a75a39329c1",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e7ccd1bab2233c9348fca37886fb1cd37e30b7c660d67423e656e726eb3f34d5"
+    },
+    {
+      "id": "898ce61a3cb6972f448f17943c9feab886576c723c564f67c67149d5c7b1d378",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/about/weekly-market-updates",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-26T16:14:20.431227+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "51973647006-1",
+          "checked_at": "2026-12-26T16:14:20.431227+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "06091aa5bc2db24418a2909b6b2a27d7ec62f5fa4450c2e6cb03616ee592bfe8",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e7ccd1bab2233c9348fca37886fb1cd37e30b7c660d67423e656e726eb3f34d5"
+    },
     {
       "id": "fcfe5a5b1df8f95492a08245f8d108f0b7652414405d18974adddc6fbe23f4ce",
       "manager": "Fidelity Investments",
@@ -7272,918 +8185,6 @@
         }
       ],
       "discovery_fingerprint": "d82bb1101b67fe2b9686a44f6f25597e6ac1bab0424d8d65174b95526b2da731"
-    },
-    {
-      "id": "7946faa35dd862ca76d8f5fbb92a859ffec8bfbaa57f96f2f112c75b862dd4b6",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights",
-      "first_seen": "2026-12-22T11:21:02.302678+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
-      "first_seen": "2026-12-22T11:21:02.302678+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 2,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "5a28bcdc961d812dba6acb9aab9e0fcd643a053827279917f3a8c5d68d34640a"
-    },
-    {
-      "id": "cd809dbbec2fb50c60863f5cd97a91a5eab374f4cc6f81ba1c5a2ca8bc3d2d8b",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "c0c506d01446aa5017c4e8f33de571250ce7cf01cea6b822a7131d4ab737e409",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "aa55a61685dfe77e60698f2e5e282f965194c7c6c46ba5a5a031b784835e4aac",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "b3f0b50c0853956a621d9f332f42527da67a28f354fb55204491b409726760a0",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "e0cc83b98edcac8ff4c1190da5eec0c4d81a539ecc1b31a1249d59ff2fecf6ac",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "851a4e6b4a64f9cbe9d52d963141e7da88e614ab7b5ded6d08e5c572d85e1994",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "cc530b22467332912ec00946a58c58ac8003231946e15a948a2938b5dd196941",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "256bdbb9956d66abd9a21fb7dcff4f79cd9f15ac63d43353b04cec25e5674974",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "058c9d145617a7f5b5910a6623691bd4e2ea78d3dded809b43b8643e0ab70959",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "52cc8fbe249989008e1d42afdd09ce1bf12fc0e01113875ef302da28b52da11f",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "28fa7a1adc0af790a7842d894a193d756ea9df5f4987ce61cae4a4af66cb29fc",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "9fefb622740253fbbeeb7c1a1f15e03ad8e9152221ae2008debe2475a2e142d6",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "0ef4428044b9ec9c29f704c595c04a714d2de67fc40ad9e94579b0e50e06d075",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/us/en/individual/about-us/overview",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "78284777b24f5df06816b9ee49d963ead991416df38b4a1481fd8a4a25fec670",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "734390415cef523852e21373678f569f0dc9a972d522eb5d8b9e526a1af31c1e",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "c7c86a166be25d3cdbcab031abc26d898e8d1af7c1ee3dbdd48c4cdcffa87afa",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "2a410b6e5f3f576f19ba2fe71b822509554af07448f33ab758400baa05dd819e",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "source_sha256": "6a7bac9006be8ffe72669203784a825c09bacd62b63b5650dfe8624468e20886",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "72dc4d4d27dee02c0d94e549c82a5b6ddf1f788c04ba4fa50bf96da88e754dcb"
-    },
-    {
-      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-24T16:21:13.554540+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51623649814-1",
-          "checked_at": "2026-12-24T16:21:13.554540+00:00",
-          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af"
-    },
-    {
-      "id": "8206ff77b668ae624c6298c0732b0313807a60ea26ce297b46baf0ebd5c64896",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/pdf/multistakeholder.pdf",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "e3e875908c830d4afe15e3d61eae69df803a36df445f9677e181eb82934cf3fe",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "6843056b0598920c3eaa94e61b7013769d88005733667eb490478efab88e409c"
-    },
-    {
-      "id": "62f694a6c56c400079a4f42863ae07f7964b4704e0cfc3708929b93e273a0450",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/world.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "5a25f8adc53788e1fba3b88f36fd176dbaf71983da0dc45e8fe80623d29d6163",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/weekly.php",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "d8a7eeb5e8ef63b569c05302ffa0a26338257d995ef99f2c515ab6d0bb5b0333",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/report/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "894965a299ee48d3f4717ad8571d8bb97d433b3a946c99582546af664b679e58",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/reit.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "7fd9b980187e62adb323cbc6e7af6151ed4739832cbbf1d1d859c81a26a1ad29",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/report/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "38104dcd8787dbd7ba0dec458e233cd8252994aa157168576dce559a1b4d398e",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/outlook/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "5e49b3ca31b6de323100ea0eabdf1e3a5b46ddfeb162ab090701e39cb3357625",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/marketnavi/top.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "2f6c65e8e39dc18208db10a83413eaaa1e868461d23786ccef391074be6a3e53",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/event/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "183b550abadbc6a3db5771ca4705e9d3226998f6df3de8e9081a40cd07ca8c83",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/marketcomment/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "3fc1249e94d9621cc8b3e9b61090efe1d98e2c2e451f12613c2150e502d7ee38",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/kawase.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "dd7419769cf73ca526aa5f7707f492d875abbb8eca3abe5d6a785c1456316f67",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_us.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "036011f847bb7f185dd03288bda3ea92b498f6592e3367c2501321601986c28b",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_southamerica.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "f8c5a2ec0d18b8af394b436d657d0a12c940cac8d60143719822204e8314d9e4",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_japan.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "c493e8278efc12268a2d91d37a546bf6aeb1426b6f463768965a9ff8dddaab9e",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_eu.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "0d3a5d7d355af7fac49c677b403d4989e8b185d27400e9108565d90a230191d4",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_asia.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "7c253427cb0f36fff4060a6a815e176869ec5c730a120de4feca0897c7a2b702",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/area_africa.html",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "b69e4fdb974547e77d7aacab029cf8c1aab3d66e74f864144d6eb61778ebaa94",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/market/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "3868674ae18d4f5d451193455cfc51a448c1307d86eaceea2aedb46c9db29444",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/corporate/service/fund-review/",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "1bd30fe96250976e05694464aae55c69d96d4ce537f6baee0f706cb55ff6a0e8",
-      "manager": "Nomura Asset Management",
-      "url": "https://www.nomura-am.co.jp/corporate/service/cobo/pdf/cobo.pdf",
-      "first_seen": "2026-12-19T16:05:25.918978+00:00",
-      "last_seen": "2026-12-24T08:41:10.745162+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:10.745162+00:00",
-          "source_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
-          "source_sha256": "8d1af117afaf469bc62bbfdeb1b805492731536298f38fbe99bb64ea57209a4e",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "39c49c624e1399dab39d1d46bcfc2bfd17622724beaf7f748bc7eea28b7f4cab"
-    },
-    {
-      "id": "a17e6bfca431ad6d103736e6c798a56d5e73d9578bc5169bda16d93f5a853146",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
-    },
-    {
-      "id": "816941a7d15c090b08cfc7517cea3b07e5e458d22716d25bde5276d46010a5ea",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
-    },
-    {
-      "id": "3f88059884fe233ef945403520c19407fac6e68074af7199331e3cb70117d7fe",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/on-demand-events",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
-    },
-    {
-      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "c13602e36e366d6bb6b5c8b642a3d4c5bed2d667ef82f5b67a7aa2917a53b087"
-    },
-    {
-      "id": "91d6a51c004733f3041bd55363c497b1f71e2ea16621084f7c8b7a75a39329c1",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
-    },
-    {
-      "id": "898ce61a3cb6972f448f17943c9feab886576c723c564f67c67149d5c7b1d378",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/about/weekly-market-updates",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-24T08:41:09.856865+00:00",
-      "occurrences": 5,
-      "sources": [
-        {
-          "receipt": "51547705910-1",
-          "checked_at": "2026-12-24T08:41:09.856865+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "cc598b9ff563b28d331c05b33503b2645ee1b2e1945ff201b9180b6f145c1084",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b9faa04d223eb33c44fa83f06406cbbf2f106d53cc706cff2c589352582c40b0"
     },
     {
       "id": "96b56d61949104d442b565de28eb9fb225d7f60cfd915475ca5b69040c116ecf",
