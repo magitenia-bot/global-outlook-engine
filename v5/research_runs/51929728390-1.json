@@ -1,0 +1,189 @@
+{
+  "run_id": "51929728390-1",
+  "managers": [
+    {
+      "manager": "Robeco",
+      "checked_at": "2026-12-26T09:42:23.279010+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "resolved_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "attempts": [
+            {
+              "at": "2026-12-26T09:42:21.142659+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "5a0b914d915574379ddad9e634e5eb55358a9db9707f3cfe73f1900179285fc7",
+          "bytes": 427965,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/2026/08/us-treasuries-buyback-and-impact-on-the-fed-and-markets",
+            "https://www.robeco.com/en-int/insights/2026/09/ai-in-credit-markets-as-investment-races-ahead-of-corporate-profits",
+            "https://www.robeco.com/en-int/insights/2026/09/credit-income-amid-interest-rate-uncertainty",
+            "https://www.robeco.com/en-int/insights/2026/09/finding-value-in-global-credit-markets",
+            "https://www.robeco.com/en-int/insights/2026/09/podcast-5-year-expected-returns-the-great-rewiring",
+            "https://www.robeco.com/en-int/insights/2026/09/systematic-fixed-income-bringing-diversification-benefits-to-credit-portfolios",
+            "https://www.robeco.com/en-int/insights/2026/10/higher-bond-yields-in-an-era-of-abundant-supply",
+            "https://www.robeco.com/en-int/insights/2026/10/how-dynamic-high-yield-responds-when-spreads-widen",
+            "https://www.robeco.com/en-int/insights/2026/10/in-tune-with-the-markets-samba-and-some-stress",
+            "https://www.robeco.com/en-int/insights/2026/10/private-credit-opportunity-risk-and-selectivity-in-a-maturing-market",
+            "https://www.robeco.com/en-int/insights/2026/10/us-midterm-elections-short-term-turbulence-long-term-opportunity",
+            "https://www.robeco.com/en-int/insights/2026/11/2027-investment-outlook-forces-beneath-the-surface",
+            "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
+            "https://www.robeco.com/en-int/insights/2026/11/emerging-markets-real-tech-revenue-macro-resilience-and-attractive-valuations",
+            "https://www.robeco.com/en-int/insights/2026/11/si-debate-is-sovereign-engagement-knocking-on-the-right-door",
+            "https://www.robeco.com/en-int/insights/2026/12/why-ai-and-data-centers-are-reshaping-high-yield-opportunities",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights"
+          ]
+        },
+        {
+          "url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "resolved_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "attempts": [
+            {
+              "at": "2026-12-26T09:42:22.446327+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "bytes": 236758,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/2026-investment-outlook",
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights",
+            "https://www.robeco.com/en-int/insights/market-view-outlook",
+            "https://www.robeco.com/en-int/insights/monthly-newsletter",
+            "https://www.robeco.com/en-int/insights/top-stories",
+            "https://www.robeco.com/en-int/insights/webinars-events"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Capital Group",
+      "checked_at": "2026-12-26T09:42:24.469924+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "resolved_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "attempts": [
+            {
+              "at": "2026-12-26T09:42:23.279031+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "df1e056b00cc2e591477e6b170ba112674ce4d11c1532643d62d8f053e7072a8",
+          "bytes": 211569,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/institutional/insights.html",
+            "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
+            "https://www.capitalgroup.com/institutional/insights/podcast.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/white-papers.html",
+            "https://www.capitalgroup.com/institutional/investments/emerging-markets.html"
+          ]
+        },
+        {
+          "url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "resolved_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-26T09:42:23.446717+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d63e33754a23a4e8a34c022f43769f28924aad8ab384b2866822565e9e4e9ae9",
+          "bytes": 240600,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/content/dam/cgc/tenants/eacg/documents/insights/it/2026/q2/ii-2026-midyear-outlook.pdf",
+            "https://www.capitalgroup.com/identity/profile/view",
+            "https://www.capitalgroup.com/intermediaries/it/en/insights/articles/2026-midyear-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/a-wider-pitch-lessons-from-the-largest-football-world-cup-in-history.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/bond-outlook-strong-yields-offer-upside-as-risks-linger.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/economic-outlook-ai-and-consumers-power-strong-growth.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-ai-is-reshaping-us-equity-markets.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/how-the-iran-war-changes-the-economic-outlook.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/looking-beyond-conflict-viewing-volatility-as-opportunity.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/macro-outlook-growth-hinges-on-iran-war-ai-rollout.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-3-themes-for-the-second-half-of-2026.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-could-japan-learn-from-capital-allocation-across-asia.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/capital-learning.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/equity.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/esg.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/intermediaries/it/it/insights/categories/markets-economy.html"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity Investments",
+      "checked_at": "2026-12-26T09:42:24.754891+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "resolved_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "attempts": [
+            {
+              "at": "2026-12-26T09:42:24.469957+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "338c5e50e57916ebd0934173b77ee2db5b35ffa15880b0a33c6b7a8e6f56ccdc",
+          "bytes": 134252,
+          "truncated": false,
+          "candidate_urls": [
+            "https://institutional.fidelity.com/advisors/insights",
+            "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
+            "https://institutional.fidelity.com/advisors/insights/series",
+            "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/spotlights",
+            "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
+            "https://institutional.fidelity.com/advisors/insights/topics",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
+            "https://institutional.fidelity.com/advisors/insights/webinars",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9883196&renditionType=PDF",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9889110&renditionType=pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}
