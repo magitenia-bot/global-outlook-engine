@@ -1,0 +1,139 @@
+"""Deterministic triage of discovery metadata, never a new verified view.
+All candidate IDs remain in the immutable discovery projection. URL date
+tokens and editorial scope are hints; do not infer publication dates or stance.
+"""
+import calendar
+import json
+import re
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
+
+TERMINAL={"verified_view","no_new_view","already_reviewed","duplicate","context_only",
+          "out_of_window_verified","access_scope_not_eligible","not_relevant","closed_no_view"}
+PENDING={"pending_dated_asset_view","access_error","unavailable","pending","source_unavailable"}
+NAV={"insights","view","views","news","news-and-insights","investment-insights",
+     "market-view-outlook","latest-insights","top-stories","education","webinars-events",
+     "monthly-newsletter","outlook","investment-views","research","publications","en","en-int","it-it"}
+RELEVANCE=re.compile(r"outlook|asset.allocat|investment.view|market.view|positioning|house.view|"
+                     r"fixed.income|equity|equities|credit|bond|market.comment|emerging.market|"
+                     r"multi.asset|investment.weekly|market.outlook|strategy",re.I)
+
+def parse_time(value):
+    try:
+        dt=datetime.fromisoformat(value.replace("Z","+00:00"))
+        return dt.astimezone(timezone.utc) if dt.tzinfo else None
+    except (ValueError,TypeError,AttributeError,OverflowError):return None
+
+def month_hint(url):
+    path=urlsplit(url).path.lower()
+    m=re.search(r"(?:/|[-_])((?:19|20)\d{2})[-_/](0[1-9]|1[0-2])(?:[/_-]|$)",path)
+    if not m:return None
+    year,month=map(int,m.groups())
+    return date(year,month,1),date(year,month,calendar.monthrange(year,month)[1])
+
+def triage_hint(url,today):
+    p=urlsplit(url);last=p.path.lower().rstrip("/").rsplit("/",1)[-1]
+    if not last or last in NAV:return "navigation"
+    hint=month_hint(url)
+    if hint and hint[1]<today-timedelta(days=40):return "old_url_hint"
+    # Exact article-like URL or dated/relevant PDF: priority even without a date
+    # only if its path suggests investment commentary. A date-like token is not proof.
+    if RELEVANCE.search(p.path) and (len(last.split("-"))>=3 or last.endswith(".pdf") or hint):
+        return "priority"
+    if last.endswith(".pdf") or (hint and len(last.split("-"))>=3):return "normal_document"
+    return "normal_other"
+
+def load_reviews(root,now):
+    rows={};errors=[]
+    for f in sorted((root/"research_curated/lite/semantic_reviews").glob("*.json")):
+        try:
+            data=json.loads(f.read_text(encoding="utf-8"))
+            for entry in data.get("records",[]):
+                key=entry.get("candidate_id");stamp=parse_time(entry.get("checked_at"))
+                if not key or not stamp or stamp>now:continue
+                previous=rows.get(key)
+                if previous is None or stamp>parse_time(previous["checked_at"]):rows[key]=entry
+        except (ValueError,TypeError,OSError,AttributeError):errors.append(f.name)
+    return rows,errors
+
+def same_revision(row,review):
+    # Direct complete source digest, when available, proves unchanged bytes.
+    # An index-page digest is not a document hash. If no direct hash, use the
+    # discovery fingerprint only as a review-suppression hint, never as proof.
+    body=review.get("document_sha256")
+    direct={s.get("source_sha256") for s in row.get("sources",[]) if s.get("direct") and not s.get("truncated")}
+    direct.discard(None)
+    if body and direct:return body in direct
+    return bool(review.get("discovery_fingerprint")) and review["discovery_fingerprint"]==row.get("discovery_fingerprint")
+
+def active_coverage(root,today):
+    try:
+        doc=json.loads((root/"shadow-consensus.json").read_text(encoding="utf-8"))
+        if doc.get("analysis_as_of")!=today.isoformat() or not isinstance(doc.get("active_views"),list):return None
+        return Counter(v["manager"] for v in doc["active_views"] if isinstance(v.get("manager"),str))
+    except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
+
+def fair(rows,coverage):
+    by=defaultdict(list)
+    for row in rows:by[row["manager"]].append(row)
+    for batch in by.values():batch.sort(key=lambda r:(r["first_seen"],r["id"]))
+    out=[]
+    while by:
+        houses=sorted(by,key=lambda m:(coverage.get(m,0) if coverage is not None else 0,by[m][0]["first_seen"],m))
+        for m in houses:
+            out.append(by[m].pop(0)["id"])
+            if not by[m]:del by[m]
+    return out
+
+def plan(root,rows,now=None):
+    now=now or datetime.now(timezone.utc)
+    today=now.astimezone(ZoneInfo("Europe/Rome")).date()
+    reviews,errors=load_reviews(root,now);coverage=active_coverage(root,today)
+    counts=Counter();groups=defaultdict(list);overdue=[];details={}
+    for row in rows:
+        hint=triage_hint(row["url"],today)
+        review=reviews.get(row["id"])
+        status=hint;since=parse_time(row["first_seen"])
+        if review and same_revision(row,review):
+            outcome=review.get("outcome");checked=parse_time(review.get("checked_at"))
+            if outcome in TERMINAL:
+                status="reviewed_current"
+            elif outcome in PENDING and now-checked<timedelta(days=7):
+                status="retry_cooldown"
+            elif outcome in PENDING:
+                status="normal_retry";since=checked
+        elif review:
+            # Changed discovery gives a reason to recheck, but an index hash
+            # alone cannot certify changed document bytes. Use last semantic
+            # review as the age anchor, so repeated index refreshes cannot
+            # perpetually reset the overdue clock.
+            since=parse_time(review.get("checked_at")) or since
+            if now-since<timedelta(hours=48) and not any(s.get("direct") and not s.get("truncated") for s in row.get("sources",[])):
+                status="retry_cooldown"
+        counts[status]+=1;groups[status].append(row)
+        age=round((now-since).total_seconds()/3600,1) if since and since<=now else None
+        details[row["id"]]={"status":status,"url_hint":hint,"age_hours":age,
+                            "last_review_outcome":review.get("outcome") if review else None}
+        if status=="priority" and age is not None and age>=48:
+            overdue.append(row["id"])
+    priority=fair(groups["priority"],coverage)
+    normal=fair(groups["normal_document"]+groups["normal_other"]+groups["normal_retry"],coverage)
+    deferred=fair(groups["navigation"]+groups["old_url_hint"],coverage)
+    eligible=priority+normal
+    # Daily adaptive target, a workload suggestion not a new task. Keep normal
+    # rotation alive even while priority backlog is large.
+    n=len(priority)
+    high_target=min(n,15)
+    normal_target=min(len(normal),max(0,20-high_target),2 if normal else 0)
+    if not n:normal_target=min(len(normal),5)
+    batch=priority[:high_target]+normal[:normal_target]
+    return {"schema":1,"generated_at":now.isoformat(),"counts":dict(sorted(counts.items())),
+            "coverage_known":coverage is not None,"priority_ids":priority,"normal_ids":normal,
+            "deferred_ids":deferred,"eligible_order":eligible,"suggested_batch_ids":batch,
+            "priority_overdue_48h_ids":overdue,"priority_overdue_48h_count":len(overdue),
+            "oldest_priority_hours":max((details[i]["age_hours"] for i in priority if details[i]["age_hours"] is not None),default=None),
+            "ledger_errors":errors,"candidate_status":details,
+            "note":"URL hints only; no candidate deleted, no publication date or investment stance inferred. Reviewed/cooldown rows are retained; changed fingerprints reopen."}

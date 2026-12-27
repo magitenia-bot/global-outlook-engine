@@ -1,6 +1,7 @@
 import importlib.util
 from pathlib import Path
-import unittest
+import unittest,sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'research_curated/lite'))
 path=Path(__file__).resolve().parents[1]/"research_curated/lite/prepare_v5_review_queue.py"
 spec=importlib.util.spec_from_file_location("queue",path)
 q=importlib.util.module_from_spec(spec);spec.loader.exec_module(q)

@@ -5,6 +5,7 @@ import json
 import re
 from collections import defaultdict
 from pathlib import Path
+from review_plan import plan
 from urllib.parse import urldefrag, urlsplit
 
 def digest(value):
@@ -76,7 +77,7 @@ def build(root):
     result.sort(key=lambda e: (e["last_seen"], e["manager"], e["url"]), reverse=True)
     assert sum(e["occurrences"] for e in result) == occurrences
     assert len({e["id"] for e in result}) == len(result)
-    return {"schema": 1, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
+    return {"schema": 1, "review_plan": plan(root,result), "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
