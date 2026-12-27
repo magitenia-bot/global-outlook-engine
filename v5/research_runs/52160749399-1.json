@@ -1,0 +1,157 @@
+{
+  "run_id": "52160749399-1",
+  "managers": [
+    {
+      "manager": "HSBC Asset Management",
+      "checked_at": "2026-12-27T19:36:38.637775+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "resolved_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+          "attempts": [
+            {
+              "at": "2026-12-27T19:36:36.758791+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "da3bc6cc809675fc716f9836957665cc35d69e10e918039297db926dfda1de90",
+          "bytes": 121063,
+          "truncated": false,
+          "candidate_urls": [
+            "https://mena.assetmanagement.hsbc.com/-/media/Files/attachments/common/news-and-articles/articles/am-investment-weekly-06-11-26.pdf",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/investment-insights",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/investment-views/videos-and-webinars",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/-/media/images/news-and-articles/articles/investment-weekly-6-november-2026-chart",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights?filterurl=article",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/global-investment-outlook-2025",
+            "https://mena.assetmanagement.hsbc.com/en/intermediary/spotlight-on/responsible-investment-review"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Schroders",
+      "checked_at": "2026-12-27T19:36:40.235897+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "attempts": [
+            {
+              "at": "2026-12-27T19:36:38.637794+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "bytes": 348164,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/"
+          ]
+        },
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-27T19:36:39.247656+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "64dac45e5318ae700d7f08072bbc0c369ab9ca1311ee7726676499aae1b59b45",
+          "bytes": 357176,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+            "https://www.schroders.com/it-it/it/investitori-privati/outlook/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "Robeco",
+      "checked_at": "2026-12-27T19:36:41.915937+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "resolved_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+          "attempts": [
+            {
+              "at": "2026-12-27T19:36:40.235916+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "5a0b914d915574379ddad9e634e5eb55358a9db9707f3cfe73f1900179285fc7",
+          "bytes": 427965,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/2026/08/us-treasuries-buyback-and-impact-on-the-fed-and-markets",
+            "https://www.robeco.com/en-int/insights/2026/09/ai-in-credit-markets-as-investment-races-ahead-of-corporate-profits",
+            "https://www.robeco.com/en-int/insights/2026/09/credit-income-amid-interest-rate-uncertainty",
+            "https://www.robeco.com/en-int/insights/2026/09/finding-value-in-global-credit-markets",
+            "https://www.robeco.com/en-int/insights/2026/09/podcast-5-year-expected-returns-the-great-rewiring",
+            "https://www.robeco.com/en-int/insights/2026/09/systematic-fixed-income-bringing-diversification-benefits-to-credit-portfolios",
+            "https://www.robeco.com/en-int/insights/2026/10/higher-bond-yields-in-an-era-of-abundant-supply",
+            "https://www.robeco.com/en-int/insights/2026/10/how-dynamic-high-yield-responds-when-spreads-widen",
+            "https://www.robeco.com/en-int/insights/2026/10/in-tune-with-the-markets-samba-and-some-stress",
+            "https://www.robeco.com/en-int/insights/2026/10/private-credit-opportunity-risk-and-selectivity-in-a-maturing-market",
+            "https://www.robeco.com/en-int/insights/2026/10/us-midterm-elections-short-term-turbulence-long-term-opportunity",
+            "https://www.robeco.com/en-int/insights/2026/11/2027-investment-outlook-forces-beneath-the-surface",
+            "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
+            "https://www.robeco.com/en-int/insights/2026/11/emerging-markets-real-tech-revenue-macro-resilience-and-attractive-valuations",
+            "https://www.robeco.com/en-int/insights/2026/11/si-debate-is-sovereign-engagement-knocking-on-the-right-door",
+            "https://www.robeco.com/en-int/insights/2026/12/why-ai-and-data-centers-are-reshaping-high-yield-opportunities",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights"
+          ]
+        },
+        {
+          "url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "resolved_url": "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift",
+          "attempts": [
+            {
+              "at": "2026-12-27T19:36:41.802428+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "fe3c8b5caf53921cc46aaae106e235298700a38afecb562aca3ca2e0d490803b",
+          "bytes": 236758,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/2026-investment-outlook",
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/latest-insights",
+            "https://www.robeco.com/en-int/insights/market-view-outlook",
+            "https://www.robeco.com/en-int/insights/monthly-newsletter",
+            "https://www.robeco.com/en-int/insights/top-stories",
+            "https://www.robeco.com/en-int/insights/webinars-events"
+          ]
+        }
+      ]
+    }
+  ]
+}
