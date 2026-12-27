@@ -1,22 +1,21 @@
 {
-  "analysis_cutoff": "2026-11-16",
-  "analysis_sha256": "f801298194fd930b551263f5974b528b947384d573f85453f7a7d5397665cf16",
+  "analysis_cutoff": "2026-11-17",
+  "analysis_sha256": "b95fadce5da70f77f113d6c2a21fb25e46baf340609ffcdd6c14eb62cf971958",
   "comparable_groups": [],
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "descriptive_view": {
     "label": "La mia lettura è selettiva: le indicazioni favorevoli non sono generalizzate a tutte le classi di investimento.",
     "notes": [
-      "Aree di maggiore convergenza favorevole: Azionario globale, Azionario USA, Azionario emergenti, Governativi USA BT, Governativi USA MLT, Corporate IG Euro, Obbligazionario emergenti, Oro.",
+      "Aree di maggiore convergenza favorevole: Azionario globale, Azionario USA, Azionario emergenti, Governativi USA BT, Corporate IG Euro, Obbligazionario emergenti.",
       "Aree di maggiore prudenza: Corporate HY USA.",
-      "Neutralità esplicita prevalente: EUR/USD.",
-      "Divergenze senza prevalenza: Azionario Europa.",
+      "Divergenze senza prevalenza: Azionario Europa, Governativi USA MLT.",
       "Azionario: la convergenza di più aree sostiene un'impostazione costruttiva ma selettiva; non implica un sovrappeso rispetto a un benchmark comune.",
       "Le divergenze regionali richiedono di distinguere le singole esposizioni e le motivazioni, senza estendere automaticamente il giudizio globale.",
       "Tassi USA: la preferenza descrittiva sulle scadenze brevi è più omogenea di quella sulle medio-lunghe. Il segnale non equivale a una preferenza generalizzata per l'aumento della duration.",
       "Credito: l'orientamento favorevole sull'investment grade europeo e quello prudente sull'high yield USA suggeriscono che la ricerca di reddito non coincide con una propensione indiscriminata al rischio di credito.",
       "Debito emergente: l'interesse è visibile, ma va letto nei mandati e nelle valute effettivamente citati; non è una view valutaria uniforme.",
       "Diversificatori: oro, cambio e petrolio hanno indicazioni limitate o divergenti; non ricavo da esse una direzione comune per le coperture.",
-      "Su 5 classi le indicazioni provengono da meno di tre case: non attribuisco un giudizio direzionale complessivo.",
+      "Su 7 classi le indicazioni provengono da meno di tre case: non attribuisco un giudizio direzionale complessivo.",
       "Perimetro: 30 case monitorate; 0 gruppi formalmente comparabili. Il giudizio è descrittivo, non una raccomandazione di allocazione né un consenso tra mandati e orizzonti differenti."
     ],
     "profiles": [
@@ -83,23 +82,23 @@
       {
         "asset": "Governativi USA MLT",
         "counts": {
-          "missing": 25,
+          "missing": 27,
           "mixed": 0,
           "negative": 1,
           "neutral": 1,
-          "positive": 3
+          "positive": 1
         },
-        "judgment": "Orientamento favorevole",
-        "signal": "positive"
+        "judgment": "Quadro eterogeneo",
+        "signal": "mixed"
       },
       {
         "asset": "Governativi Euro BT",
         "counts": {
-          "missing": 28,
+          "missing": 29,
           "mixed": 0,
           "negative": 0,
           "neutral": 0,
-          "positive": 2
+          "positive": 1
         },
         "judgment": "Copertura insufficiente",
         "signal": "missing"
@@ -107,11 +106,11 @@
       {
         "asset": "Governativi Euro MLT",
         "counts": {
-          "missing": 29,
+          "missing": 30,
           "mixed": 0,
           "negative": 0,
           "neutral": 0,
-          "positive": 1
+          "positive": 0
         },
         "judgment": "Copertura insufficiente",
         "signal": "missing"
@@ -167,11 +166,11 @@
       {
         "asset": "Obbligazionario emergenti",
         "counts": {
-          "missing": 25,
+          "missing": 27,
           "mixed": 0,
-          "negative": 1,
+          "negative": 0,
           "neutral": 0,
-          "positive": 4
+          "positive": 3
         },
         "judgment": "Orientamento favorevole",
         "signal": "positive"
@@ -179,26 +178,26 @@
       {
         "asset": "Oro",
         "counts": {
-          "missing": 27,
+          "missing": 28,
           "mixed": 0,
           "negative": 1,
           "neutral": 0,
-          "positive": 2
+          "positive": 1
         },
-        "judgment": "Orientamento favorevole",
-        "signal": "positive"
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
       },
       {
         "asset": "EUR/USD",
         "counts": {
-          "missing": 27,
+          "missing": 28,
           "mixed": 0,
           "negative": 1,
-          "neutral": 2,
+          "neutral": 1,
           "positive": 0
         },
-        "judgment": "Prevalenza neutrale esplicita",
-        "signal": "neutral"
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
       },
       {
         "asset": "Brent",
@@ -214,16 +213,15 @@
       }
     ],
     "segment_signals": {
-      "missing": 5,
-      "mixed": 1,
+      "missing": 7,
+      "mixed": 2,
       "negative": 1,
-      "neutral": 1,
-      "positive": 8
+      "positive": 6
     }
   },
-  "edition": "52004129352-1",
-  "html_sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
-  "html_size": 775085,
+  "edition": "52066107732-1",
+  "html_sha256": "a9d35f987798310502b17d20fd62ddbaad67e58c420dd8dfa4dbbe88c10addca",
+  "html_size": 758363,
   "market_view": {
     "confidence": "Non determinabile a livello aggregato",
     "counts": {
@@ -241,22 +239,22 @@
     "comparable_group_count": 0,
     "manager_count": 24,
     "scope_manager_count": 30,
-    "view_count": 195
+    "view_count": 177
   },
-  "produced_at_local": "2026-12-26T21:27:48.184553+01:00",
+  "produced_at_local": "2026-12-27T07:01:38.584234+01:00",
   "publication_verified": {
-    "analytical_day": "2026-12-26",
-    "checked_at_utc": "2026-12-26T20:30:15.788083+00:00",
-    "generated_at": "2026-12-26T21:27:48.184553+01:00",
-    "html_sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
+    "analytical_day": "2026-12-27",
+    "checked_at_utc": "2026-12-27T06:03:57.579948+00:00",
+    "generated_at": "2026-12-27T07:01:38.584234+01:00",
+    "html_sha256": "a9d35f987798310502b17d20fd62ddbaad67e58c420dd8dfa4dbbe88c10addca",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "eaac3240fd5ce03e1eb047745d4831cb63876ea8"
+    "publisher_verified_commit": "31c12a3e46a308b0fe59e35e6678508a7afb3a70"
   },
-  "release_mode": "extraordinary_authorized_2026-12-26",
+  "release_mode": "daily_0700",
   "release_status": "official",
   "report_source": {
     "pointer_path": "publisher/global_outlook_current.json",
@@ -297,15 +295,15 @@
   ],
   "shadow_publication": {
     "attempts": 2,
-    "date": "2026-12-26",
-    "edition": "52004129352-1",
-    "relative_path": "editions/52004129352-1.html",
-    "sha256": "f472c9cc8d6eb7821d16c4550a024e3a625d66fe07e014390d36548cf7e4dc5b",
-    "size": 775085,
+    "date": "2026-12-27",
+    "edition": "52066107732-1",
+    "relative_path": "editions/52066107732-1.html",
+    "sha256": "a9d35f987798310502b17d20fd62ddbaad67e58c420dd8dfa4dbbe88c10addca",
+    "size": 758363,
     "status": "verified",
-    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52004129352-1.html"
+    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52066107732-1.html"
   },
-  "version": 14,
+  "version": 15,
   "view_ids": [
     "490",
     "488",
@@ -313,7 +311,6 @@
     "493",
     "492",
     "491",
-    "290",
     "494",
     "495",
     "320",
@@ -363,7 +360,6 @@
     "309",
     "415",
     "305",
-    "257",
     "413",
     "414",
     "418",
@@ -377,7 +373,6 @@
     "419",
     "291",
     "420",
-    "258",
     "292",
     "381",
     "515",
@@ -385,16 +380,8 @@
     "380",
     "516",
     "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:c5a160f78f5261da4ea17e8f3be111ff8c2cea61aa3e6f1c406d5f0cd9147b93",
-    "276",
     "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:fc587e4ec8e8728cd19c72a4f67d95439a59aa4c9b1c76723ddd683bf88a26fd",
     "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:21fc271c78a4eb454bcce2c491a7dddadfb475056588c63cefadf6dd0003a035",
-    "282",
-    "279",
-    "280",
-    "277",
-    "278",
-    "281",
-    "283",
     "367",
     "368",
     "366",
@@ -453,15 +440,8 @@
     "498",
     "375",
     "364",
-    "513",
-    "512",
-    "511",
     "378",
-    "509",
-    "510",
     "377",
-    "514",
-    "508",
     "379",
     "376",
     "352",
