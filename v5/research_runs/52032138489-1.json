@@ -1,0 +1,148 @@
+{
+  "run_id": "52032138489-1",
+  "managers": [
+    {
+      "manager": "T. Rowe Price",
+      "checked_at": "2026-12-27T00:33:55.346911+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "resolved_url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "attempts": [
+            {
+              "at": "2026-12-27T00:33:54.472654+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "648fb29f4725b0c41d1fecc8fc93c62ce38dabbeba14a77a009c0503aab1c510",
+          "bytes": 113607,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/CA_AB_1305_Disclosure_Final.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Code-of-Ethics-and-Personal-Transactions-External.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Global-Code-of-Conduct-External.pdf",
+            "https://www.troweprice.com/en/investment-institute/insights",
+            "https://www.troweprice.com/en/us/active-management-insights",
+            "https://www.troweprice.com/en/us/artificial-intelligence-insights",
+            "https://www.troweprice.com/en/us/equity-insights",
+            "https://www.troweprice.com/en/us/fixed-income-insights",
+            "https://www.troweprice.com/en/us/insights",
+            "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+            "https://www.troweprice.com/en/us/market-data-disclosures",
+            "https://www.troweprice.com/en/us/market-volatility-insights",
+            "https://www.troweprice.com/en/us/markets-and-economy-insights",
+            "https://www.troweprice.com/en/us/multi-asset-insights",
+            "https://www.troweprice.com/en/us/personal-finance-insights",
+            "https://www.troweprice.com/en/us/retirement-insights"
+          ]
+        },
+        {
+          "url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "resolved_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "attempts": [
+            {
+              "at": "2026-12-27T00:33:54.860244+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "e7ee1af1bc4b016329fc7fc18904bca05db71efe82afadd04f67723e39732331",
+          "bytes": 242009,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/content/dam/tpd/legal-documents/Legal_Information_TPD_EMEA_IT.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPA-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPIM-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/RIIM-Rating-Disclosure-in-Annex-III-order-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/CookiePolicyITA.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/EMEA%20Privacy%20Notice-Italian.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/t-rowe-price-global-website-terms-of-use-033026-it-it.pdf",
+            "https://www.troweprice.com/financial-intermediary/it/it/capabilities/fixed-income/bonds-for-every-market.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/market-volatility.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/thinking/markets-and-economy.html"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-27T00:33:57.742615+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "resolved_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "attempts": [
+            {
+              "at": "2026-12-27T00:33:55.346925+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "97555fa0d14cca85cef44f7ae73e1a48ea32c7e891c79ca02e9a81cb84c8a7f7",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": []
+        },
+        {
+          "url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "resolved_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+          "attempts": [
+            {
+              "at": "2026-12-27T00:33:57.043213+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "e072f1b99e10fdd1e34024fd6afd14b975a5609bac58ee1e801d2a82f66ca8fc",
+          "bytes": 234349,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/it/it/insights",
+            "https://www.pimco.com/it/it/insights/active-vs-passive-why-fixed-income-and-equities-tell-different-stories",
+            "https://www.pimco.com/it/it/insights/chairman-warshs-jackson-hole-speech-emphasizes-price-stability",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+            "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/it/it/insights/europes-quiet-convergence",
+            "https://www.pimco.com/it/it/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/it/it/insights/how-a-k-shaped-economy-affects-opportunities-in-asset-based-finance",
+            "https://www.pimco.com/it/it/insights/old-fashioned-bond-math-for-a-new-fashioned-fed",
+            "https://www.pimco.com/it/it/insights/tariffs-technology-and-transition",
+            "https://www.pimco.com/it/it/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/it/it/insights/welcome-back-balanced-portfolio",
+            "https://www.pimco.com/it/it/insights/whats-pushing-long-term-bond-yields-higher",
+            "https://www.pimco.com/it/it/investment-strategies/emerging-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "manager": "UBS Asset Management",
+      "checked_at": "2026-12-27T00:34:13.983110+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html",
+          "attempts": [
+            {
+              "at": "2026-12-27T00:33:57.742631+00:00",
+              "status": "access_error",
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "at": "2026-12-27T00:34:05.917514+00:00",
+              "status": "access_error",
+              "error": "TimeoutError: The read operation timed out"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    }
+  ]
+}
