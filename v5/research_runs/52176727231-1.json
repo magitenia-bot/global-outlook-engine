@@ -1,0 +1,77 @@
+{
+  "run_id": "52176727231-1",
+  "managers": [
+    {
+      "manager": "Ninety One",
+      "checked_at": "2026-12-27T21:50:33.968389+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://ninetyone.com/en/insights/2026-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-27T21:50:33.802489+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-27T21:50:33.931309+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "checked_at": "2026-12-27T21:50:34.283391+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+          "attempts": [
+            {
+              "at": "2026-12-27T21:50:33.968414+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-27T21:50:34.204975+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    },
+    {
+      "manager": "Eurizon",
+      "checked_at": "2026-12-27T21:50:39.626895+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
+          "attempts": [
+            {
+              "at": "2026-12-27T21:50:34.283416+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            },
+            {
+              "at": "2026-12-27T21:50:37.026982+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": []
+        }
+      ]
+    }
+  ]
+}
