@@ -4,15 +4,16 @@ The existing curated inbox remains the only source of new semantic votes.
 Scan receipts capture each real attempt and candidate URL; no inferred stance.
 """
 import argparse,csv,hashlib,json,re,signal,sqlite3
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
 from urllib.request import Request,urlopen
-from plan import plan
+from plan import plan,aware
 
 ALIASES={"Janus Henderson":"Janus Henderson Investors","Vontobel":"Vontobel Asset Management","Eurizon Asset Management":"Eurizon"}
 MAX_BYTES=600_000
+FAILURE_COOLDOWN=timedelta(days=7)
 class Links(HTMLParser):
     def __init__(self): super().__init__();self.urls=[]
     def handle_starttag(self,tag,attrs):
@@ -82,16 +83,24 @@ def store_receipt(db_path, receipt):
             db.execute("INSERT OR IGNORE INTO research_attempts VALUES (?,?,?,?,?)",
                        (receipt["run_id"],r["manager"],r["checked_at"],r["outcome"],json.dumps(r,ensure_ascii=False)))
 
-def scan(root,db_path,run_id,limit=3,fetcher=fetch):
+def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
+    now=now or datetime.now(timezone.utc)
     state=root/"v5/research_runs"
-    blocked=set()
+    last_attempts={}
     for p in sorted(state.glob("*.json")):
         previous=json.loads(p.read_text(encoding="utf-8"))
         store_receipt(db_path,previous)
         for manager in previous["managers"]:
             for source in manager["sources"]:
-                if source["status"]=="research_failed" and len(source["attempts"])>=2:
-                    blocked.add((manager["manager"],source["url"]))
+                # Two attempts remain the hard limit per check; transient
+                # network failures must not blacklist an issuer indefinitely.
+                stamp=aware(manager.get("checked_at"))
+                if stamp is None or stamp>now: continue
+                key=(manager["manager"],source["url"])
+                old=last_attempts.get(key)
+                if old is None or stamp>old[0]:
+                    last_attempts[key]=(stamp,source["status"]=="research_failed" and len(source["attempts"])>=2)
+    blocked={key for key,(stamp,failed) in last_attempts.items() if failed and now-stamp<FAILURE_COOLDOWN}
     receipt_path=state/(run_id+".json")
     if receipt_path.exists(): return json.loads(receipt_path.read_text(encoding="utf-8"))
     sources=read_sources(root/"sources.csv",root/"v5/research_sources.json")
@@ -99,7 +108,7 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch):
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
     if not roster<=set(sources): raise ValueError("Missing source registry coverage: "+str(sorted(roster-set(sources))))
     receipt={"run_id":run_id,"managers":[]}
-    for r in plan(db_path,30):
+    for r in plan(db_path,30,now):
         if len(receipt["managers"])>=limit: break
         m=r["manager"]
         available=[u for u in sources[m] if (m,u) not in blocked]

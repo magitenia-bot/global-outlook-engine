@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import re
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urldefrag, urlsplit
 
@@ -12,6 +14,32 @@ def canonical(url):
     url = urldefrag(url)[0]
     p = urlsplit(url)
     return url if p.scheme == "https" and p.hostname and not p.username and not p.password else None
+
+def priority_hint(url):
+    # URL metadata is a triage hint, never a document publication date.
+    p=urlsplit(url)
+    path=p.path.lower().rstrip("/")
+    last=path.rsplit("/",1)[-1]
+    if re.search(r"/20\d{2}/(?:0[1-9]|1[0-2])(?:/|$)",path) or path.endswith(".pdf"):
+        return 2
+    if len(last.split("-"))>=3 and re.search(r"outlook|insight|market|allocat|commentar|view|fixed-income|equity",path):
+        return 1
+    return 0
+
+def fair_review_order(rows):
+    # Interleave houses, prioritizing document-looking URLs over navigation.
+    by_house=defaultdict(list)
+    for row in rows:
+        by_house[row["manager"]].append(row)
+    for batch in by_house.values():
+        batch.sort(key=lambda e:(e["review_priority"], e["last_seen"],e["url"]), reverse=True)
+    order=[]
+    while by_house:
+        houses=sorted(by_house,key=lambda m:(by_house[m][0]["review_priority"],by_house[m][0]["last_seen"],m),reverse=True)
+        for house in houses:
+            order.append(by_house[house].pop(0)["id"])
+            if not by_house[house]: del by_house[house]
+    return order
 
 def build(root):
     entries, errors, receipts = {}, [], []
@@ -43,11 +71,12 @@ def build(root):
     for e in entries.values():
         e["sources"] = [s for _,s in sorted(e["sources"].items())]
         e["discovery_fingerprint"] = digest([{k:v for k,v in s.items() if k not in ("receipt","checked_at")} for s in e["sources"]])
+        e["review_priority"] = priority_hint(e["url"])
         result.append(e)
     result.sort(key=lambda e: (e["last_seen"], e["manager"], e["url"]), reverse=True)
     assert sum(e["occurrences"] for e in result) == occurrences
     assert len({e["id"] for e in result}) == len(result)
-    return {"schema": 1, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "candidates": result}
+    return {"schema": 1, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()

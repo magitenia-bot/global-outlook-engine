@@ -1,5 +1,5 @@
 import json,sqlite3,tempfile,unittest
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from plan import plan
 from research import check,scan
@@ -44,3 +44,18 @@ class ResearchTest(unittest.TestCase):
             def fetched(url): return b"document",url,"text/html",False
             receipt=scan(root,db,"third",1,fetched)
             self.assertEqual(receipt["managers"][0]["sources"][0]["url"],"https://example.com/new")
+
+    def test_transient_failure_expires_without_deleting_receipts(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); db=root/"test.sqlite"
+            with sqlite3.connect(db) as c:
+                c.execute("CREATE TABLE roster(manager TEXT PRIMARY KEY,days INTEGER)")
+                c.execute("INSERT INTO roster VALUES ('A',1)")
+            (root/"sources.csv").write_text("institution_name,source_url,status,priority\nA,https://example.com/temporary,active,1\n")
+            def failed(url): raise TimeoutError("fixture")
+            scan(root,db,"first",1,failed)
+            self.assertEqual(scan(root,db,"cooldown",1,failed)["managers"],[])
+            def recovered(url): return b"document",url,"text/html",False
+            receipt=scan(root,db,"recovered",1,recovered,now=datetime.now(timezone.utc)+timedelta(days=8))
+            self.assertEqual(receipt["managers"][0]["outcome"],"candidate_review_required")
+            self.assertTrue((root/"v5/research_runs/first.json").exists())
