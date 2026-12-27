@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "note": "Revisione circoscritta di tre candidati, nessuna nuova view validata; nessun testo sorgente riprodotto.",
+  "gre_document_run": 52176948927,
+  "records": [
+    {
+      "candidate_id": "46502dfe10352efd4c3b7137f534fbb7349ed1c6215895c4b50a1a404431a27a",
+      "manager": "HSBC Asset Management",
+      "source": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
+      "discovery_fingerprint": "5cd53797075b96e40d5b131443f809024743c4be7ec2994cd61aebbcfb647e4a",
+      "document_sha256": "d4c7d1f8b0b8f7c0bf85ef631389dc2ad29004025ea02e49fb029c05b3508679",
+      "checked_at": "2026-12-27T21:52:36.385440+00:00",
+      "outcome": "access_scope_not_eligible",
+      "reason": "Pagina destinata a intermediari della regione Middle East; nessuna posizione acquisita.",
+      "views_admitted": 0
+    },
+    {
+      "candidate_id": "9ca6c84c3287f23fdac8ad1414a9e956522435a1ec30c67fc3e416f50b43b59b",
+      "manager": "Schroders",
+      "source": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "discovery_fingerprint": "351324e181af8b11008d401acf9fc2391f82e2f8893a54ba77512d21a210c7a7",
+      "document_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+      "checked_at": "2026-12-27T21:52:38.147900+00:00",
+      "outcome": "pending_dated_asset_view",
+      "reason": "Hub generale, nessuna data di pubblicazione puntuale del documento; consultare le schede asset class datate.",
+      "views_admitted": 0
+    },
+    {
+      "candidate_id": "9a273577fdcd39a25877dfbaa1a7b587d45bd59ef28a94f14aa9e167361e4e33",
+      "manager": "Robeco",
+      "source": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "discovery_fingerprint": "a4baf311eefa47b67ac65505080143a45c91b5c46d0461536b6584dcceaf1893",
+      "document_sha256": "5a0b914d915574379ddad9e634e5eb55358a9db9707f3cfe73f1900179285fc7",
+      "checked_at": "2026-12-27T21:52:39.101400+00:00",
+      "outcome": "already_reviewed",
+      "reason": "Documento del 14/12 già registrato in inbox/robeco-2026-12-14-fixed-income-context.json; non duplicare.",
+      "views_admitted": 0
+    }
+  ]
+}
