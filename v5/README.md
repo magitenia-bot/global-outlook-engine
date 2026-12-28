@@ -79,3 +79,18 @@ are never evidence of dates, stance or scope. The existing semantic review
 gate, immutable archive, 40-day active window, official publication and
 consensus remain unchanged. No GRE integration, new service, access changes
 or extraordinary report.
+
+The main monitor's incremental pending queue is also read as a discovery-only
+input from the exact current main snapshot. Deduplicate by manager and exact URL;
+keep native v5 fingerprints intact, preserve original candidate references,
+and never regard RSS titles or aggregators as primary-source or stance evidence.
+The review plan reserves at most five of its existing fifteen priority slots
+for newly discovered high-priority candidates, preventing the older backlog
+from indefinitely delaying fresh material. No extra review task or quota.
+
+For the existing semantic task, generate `v5_review_batch.json` alongside
+the full `v5_review_queue.json`. The compact file contains the exact suggested
+batch, review metrics, and audit IDs so the daily task need not reload the
+growing full queue. The full queue and immutable receipts are preserved.
+If main cannot be fetched, retain the previous combined projection and log
+the failure; never silently replace it with a narrower queue.

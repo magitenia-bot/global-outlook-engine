@@ -114,6 +114,13 @@ def plan(root,rows,now=None):
     counts=Counter();groups=defaultdict(list);overdue=[];details={}
     for row in rows:
         hint=triage_hint(row["url"],today)
+        external=row.get("incremental_hint") or {}
+        title=external.get("title","")
+        # A clearly attributed year-outlook title is a triage signal only;
+        # aggregator URLs still require primary-source verification.
+        if (hint=="normal_other" and external.get("priority")=="P1" and
+            RELEVANCE.search(title) and re.search(r"\b(?:"+str(today.year)+"|"+str(today.year+1)+r")\b",title)):
+            hint="priority"
         review=reviews.get(row["id"])
         status=hint;since=parse_time(row["first_seen"])
         if review and same_revision(row,review):
@@ -149,10 +156,15 @@ def plan(root,rows,now=None):
     high_target=min(n,15)
     normal_target=min(len(normal),max(0,20-high_target),2 if normal else 0)
     if not n:normal_target=min(len(normal),5)
-    batch=priority[:high_target]+normal[:normal_target]
+    # Keep a limited fast lane for newly discovered high-priority candidates
+    # instead of making them wait behind the entire older backlog. At least
+    # ten of fifteen priority slots remain available to the ordinary order.
+    fresh=[i for i in priority if details[i]["age_hours"] is not None and details[i]["age_hours"]<48]
+    fast=fresh[:min(5,high_target)]
+    batch=fast+[i for i in priority if i not in set(fast)][:high_target-len(fast)]+normal[:normal_target]
     return {"schema":1,"generated_at":now.isoformat(),"counts":dict(sorted(counts.items())),
             "coverage_known":coverage is not None,"priority_ids":priority,"normal_ids":normal,
-            "deferred_ids":deferred,"eligible_order":eligible,"suggested_batch_ids":batch,
+            "deferred_ids":deferred,"eligible_order":eligible,"suggested_batch_ids":batch,"fresh_priority_fast_lane_ids":fast,
             "priority_overdue_48h_ids":overdue,"priority_overdue_48h_count":len(overdue),
             "oldest_priority_hours":max((details[i]["age_hours"] for i in priority if details[i]["age_hours"] is not None),default=None),
             "ledger_errors":errors,"candidate_status":details,

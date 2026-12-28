@@ -1,11 +1,13 @@
 """Build a compact discovery queue, never a semantic view or a publication gate."""
 import argparse
+import csv
 import hashlib
 import json
 import re
 from collections import defaultdict
 from pathlib import Path
-from review_plan import plan
+from review_plan import plan,parse_time
+from datetime import datetime,timezone
 from urllib.parse import urldefrag, urlsplit
 
 def digest(value):
@@ -42,7 +44,46 @@ def fair_review_order(rows):
             if not by_house[house]: del by_house[house]
     return order
 
-def build(root):
+MAIN_PENDING={"pending_primary_content","pending_screening","pending_attribution","pending_specific_document","pending_publication_date"}
+def merge_incremental(root,entries,path,now):
+    """Use main's recovered public discovery queue as an additional input.
+    Never copy semantic decisions or claim an aggregator is a primary document.
+    """
+    counts={"added":0,"matched":0,"excluded":0}
+    if path is None:return counts
+    policy=json.loads((root/"research_curated/lite/research_priority_v1.json").read_text(encoding="utf-8"))
+    managers={m for tier in policy["tiers"] for m in tier["managers"]}
+    aliases={"Janus Henderson":"Janus Henderson Investors","Vontobel":"Vontobel Asset Management","Eurizon Asset Management":"Eurizon"}
+    with path.open(encoding="utf-8-sig",newline="") as stream:
+        for row in csv.DictReader(stream):
+            m=aliases.get(row.get("manager"),row.get("manager"))
+            stamp=parse_time(row.get("found_at_utc"))
+            if m not in managers or not stamp or stamp>now or row.get("review_status") not in MAIN_PENDING:
+                counts["excluded"]+=1;continue
+            try:url=canonical(row.get("primary_url") or row.get("raw_url") or "")
+            except ValueError:url=None
+            if not url:counts["excluded"]+=1;continue
+            key=(m,url)
+            # Exact matching does not change the v5 discovery fingerprint of a
+            # previously reviewed candidate. It only supplies an extra hint.
+            metadata={"id":row["candidate_id"],"title":(row.get("original_title") or "")[:240],
+                      "priority":row.get("priority"),"source_type":row.get("source_type")}
+            if key in entries:
+                entries[key]["incremental_hint"]=metadata
+                counts["matched"]+=1
+                continue
+            when=stamp.isoformat()
+            entries[key]={"id":digest(key),"manager":m,"url":url,"first_seen":when,
+                          "last_seen":when,"occurrences":1,"incremental_hint":metadata,
+                          "sources":{"incremental:"+row["candidate_id"]:{
+                              "receipt":"main:"+row["candidate_id"],"checked_at":when,
+                              "source_url":row.get("raw_url") or url,"source_sha256":None,
+                              "truncated":False,"direct":False}}}
+            counts["added"]+=1
+    return counts
+
+def build(root,incremental_queue=None,now=None):
+    now=now or datetime.now(timezone.utc)
     entries, errors, receipts = {}, [], []
     occurrences = 0
     latest_coverage = None
@@ -76,6 +117,8 @@ def build(root):
                     record = {"receipt": rid, "checked_at": when, "source_url": src, "source_sha256": source.get("content_sha256"), "truncated": bool(source.get("truncated")), "direct": url == direct}
                     if src not in e["sources"] or (when, rid) > (e["sources"][src]["checked_at"], e["sources"][src]["receipt"]):
                         e["sources"][src] = record
+    incremental_stats=merge_incremental(root,entries,incremental_queue,now)
+    occurrences+=incremental_stats["added"]
     result = []
     for e in entries.values():
         e["sources"] = [s for _,s in sorted(e["sources"].items())]
@@ -85,16 +128,36 @@ def build(root):
     result.sort(key=lambda e: (e["last_seen"], e["manager"], e["url"]), reverse=True)
     assert sum(e["occurrences"] for e in result) == occurrences
     assert len({e["id"] for e in result}) == len(result)
-    return {"schema": 1, "review_plan": plan(root,result), "latest_source_coverage_24h":latest_coverage, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
+    return {"schema": 1, "review_plan": plan(root,result,now), "latest_source_coverage_24h":latest_coverage, "incremental_handoff":incremental_stats, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
+
+def compact_batch(queue):
+    p=queue["review_plan"]
+    ids=set(p["suggested_batch_ids"])
+    review={k:v for k,v in p.items() if k not in {"candidate_status","priority_ids","normal_ids","deferred_ids","eligible_order"}}
+    review["priority_count"]=len(p["priority_ids"])
+    review["normal_count"]=len(p["normal_ids"])
+    review["selected_priority_ids"]=[i for i in p["suggested_batch_ids"] if i in set(p["priority_ids"])]
+    review["selected_normal_ids"]=[i for i in p["suggested_batch_ids"] if i in set(p["normal_ids"])]
+    review["candidate_status"]={i:p["candidate_status"][i] for i in p["suggested_batch_ids"]}
+    return {"schema":1,"note":"Compact review input; full discovery queue retains all candidate IDs and source receipts.",
+            "unique_candidates":queue["unique_candidates"],"incremental_handoff":queue["incremental_handoff"],
+            "latest_source_coverage_24h":queue["latest_source_coverage_24h"],"review_plan":review,
+            "candidates":[r for r in queue["candidates"] if r["id"] in ids]}
+
+def write_atomic(path,data):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(path)
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser()
-    p.add_argument("--root", type=Path, default=Path("."))
-    p.add_argument("--output", type=Path, required=True)
-    args = p.parse_args()
-    q = build(args.root)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    tmp = args.output.with_suffix(".tmp")
-    tmp.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    tmp.replace(args.output)
-    print(json.dumps({k:q[k] for k in ("occurrences","unique_candidates")}))
+    p=argparse.ArgumentParser()
+    p.add_argument("--root",type=Path,default=Path("."))
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--incremental-queue",type=Path)
+    p.add_argument("--batch-output",type=Path)
+    args=p.parse_args()
+    q=build(args.root,args.incremental_queue)
+    write_atomic(args.output,q)
+    if args.batch_output:write_atomic(args.batch_output,compact_batch(q))
+    print(json.dumps({k:q[k] for k in ("occurrences","unique_candidates","incremental_handoff")}))

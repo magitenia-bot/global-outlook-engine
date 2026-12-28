@@ -55,3 +55,11 @@ class AdaptiveTest(unittest.TestCase):
         self.assertEqual(p["priority_ids"],["1"])
         self.assertEqual(p["eligible_already_in_inbox"],1)
         self.assertEqual(p["candidate_status"]["1"]["existing_inbox_record"]["inbox_file"],"existing.json")
+
+    def test_fast_lane_does_not_starve_overdue(self):
+        rows=[row("old"+str(i),"https://example.com/2026/12/market-outlook-"+str(i)) for i in range(20)]
+        rows += [row("new"+str(i),"https://example.com/2026/12/new-outlook-"+str(i),date="2026-12-27T21:00:00Z") for i in range(10)]
+        with tempfile.TemporaryDirectory() as d:p=plan(Path(d),rows,NOW)
+        self.assertEqual(len(p["suggested_batch_ids"]),15)
+        self.assertEqual(len(p["fresh_priority_fast_lane_ids"]),5)
+        self.assertEqual(sum(i.startswith("old") for i in p["suggested_batch_ids"]),10)
