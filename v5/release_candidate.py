@@ -1,7 +1,7 @@
 """Read-only V5 release adapter. Never writes a Git ref or sends email.
 
 Stage from the exact verified shadow artifact; finalize only inside the
-scheduled Rome 07:00 release, after a byte-identical private HTTPS publication.
+same-day Rome daily release (07:00 target), after a byte-identical private HTTPS publication.
 The caller applies the prepared JSON files with SHA/lease checks and rollback.
 """
 import argparse
@@ -152,8 +152,8 @@ def publication_version(candidate, raw):
 def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *, now=None, opener=urlopen, private_receipt=None, extraordinary=False):
     # The scheduled release may need several minutes for build and deployment.
     now = (now or datetime.now(ROME)).astimezone(ROME)
-    if (now.hour != 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or candidate["date"] != now.date().isoformat():
-        raise ValueError("Official release only within the Rome 07:00 scheduled slot, same date")
+    if (now.hour < 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or candidate["date"] != now.date().isoformat():
+        raise ValueError("Official daily release requires the same Rome date at or after 07:00")
     if candidate.get("release_status") != "candidate_not_official":
         raise ValueError("Expected a candidate, not an already promoted baseline")
     if "· Collaudo" in raw.decode("utf-8") or "<title>Global Outlook 5 — Shadow" in raw.decode("utf-8"):
@@ -175,7 +175,7 @@ def finalize(candidate, raw, previous_baseline, previous_pointer, private_url, *
         checked = private_receipt["checked_at_utc"]
         instant = datetime.fromisoformat(checked)
         if (instant.tzinfo is None or instant.astimezone(ROME).date() != now.date()
-            or (instant.astimezone(ROME).hour != 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or instant > now
+            or (instant.astimezone(ROME).hour < 7 and not (extraordinary and now.date().isoformat() in ("2026-12-20", "2026-12-26"))) or instant > now
             or private_receipt.get("url") != private_url or private_receipt.get("http_status") != 200
             or private_receipt.get("sha256") != digest(raw) or private_receipt.get("size") != len(raw)
             or not re.fullmatch(r"[a-f0-9]{40}",private_receipt.get("commit",""))):

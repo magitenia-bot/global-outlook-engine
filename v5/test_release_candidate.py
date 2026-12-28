@@ -41,11 +41,11 @@ class ReleaseTest(unittest.TestCase):
         with self.assertRaises(ValueError): stage(d,self.manifest,self.receipt,self.raw)
         d=copy.deepcopy(self.data); d["consensus"]=[]
         with self.assertRaises(ValueError): stage(d,self.manifest,self.receipt,self.raw)
-    def test_official_verification_is_required_and_only_daily_slot(self):
+    def test_official_verification_required_and_date_bound(self):
         c=self.stage()
         def opener(url,timeout):
             self.fail("Outside-slot or invalid URL must fail before network")
-        for now,url in [(self.now.replace(hour=18),self.url),(self.now,"https://other.invalid/r/x"),
+        for now,url in [(self.now.replace(hour=6),self.url),(self.now,"https://other.invalid/r/x"),
                          (self.now.replace(day=21),self.url)]:
             with self.assertRaises(ValueError): finalize(c,self.raw,self.old,self.pointer,url,now=now,opener=opener)
     def test_byte_verification_and_rollback(self):
@@ -82,6 +82,19 @@ class ReleaseTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             finalize(c,self.raw,self.old,self.pointer,self.url,now=self.now,
                 private_receipt=dict(receipt,sha256="wrong"),opener=forbidden)
+    def test_late_same_day_receipt_accepted_once(self):
+        c=self.stage()
+        late=self.now.replace(hour=18)
+        receipt=dict(url=self.url,http_status=200,sha256=digest(self.raw),
+            size=len(self.raw),commit="a"*40,checked_at_utc=late.isoformat())
+        result=finalize(c,self.raw,self.old,self.pointer,self.url,now=late,private_receipt=receipt)
+        self.assertEqual(result["baseline"]["date"],str(self.day))
+        self.assertEqual(result["baseline"]["release_status"],"official")
+        with self.assertRaises(ValueError):
+            finalize(c,self.raw,result["baseline"],result["pointer"],self.url,now=late,private_receipt=receipt)
+        with self.assertRaises(ValueError):
+            finalize(c,self.raw,self.old,self.pointer,self.url,now=late.replace(day=21),private_receipt=receipt)
+
     def test_no_historical_descriptive_groups_sent_as_consensus(self):
         d=copy.deepcopy(self.data)
         d["active_views"]=[dict(d["active_views"][0],manager=f"M{i}",legacy_id=str(i+1)) for i in range(4)]
