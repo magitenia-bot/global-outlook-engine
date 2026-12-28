@@ -1,0 +1,211 @@
+{
+  "run_id": "52299168820-1",
+  "managers": [
+    {
+      "manager": "T. Rowe Price",
+      "checked_at": "2026-12-28T12:54:23.511437+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "resolved_url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "attempts": [
+            {
+              "at": "2026-12-28T12:54:22.752150+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "a5e31ffaf5d2f7b315afb0c944ab7e8f2c3c60d9dcf1f2f6bcbe10e860a99550",
+          "bytes": 113608,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/CA_AB_1305_Disclosure_Final.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Code-of-Ethics-and-Personal-Transactions-External.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/Global-Code-of-Conduct-External.pdf",
+            "https://www.troweprice.com/en/us/fixed-income-insights",
+            "https://www.troweprice.com/en/us/equity-insights",
+            "https://www.troweprice.com/institutional/us/en/products/strategy.html",
+            "https://www.troweprice.com/en/us/active-management-insights",
+            "https://www.troweprice.com/en/us/artificial-intelligence-insights",
+            "https://www.troweprice.com/en/us/market-data-disclosures",
+            "https://www.troweprice.com/en/us/market-volatility-insights",
+            "https://www.troweprice.com/en/us/markets-and-economy-insights",
+            "https://www.troweprice.com/en/us/multi-asset-insights",
+            "https://www.troweprice.com/en/us/personal-finance-insights",
+            "https://www.troweprice.com/financial-intermediary/us/en/investment-research-tool.html",
+            "https://www.troweprice.com/en/us/about-us",
+            "https://www.troweprice.com/en/us/retirement-insights",
+            "https://www.troweprice.com/en/us/technical-support",
+            "https://www.troweprice.com/en/investment-institute/insights",
+            "https://www.troweprice.com/en/us/insights"
+          ],
+          "candidate_links_found": 19,
+          "candidate_links_omitted": 0
+        },
+        {
+          "url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "resolved_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+          "attempts": [
+            {
+              "at": "2026-12-28T12:54:23.175268+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f47d0ad2468dff29672de247bbdc193e9b015067ebaf1dae215c8c470dddd7e9",
+          "bytes": 242356,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html",
+            "https://www.troweprice.com/content/dam/tpd/legal-documents/Legal_Information_TPD_EMEA_IT.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPA-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/Net-Zero-Status-Rating-Disclosure-TRPIM-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/RIIM-Rating-Disclosure-in-Annex-III-order-it_it.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/t-rowe-price-global-website-terms-of-use-033026-it-it.pdf",
+            "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?3f38f2=3f38f2",
+            "https://www.troweprice.com/financial-intermediary/it/it/capabilities/fixed-income/bonds-for-every-market.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/prospettive/ahead-of-the-curve.html",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/CookiePolicyITA.pdf",
+            "https://www.troweprice.com/content/dam/trowecorp/Pdfs/italian/EMEA%20Privacy%20Notice-Italian.pdf",
+            "https://www.troweprice.com/financial-intermediary/it/it/capabilities/equities.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/capabilities/fixed-income.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/prospettive.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/thinking/equity.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/thinking/fixed-income.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/thinking/markets-and-economy.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/lp/market-volatility.html",
+            "https://www.troweprice.com/financial-intermediary/it/it/products.html?investmentStrategiesAssetClassName=Obbligazionario%20",
+            "https://www.troweprice.com/financial-intermediary/it/it/products.html?view=table&tab=Performance&investmentStrategiesAssetClassName=Azionario"
+          ],
+          "candidate_links_found": 20,
+          "candidate_links_omitted": 0
+        }
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-28T12:54:26.045354+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+          "resolved_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+          "attempts": [
+            {
+              "at": "2026-12-28T12:54:23.511488+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "ae6c6c5e6e375d948b24947e192d06d9440a2bf2fa6ba1f5b4ee659a191b418a",
+          "bytes": 212002,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/it/it/resources/video-library/media/energy-shocks-rising-yields-and-the-case-for-bonds",
+            "https://www.pimco.com/it/it/investment-strategies/etfs",
+            "https://www.pimco.com/it/it/insights/the-fragmentation-era",
+            "https://www.pimco.com/it/it/insights/yield-advantage",
+            "https://www.pimco.com/it/it/insights"
+          ],
+          "candidate_links_found": 5,
+          "candidate_links_omitted": 0
+        },
+        {
+          "url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "resolved_url": "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+          "attempts": [
+            {
+              "at": "2026-12-28T12:54:24.527858+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "97555fa0d14cca85cef44f7ae73e1a48ea32c7e891c79ca02e9a81cb84c8a7f7",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2026-12-28T12:54:26.842837+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2026-12-28T12:54:26.045424+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "49d93f88ed9cff9c2fe5b5c56de380b7d319dba7ca79a9423f5e338dda7ac2b8",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-2",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-3",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bulls-bears-and-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/can-shares-live-with-rising-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/doing-nothing-is-the-best-strategy-when-markets-go-wild",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/shares-climb-a-bond-market-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/what-5-bond-yields-mean-for-stock-market-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-people-suddenly-talking-about-private-credit",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-investors-should-watch-bond-yields-not-just-ai",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/your-10-most-asked-bond-questions-answered",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/how-high-can-bond-yields-go-before-stocks-suffer",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/rising-bond-yields-what-does-it-mean-and-why-should-i-care",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/the-bond-market-rout-is-painful-but-opportunity-is-coming",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/what-is-a-bond-the-basics",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/what-role-do-bonds-play-now",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/why-are-bond-markets-under-stress",
+            "https://www.fidelity.co.uk/markets-insights/markets/volatility/the-best-investment-strategy-looks-nothing-like-gambling",
+            "https://www.fidelity.co.uk/media/PI%20UK/pdf/shareholder-rights-and-voting-guide.pdf",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/this-week-in-the-market",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/the-year-in-four-charts",
+            "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/busy-week-for-nervous-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/central-banks-in-the-spotlight",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/central-banks-respond-to-new-inflation-threat"
+          ],
+          "candidate_links_found": 135,
+          "candidate_links_omitted": 95
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 53,
+    "attempted_sources": 34,
+    "fetched_sources": 30,
+    "failed_sources": 4,
+    "not_attempted_sources": 19,
+    "managers_attempted": 24,
+    "managers_with_fetched_source": 21,
+    "candidate_links_omitted_this_run": 95,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
