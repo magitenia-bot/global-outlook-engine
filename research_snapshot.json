@@ -1,236 +1,676 @@
 {
-  "generated_at_utc": "2026-12-10T05:34:24+00:00",
+  "generated_at_utc": "2026-12-28T12:54:58+00:00",
   "purpose": "Discovery queue for ChatGPT document interpretation and report creation; not verified investment views",
   "source_institutions": 30,
   "sources_total": 54,
   "sources_active": 52,
   "source_last_results": {
-    "changed_requires_review": 6,
-    "error": 18,
-    "unchanged": 102
+    "changed_requires_review": 34,
+    "error": 15,
+    "unchanged": 77
   },
   "source_change_events_last_4d": 31,
   "source_changes_recent": [
     {
-      "source_id": "src-amundi-monthly",
-      "checked_at_utc": "2026-12-10T05:34:09+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly",
-      "checked_at_utc": "2026-12-10T05:34:09+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-investments-quarterly",
-      "checked_at_utc": "2026-12-10T05:34:09+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-schroders-outlook",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-bnp-monthly",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-jpm-weekly-brief",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-jpm-weekly-us",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche3-08",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-coverage-mandg-outlook",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-jpm-yearahead-2027",
-      "checked_at_utc": "2026-12-09T13:30:34+00:00",
-      "result": "baseline_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-trowe-weekly",
-      "checked_at_utc": "2026-12-09T05:20:12+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-outlook",
-      "checked_at_utc": "2026-12-08T23:31:25+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-gsam-monthly",
-      "checked_at_utc": "2026-12-08T23:31:25+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly-de",
-      "checked_at_utc": "2026-12-08T23:31:25+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-markets-weekly",
-      "checked_at_utc": "2026-12-08T23:31:25+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-invesco-2026-midyear",
-      "checked_at_utc": "2026-12-08T23:31:25+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
       "source_id": "src-blackrock-weekly",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     },
     {
-      "source_id": "src-bnp-monthly",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-blackrock-corporate-weekly",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-amundi-weekly-fr",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-fidelity-markets-weekly",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-tranche4-07",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-08T05:57:11+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-coverage-mandg-outlook",
-      "checked_at_utc": "2026-12-07T05:07:54+00:00",
-      "result": "changed_requires_review",
-      "http_status": "200",
-      "error": ""
-    },
-    {
-      "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-07T05:07:54+00:00",
+      "source_id": "src-amundi-monthly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     },
     {
       "source_id": "src-jpm-weekly",
-      "checked_at_utc": "2026-12-06T05:51:21+00:00",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     },
     {
-      "source_id": "src-gsam-monthly",
-      "checked_at_utc": "2026-12-06T05:51:21+00:00",
+      "source_id": "src-robeco-monthly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-schroders-outlook",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-capitalgroup-outlook",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-invesco-outlook",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-vanguard-forecast",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-bnp-monthly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-trowe-weekly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-weekly-us",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-blackrock-corporate-weekly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly-de",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-amundi-weekly-fr",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-hsbc-weekly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-fidelity-markets-weekly",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-invesco-2026-midyear",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-capital-2026-cma",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-01",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-02",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche3-08",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     },
     {
       "source_id": "src-tranche4-04",
-      "checked_at_utc": "2026-12-06T05:51:21+00:00",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-05",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-tranche4-07",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-extended-nomura-asset-management",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-coverage-mandg-outlook",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-ms",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-validated-20261122-dw",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     },
     {
       "source_id": "src-validated-20261122-al",
-      "checked_at_utc": "2026-12-06T05:51:21+00:00",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
+      "result": "changed_requires_review",
+      "http_status": "200",
+      "error": ""
+    },
+    {
+      "source_id": "src-jpm-yearahead-2027",
+      "checked_at_utc": "2026-12-28T12:54:43+00:00",
       "result": "changed_requires_review",
       "http_status": "200",
       "error": ""
     }
   ],
-  "candidate_documents_total": 1678,
+  "candidate_documents_total": 1733,
   "candidate_documents_recent": [
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Tokenization",
+      "candidate_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+      "source_page_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Allianz Global Investors",
+      "candidate_title": "Discover more",
+      "candidate_url": "https://www.allianzgi.com/en/insights/fixed-income-cio-view-december-2026",
+      "source_page_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Allianz Global Investors",
+      "candidate_title": "Carola Dorn",
+      "candidate_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Carola Dorn",
+      "source_page_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Allianz Global Investors",
+      "candidate_title": "Discover more",
+      "candidate_url": "https://www.allianzgi.com/en/insights/a-good-story-is-no-longer-enough",
+      "source_page_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Allianz Global Investors",
+      "candidate_title": "Georgios Georgiou",
+      "candidate_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Georgios Georgiou",
+      "source_page_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Allianz Global Investors",
+      "candidate_title": "Discover more",
+      "candidate_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+      "source_page_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "Viewed Tales From the Emerging World Strength on the Frontier Frontier markets have low exposure to the artificial intelligence (AI) sector, offering diversification when global equity markets are heavily concentrated in technology. Paul Ps",
+      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/tales-from-the-emerging-world/strength-on-the-frontier.html",
+      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "Viewed Takeaways & Key Expectations Equity Market Commentary - December 2026 In his most recent TAKE, Senior Portfolio Manager Andrew Slimmon discusses why, despite increased volatility in 2026 and investors having the yips, he explains why",
+      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/slimmons-take/equity-market-commentary-dec-2026.html",
+      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "Viewed Consilient Observer Investment Concentration in Historical Context Investment spending and stock market value are increasingly concentrated in a few large companies in the U.S. Over 60-plus years of capex data, we find concentration ",
+      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/consilient-observer/investment-concentration-in-historical-context.html",
+      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "Global Fixed Income Bulletin Relief Without Reversal",
+      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Nomura Asset Management",
+      "candidate_title": "使いながら運用する",
+      "candidate_url": "https://www.nomura-am.co.jp/special/retirement/investment/",
+      "source_page_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Nomura Asset Management",
+      "candidate_title": "投資信託を知る",
+      "candidate_url": "https://www.nomura-am.co.jp/sodateru/about-investment/",
+      "source_page_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Nomura Asset Management",
+      "candidate_title": "資産運用を学ぶTOPヘ",
+      "candidate_url": "https://www.nomura-am.co.jp/sodateru/",
+      "source_page_url": "https://www.nomura-am.co.jp/news/20261105111133010296.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "PGIM",
+      "candidate_title": "Weekly Market Review",
+      "candidate_url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+      "source_page_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "PGIM",
+      "candidate_title": "Weekly View from the Desk",
+      "candidate_url": "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
+      "source_page_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+      "candidate_url": "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Morgan Stanley Investment Management",
+      "candidate_title": "/insights/articles/consumer-retail-conference-2027-outlook",
+      "candidate_url": "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Wellington Management",
+      "candidate_title": "Analisi macro",
+      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/topics.category/display/argomento/macro-e-mercati/analisi-macro",
+      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Wellington Management",
+      "candidate_title": "/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/global-economic-outlook",
+      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Wellington Management",
+      "candidate_title": "/it-it/investitori-professionali/approfondimenti/attacchi-informatici-potenziati-dall-ia-rischi-per-gli-investimenti",
+      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/attacchi-informatici-potenziati-dall-ia-rischi-per-gli-investimenti",
+      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Wellington Management",
+      "candidate_title": "/it-it/investitori-professionali/approfondimenti/investment-outlook",
+      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/investment-outlook",
+      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "T. Rowe Price",
+      "candidate_title": "English",
+      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/en/thinking/articles/2023/q3/the-outlook-for-us-smaller-companies-looks-increasingly-compelling.html?3f38f2=3f38f2",
+      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Vanguard",
+      "candidate_title": "2027: Our global outlook",
+      "candidate_url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "source_page_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "PIMCO",
+      "candidate_title": "Inflazione: i punti a favore di una svolta",
+      "candidate_url": "https://www.pimco.com/it/it/insights/the-case-for-peak-inflation",
+      "source_page_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy A year of surprises: What 2026 taught investors about resilience December 15, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy Stock market corrections and helpful information for investors December 15, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "Bullish 2027 forecasts scale wall of worry",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "The 2026 market story in four charts",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/markets/the-year-in-four-charts",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Fidelity International",
+      "candidate_title": "What I’ve learnt from two decades covering the stock market",
+      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/markets/what-ive-learnt-from-two-decades-covering-the-stock-market",
+      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "HSBC Asset Management",
+      "candidate_title": "Investment Weekly",
+      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-11-december-2026",
+      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "HSBC Asset Management",
+      "candidate_title": "Equity Insights",
+      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Amundi",
+      "candidate_title": "15/12/2026 | Weekly Market Directions Federal Reserve Maintains Firm Stance on Inflation with Seco... The Federal Reserve raises rates to 4%-4.25%, signalling at least two further hikes by end-2027. Explore Amundi Investment Institute's ana",
+      "candidate_url": "https://www.amundi.de/institutional/article/federal-reserve-maintains-firm-stance-inflation-second-rate-hike-year",
+      "source_page_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BlackRock",
+      "candidate_title": "FY2025 Public Country-by-Country Report",
+      "candidate_url": "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+      "source_page_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BlackRock",
+      "candidate_title": "Download full commentary (PDF)",
+      "candidate_url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "source_page_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Tokenization",
+      "candidate_url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+      "source_page_url": "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Amundi",
+      "candidate_title": "14/12/2026 The Fed remains focused on inflation This weekly market update examines the unanimous Fed rate hike, upward rate projections, falling equities and bond yields, plus US inflation easing, euro... More",
+      "candidate_url": "https://research-center.amundi.com/article/fed-remains-focused-inflation",
+      "source_page_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BNP Paribas Asset Management",
+      "candidate_title": "Articolo Prospettive d’investimento Mercati obbligazionari: tassi governativi invariati, spread high yield in leggero allargamento By BNP Paribas Asset Management",
+      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/mercati-obbligazionari-tassi-governativi-invariati-spread-high-yield-in-leggero-allargamento/",
+      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Vanguard",
+      "candidate_title": "2027: Our global outlook",
+      "candidate_url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "source_page_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy A year of surprises: What 2026 taught investors about resilience December 15, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Invesco",
+      "candidate_title": "Markets and Economy Stock market corrections and helpful information for investors December 15, 2026",
+      "candidate_url": "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Prospettive per il mercato azionario: cinque motivi per cercare l’equilibrio nel 2027 arrow_forward",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/stock-market-outlook-five-reasons-to-seek-balance-in-2027.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Outlook economico: forte crescita dell’IA e del potere dei consumatori arrow_forward",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/economic-outlook-ai-and-consumers-power-strong-growth.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Cosa potrebbe imparare il Giappone dall’allocazione del capitale in Asia? arrow_forward",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/what-could-japan-learn-from-capital-allocation-across-asia.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Video Hub​",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/video-hub.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Grafici in primo piano​",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/chart-in-focus.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Ipotesi sui mercati dei capitali",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/investments/capabilities/capital-market-assumptions.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Capital Group",
+      "candidate_title": "Investimenti",
+      "candidate_url": "https://www.capitalgroup.com/intermediaries/it/it/investments/fund-finder.html",
+      "source_page_url": "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Robeco",
+      "candidate_title": "The strange case of Dr Equity and Mr HY-de",
+      "candidate_url": "https://www.robeco.com/en-int/insights/2025/12/the-strange-case-of-dr-equity-and-mr-hy-de",
+      "source_page_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Robeco",
+      "candidate_title": "Credit outlook: Beauty in the AI of the bondholder?",
+      "candidate_url": "https://www.robeco.com/en-int/insights/2025/12/credit-outlook-beauty-in-the-ai-of-the-bondholder",
+      "source_page_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Robeco",
+      "candidate_title": "Equity outlook: A positive set-up",
+      "candidate_url": "https://www.robeco.com/en-int/insights/2026/01/equity-outlook-a-positive-set-up",
+      "source_page_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "Robeco",
+      "candidate_title": "Fixed income outlook 2027",
+      "candidate_url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "source_page_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "AI Insights hub",
+      "candidate_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/artificial-intelligence/",
+      "source_page_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Market Outlook 2027",
+      "candidate_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/",
+      "source_page_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "J.P. Morgan Asset Management",
+      "candidate_title": "Tokenization",
+      "candidate_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+      "source_page_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
+    {
+      "institution_name": "BlackRock",
+      "candidate_title": "Download full commentary (PDF)",
+      "candidate_url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "source_page_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "discovered_at_utc": "2026-12-28T12:54:51+00:00",
+      "review_status": "candidate_unverified"
+    },
     {
       "institution_name": "T. Rowe Price",
       "candidate_title": "English",
@@ -2189,446 +2629,6 @@
       "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/press-release/stark-future-closes-financing-round-in-excess-of-150m-in-total-transaction-value.html",
       "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
       "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Viewed Press Release Morgan Stanley Investment Management Launches Active ETF Platform in Europe Morgan Stanley Investment Management (MSIM) this week announced the launch of its active exchange-traded fund (ETF) platform in Europe, introdu",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/press-release/msim-launches-active-etf-platform-in-europe.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Global Fixed Income Bulletin Video: A Firmer Fed",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/a-firmer-fed-video.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Global Fixed Income Bulletin Real Rates Take the Lead",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Global Fixed Income Bulletin Video: Real Rates Take the Lead",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
-      "candidate_url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "INSIGHTS",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Alts In Focus",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Private Markets Perspectives",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Tales From the Emerging World",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/tales-from-the-emerging-world.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Slimmon's Take",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Liquidity Watch",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Global Fixed Income Bulletin",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Global Equity Observer",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Consilient Observer",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Caron's Corner",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Big Picture",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "The BEAT™",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Insights",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Validated November 2026 View",
-      "candidate_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "source_page_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
-      "discovered_at_utc": "2026-11-22T00:01:18+00:00",
-      "review_status": "source_page_unverified"
-    },
-    {
-      "institution_name": "Fidelity International",
-      "candidate_title": "Why investors should watch bond yields, not just AI",
-      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/why-investors-should-watch-bond-yields-not-just-ai",
-      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-      "discovered_at_utc": "2026-11-21T05:48:39+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "HSBC Asset Management",
-      "candidate_title": "Investment Weekly",
-      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-20-november-2026",
-      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-      "discovered_at_utc": "2026-11-21T05:48:39+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "T. Rowe Price",
-      "candidate_title": "Italiano",
-      "candidate_url": "https://www.troweprice.com/financial-intermediary/it/it/prospettive/articles/2023/q2/what-does-the-stress-in-regional-banking-mean-for-US-smaller-companies.html",
-      "source_page_url": "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "PIMCO",
-      "candidate_title": "Gestione attiva vs passiva: perché l’obbligazionario racconta una storia diversa rispetto all’azionario",
-      "candidate_url": "https://www.pimco.com/it/it/insights/active-vs-passive-why-fixed-income-and-equities-tell-different-stories",
-      "source_page_url": "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Capital Group",
-      "candidate_title": "Retirement",
-      "candidate_url": "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
-      "source_page_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Capital Group",
-      "candidate_title": "Multi-Asset",
-      "candidate_url": "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
-      "source_page_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Invesco",
-      "candidate_title": "Markets and Economy Above the Noise: 10 things investors can be thankful for November 19, 2026",
-      "candidate_url": "https://www.invesco.com/us/en/insights/ten-things-investors-can-be-thankful-for.html",
-      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Amundi",
-      "candidate_title": "Discover the Outlook",
-      "candidate_url": "https://research-center.amundi.com/article/2027-investment-outlook",
-      "source_page_url": "https://research-center.amundi.com/publications/weekly-market-directions",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "Articolo Prospettive d’investimento Autonomia strategica europea nel 2027: dove siamo? Dove stiamo andando? By Lazare Hounhouayenou & other authors",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-2027-autonomia-strategica-europea/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "Articolo Prospettive d’investimento Credito europeo investment grade: sfruttare i fondamentali e gli interessanti rendimenti By Boutaïna Deixonne",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-2027-credito-europeo-investment-grade/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "Articolo Prospettive d’investimento Navigare la volatilità con le obbligazioni inflation-linked By Cedric Scholtes & other authors",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-2027-inflazione/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Invesco",
-      "candidate_title": "Markets and Economy Above the Noise: 10 things investors can be thankful for November 19, 2026",
-      "candidate_url": "https://www.invesco.com/us/en/insights/ten-things-investors-can-be-thankful-for.html",
-      "source_page_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Amundi",
-      "candidate_title": "Discover the Outlook",
-      "candidate_url": "https://research-center.amundi.com/article/2027-investment-outlook",
-      "source_page_url": "https://research-center.amundi.com/publications/global-investment-views",
-      "discovered_at_utc": "2026-11-20T05:54:59+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "Economic Roundtable: Why Is Global Growth So Resilient?",
-      "candidate_url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-economic-growth-roundtable-seth-carpenter-michael-gapen-jens-eisenschmidt-chetan-ahya",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "A Credit Perspective on the AI Buildout",
-      "candidate_url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-investment-fine-print-behind-boom-vishy-tirupattur-dan-toscano",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "2027 Global Outlook: Powered by AI, Tested by Oil",
-      "candidate_url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/2027-global-economic-outlook-ai-growth-inflation-seth-carpenter-serena-tang",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "2027 Global Outlooks: The Case for a Stronger Dollar, Longer AI Cycle",
-      "candidate_url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "/insights/articles/economic-signals-emerging-from-founders-institute-2026",
-      "candidate_url": "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
-      "candidate_url": "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "/insights/articles/global-economic-outlook-2027",
-      "candidate_url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Morgan Stanley Investment Management",
-      "candidate_title": "/insights/articles/stock-market-investment-outlook-2027",
-      "candidate_url": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
-      "source_page_url": "https://www.morganstanley.com/Themes/outlooks",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "Podcast TALKING HEADS Prospettive d’investimento ETF attivi: ampliare le fonti di rendimento del portafoglio By Vincent Bérard & other authors",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/talking-heads-etf-attivi-ampliare-le-fonti-di-rendimento-del-portafoglio/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-19T05:53:15+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Wellington Management",
-      "candidate_title": "/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
-      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
-      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Wellington Management",
-      "candidate_title": "Investire nel credito",
-      "candidate_url": "https://www.wellington.com/it-it/investitori-professionali/gamma-investimenti/obbligazionario/credito-multisettoriale",
-      "source_page_url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity International",
-      "candidate_title": "4 charts every investor needs when markets fall",
-      "candidate_url": "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
-      "source_page_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "HSBC Asset Management",
-      "candidate_title": "Fixed Income Insights",
-      "candidate_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/fixed-income-insights-q4-2026",
-      "source_page_url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "whitepaper Prospettive d’investimento ETF Watch – novembre 2026 By Daniel Dornel",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-watch-novembre-2026/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "BNP Paribas Asset Management",
-      "candidate_title": "Articolo Prospettive d’investimento Correzione IA: cosa è successo? By BNP Paribas Asset Management",
-      "candidate_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/correzione-ia-cosa-e-successo/",
-      "source_page_url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/",
-      "discovered_at_utc": "2026-11-18T13:31:02+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Commentary Second Quarter 2026 Quarterly Market Update",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/second-quarter-2026-quarterly-market-update",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Commentary Third Quarter 2026 Quarterly Market Update",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/third-quarter-2026-quarterly-market-update",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "QMU",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/results?tagname=qmu",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "AART",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/results?tagname=aart",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Fidelity Asset Allocation Research Team",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/results?author=fidelity-asset-allocation-research-team",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Featured Fidelity Portfolio Quick Check® Analyze, compare, and optimize your investment strategy in minutes.",
-      "candidate_url": "https://institutional.fidelity.com/advisors/portfolio-construction/tools-and-services/portfolio-quick-check",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Spotlight Alternative investments education program Boost your expertise with our multi-part alternative investment courses at Fidelity Institutional.",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
-      "review_status": "candidate_unverified"
-    },
-    {
-      "institution_name": "Fidelity Investments",
-      "candidate_title": "Featured Outlook: Five forces that could shape markets in 2026 Fidelity's Asset Allocation Research Team outlines key investment risks and opportunities for the year ahead.",
-      "candidate_url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2026-aart-outlook",
-      "source_page_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "discovered_at_utc": "2026-11-17T20:03:37+00:00",
       "review_status": "candidate_unverified"
     }
   ],
