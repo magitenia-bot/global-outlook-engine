@@ -1,12 +1,33 @@
 {
-  "utc": "2026-12-28T12:54:21.246167+00:00",
+  "utc": "2026-12-28T13:30:40.540026+00:00",
   "issues": [
     {
-      "manager": "Janus Henderson Investors",
-      "source_url": "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/",
-      "category": "other_error",
-      "http_code": 404,
-      "message": "HTTP Error 404: Not Found"
+      "manager": "Eurizon",
+      "source_url": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+      "category": "redirect_error",
+      "http_code": 302,
+      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "manager": "Ninety One",
+      "source_url": "https://ninetyone.com/en/italy/insights/2026-investment-views",
+      "category": "access_restricted",
+      "http_code": 403,
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "source_url": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+      "category": "access_restricted",
+      "http_code": 403,
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "manager": "Eurizon",
+      "source_url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
+      "category": "redirect_error",
+      "http_code": 302,
+      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
     },
     {
       "manager": "Ninety One",
@@ -17,31 +38,10 @@
     },
     {
       "manager": "Pictet Asset Management",
-      "source_url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+      "source_url": "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
       "category": "access_restricted",
       "http_code": 403,
       "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "manager": "Allianz Global Investors",
-      "source_url": "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead",
-      "category": "redirect_error",
-      "http_code": 302,
-      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
-    },
-    {
-      "manager": "Eurizon",
-      "source_url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
-      "category": "redirect_error",
-      "http_code": 302,
-      "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
-    },
-    {
-      "manager": "Janus Henderson Investors",
-      "source_url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
-      "category": "other_error",
-      "http_code": 404,
-      "message": "HTTP Error 404: Not Found"
     }
   ]
 }
