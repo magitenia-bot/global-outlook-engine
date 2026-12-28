@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Regression checks for the approved Global Outlook source scope; no network."""
 import csv
+import datetime as dt
 import json
 import pathlib
 import tempfile
@@ -46,6 +47,23 @@ class SourceCoverage(unittest.TestCase):
     with self.assertRaises(FileNotFoundError):
      mon.names_and_sources()
 
+
+ def test_discovery_query(self):
+  q=mon.discovery_query("House A",dt.datetime(2026,12,28,tzinfo=dt.timezone.utc))
+  self.assertIn('"House A"',q)
+  self.assertIn('"2027 outlook"',q)
+  self.assertIn('"fixed income outlook"',q)
+  self.assertIn("when:60d",q)
+
+ def test_event_log_memory_dedup(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   path=pathlib.Path(tmp)/"events.csv";keys=set()
+   row={"manager":"A","document_url":"https://example.com","content_hash":"a"}
+   with patch.object(mon,"EVENTS",path):
+    self.assertTrue(mon.append_event(row,keys))
+    self.assertFalse(mon.append_event(row,keys))
+    self.assertTrue(mon.append_event(dict(row,content_hash="b"),keys))
+    self.assertEqual(len(mon.rows(path)),2)
 
 if __name__=="__main__":
  unittest.main()

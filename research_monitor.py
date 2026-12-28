@@ -66,23 +66,36 @@ def names_and_sources():
   key=(canonical,url)
   sources[key]=min(sources.get(key,3),max(1,min(3,priority)))
  return sorted(names),sorted((priority,name,url) for (name,url),priority in sources.items())
-def append_event(row):
- existing=rows(EVENTS)
- key=(row["manager"],row["document_url"],row["content_hash"])
- if any((r["manager"],r["document_url"],r["content_hash"])==key for r in existing):return False
+def event_key(row):
+ return (row.get("manager"),row.get("document_url"),row.get("content_hash"))
+def append_event(row,existing_keys=None):
+ if existing_keys is None:existing_keys={event_key(r) for r in rows(EVENTS)}
+ key=event_key(row)
+ if key in existing_keys:return False
+ header=not EVENTS.exists() or EVENTS.stat().st_size==0
  with EVENTS.open("a",newline="",encoding="utf-8") as f:
   w=csv.DictWriter(f,fieldnames=HEADERS)
-  if not existing:w.writeheader()
+  if header:w.writeheader()
   w.writerow(row)
+ existing_keys.add(key)
  return True
+def discovery_query(name,now):
+ # Broaden discovery while keeping only one RSS request per house. News
+ # results are candidates, not attribution or publication-date evidence.
+ return ('"'+name+'" ("investment outlook" OR "market outlook" OR "asset allocation" OR '
+         '"investment views" OR "fixed income outlook" OR "equity outlook" OR '
+         '"'+str(now.year+1)+' outlook" OR "strategia di investimento" OR "prospettive di mercato") when:60d')
+
 def main():
  now=dt.datetime.now(dt.timezone.utc)
  mode=os.environ.get("RESEARCH_MODE","hourly")
  state=json.loads(STATE.read_text()) if STATE.exists() else {"hashes":{},"cursor":0,"search_cursor":0}
  names,sources=names_and_sources()
  cursor=int(state.get("cursor",0)); search_cursor=int(state.get("search_cursor",0))
- examined=changed=errors=partial_scans=successful_scans=0
+ examined=changed=source_errors=partial_scans=successful_scans=0
+ searches=successful_searches=search_errors=search_new_records=0
  issues=[]
+ existing_keys={event_key(r) for r in rows(EVENTS)}
  # Rotate to cover all known URLs over successive hours, without hammering a single domain.
  chosen=[sources[(cursor+i)%len(sources)] for i in range(min(MAX_FETCH,len(sources)))] if sources else []
  state["cursor"]=(cursor+len(chosen))%len(sources) if sources else 0
@@ -98,10 +111,10 @@ def main():
     title="PDF document" if "pdf" in ctype else ""
     if not title:
      parser=PageTitle();parser.feed(body.decode("utf-8","replace"));title=" ".join(parser.title).strip()[:240]
-    if append_event({"found_at_utc":now.isoformat(),"manager":name,"source_url":url,"document_url":final,"title":title,"source_type":"registered_source","status":("partial_scan_requires_ChatGPT_document_analysis" if partial else "requires_ChatGPT_document_analysis"),"content_hash":digest}):changed+=1
+    if append_event({"found_at_utc":now.isoformat(),"manager":name,"source_url":url,"document_url":final,"title":title,"source_type":"registered_source","status":("partial_scan_requires_ChatGPT_document_analysis" if partial else "requires_ChatGPT_document_analysis"),"content_hash":digest},existing_keys):changed+=1
    state["hashes"][key]=digest
   except Exception as e:
-   errors+=1
+   source_errors+=1
    code=getattr(e,"code",None)
    category=("throttled" if code==429 else "access_restricted" if code in (401,403) else "redirect_error" if code in (301,302,303,307,308) else "other_error")
    issues.append({"manager":name,"source_url":url,"category":category,"http_code":code,"message":str(e)[:180]})
@@ -112,23 +125,28 @@ def main():
   selected=[names[(search_cursor+i)%len(names)] for i in range(min(MAX_SEARCH,len(names)))]
   state["search_cursor"]=(search_cursor+len(selected))%len(names)
   for name in selected:
-   query=urllib.parse.quote(name+' ("investment outlook" OR "market outlook" OR "asset allocation")')
+   searches+=1
+   query=urllib.parse.quote(discovery_query(name,now))
    url="https://news.google.com/rss/search?q="+query+"&hl=en-US&gl=US&ceid=US:en"
    try:
     _,body,_,partial=request(url)
     if partial:raise ValueError("search RSS exceeds scan limit; no candidate inferred")
     root=ET.fromstring(body)
-    for item in root.findall("./channel/item")[:5]:
+    successful_searches+=1
+    for item in root.findall("./channel/item")[:10]:
      link=(item.findtext("link") or "").strip()
      title=(item.findtext("title") or "").strip()
      if not link.startswith("https://"):continue
      digest=hashlib.sha256((link+title).encode()).hexdigest()
-     if append_event({"found_at_utc":now.isoformat(),"manager":name,"source_url":url,"document_url":link,"title":title[:240],"source_type":"search_candidate","status":"unverified_attribution_and_view","content_hash":digest}):changed+=1
+     if append_event({"found_at_utc":now.isoformat(),"manager":name,"source_url":url,"document_url":link,"title":title[:240],"source_type":"search_candidate","status":"unverified_attribution_and_view","content_hash":digest},existing_keys):
+      changed+=1;search_new_records+=1
    except Exception as e:
-    errors+=1;print("DISCOVERY_ERROR",name,type(e).__name__,str(e)[:120])
+    search_errors+=1
+    issues.append({"manager":name,"source_url":url,"category":"search_error","http_code":getattr(e,"code",None),"message":str(e)[:180]})
+    print("DISCOVERY_ERROR",name,type(e).__name__,str(e)[:120])
    time.sleep(0.15)
  STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
- (OUT/"last_run.json").write_text(json.dumps({"utc":now.isoformat(),"mode":mode,"registered_managers":len(names),"registered_sources":len(sources),"sources_checked":examined,"sources_successfully_read":successful_scans,"sources_failed":errors,"source_catalog_coverage_percent":round(100*examined/len(sources),1) if sources else 0,"priority1_registered":sum(x[0]==1 for x in sources),"priority2_registered":sum(x[0]==2 for x in sources),"priority3_registered":sum(x[0]==3 for x in sources),"source_scan_policy":"rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading","new_records":changed,"partial_scans":partial_scans,"errors":errors,"error_categories":{category:sum(i["category"]==category for i in issues) for category in ("access_restricted","throttled","redirect_error","other_error")},"view_classifications_created":0},indent=2)+"\n",encoding="utf-8")
+ (OUT/"last_run.json").write_text(json.dumps({"utc":now.isoformat(),"mode":mode,"registered_managers":len(names),"registered_sources":len(sources),"sources_checked":examined,"sources_successfully_read":successful_scans,"sources_failed":source_errors,"source_catalog_coverage_percent":round(100*examined/len(sources),1) if sources else 0,"priority1_registered":sum(x[0]==1 for x in sources),"priority2_registered":sum(x[0]==2 for x in sources),"priority3_registered":sum(x[0]==3 for x in sources),"source_scan_policy":"rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading","new_records":changed,"partial_scans":partial_scans,"errors":source_errors+search_errors,"searches_attempted":searches,"searches_successfully_read":successful_searches,"searches_failed":search_errors,"search_new_records":search_new_records,"error_categories":{category:sum(i["category"]==category for i in issues) for category in ("access_restricted","throttled","redirect_error","other_error","search_error")},"view_classifications_created":0},indent=2)+"\n",encoding="utf-8")
  (OUT/"last_errors.json").write_text(json.dumps({"utc":now.isoformat(),"issues":issues},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
- print("RESULT",mode,"managers",len(names),"sources",len(sources),"checked",examined,"new",changed,"partial",partial_scans,"errors",errors)
+ print("RESULT",mode,"managers",len(names),"sources",len(sources),"checked",examined,"new",changed,"partial",partial_scans,"errors",source_errors+search_errors)
 if __name__=="__main__":main()
