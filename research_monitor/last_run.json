@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-28T13:30:40.540026+00:00",
+  "utc": "2026-12-28T18:58:20.885397+00:00",
   "mode": "hourly",
   "registered_managers": 30,
   "registered_sources": 30,
@@ -15,7 +15,7 @@
   "priority2_registered": 0,
   "priority3_registered": 0,
   "source_scan_policy": "One strategic source per house; alternate on failure; RSS daily only for gaps/stale sources",
-  "new_records": 21,
+  "new_records": 17,
   "partial_scans": 5,
   "errors": 6,
   "searches_attempted": 0,
