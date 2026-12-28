@@ -1,0 +1,205 @@
+{
+  "version": "5.1-lean",
+  "as_of": "2026-12-28",
+  "managers": {
+    "Allianz Global Investors": {
+      "primary": "https://www.allianzgi.com/en/insights/outlook-2027",
+      "fallback": [
+        "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+        "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead"
+      ]
+    },
+    "Amundi": {
+      "primary": "https://research-center.amundi.com/publications/global-investment-views",
+      "fallback": [
+        "https://research-center.amundi.com/article/global-investment-views-december-2026",
+        "https://research-center.amundi.com/publications/weekly-market-directions",
+        "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+        "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+        "https://www.amundi.de/institutional/topics/weekly-market-directions"
+      ]
+    },
+    "BNP Paribas Asset Management": {
+      "primary": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+      "fallback": [
+        "https://www.bnpparibas-am.com/en/portfolio-perspectives/multi-asset-investment-views-under-pressure/",
+        "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/"
+      ]
+    },
+    "BlackRock": {
+      "primary": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "fallback": [
+        "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary"
+      ]
+    },
+    "Capital Group": {
+      "primary": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+      "fallback": [
+        "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html"
+      ]
+    },
+    "DWS": {
+      "primary": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+      "fallback": [
+        "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/"
+      ]
+    },
+    "Eurizon": {
+      "primary": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+      "fallback": [
+        "https://www.eurizoncapital.com/it-IT/analisi-mercati"
+      ]
+    },
+    "Fidelity International": {
+      "primary": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "fallback": [
+        "https://investment-trusts.fidelity.co.uk/news-and-insights/european-trust/europe-in-2027-why-company-profits-could-matter-more/"
+      ]
+    },
+    "Fidelity Investments": {
+      "primary": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+      "fallback": [
+        "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook"
+      ]
+    },
+    "Franklin Templeton": {
+      "primary": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+      "fallback": [
+        "https://www.franklintempleton.com/institutional/articles/en/2026/12/2027-capital-market-expectations-seeking-diversification-in-the-ai-decade",
+        "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+        "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026"
+      ]
+    },
+    "Goldman Sachs Asset Management": {
+      "primary": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "fallback": [
+        "https://am.gs.com/en-int/advisors/insights/article/investment-outlook"
+      ]
+    },
+    "HSBC Asset Management": {
+      "primary": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+      "fallback": [
+        "https://no.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/investment-monthly-december-2026",
+        "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026"
+      ]
+    },
+    "Invesco": {
+      "primary": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "fallback": [
+        "https://www.invesco.com/corporate/en/news-and-insights/thought-leadership/2027-investment-outlook.html"
+      ]
+    },
+    "J.P. Morgan Asset Management": {
+      "primary": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "fallback": [
+        "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+        "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
+        "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
+      ]
+    },
+    "Janus Henderson Investors": {
+      "primary": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+      "fallback": [
+        "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
+        "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+        "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/"
+      ]
+    },
+    "M&G Investments": {
+      "primary": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+      "fallback": [
+        "https://www.mandg.com/adviser/about/expertise/lighthouse/2027-asset-class-outlook"
+      ]
+    },
+    "Morgan Stanley Investment Management": {
+      "primary": "https://www.morganstanley.com/Themes/outlooks",
+      "fallback": [
+        "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html"
+      ]
+    },
+    "Ninety One": {
+      "primary": "https://ninetyone.com/en/italy/insights/2026-investment-views",
+      "fallback": [
+        "https://ninetyone.com/en/insights/2026-investment-views"
+      ]
+    },
+    "Nomura Asset Management": {
+      "primary": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
+      "fallback": [
+        "https://www.nomura-am.co.jp/news/20261105111133010296.html"
+      ]
+    },
+    "PGIM": {
+      "primary": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "fallback": [
+        "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf"
+      ]
+    },
+    "PIMCO": {
+      "primary": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+      "fallback": [
+        "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+        "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+        "https://www.pimco.com/it/it/insights/rupture-and-resilience"
+      ]
+    },
+    "Pictet Asset Management": {
+      "primary": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+      "fallback": [
+        "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
+        "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre"
+      ]
+    },
+    "Robeco": {
+      "primary": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "fallback": [
+        "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+        "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift"
+      ]
+    },
+    "Schroders": {
+      "primary": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "fallback": [
+        "https://www.schroders.com/it-it/it/investitori-privati/outlook/"
+      ]
+    },
+    "State Street Investment Management": {
+      "primary": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "fallback": [
+        "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf"
+      ]
+    },
+    "T. Rowe Price": {
+      "primary": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+      "fallback": [
+        "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826"
+      ]
+    },
+    "UBS Asset Management": {
+      "primary": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+      "fallback": [
+        "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html"
+      ]
+    },
+    "Vanguard": {
+      "primary": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "fallback": [
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-releases-2027-economic-and-market-outlook-121526.html"
+      ]
+    },
+    "Vontobel Asset Management": {
+      "primary": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+      "fallback": [
+        "https://www.vontobel.com/en-ch/insights/special-cio-update-investment-outlook-2027/",
+        "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/"
+      ]
+    },
+    "Wellington Management": {
+      "primary": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+      "fallback": [
+        "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026"
+      ]
+    }
+  },
+  "policy": "One strategic source per house; alternate official sources on access failure or insufficient coverage, independent public RSS and attributed secondary material only when useful. URLs are discovery pointers, never evidence of dates or views."
+}

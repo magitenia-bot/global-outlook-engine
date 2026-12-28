@@ -41,6 +41,20 @@ def run(db_path, directory,today=None):
                 except (ValueError,TypeError,KeyError,AttributeError) as e:
                     errors.append({"document":stored_key,"ordinal":ordinal,"error":str(e)})
                     continue
+                lean=doc.get("schema")=="5.1-lean"
+                if lean:
+                    # Optional fields are not invented. Missing comparability
+                    # metadata means descriptive view, not consensus vote.
+                    horizon=v.get("horizon")
+                    mandate=v.get("mandate") or doc.get("mandate")
+                    kind=v.get("view_kind") or "qualitative"
+                    comparable=bool(isinstance(horizon,str) and horizon.strip() and horizon!="non specificato" and
+                       isinstance(mandate,str) and mandate.strip() and mandate!="non specificato" and
+                       kind in ("directional","relative") and (kind!="relative" or v.get("comparator")) and
+                       (kind!="directional" or not v.get("comparator")) and not v.get("context_only"))
+                    v=dict(v,horizon=horizon or "non specificato",view_kind=kind,comparable=comparable,
+                           semantic_review="distinct_verified",semantic_review_note="Lean: fonte e attribuzione verificate; orientamento esplicito.",
+                           macro=v.get("macro") or "",micro=v.get("micro") or "",source_type=doc["source_type"])
                 e = v.get("evidence_validation") or {}
                 explicit = (isinstance(e, dict) and e.get("verified") is True and e.get("explicit_stance") is True and all(isinstance(e.get(k), str) and e[k].strip() for k in ("source_url","locator","source_excerpt","review_note")) and e["source_url"].startswith("https://") and v.get("view_kind") in ("directional","relative") and (v.get("view_kind") != "relative" or bool(v.get("comparator"))) and (v.get("view_kind") != "directional" or not v.get("comparator")) and (v["stance"] != "neutral" or e.get("explicit_neutral") is True))
                 if explicit and not v.get("semantic_review") and not v.get("context_only"):
@@ -53,14 +67,14 @@ def run(db_path, directory,today=None):
                 if not isinstance(mandate, str) or not mandate.strip():
                     mandate = None
                 # Separate distinct documented claims from rechecks and aliases.
-                claim=(doc["manager"],doc["publication_date"],doc["team"],mandate,
+                claim=(doc["manager"],doc["publication_date"],doc.get("team") or "non specificato",mandate,
                        v["asset"],v["horizon"],v["stance"],v.get("view_kind"),v.get("comparator"))
                 if claim in view_keys:
                     continue
                 view_keys.add(claim)
-                views.append(dict(v,manager=doc["manager"],team=doc["team"],mandate=mandate,
+                views.append(dict(v,manager=doc["manager"],team=doc.get("team") or "non specificato",mandate=mandate,
                                   publication_date=doc["publication_date"],source_url=doc["source_url"],
-                                  document_title=doc["document_title"],document_hash=stored_key,
+                                  document_title=doc.get("document_title") or "Titolo non specificato",document_hash=stored_key,
                                   explicit_neutral=v.get("explicit_neutral") is True or (v.get("evidence_validation") or {}).get("explicit_neutral") is True))
         except (ValueError,TypeError,KeyError,OSError) as e:
             errors.append({"document":stored_key,"error":str(e)})

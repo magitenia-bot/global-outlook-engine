@@ -159,6 +159,10 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
     receipt_path=state/(run_id+".json")
     if receipt_path.exists(): return json.loads(receipt_path.read_text(encoding="utf-8"))
     sources=read_sources(root/"sources.csv",root/"v5/research_sources.json")
+    lean_path=root/"v5/lean_sources.json"
+    lean=json.loads(lean_path.read_text(encoding="utf-8"))["managers"] if lean_path.exists() else None
+    if lean is not None:
+        sources={m:list(dict.fromkeys([v["primary"],*v.get("fallback",[])])) for m,v in lean.items()}
     with sqlite3.connect(db_path) as db:
         roster={r[0] for r in db.execute("SELECT manager FROM roster")}
     if not roster<=set(sources): raise ValueError("Missing source registry coverage: "+str(sorted(roster-set(sources))))
@@ -166,12 +170,28 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
     for r in plan(db_path,30,now):
         if len(receipt["managers"])>=limit: break
         m=r["manager"]
-        available=[u for u in sources[m] if (m,u) not in blocked]
+        available=sources[m] if lean is not None else [u for u in sources[m] if (m,u) not in blocked]
         if not available: continue
         # Permit links only on the resolved host or an already registered host of this manager.
         hosts={urlsplit(u).hostname for u in sources[m]}
-        selected=source_order(m,available,last_attempts)[:2]
-        results=[check(u,fetcher,now,hosts,exposed_links.get((m,u),())) for u in selected]
+        if lean is None:
+            selected=source_order(m,available,last_attempts)[:2]
+            results=[check(u,fetcher,now,hosts,exposed_links.get((m,u),())) for u in selected]
+        else:
+            primary=available[0]
+            result=check(primary,fetcher,now,hosts,exposed_links.get((m,primary),()))
+            result["source_role"]="primary"
+            results=[result]
+            # A document can be useful without child links (PDF/article). For
+            # an index with no document-like candidates, try one alternate.
+            useful=any(CORE.search(unquote(urlsplit(u).path)) and
+                       urlsplit(u).path.rstrip("/").rsplit("/",1)[-1] not in NAVIGATION
+                       for u in result.get("candidate_urls",[]))
+            direct_doc=bool(re.search(r"outlook[-_/]20\d{2}|20\d{2}[-_/]|\.pdf(?:$|\?)|investment-view|positioning",primary,re.I))
+            if len(available)>1 and (result["status"]=="research_failed" or not useful and not direct_doc):
+                fallback=source_order(m,available[1:],last_attempts)[0]
+                alt=check(fallback,fetcher,now,hosts,exposed_links.get((m,fallback),()))
+                alt["source_role"]="fallback";results.append(alt)
         outcome="candidate_review_required" if any(x["status"]=="candidate_review_required" for x in results) else "research_failed"
         receipt["managers"].append({"manager":m,"checked_at":datetime.now(timezone.utc).isoformat(),"outcome":outcome,"sources":results})
     # Report actual past-24h catalog coverage, not just managers in this batch.
@@ -185,6 +205,8 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
     ok={key for key in recent if not latest[key][1]}
     receipt["coverage_24h"]={
         "registered_managers":len(roster),"registered_sources":len(catalog),
+        "primary_sources":len(roster) if lean is not None else None,
+        "mode":"lean" if lean is not None else "legacy",
         "attempted_sources":len(recent),"fetched_sources":len(ok),"failed_sources":len(recent-ok),
         "not_attempted_sources":len(catalog-recent),
         "managers_attempted":len({m for m,u in recent}),

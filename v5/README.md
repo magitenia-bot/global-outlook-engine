@@ -94,3 +94,18 @@ batch, review metrics, and audit IDs so the daily task need not reload the
 growing full queue. The full queue and immutable receipts are preserved.
 If main cannot be fetched, retain the previous combined projection and log
 the failure; never silently replace it with a narrower queue.
+
+## 5.1 Lean — 28/12/2026
+The approved 30-house roster retains one strategic primary each in lean_sources.json
+and alternatives on access/coverage failure. The existing schedules and publishing
+contract are unchanged. The operational batch schema 2 groups useful documents by
+manager; raw discovery receipts and historical queues remain durable, but there is
+no backlog-clearing prerequisite, review quota or requirement to review every URL.
+A configuration-only pointer is not a research receipt. A date hint is not a
+publication date. Reuse earlier checks and read new evidence cumulatively per house.
+Lean inbox schema 5.1-lean requires verified attribution, source type (official or
+reliable secondary), dated source, and verified explicit evidence/stance per view.
+Title, author, mandate, horizon and other metadata are optional; insufficient
+comparability remains descriptive, never an inferred neutral or combined vote.
+The 40-day window, legacy quarantine, matrix and official release gates are retained.
+Use GitHub for deterministic operations; no GRE.

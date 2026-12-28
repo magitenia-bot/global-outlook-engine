@@ -158,6 +158,18 @@ if __name__ == "__main__":
     p.add_argument("--batch-output",type=Path)
     args=p.parse_args()
     q=build(args.root,args.incremental_queue)
-    write_atomic(args.output,q)
-    if args.batch_output:write_atomic(args.batch_output,compact_batch(q))
-    print(json.dumps({k:q[k] for k in ("occurrences","unique_candidates","incremental_handoff")}))
+    lean_path=args.root/"v5/lean_sources.json"
+    if lean_path.exists() and args.batch_output:
+        from lean_plan import build as lean_build
+        config=json.loads(lean_path.read_text(encoding="utf-8"))["managers"]
+        batch=lean_build(args.root,q["candidates"],config)
+        batch["latest_source_coverage_24h"]=q["latest_source_coverage_24h"]
+        batch["incremental_handoff"]=q["incremental_handoff"]
+        # The historical full queue is preserved; receipts and main queue
+        # retain every discovery. Only the small operational dossier changes.
+        write_atomic(args.batch_output,batch)
+        print(json.dumps({k:batch[k] for k in ("mode","managers","documents_selected","discovery_candidates","triage_counts")}))
+    else:
+        write_atomic(args.output,q)
+        if args.batch_output:write_atomic(args.batch_output,compact_batch(q))
+        print(json.dumps({k:q[k] for k in ("occurrences","unique_candidates","incremental_handoff")}))

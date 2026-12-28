@@ -1,797 +1,859 @@
 {
-  "schema": 1,
-  "note": "Compact review input; full discovery queue retains all candidate IDs and source receipts.",
-  "unique_candidates": 1334,
-  "incremental_handoff": {
-    "added": 639,
-    "matched": 35,
-    "excluded": 294
+  "schema": 2,
+  "mode": "5.1-lean",
+  "generated_at": "2026-12-28T13:30:08.011719+00:00",
+  "managers": 30,
+  "managers_with_documents": 30,
+  "documents_selected": 35,
+  "discovery_candidates": 1140,
+  "triage_counts": {
+    "rumore": 9,
+    "non_strategico": 599,
+    "eligible": 242,
+    "indice": 61,
+    "secondaria_non_prioritaria": 178,
+    "gia_esaminato": 2,
+    "indizio_storico": 15,
+    "gia_in_inbox": 3,
+    "archivio": 31
   },
+  "dossiers": [
+    {
+      "manager": "Allianz Global Investors",
+      "strategic_source": "https://www.allianzgi.com/en/insights/outlook-2027",
+      "fallback_sources": [
+        "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026",
+        "https://origin-it.allianzgi.com/it-it/insights/the-week-ahead"
+      ],
+      "documents": [
+        {
+          "id": "933f22b5e32854d9d68f970bac193acc920a01fda4051d22e782ca6e33bcbfa1",
+          "url": "https://www.allianzgi.com/en/insights/outlook-2027",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        },
+        {
+          "id": "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
+          "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
+          "title": null,
+          "topic": "obbligazionario",
+          "score": 37,
+          "source_type": "official",
+          "discovery_fingerprint": "b166b85f4b13f12f8a8948f06d9f524b37a4d0cb2718f3175335cce02e18426c",
+          "first_seen": "2026-12-19T20:47:43.634417+00:00",
+          "last_seen": "2026-12-27T06:01:36.575008+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 7,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Amundi",
+      "strategic_source": "https://research-center.amundi.com/publications/global-investment-views",
+      "fallback_sources": [
+        "https://research-center.amundi.com/article/global-investment-views-december-2026",
+        "https://research-center.amundi.com/publications/weekly-market-directions",
+        "https://research-center.amundi.com/files/nuxeo/dl/7b5b55e0-81d7-4b9d-ac71-513f8f0ad431?inline=",
+        "https://www.amundi-ee.com/epargnant/l-hebdo-des-marches",
+        "https://www.amundi.de/institutional/topics/weekly-market-directions"
+      ],
+      "documents": [
+        {
+          "id": "38accd43c9ad14acb6d557f0c969e23d5de4f02254f0bc140466bc7c2441bfcd",
+          "url": "https://research-center.amundi.com/publications/global-investment-views",
+          "title": null,
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "6e7535bb6fecf9d6218e48f42a37cdae5a16cd8692da9ad3085ec9a41e2c5ee2",
+          "first_seen": "2026-12-19T22:35:43.503317+00:00",
+          "last_seen": "2026-12-19T23:29:26.375192+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 16,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "strategic_source": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+      "fallback_sources": [
+        "https://www.bnpparibas-am.com/en/portfolio-perspectives/multi-asset-investment-views-under-pressure/",
+        "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/outlook-mensile-divario-tecnologico-aumento-rendimenti-obbligazionari-rinascita-industriale-cina/"
+      ],
+      "documents": [
+        {
+          "id": "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
+          "url": "https://www.bnpparibas-am.com/it-it/portfolio-perspectives/etf-outlook-2027-crescita-resilienza-e-diversificazione/",
+          "title": null,
+          "topic": "strategia",
+          "score": 44,
+          "source_type": "official",
+          "discovery_fingerprint": "d13fb19553c8fcc689dcece0bc107e9145ea7553c752d76680ee39e377d82ba4",
+          "first_seen": "2026-12-19T22:37:43.480782+00:00",
+          "last_seen": "2026-12-27T14:24:49.604331+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 14,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "BlackRock",
+      "strategic_source": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "fallback_sources": [
+        "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary"
+      ],
+      "documents": [
+        {
+          "id": "206352d50f9a76d59bff99c24689510f5f1678f777790ebfd45a44921c13d3f8",
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "title": "Weekly market commentary | BlackRock Home",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "51857277f5de2485d765819e70a9554716bcbeee1893d9a98c43cb00d8c618ad",
+          "first_seen": "2026-12-19T20:47:34.263087+00:00",
+          "last_seen": "2026-12-27T06:01:34.987419+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        },
+        {
+          "id": "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
+          "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+          "title": null,
+          "topic": "macro_altro",
+          "score": 37,
+          "source_type": "official",
+          "discovery_fingerprint": "2b98ee43e5b39d72de3d4bdf2ffe99254af62770a15ac2f8730e74fa57bcc62f",
+          "first_seen": "2026-12-19T20:47:34.263087+00:00",
+          "last_seen": "2026-12-27T06:01:34.987419+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 10,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Capital Group",
+      "strategic_source": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+      "fallback_sources": [
+        "https://www.capitalgroup.com/intermediaries/it/it/insights/articles/2026-midyear-outlook.html"
+      ],
+      "documents": [
+        {
+          "id": "003a5d34b6b1a08bfab34e044ea94a096c2bd0c31a32ef26bba1d86abd84a500",
+          "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "title": "2026 capital market assumptions | Capital Group",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "c03496321bc25176519d63ee0500bdc5737e2e421d6da28d55650a567f26aacf",
+          "first_seen": "2026-12-19T13:47:49.426812+00:00",
+          "last_seen": "2026-12-27T22:01:29.580071+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 14,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "DWS",
+      "strategic_source": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+      "fallback_sources": [
+        "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/"
+      ],
+      "documents": [
+        {
+          "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
+          "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "title": "Market Outlook - November 2026 | DWS by Deutsche Asset Management",
+          "topic": "strategia",
+          "score": 76,
+          "source_type": "official",
+          "discovery_fingerprint": "d82bb1101b67fe2b9686a44f6f25597e6ac1bab0424d8d65174b95526b2da731",
+          "first_seen": "2026-12-22T17:26:32.416328+00:00",
+          "last_seen": "2026-12-28T05:58:08.104540+00:00",
+          "date_hint_only": true,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 6,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Eurizon",
+      "strategic_source": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+      "fallback_sources": [
+        "https://www.eurizoncapital.com/it-IT/analisi-mercati"
+      ],
+      "documents": [
+        {
+          "id": "5fb996759b7c0e083c639af7469c0d29eec273d8b7f5a3a6e808b866112cec0b",
+          "url": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 0,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Fidelity International",
+      "strategic_source": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "fallback_sources": [
+        "https://investment-trusts.fidelity.co.uk/news-and-insights/european-trust/europe-in-2027-why-company-profits-could-matter-more/"
+      ],
+      "documents": [
+        {
+          "id": "00bceb58e8348775c134f2395f04d959cfe37b5e6796572bde2853a1db6ccd49",
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 17,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Fidelity Investments",
+      "strategic_source": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+      "fallback_sources": [
+        "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook"
+      ],
+      "documents": [
+        {
+          "id": "e65d2cd5ccbd27c31c209382e5738786ac52438281a8fb6ee70473c4a7d4d695",
+          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "title": "Quarterly Market Update",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "5660f5dad0671f1d1c99fe6b8d137010370586915efb4a377552e39abb5b3f47",
+          "first_seen": "2026-12-19T13:47:49.744680+00:00",
+          "last_seen": "2026-12-27T22:01:30.009453+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 4,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Franklin Templeton",
+      "strategic_source": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+      "fallback_sources": [
+        "https://www.franklintempleton.com/institutional/articles/en/2026/12/2027-capital-market-expectations-seeking-diversification-in-the-ai-decade",
+        "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+        "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026"
+      ],
+      "documents": [
+        {
+          "id": "fcff44ab96cdf0c093d9ac2e3ee8d806d3c9ce5842b514a4df89e1ff7e8faced",
+          "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 4,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "strategic_source": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "fallback_sources": [
+        "https://am.gs.com/en-int/advisors/insights/article/investment-outlook"
+      ],
+      "documents": [
+        {
+          "id": "7e320860b87560ad8a4cc2d99d39683d479ba7a52408e4d15c8482d93ef03ed6",
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "title": null,
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "d778f5ed0250a82f67e778144ae9f4b975db42a34f361a10edd4784e944ac59a",
+          "first_seen": "2026-12-19T22:37:42.224174+00:00",
+          "last_seen": "2026-12-27T14:24:47.524607+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 4,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "strategic_source": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+      "fallback_sources": [
+        "https://no.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/investment-monthly-december-2026",
+        "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/investment-weekly-6-november-2026"
+      ],
+      "documents": [
+        {
+          "id": "fb38fb09f956e5d358f7efed70cbb9bc68c4f4625d0c9c16d95cfa4722089ccb",
+          "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        },
+        {
+          "id": "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
+          "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+          "title": null,
+          "topic": "azionario",
+          "score": 37,
+          "source_type": "official",
+          "discovery_fingerprint": "5cd53797075b96e40d5b131443f809024743c4be7ec2994cd61aebbcfb647e4a",
+          "first_seen": "2026-12-19T22:39:37.155979+00:00",
+          "last_seen": "2026-12-27T19:36:38.637775+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 2,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Invesco",
+      "strategic_source": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "fallback_sources": [
+        "https://www.invesco.com/corporate/en/news-and-insights/thought-leadership/2027-investment-outlook.html"
+      ],
+      "documents": [
+        {
+          "id": "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "title": "2026 Midyear investment outlook | Invesco US",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e",
+          "first_seen": "2026-12-19T20:47:45.064661+00:00",
+          "last_seen": "2026-12-27T07:00:22.344737+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 16,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "strategic_source": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "fallback_sources": [
+        "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+        "https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/market-updates/the-weekly-brief/",
+        "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/"
+      ],
+      "documents": [
+        {
+          "id": "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "title": "2027 Year-Ahead Investment Outlook\n        \n        \n         | J.P. Morgan Asset Management",
+          "topic": "strategia",
+          "score": 74,
+          "source_type": "official",
+          "discovery_fingerprint": "7c61fa8042429ed365fe04d77d634ba17fc0f11dce10433669129fb1037141e3",
+          "first_seen": "2026-12-19T22:39:35.755642+00:00",
+          "last_seen": "2026-12-27T14:24:50.290395+00:00",
+          "date_hint_only": true,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 5,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "strategic_source": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+      "fallback_sources": [
+        "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
+        "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+        "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/"
+      ],
+      "documents": [
+        {
+          "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
+          "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "title": null,
+          "topic": "strategia",
+          "score": 75,
+          "source_type": "official",
+          "discovery_fingerprint": "4306e1e9da5131e3ebe8ec3615b67e586d7fa24ff177e133b07b6fbd0f84a5ec",
+          "first_seen": "2026-12-22T17:26:35.546011+00:00",
+          "last_seen": "2026-12-28T05:58:10.657284+00:00",
+          "date_hint_only": true,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 2,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "M&G Investments",
+      "strategic_source": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+      "fallback_sources": [
+        "https://www.mandg.com/adviser/about/expertise/lighthouse/2027-asset-class-outlook"
+      ],
+      "documents": [
+        {
+          "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "title": null,
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "f2b4d20b0b261af07b2d7f221f00a7e21e90e0aff56b0e737c7ee391e0e89387",
+          "first_seen": "2026-12-19T13:47:50.152438+00:00",
+          "last_seen": "2026-12-27T22:01:30.572782+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 1,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "strategic_source": "https://www.morganstanley.com/Themes/outlooks",
+      "fallback_sources": [
+        "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html"
+      ],
+      "documents": [
+        {
+          "id": "cc041435375ae90c44c979481124042069cacc530de2cbdd8604ec3df7108b09",
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "title": null,
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "42e17f6bcd3a6467234a960a2039033b1513fb4fc2e4c5a5c14b9abe6c7770e4",
+          "first_seen": "2026-12-19T22:37:41.280684+00:00",
+          "last_seen": "2026-12-27T07:00:27.303957+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 15,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Ninety One",
+      "strategic_source": "https://ninetyone.com/en/italy/insights/2026-investment-views",
+      "fallback_sources": [
+        "https://ninetyone.com/en/insights/2026-investment-views"
+      ],
+      "documents": [
+        {
+          "id": "e494e9e14b7cbbd6f067c9999d11ed9c3503c75c13f170ab1d9839623d2a135a",
+          "url": "https://ninetyone.com/en/italy/insights/2026-investment-views",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 0,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "strategic_source": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
+      "fallback_sources": [
+        "https://www.nomura-am.co.jp/news/20261105111133010296.html"
+      ],
+      "documents": [
+        {
+          "id": "a2d07c1e91d153c4addd0f9efcd008f67fe859af4aad7b367d12ee1d3e465326",
+          "url": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 0,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "PGIM",
+      "strategic_source": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+      "fallback_sources": [
+        "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf"
+      ],
+      "documents": [
+        {
+          "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
+          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "title": "Year Ahead 2027 - 12-Month Global Outlook",
+          "topic": "strategia",
+          "score": 74,
+          "source_type": "official",
+          "discovery_fingerprint": "ad6ee5e62ba5584ebc5f7f470d72564491021f440cc42cc9ebd8bef25d7f6e2a",
+          "first_seen": "2026-12-19T16:05:28.412665+00:00",
+          "last_seen": "2026-12-27T23:41:20.221400+00:00",
+          "date_hint_only": true,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 14,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "PIMCO",
+      "strategic_source": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+      "fallback_sources": [
+        "https://www.pimco.com/us/en/documents/d99e5c2b2773067dcaef1b6632aa02db380ba8d0affef9ccbc09f3c56254a499755505d284df563dfb955d371f4782b7?app=dot",
+        "https://www.pimco.com/it/it/insights/charting-the-year-ahead-investment-ideas-for-2026",
+        "https://www.pimco.com/it/it/insights/rupture-and-resilience"
+      ],
+      "documents": [
+        {
+          "id": "8ad7730a37d1b3d428a37cdd717abac7e9f8bfd5205bce1532501e1eda770808",
+          "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 10,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "strategic_source": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+      "fallback_sources": [
+        "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
+        "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre"
+      ],
+      "documents": [
+        {
+          "id": "da47699ac2cdb7bb46ab611723b4ce27a8414cc30e5f284935d3ed761ccc8c7a",
+          "url": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 1,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Robeco",
+      "strategic_source": "https://www.robeco.com/en-int/themes/market-outlooks",
+      "fallback_sources": [
+        "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+        "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift"
+      ],
+      "documents": [
+        {
+          "id": "908114cf54883da356728516805d749c4ec7fd2ffb4243bca471edb398b45048",
+          "url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "title": "Market Outlooks | Robeco Global",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "89b133c828c5237a9e3f9f467dc1844bf871f88cc2ec8e10b29adf0f6caa70f9",
+          "first_seen": "2026-12-19T13:45:12.023521+00:00",
+          "last_seen": "2026-12-19T13:45:12.023521+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        },
+        {
+          "id": "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
+          "url": "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
+          "title": null,
+          "topic": "obbligazionario",
+          "score": 37,
+          "source_type": "official",
+          "discovery_fingerprint": "7fb2abef33a7b18aff0342f14cd6548b9605b9feeff0ca89955d47c09151696d",
+          "first_seen": "2026-12-19T22:56:18.355110+00:00",
+          "last_seen": "2026-12-27T19:36:41.915937+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        },
+        {
+          "id": "f13255a8bc49b1375e89852e424660fc4f6ee7846be718e64b6966db706eebf4",
+          "url": "https://www.robeco.com/en-int/insights/2026/11/us-stock-market-rotation-broadens-beyond-ai-after-democratic-sweep",
+          "title": null,
+          "topic": "azionario",
+          "score": 37,
+          "source_type": "official",
+          "discovery_fingerprint": "f760222170bb5900e915fb7b434d80b88ef6ab00a313bd9337202dafdcc78a51",
+          "first_seen": "2026-12-19T13:45:12.023521+00:00",
+          "last_seen": "2026-12-19T13:45:12.023521+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 13,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Schroders",
+      "strategic_source": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+      "fallback_sources": [
+        "https://www.schroders.com/it-it/it/investitori-privati/outlook/"
+      ],
+      "documents": [
+        {
+          "id": "9ca6c84c3287f23fdac8ad1414a9e956522435a1ec30c67fc3e416f50b43b59b",
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "title": null,
+          "topic": "strategia",
+          "score": 74,
+          "source_type": "official",
+          "discovery_fingerprint": "351324e181af8b11008d401acf9fc2391f82e2f8893a54ba77512d21a210c7a7",
+          "first_seen": "2026-12-19T13:45:13.422391+00:00",
+          "last_seen": "2026-12-27T19:36:40.235897+00:00",
+          "date_hint_only": true,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 13,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "State Street Investment Management",
+      "strategic_source": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "fallback_sources": [
+        "https://www.ssga.com/library-content/assets/pdf/global/global-market-outlook/2027/global-market-outlook-2027.pdf"
+      ],
+      "documents": [
+        {
+          "id": "16ba625d2a73c3cd762f8abb0bb86fe9feba063183377d64ad2b2b5dc8f05e24",
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 0,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "T. Rowe Price",
+      "strategic_source": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+      "fallback_sources": [
+        "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826"
+      ],
+      "documents": [
+        {
+          "id": "9db08dfbac54f7e35b3462a5f39c42f45855b42a91e4c22938e3c2054b4dfa10",
+          "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 29,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "UBS Asset Management",
+      "strategic_source": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+      "fallback_sources": [
+        "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html"
+      ],
+      "documents": [
+        {
+          "id": "2579611d7c304ab33961e83c8c81cac1e855e79e2afc70dd9c971bcf2968beba",
+          "url": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 3,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Vanguard",
+      "strategic_source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "fallback_sources": [
+        "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-releases-2027-economic-and-market-outlook-121526.html"
+      ],
+      "documents": [
+        {
+          "id": "cb87a119405c8e35e887755115a4c9a510425ff5f15c5adad9d5fb6262f35446",
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "title": "Vanguard Capital Markets Model® forecasts | Vanguard",
+          "topic": "strategia",
+          "score": 60,
+          "source_type": "official",
+          "discovery_fingerprint": "88a75685b89e5334d81a1e3184c77413bfdb2bc2e41c5893191a2f5fbf6d8041",
+          "first_seen": "2026-12-19T20:34:25.104783+00:00",
+          "last_seen": "2026-12-27T23:41:17.056491+00:00",
+          "date_hint_only": false,
+          "configured_primary": true
+        }
+      ],
+      "eligible_documents": 11,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Vontobel Asset Management",
+      "strategic_source": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+      "fallback_sources": [
+        "https://www.vontobel.com/en-ch/insights/special-cio-update-investment-outlook-2027/",
+        "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/"
+      ],
+      "documents": [
+        {
+          "id": "53548fe91134eb542ed10a8248b750725b12006ea103188da1ba42b4f1fa657a",
+          "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+          "title": null,
+          "topic": "strategia",
+          "score": 100,
+          "source_type": "official",
+          "configured_primary": true,
+          "configuration_only": true,
+          "date_hint_only": false,
+          "discovery_fingerprint": null,
+          "first_seen": null,
+          "last_seen": null
+        }
+      ],
+      "eligible_documents": 2,
+      "status": "documents_selected"
+    },
+    {
+      "manager": "Wellington Management",
+      "strategic_source": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+      "fallback_sources": [
+        "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026"
+      ],
+      "documents": [
+        {
+          "id": "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
+          "url": "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-mensile-sull-asset-allocation-novembre-2026",
+          "title": null,
+          "topic": "strategia",
+          "score": 45,
+          "source_type": "official",
+          "discovery_fingerprint": "31032c273262c5d45146dec872cd3cc90a237c02dee1d447ec4b4b53c24f7b29",
+          "first_seen": "2026-12-19T20:34:25.442294+00:00",
+          "last_seen": "2026-12-28T10:22:02.762659+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        }
+      ],
+      "eligible_documents": 9,
+      "status": "documents_selected"
+    }
+  ],
+  "ledger_errors": [],
+  "notes": "Operational selection only; historic candidates remain in raw receipts and main archive. No age inferred from URL, no obligation to empty backlog, no global review quota. Review all useful new views in each selected source; verify 40-day window and attribution before ingestion.",
   "latest_source_coverage_24h": {
     "registered_managers": 30,
     "registered_sources": 53,
-    "attempted_sources": 45,
-    "fetched_sources": 40,
-    "failed_sources": 5,
-    "not_attempted_sources": 8,
-    "managers_attempted": 29,
-    "managers_with_fetched_source": 26,
-    "candidate_links_omitted_this_run": 6,
-    "as_yet_unseen_links_omitted_this_run": 6,
+    "attempted_sources": 34,
+    "fetched_sources": 30,
+    "failed_sources": 4,
+    "not_attempted_sources": 19,
+    "managers_attempted": 24,
+    "managers_with_fetched_source": 21,
+    "candidate_links_omitted_this_run": 95,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52300465697-1",
-    "checked_at": "2026-12-28T13:04:31.598958+00:00"
+    "receipt_id": "52299168820-1",
+    "checked_at": "2026-12-28T12:54:26.842837+00:00"
   },
-  "review_plan": {
-    "schema": 1,
-    "generated_at": "2026-12-28T13:04:32.007566+00:00",
-    "counts": {
-      "navigation": 48,
-      "normal_document": 24,
-      "normal_other": 1012,
-      "old_url_hint": 24,
-      "priority": 223,
-      "retry_cooldown": 2,
-      "reviewed_current": 1
-    },
-    "coverage_known": true,
-    "suggested_batch_ids": [
-      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
-      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
-      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
-      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
-      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
-      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
-      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
-      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
-      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
-      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
-      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
-      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
-      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296"
-    ],
-    "fresh_priority_fast_lane_ids": [
-      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
-      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
-      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
-      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
-      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3"
-    ],
-    "priority_overdue_48h_ids": [
-      "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
-      "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
-      "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
-      "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
-      "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
-      "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
-      "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
-      "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
-      "51d8f0b7e6620632c31bd2a1c9b61a3bb421eed612056219712bd7765b0b280a",
-      "1fcfd596ea1a1cb8bd7d3d9857da32a7d24b2f2b8857ed3c6eed63355e50cb42",
-      "7c1d78b634c5f57682afb9aa39f2859630e3a54e67d0525939a9aa67f2478549",
-      "d68ec5e82f9c1831400bd1f1e0344bf03c491b35a6ee7199b62a4da243464476",
-      "3476dd4d535e2006d2e389d5fcff3527a366cc6589f46541cc2292d67d8ef555",
-      "d99afcbc679c5d72a1ebab7a2c584a998230fe224ed21215358b156a46a2d9f1",
-      "c68a5b1865abe0c6bc7beba420f0c183ec72828e840d25bdd1890a241906a34a",
-      "9b5f961f1a1cc9cd260d22a07de22c77093a432a7dd6c9a5d4097834ab0da469",
-      "8abb0cf87fe61fbede86abaf09e5afc1676cd5530074f2659c0f3b8ae6a9d1b4",
-      "84876778a3426555971c93945a1f23747eeadb71382e985f0a61753640ba8cf9",
-      "c78a66af39dd02f844143e2286c4cf0e9a8f7ddd3527093d7a71878d3ca9bcb4",
-      "90ca4dd3778ca83e33ad5f47a3d0c85649f13ef205131380a19f4c35ed9e4c88",
-      "8632ee3ded67c01626e276546d9a78148ed620d38531d2d587533d5bcf2e38ac",
-      "df295dfc6f00bc1d637364f8bb11d2ff877ac31cf36a2bf3dda2293328b30918",
-      "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
-      "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
-      "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
-      "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
-      "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
-      "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
-      "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
-      "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
-      "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
-      "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
-      "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
-      "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
-      "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
-      "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
-      "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
-      "e501e5b7cad71b1fa99327362a0033cecd254f19369c89e6a25b56d538d0328d",
-      "5940bad00d69e27c3a550c6cc6684b0736b5ccbb15ab0772aa8d4e10c6f18928",
-      "cfeb428bd72ed7437562f51d8a4e3cd291d7b630fb4d9a95a1e4625a8fc68088",
-      "a1de5107510ed02d531c049519a751c3eb7edbe4bc4a05f6ec90d3aa24a68182",
-      "d604471a57bffb163331dca0c953ea6f61c9b2f27d5b6aa3f16de30ccd84891e",
-      "70f474fac2cb92d18764fef7e81529e2cb13a0bfc63a02df141803e0b1f1ea74",
-      "6878cd41fad7d5270a9a8ae41974f1cc503b3defaf57fb636a3f4a0b0b915f44",
-      "00b170b136f9ef880bba01eb85387725e26eb20b933f78c50c63f8edbf5bdfed",
-      "459d0b42f24250d3682417e7f746123fb4011f478e5617f73f20135f2e75c72a",
-      "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
-      "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
-      "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
-      "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
-      "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
-      "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
-      "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
-      "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
-      "a1aa5ab605ccac6d545083c955e5365fe05abdda4b2af37da509360cb195d42a",
-      "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
-      "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
-      "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
-      "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
-      "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
-      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
-      "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
-      "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
-      "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
-      "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
-      "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
-      "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
-      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "fbde5c2a7a3ea3941d3eee834fe92e00baed174beeed8a0b18e54504f8c67429",
-      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "9296aaaec57866de947c0f671dcfcd2ef383ef97f5a3062d88ca5b3da7d4bc29",
-      "fd34af0053fec79e79fca10b262a6669596c95ba0a12b024b69a3ff034b0c8c7",
-      "12de4e96b5843ab33f80b8890c30defd839d89c3751e190cbe14bb1e0e4ace05",
-      "c9a911481a11d2656da3eac43a8e61722bc621631af9034e4e1c3a50b13c450b",
-      "076cc60647155a9387b8ad1557ec21dbd08ed000f3dece3e9b9c4bcdc597ebbe",
-      "c0d0b33bac130fcf53b6eec8d41419f946d435e7d82080f951fd856634a15990",
-      "47416aeddd30be3eb884ff1f031660ea72b1eba4b4a0d013fa23e62ef7f065b3",
-      "44c22e9a76451fba0849d4a185dcb33cde78340c0ff3dfd105efa4bdad8e9159",
-      "7999d448d9de95ab001cccdca1077bec2519faf0c9d3fc092b83c17384647418",
-      "d00050777cfb832617ed8286ecfd31458fde2d8849cb4b5107eb2ed25559d78b",
-      "86283cd95f349e6114da04a320d701cb7435262cc43bc1b1e41f688378f367aa",
-      "95b8443267f68b1f43beb0a9413cd77fa582ad65df56b93f9ac6db7b98d7312a",
-      "e36b4bc8e3e3a1693551a0e630b5e6016af436be68807afe9e35eb834573e189",
-      "a918a340ce03a8e9c08410d238075ba7dd109b57c4bd3553a8d7caa4514a6344",
-      "f0286f46a91773cc191c63c154efab8c7078c7febc77078e9aa301aab44e984f",
-      "86b5a776cbc7da64a3dc48d6aa447c50852aeb399bd003dcd8351f485c1ca397",
-      "f14de219437b4824e708453fa548d1672b515bbe3ff8ed478811f1327d4f03df",
-      "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
-      "378052d6589d8e04ce6c8de7010f0fb0f9d33ce0febc84ac2c469ebb9c508d64",
-      "390bfd966d3430c80010965c01d8bdd8653d09bfbe262e2c0a379704899bb900",
-      "b9ec1ea367fdda633dda7a7c237db6b5be80b79fce9382dc4f03136b3b8fde60",
-      "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
-      "83ed1ba8adc86226941098682cd36e223ee5b4dd648ce4fdb44c7b98e8607d9e",
-      "7b212ebce0bb4e81a2ef5885603a44e853bdbd8948dfaa15faad8af57047f58e",
-      "6eb921b7f53e25017313c66f9b614d7be7c40210b0bbfdd421a9e009608f7ae8",
-      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "987bfcdeac9b8e1624a72d33d0e6ea0b30ebbd2be57803074aee22be713ca39c",
-      "7aad8bc643f739147b09eaf93cd80627c8b2f6b5f4ab6a7076daa82fe257590b",
-      "c4261a206fdb6411849c66f1126d870e28729207c1f2d7ee22dfe1bae4869c6f",
-      "3ee4b7bc049df1b813ffd7d1c392294e8c40312e7c59384ef654719ab9c5d7b6",
-      "27ad048d8536c2589d50d0d39b7720c912c98a82026d7f095819124714dae85f",
-      "0e9495ac9290f42791b83ae7049ace0faf73e6587493886bb4e6da0fb19807b5",
-      "76139178d1d8d27d2832ee8005805ffe57e694d179aa124c8072d0a7e12ce868",
-      "ff067777a5bf5a931510fab828e1e321aeb6c9b31a3e4dea32edf611ffba5389",
-      "719a7127022b1c1f65557aa6b048d00521adaf12ba68a71d5fc3f93f2fb06975",
-      "d713f70605810d1ab8bf32637fe7687ae3c57b36c05ae5bb4fccaa22fb4d76d9",
-      "0bed91ce5b38c0bf41e867a65f0af184b35a00f507c5f353b1db55f249775e22",
-      "cbdfeae52f228d033debf8f6bccbc18e3dd4f590928f6946789b631574fbd958",
-      "2288d9af568c87ff9673c9730310cb95d507b418277449a7dc8de44a10c4b7b4",
-      "460744383dc0dca423a2481fe4b8aa4edfe55b283b528cbdedd7d705fad220b5",
-      "ea5a3c9b9710fc9946631987ed2c7955c1947a611abd348761ac01595665c939",
-      "bd212f03d27c111b04592f95c319dbfeaac18c91cef46a9bd43429afd8054545",
-      "38accd43c9ad14acb6d557f0c969e23d5de4f02254f0bc140466bc7c2441bfcd",
-      "880819ecc2db69436c42dd83036e5359ae098b9c923b908614cbf9fc23e9161c",
-      "e84389ebb0fd6aab20bbf84421bfd840e552c02e018fe843455961b0d2172cca",
-      "3ef656b969aaa2014910ea9c0efb8186915bbdd06103f019b426845d3db435c5",
-      "2e69c1842113df47890a912c1d3c062b8bd26fec2352ee3d7fb4e2884b17921a",
-      "c7e40977460042912903013c487fc4fb5399d1aa90ed3b45aea7f950ea838c2d",
-      "f9d72c1bf4edcd3b6262fa3789d1d5eb370f1fb637aa33b9b40a36397e567a86",
-      "acbd31497eb765d29dd1cd5ac8d3713bb4045534f8e6cda40b857355c94e62b3",
-      "fc837c006b933c2c0071de21cf596e81b90b0dfdb1fc4ae03a3142b967df1088",
-      "e3f112e94f88bc9beb42ff62931363fac1ed3b4cc9dcf8f9dfe8d393488b8fa8",
-      "c63edc8f6fd12aef48bbf1dd1f7e1ef7267e40844366c8faf5d37de6262b0152",
-      "d65ecb65756cc47b2801a42e1e289b89d4e30e47e04304e3253d7a4bcabb4bb4",
-      "919a03a8a781b8ae7a2f1e01b917c0c597913008aeb26abe4f30526cae31b6c5",
-      "5aae477232fd75069fefb6910926f4848b24602eb82ec5df8062e190c0c104c6",
-      "776ddc8335c5dec5a2c3cc52b3af8f0e004726addc61b5438b5f19415f0a59c4",
-      "7c3ea42ec8e8163550175d7e128e31518d66b734952c03169f9b829e989b540b",
-      "a4ac22a0df97934478f52d9f708ed17297c00aa50858cd924a06526675249d0c",
-      "42ae5b8f95e6fd939c218fd52e2d14de0d04339c3976daceb327a47e03ebad00",
-      "41a50941af0831448f441816d7487ccef969a9eb38969a6817297ba5df397769",
-      "ae01551d623d60aaf42a0744cac0e7cc88471d17204e7ecbf0bb64b669fbac5e",
-      "49ce0a3976dc90e0be41f04a1bee16baea068130fe9766dbb85acd73f4543d85",
-      "52e316755f2a590eae2c3a13943ab4e9d04562f13ec8cb6cfaddde10cb2e4992",
-      "ecee6951f94960db64b13bbf567c82b155f5706808cce359021d7cfba37a8bda",
-      "b21b8a7da5d40fe4dc11d87c69c56f462ca3048efa5f532d152ac61ac65b40a2",
-      "03c7b202a06d53a75cdb4ac988aaf406b7384439f1b26f2dc5560ba997e24796",
-      "c1ea44bc24f5978d16fa78c202eae78778044f443c58f300fbc358c8c84f79e1",
-      "46dc8d36d9cb28c6676934f2f6871d3e5e345ab59c5d8fca0b97d39445c094ec",
-      "fcd1bcc3443eeebf273875697eaabc816d4ceedf332255fd214d862d78b028e2",
-      "445663e019e7ad18ba6e74305ad9d7535a2dff2ecd4099edd13c31af1a97e39d",
-      "e55ada836c0c0235f52559a4b2970f5263e991b091ce799fa999b34fab55a0c9",
-      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
-      "d50ba9f8d416f7efef34a9967c781b9eb2b4a49f9d8a458a34da58fb4ccd214a",
-      "290822e89e6848b727092f8ae091e0a8001cca502ff512a4d6a345007808f539",
-      "d3349d833b0430184b095b9edec6d7d27fe36adbba01f7b00beef11ee20a8e49",
-      "f438b2a3ad5c4625a7f87f0a2f51b25153b3d5c34aaa05c50f8431e7099568dd",
-      "a495428054a675d51fbd4c910c8637da485321135761415d9ad902059d32918b",
-      "454f56e6296d26ac391c932f4548f5129a1c8172a79d561f130e7a25e0b0d685",
-      "06e000e95c425039722b07d91663265d2c18867630e0ec12eec67edc795f4f41",
-      "cb34799cf92b7b719fb36c081ef06b3f0a18f01a2e79ad1d7f38bcec122f94cc",
-      "80a6b48506868e85cff681069c9029c5fd7c3b335c751bf4aa8f467bc4a29b01",
-      "75e16e48f014a3497971956071c6791e4c4de95b51f51a41d0c7d2ed39aa79e0",
-      "0444b223f91b201a5b3df05fd2d6521b7d585febaea29f53a6bb229e24d119ee",
-      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
-      "6c3d9fd5dc03773d906a8fe18df4ec837ef3b8cbec99b09fd235128133e0df83",
-      "5eddc9b9ca1072ce74d259127172f8b6e8d168ce391a32f8be5a7b54055666e3",
-      "fddcc510fefe9c60ae7d25e7814d3def03423cce3d6f78e9e7d983fa775b4be5",
-      "44ebc7a387c8c236ec863472666020bf1dbebf6ca65f28f8dfa36d6334007460",
-      "562fc915541b1e6f74fa8f052ca65958f51f8e72639f332f66d80ff29f3b0c7a",
-      "bccc94fe97414169bec0ba5037e7744bcbe706aef2e3c548bb7fff065844d543",
-      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
-      "9c86cc752acf14e89abf6a400d25e66f84675f3b5cc480635403cf1dcdb925c2",
-      "d688b0793b8af336cd2164816220e2afc03534e9abb51822da876aa346fc9c01",
-      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
-      "e88aa8ce462b469c7e563bd5f68feaf19f1d8345778c6a833848f182bfb7f5d4",
-      "cb77aec034e3a32916226d5391f779dc532b53ad51c94ce164765ea0ee31a639",
-      "8a12c728101553adb2ac2a2702621ec9f3641611506568eccb0664fe0623ffcd",
-      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
-      "f7cad78d278ae86a1f877aa51d642a9e4c498bce2aee138b80b760c7cec48f4d",
-      "7ce4a71ace855ab2f8eee1089f7051286705d466e6c2990b6f358e3bf24070b6",
-      "6026eb24758a6239c8763d4b6c89ba5dfed99858d6b44574e66624c0b31592b3",
-      "94f3bff95a26784974fc85ca11df7ca8164e6878ee98b169e6347105b5f0e1b1",
-      "086c484ddfbb4fcee8cb03ba564bc17e31def60b15533f8814d17acb8f22b5a3",
-      "7de7f0d404fdeb4d5debd801742f1546343e63c34f923e19835d213aa9d0af6a",
-      "5a47ff18fb0cb4ba56e38601388024b333b7d61a673dc75f9c00d679bcb95c9a",
-      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b"
-    ],
-    "priority_overdue_48h_count": 177,
-    "oldest_priority_hours": 1000.4,
-    "ledger_errors": [],
-    "eligible_already_in_inbox": 4,
-    "priority_daily_target": 15,
-    "minimum_priority_batches_at_target": 15,
-    "note": "URL hints only; no candidate deleted, no publication date or investment stance inferred. Reviewed/cooldown rows are retained; changed fingerprints reopen.",
-    "priority_count": 223,
-    "normal_count": 1036,
-    "selected_priority_ids": [
-      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
-      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
-      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
-      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
-      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
-      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
-      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
-      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
-      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
-      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
-      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79"
-    ],
-    "selected_normal_ids": [
-      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
-      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296"
-    ],
-    "candidate_status": {
-      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.0,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 826.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 778.1,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 215.3,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 213.0,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 206.4,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 1000.4,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 850.1,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 850.1,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 608.5,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 139.6,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b": {
-        "status": "normal_other",
-        "url_hint": "normal_other",
-        "age_hours": 1066.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296": {
-        "status": "normal_other",
-        "url_hint": "normal_other",
-        "age_hours": 1042.2,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      }
-    }
-  },
-  "candidates": [
-    {
-      "id": "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/investment-strategies/multi-asset-solutions/",
-      "first_seen": "2026-12-28T13:04:22.057607+00:00",
-      "last_seen": "2026-12-28T13:04:22.057607+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "52300465697-1",
-          "checked_at": "2026-12-28T13:04:22.057607+00:00",
-          "source_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "d7d113d9c82d698c7c0d7bb87fb123774ed101b124acd353d70f9942fb1e288d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "9dbb36ed95d1bb9adb0405046cbb2fd867d69723a8d6889a5248776160ceb79c",
-      "review_priority": 0
-    },
-    {
-      "id": "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/markets/what-role-do-bonds-play-now",
-      "first_seen": "2026-12-28T12:54:26.842837+00:00",
-      "last_seen": "2026-12-28T12:54:26.842837+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "52299168820-1",
-          "checked_at": "2026-12-28T12:54:26.842837+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "49d93f88ed9cff9c2fe5b5c56de380b7d319dba7ca79a9423f5e338dda7ac2b8",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "66e724fcee0fb2528e9cd0f160f4b3821afb85b2d8dc8d32f42b5fefc69e53c3",
-      "review_priority": 1
-    },
-    {
-      "id": "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "manager": "Fidelity International",
-      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-people-suddenly-talking-about-private-credit",
-      "first_seen": "2026-12-28T12:54:26.842837+00:00",
-      "last_seen": "2026-12-28T12:54:26.842837+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "52299168820-1",
-          "checked_at": "2026-12-28T12:54:26.842837+00:00",
-          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
-          "source_sha256": "49d93f88ed9cff9c2fe5b5c56de380b7d319dba7ca79a9423f5e338dda7ac2b8",
-          "truncated": true,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "66e724fcee0fb2528e9cd0f160f4b3821afb85b2d8dc8d32f42b5fefc69e53c3",
-      "review_priority": 1
-    },
-    {
-      "id": "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
-      "manager": "PIMCO",
-      "url": "https://www.pimco.com/it/it/resources/video-library/media/energy-shocks-rising-yields-and-the-case-for-bonds",
-      "first_seen": "2026-12-28T12:54:26.045354+00:00",
-      "last_seen": "2026-12-28T12:54:26.045354+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "52299168820-1",
-          "checked_at": "2026-12-28T12:54:26.045354+00:00",
-          "source_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-          "source_sha256": "ae6c6c5e6e375d948b24947e192d06d9440a2bf2fa6ba1f5b4ee659a191b418a",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "7b23a0a38b66ca5ce8c14eea97f9729cd55116a41fd98e12d44e9014654e74af",
-      "review_priority": 0
-    },
-    {
-      "id": "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
-      "manager": "PIMCO",
-      "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-      "first_seen": "2026-12-28T12:54:26.045354+00:00",
-      "last_seen": "2026-12-28T12:54:26.045354+00:00",
-      "occurrences": 1,
-      "sources": [
-        {
-          "receipt": "52299168820-1",
-          "checked_at": "2026-12-28T12:54:26.045354+00:00",
-          "source_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
-          "source_sha256": "ae6c6c5e6e375d948b24947e192d06d9440a2bf2fa6ba1f5b4ee659a191b418a",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "incremental_hint": {
-        "id": "GO-20261116-154",
-        "title": "Outlook 2026 - Punto di rottura e resilienza: prospettive economiche globali, geopolitica e strategie di investimento obbligazionarie | PIMCO",
-        "priority": "P1",
-        "source_type": "registered_source"
-      },
-      "discovery_fingerprint": "8669ba87d8d04f640847881fccf69eb1981c7d1a87764edcc334c7a63846a365",
-      "review_priority": 1
-    },
-    {
-      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
-      "manager": "Vontobel Asset Management",
-      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
-      "first_seen": "2026-12-22T17:26:36.467659+00:00",
-      "last_seen": "2026-12-28T05:58:11.849514+00:00",
-      "occurrences": 4,
-      "sources": [
-        {
-          "receipt": "52235585673-1",
-          "checked_at": "2026-12-28T05:58:11.849514+00:00",
-          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
-          "source_sha256": "4feb3689ab19138c09ce55c7502d870b6e899ede3712c3e2ab0c4063555bdfae",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "0bcb2fceaf62a1661e8e2476f1d462e444b8cd56d6af7463ceca49f6a206af04",
-      "review_priority": 2
-    },
-    {
-      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
-      "manager": "PGIM",
-      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-      "first_seen": "2026-12-19T16:05:28.412665+00:00",
-      "last_seen": "2026-12-27T23:41:20.221400+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "52189601248-1",
-          "checked_at": "2026-12-27T23:41:20.221400+00:00",
-          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
-          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
-          "truncated": true,
-          "direct": true
-        }
-      ],
-      "incremental_hint": {
-        "id": "GO-20261123-105",
-        "title": "PDF document",
-        "priority": "P1",
-        "source_type": "registered_source"
-      },
-      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af",
-      "review_priority": 2
-    },
-    {
-      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-      "manager": "M&G Investments",
-      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "first_seen": "2026-12-19T13:47:50.152438+00:00",
-      "last_seen": "2026-12-27T22:01:30.572782+00:00",
-      "occurrences": 7,
-      "sources": [
-        {
-          "receipt": "52177981483-1",
-          "checked_at": "2026-12-27T22:01:30.572782+00:00",
-          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "source_sha256": "25aa67a17a644d28a6a94739736cd6a5d8165ba301043d6dafda4202135b941b",
-          "truncated": false,
-          "direct": true
-        }
-      ],
-      "discovery_fingerprint": "f2b4d20b0b261af07b2d7f221f00a7e21e90e0aff56b0e737c7ee391e0e89387",
-      "review_priority": 1
-    },
-    {
-      "id": "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
-      "first_seen": "2026-12-19T22:39:35.755642+00:00",
-      "last_seen": "2026-12-27T14:24:50.290395+00:00",
-      "occurrences": 6,
-      "sources": [
-        {
-          "receipt": "52122368838-1",
-          "checked_at": "2026-12-27T14:24:50.290395+00:00",
-          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
-          "source_sha256": "a025d061e64a5bc17a8d3609d985e42af1a11478b34185f04668e5bd4c09031d",
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b1220642e74e491e0aed8a045fa187f560a13a724a168ecab819779f3b19aed8",
-      "review_priority": 1
-    },
-    {
-      "id": "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
-      "manager": "Robeco",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWThBVGR5amJCVzZkM0MzbkFUa0gwYS1wZGI5V2lyem1ZTHVnMElYQ2trSGlzQTctSVdMQ19fbVdHRV9ROWNZQXo4LUFfQkpUWmJmOWlGQ1Z3Q25KdDNHeG1NV1dfbEVQQ09GVWJkbXVuNmE4TElSRXZIZXprdjhXRA?oc=5",
-      "first_seen": "2026-12-03T04:31:45.647152+00:00",
-      "last_seen": "2026-12-03T04:31:45.647152+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261203-009",
-        "title": "Canara Robeco Multi Asset Allocation Fund Review: Plans, NAV, Returns and Portfolio Analysis 2026 - Univest",
-        "priority": "P1",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261203-009",
-          "checked_at": "2026-12-03T04:31:45.647152+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWThBVGR5amJCVzZkM0MzbkFUa0gwYS1wZGI5V2lyem1ZTHVnMElYQ2trSGlzQTctSVdMQ19fbVdHRV9ROWNZQXo4LUFfQkpUWmJmOWlGQ1Z3Q25KdDNHeG1NV1dfbEVQQ09GVWJkbXVuNmE4TElSRXZIZXprdjhXRA?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "7940321c3a76cff8d09ed351f4c3fad79cadb7a235ee5c5354f81ff71e407176",
-      "review_priority": 0
-    },
-    {
-      "id": "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
-      "manager": "Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "first_seen": "2026-11-26T02:56:22.696978+00:00",
-      "last_seen": "2026-11-26T02:56:22.696978+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261126-019",
-        "title": "2027 economic and market outlook - Fidelity Investments",
-        "priority": "P1",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261126-019",
-          "checked_at": "2026-11-26T02:56:22.696978+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "b865f7a29983f13bed5cd4db91788cb830d70c531f410529ffbe3cef8a8f8640",
-      "review_priority": 0
-    },
-    {
-      "id": "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
-      "manager": "Schroders",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVURNVFhPOXBQbkF5UWVfdkxmOXBJUjFONFZ1TUhHTzJ0UU5DMnJnd0w5VlhqYkVxTzZYUlByN0E5LXRxRlRCTlRWN3pxYV9sMGE2djRyeFh0eUkyaGdjalNidzFUOVN0azhKU3d6bTNwYkVpNW40b1pkaVlVUkpXWWFzMG5LSDY4SHZfQ09SRDRyeTBfbG0xWElUencyd002SW9rMm1od2NoMlgxZDZKOXMxTlFQeTRqN0JrOWgwQkhIWWNESU5TTmZmLTFKdFUyWVdGbXBEYw?oc=5",
-      "first_seen": "2026-11-24T02:54:38.743455+00:00",
-      "last_seen": "2026-11-24T02:54:38.743455+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261124-023",
-        "title": "Schroders Private Markets Investment Outlook Q3 2026: Resilient Despite Geopolitical Uncertainty - BusinessToday Malaysia",
-        "priority": "P1",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261124-023",
-          "checked_at": "2026-11-24T02:54:38.743455+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVURNVFhPOXBQbkF5UWVfdkxmOXBJUjFONFZ1TUhHTzJ0UU5DMnJnd0w5VlhqYkVxTzZYUlByN0E5LXRxRlRCTlRWN3pxYV9sMGE2djRyeFh0eUkyaGdjalNidzFUOVN0azhKU3d6bTNwYkVpNW40b1pkaVlVUkpXWWFzMG5LSDY4SHZfQ09SRDRyeTBfbG0xWElUencyd002SW9rMm1od2NoMlgxZDZKOXMxTlFQeTRqN0JrOWgwQkhIWWNESU5TTmZmLTFKdFUyWVdGbXBEYw?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "09a2165197d609c2d491c16717e2b991281e29a706fad95de400c0758a426428",
-      "review_priority": 0
-    },
-    {
-      "id": "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
-      "manager": "Vanguard",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkZzTmtQUlNJN1BqcTBUOWFNenBLYzMxRjBscU9ENmNsR2ZtU1hiUFRDZDE2ZUQ3a1NHaGhMaER0MEo4TkNpR29yVzdTdmJhejF4LTh5dzJFX1J3ZXdzTkJSRTFnUnZjSmlpSS0tMEY5LV80T1dVN0pDLUozazFBMW96RmhUaE9aNEtVZF9FUXhkQm9hR3FiVXZiY3NxQVREOTNzaGxkcG0xaGZiMm1ndGZtQWM2V2N4UUlWRXVGeHFGdw?oc=5",
-      "first_seen": "2026-11-23T02:57:21.411949+00:00",
-      "last_seen": "2026-11-23T02:57:21.411949+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261123-057",
-        "title": "2026 outlook: Economic upside, stock market downside - Vanguard Research",
-        "priority": "P1",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261123-057",
-          "checked_at": "2026-11-23T02:57:21.411949+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkZzTmtQUlNJN1BqcTBUOWFNenBLYzMxRjBscU9ENmNsR2ZtU1hiUFRDZDE2ZUQ3a1NHaGhMaER0MEo4TkNpR29yVzdTdmJhejF4LTh5dzJFX1J3ZXdzTkJSRTFnUnZjSmlpSS0tMEY5LV80T1dVN0pDLUozazFBMW96RmhUaE9aNEtVZF9FUXhkQm9hR3FiVXZiY3NxQVREOTNzaGxkcG0xaGZiMm1ndGZtQWM2V2N4UUlWRXVGeHFGdw?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "6c077d58899ffe6fc3786ec654b97e2117a36cc3fedb618ffec3f093f83276cc",
-      "review_priority": 0
-    },
-    {
-      "id": "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
-      "manager": "T. Rowe Price",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUW93TjlwSzA5S2FiaXBEVlRNTW9kSlNXWXFiQ21GVjRBSHVfOUl0WWlza2lBVnpIRXVDTWF2U1N5V3dDYkFIQXItWjV3dnpZazVDczI3eW9RTFg3ZmpDYWxkRFQ5cU5nSVp2VWRSeTFmYXNCdTVPRldaQTNFZllJaDMzUWtfOWNVcVh6TlFqTzZmdHprUzBYOUhyY25xX3FhY3pLcG93OURkLUNYTjNvUHFVeXZRWThHcFR4WFpwOWJjekMzNDVGSnBXNm1rVXAtYWN4Vk5ZZlpadzNQZnVOZy1JczEwQ1dvel9rbFRxZw?oc=5",
-      "first_seen": "2026-11-23T02:57:21.411949+00:00",
-      "last_seen": "2026-11-23T02:57:21.411949+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261123-050",
-        "title": "When AI starts doing the work | 2027 Global Market Outlook - T. Rowe Price",
-        "priority": "P1",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261123-050",
-          "checked_at": "2026-11-23T02:57:21.411949+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUW93TjlwSzA5S2FiaXBEVlRNTW9kSlNXWXFiQ21GVjRBSHVfOUl0WWlza2lBVnpIRXVDTWF2U1N5V3dDYkFIQXItWjV3dnpZazVDczI3eW9RTFg3ZmpDYWxkRFQ5cU5nSVp2VWRSeTFmYXNCdTVPRldaQTNFZllJaDMzUWtfOWNVcVh6TlFqTzZmdHprUzBYOUhyY25xX3FhY3pLcG93OURkLUNYTjNvUHFVeXZRWThHcFR4WFpwOWJjekMzNDVGSnBXNm1rVXAtYWN4Vk5ZZlpadzNQZnVOZy1JczEwQ1dvel9rbFRxZw?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "e1da7c7d48081443bd8ab9c8a251cdd584aed79b99d7d29a4f74a5e723d84c28",
-      "review_priority": 0
-    },
-    {
-      "id": "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
-      "manager": "Janus Henderson Investors",
-      "url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
-      "first_seen": "2026-11-16T20:40:49.842176+00:00",
-      "last_seen": "2026-11-16T20:40:49.842176+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261116-120",
-        "title": "Investment Outlook 2026 | Janus Henderson Investors Janus Henderson Investors",
-        "priority": "P1",
-        "source_type": "registered_source"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261116-120",
-          "checked_at": "2026-11-16T20:40:49.842176+00:00",
-          "source_url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "34676785006766a3a220c15421733761554f447ccbd3b0860a8a27c157cf181b",
-      "review_priority": 1
-    },
-    {
-      "id": "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296",
-      "manager": "J.P. Morgan Asset Management",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aFBDbW1HVUdQVFNrYlFsMEs5bVVUQnRuWDE3QlRYbVJKZExsQnN3Z0VNYnNJbnFiS25tNlVkR3pFRXpBXzBaNVNoQWxFcmFuQW5YUkpfWGJqT0l1RXp1Y3Q3bTA?oc=5",
-      "first_seen": "2026-11-15T02:51:15.187088+00:00",
-      "last_seen": "2026-11-15T02:51:15.187088+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261115-066",
-        "title": "\"\"\"National Pension Service Teams Up with J.P. Morgan Asset Management... \"\"\"\"Collaboration Across All Asset Classes\"\"\"\" - 아시아경제\"\"\"",
-        "priority": "P3",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261115-066",
-          "checked_at": "2026-11-15T02:51:15.187088+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aFBDbW1HVUdQVFNrYlFsMEs5bVVUQnRuWDE3QlRYbVJKZExsQnN3Z0VNYnNJbnFiS25tNlVkR3pFRXpBXzBaNVNoQWxFcmFuQW5YUkpfWGJqT0l1RXp1Y3Q3bTA?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "37d53d5bd29fb6b297d718f2dea0a4acf9bb66721f1dd8d2bfd93cf63a90b6c4",
-      "review_priority": 0
-    },
-    {
-      "id": "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
-      "manager": "Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtQaVR4LUdVRTgxRV9vejN3NUEtYmFrVkFObndIUjFFY3RvQ0x3eENmcXYwbzAwb2JYRERKd3lIX1ItZ2Y5U2loLUtKZ1NMeVhmVFIwZ20ybXJXNnZCU2t6T1Z6YjJFV0RNYURfTmVNbGFEU01uTnBNWHVOdzdrN3Zn?oc=5",
-      "first_seen": "2026-11-14T02:51:38.529249+00:00",
-      "last_seen": "2026-11-14T02:51:38.529249+00:00",
-      "occurrences": 1,
-      "incremental_hint": {
-        "id": "GO-20261114-067",
-        "title": "Bond selloff: What has been causing it and what to know - Fidelity Investments",
-        "priority": "P2",
-        "source_type": "search_candidate"
-      },
-      "sources": [
-        {
-          "receipt": "main:GO-20261114-067",
-          "checked_at": "2026-11-14T02:51:38.529249+00:00",
-          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtQaVR4LUdVRTgxRV9vejN3NUEtYmFrVkFObndIUjFFY3RvQ0x3eENmcXYwbzAwb2JYRERKd3lIX1ItZ2Y5U2loLUtKZ1NMeVhmVFIwZ20ybXJXNnZCU2t6T1Z6YjJFV0RNYURfTmVNbGFEU01uTnBNWHVOdzdrN3Zn?oc=5",
-          "source_sha256": null,
-          "truncated": false,
-          "direct": false
-        }
-      ],
-      "discovery_fingerprint": "1457edd9224f33494a49751b16e385d5458811b8d7bcf77e71ad2fc97f020a97",
-      "review_priority": 0
-    }
-  ]
+  "incremental_handoff": {
+    "added": 642,
+    "matched": 32,
+    "excluded": 294
+  }
 }

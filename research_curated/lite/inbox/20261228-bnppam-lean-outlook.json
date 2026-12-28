@@ -1,0 +1,51 @@
+{
+  "schema": "5.1-lean",
+  "manager": "BNP Paribas Asset Management",
+  "source_url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+  "publication_date": "2026-12-22",
+  "checked_at": "2026-12-28T13:30:07.802946+00:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "team": "Laurent Clavel, CIO e Global Head of Multi-Asset",
+  "mandate": "multi-asset",
+  "document_title": "2027 Multi-Asset Outlook: The edge of glory",
+  "outcome": "validated",
+  "views": [
+    {
+      "asset": "Azionario globale",
+      "stance": "positive",
+      "view_kind": "directional",
+      "evidence": "Sovrappeso azionario moderato con esposizione globale diversificata; crescita e utili sostengono l'allocazione, pur con prudenza nel primo trimestre per rendimenti reali e rischi AI.",
+      "evidence_verified": true,
+      "explicit_stance": true,
+      "horizon": "2027"
+    },
+    {
+      "asset": "Oro",
+      "stance": "positive",
+      "view_kind": "relative",
+      "evidence": "Mantiene l'oro come esposizione preferita rispetto alle altre materie prime, che riduce gradualmente; rendimenti reali e dollaro rappresentano rischi a breve.",
+      "evidence_verified": true,
+      "explicit_stance": true,
+      "comparator": "altre materie prime"
+    },
+    {
+      "asset": "Corporate IG Euro",
+      "stance": "positive",
+      "view_kind": "relative",
+      "evidence": "Preferisce emittenti investment grade europei agli statunitensi, anche per il rischio di finanziamento dell'investimento AI negli Stati Uniti.",
+      "evidence_verified": true,
+      "explicit_stance": true,
+      "comparator": "Corporate IG USA"
+    },
+    {
+      "asset": "Governativi Euro BT",
+      "stance": "positive",
+      "view_kind": "relative",
+      "evidence": "Privilegia scadenze brevi dei governativi dell'Eurozona per il rendimento corrente; valuta l'estensione della duration soltanto a rendimenti più interessanti.",
+      "evidence_verified": true,
+      "explicit_stance": true,
+      "comparator": "Governativi Euro MLT"
+    }
+  ]
+}
