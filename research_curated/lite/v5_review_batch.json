@@ -1,0 +1,797 @@
+{
+  "schema": 1,
+  "note": "Compact review input; full discovery queue retains all candidate IDs and source receipts.",
+  "unique_candidates": 1234,
+  "incremental_handoff": {
+    "added": 641,
+    "matched": 33,
+    "excluded": 294
+  },
+  "latest_source_coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 53,
+    "attempted_sources": 43,
+    "fetched_sources": 38,
+    "failed_sources": 5,
+    "not_attempted_sources": 10,
+    "managers_attempted": 29,
+    "managers_with_fetched_source": 26,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall.",
+    "receipt_id": "52300458613-1",
+    "checked_at": "2026-12-28T13:02:24.783484+00:00"
+  },
+  "review_plan": {
+    "schema": 1,
+    "generated_at": "2026-12-28T13:02:25.246058+00:00",
+    "counts": {
+      "navigation": 46,
+      "normal_document": 24,
+      "normal_other": 920,
+      "old_url_hint": 24,
+      "priority": 217,
+      "retry_cooldown": 1,
+      "reviewed_current": 2
+    },
+    "coverage_known": true,
+    "suggested_batch_ids": [
+      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
+      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
+      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
+      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
+      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
+      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
+      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
+      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
+      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
+      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
+      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
+      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
+      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
+      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296"
+    ],
+    "fresh_priority_fast_lane_ids": [
+      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
+      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
+      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
+      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db"
+    ],
+    "priority_overdue_48h_ids": [
+      "51d8f0b7e6620632c31bd2a1c9b61a3bb421eed612056219712bd7765b0b280a",
+      "1fcfd596ea1a1cb8bd7d3d9857da32a7d24b2f2b8857ed3c6eed63355e50cb42",
+      "7c1d78b634c5f57682afb9aa39f2859630e3a54e67d0525939a9aa67f2478549",
+      "d68ec5e82f9c1831400bd1f1e0344bf03c491b35a6ee7199b62a4da243464476",
+      "3476dd4d535e2006d2e389d5fcff3527a366cc6589f46541cc2292d67d8ef555",
+      "d99afcbc679c5d72a1ebab7a2c584a998230fe224ed21215358b156a46a2d9f1",
+      "c68a5b1865abe0c6bc7beba420f0c183ec72828e840d25bdd1890a241906a34a",
+      "9b5f961f1a1cc9cd260d22a07de22c77093a432a7dd6c9a5d4097834ab0da469",
+      "8abb0cf87fe61fbede86abaf09e5afc1676cd5530074f2659c0f3b8ae6a9d1b4",
+      "84876778a3426555971c93945a1f23747eeadb71382e985f0a61753640ba8cf9",
+      "c78a66af39dd02f844143e2286c4cf0e9a8f7ddd3527093d7a71878d3ca9bcb4",
+      "90ca4dd3778ca83e33ad5f47a3d0c85649f13ef205131380a19f4c35ed9e4c88",
+      "8632ee3ded67c01626e276546d9a78148ed620d38531d2d587533d5bcf2e38ac",
+      "df295dfc6f00bc1d637364f8bb11d2ff877ac31cf36a2bf3dda2293328b30918",
+      "7d4cb21c031996115e04dd3b2e26e70b2ac40e4aa7d99a71fab49ad5d3eb2353",
+      "8ab8876dfde5b1cd4c8ae9c145cd94ac0ecdb92e45dddef7c4d2180e20627caa",
+      "a918427c12dee2daf0a3669c8fae0dea2be5cbbb2fc01f9917da2df2f36dfbaf",
+      "d5db85bca9cfccbfabe055f23dde768cd3a24579c17e971d3d4381baf3d4e32a",
+      "4bb4a54a35c5f01d5639b4db712e18ca77d3e1bbcfddea84fdc9513b8d4294f3",
+      "eca5607323c97d0eabd799b3b5306862ff8a0fc969992bfe9f75b2be9edd7a4f",
+      "3ecb9c8e67e01c153705bfc617d7d2e14e8d6855627c951036cfbe6d12ea18bd",
+      "c30377fcad7079e31de5074e55293f1910bb0435c232a1e9beb0f6432169110f",
+      "213057d97d5a9e44b0113b107183b5a4496d48705de32fb165e270534a4bed97",
+      "cd2989f3acd6e5f5f07bc4dda18dbfc5921f22f9656241bf23b4e45850c988ac",
+      "9bc0e1b4b0fd69a3ce7c1ea6f35bc938d4bf680d1434f7fc475bcc9bfeb8a5f4",
+      "045cf1a337fdd06390dbac031a65482e6e10ffd0bfd6a701532a261d0dc4971d",
+      "c9380b4956b4788ad466718a2824aa22d938e2bc68f33240fe6cc3a586e78c1e",
+      "4cdec64b06383fe68db3fd286fd7452db283aaa9af6a7a8ab7699250ec68373f",
+      "001d21a2ecf5a330f937f29863aa3310b40d7d809005125677eedc86bd812d13",
+      "e501e5b7cad71b1fa99327362a0033cecd254f19369c89e6a25b56d538d0328d",
+      "5940bad00d69e27c3a550c6cc6684b0736b5ccbb15ab0772aa8d4e10c6f18928",
+      "cfeb428bd72ed7437562f51d8a4e3cd291d7b630fb4d9a95a1e4625a8fc68088",
+      "a1de5107510ed02d531c049519a751c3eb7edbe4bc4a05f6ec90d3aa24a68182",
+      "d604471a57bffb163331dca0c953ea6f61c9b2f27d5b6aa3f16de30ccd84891e",
+      "70f474fac2cb92d18764fef7e81529e2cb13a0bfc63a02df141803e0b1f1ea74",
+      "6878cd41fad7d5270a9a8ae41974f1cc503b3defaf57fb636a3f4a0b0b915f44",
+      "00b170b136f9ef880bba01eb85387725e26eb20b933f78c50c63f8edbf5bdfed",
+      "459d0b42f24250d3682417e7f746123fb4011f478e5617f73f20135f2e75c72a",
+      "36ab91c0a8a1a837d5b517ff10acf57baaff2831a1e780434e95237070e82d58",
+      "faba8f07af6d14045ba50916bfbbb6e10424f7d7d2a5c0bf4cd66213995ebf95",
+      "3475c83e52ced330ee0b38f7d09d397944d5f2e55a1cf97e179614f1ea428f07",
+      "05b024ad46d7226c05837282eb37c0dad696118ba30f0cdd99a9f0a6d07d4c12",
+      "22206a58ae680de6da0c445d93f33d3ce6a8b4ffe6a4ab837b1e6a8df089181d",
+      "bd717f2c07a6d192e71a75e0aa98a5c952d3638156a55f2967ef900f532980bd",
+      "d63520f761a1646eea39fe322c65225d95f37336a1fff41be112939ddbae7114",
+      "1e0321a86a135dd01895c4b70c93400c1d2f94f421eaa0567596424bff851b24",
+      "a1aa5ab605ccac6d545083c955e5365fe05abdda4b2af37da509360cb195d42a",
+      "75235e02ff4f9a8590c9f30e7bc57a9a6b14d4d9a4ff95c229206b30812f2c0c",
+      "f6d4cf14962d519287bdb982af5cc727a5ae42229c5d4875736f496c7db07bfb",
+      "e7d406bd6cb2abe5acad1b3bb8f89fa95ec31675d4b29859e9f9ad43728a2452",
+      "5a74228c8a92bfa69f834894b6fa9f0f13a9eda3b9bedd30efe6fae33c166d87",
+      "3e6b2f9d69ddad848734ab5f072d6706244619cbfa2ca5433e574397a1e94046",
+      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
+      "089494b6a7058c771dfb82b7796367e4b29164f29ea880b5ff6d8404aadaca80",
+      "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
+      "f5cfc6221cdaa78b6224247d4d336fb6b0c3feb51534aa3018c64380d2b6da2b",
+      "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
+      "88821b165a2a572b4383fd81454d68cc18134323c403d5e7d8721f8d2ab1432d",
+      "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
+      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "fbde5c2a7a3ea3941d3eee834fe92e00baed174beeed8a0b18e54504f8c67429",
+      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "9296aaaec57866de947c0f671dcfcd2ef383ef97f5a3062d88ca5b3da7d4bc29",
+      "fd34af0053fec79e79fca10b262a6669596c95ba0a12b024b69a3ff034b0c8c7",
+      "12de4e96b5843ab33f80b8890c30defd839d89c3751e190cbe14bb1e0e4ace05",
+      "c9a911481a11d2656da3eac43a8e61722bc621631af9034e4e1c3a50b13c450b",
+      "076cc60647155a9387b8ad1557ec21dbd08ed000f3dece3e9b9c4bcdc597ebbe",
+      "c0d0b33bac130fcf53b6eec8d41419f946d435e7d82080f951fd856634a15990",
+      "47416aeddd30be3eb884ff1f031660ea72b1eba4b4a0d013fa23e62ef7f065b3",
+      "44c22e9a76451fba0849d4a185dcb33cde78340c0ff3dfd105efa4bdad8e9159",
+      "7999d448d9de95ab001cccdca1077bec2519faf0c9d3fc092b83c17384647418",
+      "d00050777cfb832617ed8286ecfd31458fde2d8849cb4b5107eb2ed25559d78b",
+      "86283cd95f349e6114da04a320d701cb7435262cc43bc1b1e41f688378f367aa",
+      "95b8443267f68b1f43beb0a9413cd77fa582ad65df56b93f9ac6db7b98d7312a",
+      "e36b4bc8e3e3a1693551a0e630b5e6016af436be68807afe9e35eb834573e189",
+      "a918a340ce03a8e9c08410d238075ba7dd109b57c4bd3553a8d7caa4514a6344",
+      "f0286f46a91773cc191c63c154efab8c7078c7febc77078e9aa301aab44e984f",
+      "86b5a776cbc7da64a3dc48d6aa447c50852aeb399bd003dcd8351f485c1ca397",
+      "f14de219437b4824e708453fa548d1672b515bbe3ff8ed478811f1327d4f03df",
+      "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
+      "378052d6589d8e04ce6c8de7010f0fb0f9d33ce0febc84ac2c469ebb9c508d64",
+      "390bfd966d3430c80010965c01d8bdd8653d09bfbe262e2c0a379704899bb900",
+      "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
+      "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
+      "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
+      "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
+      "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
+      "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
+      "b9ec1ea367fdda633dda7a7c237db6b5be80b79fce9382dc4f03136b3b8fde60",
+      "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
+      "83ed1ba8adc86226941098682cd36e223ee5b4dd648ce4fdb44c7b98e8607d9e",
+      "7b212ebce0bb4e81a2ef5885603a44e853bdbd8948dfaa15faad8af57047f58e",
+      "6eb921b7f53e25017313c66f9b614d7be7c40210b0bbfdd421a9e009608f7ae8",
+      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
+      "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
+      "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
+      "987bfcdeac9b8e1624a72d33d0e6ea0b30ebbd2be57803074aee22be713ca39c",
+      "7aad8bc643f739147b09eaf93cd80627c8b2f6b5f4ab6a7076daa82fe257590b",
+      "c4261a206fdb6411849c66f1126d870e28729207c1f2d7ee22dfe1bae4869c6f",
+      "3ee4b7bc049df1b813ffd7d1c392294e8c40312e7c59384ef654719ab9c5d7b6",
+      "27ad048d8536c2589d50d0d39b7720c912c98a82026d7f095819124714dae85f",
+      "0e9495ac9290f42791b83ae7049ace0faf73e6587493886bb4e6da0fb19807b5",
+      "76139178d1d8d27d2832ee8005805ffe57e694d179aa124c8072d0a7e12ce868",
+      "ff067777a5bf5a931510fab828e1e321aeb6c9b31a3e4dea32edf611ffba5389",
+      "719a7127022b1c1f65557aa6b048d00521adaf12ba68a71d5fc3f93f2fb06975",
+      "d713f70605810d1ab8bf32637fe7687ae3c57b36c05ae5bb4fccaa22fb4d76d9",
+      "0bed91ce5b38c0bf41e867a65f0af184b35a00f507c5f353b1db55f249775e22",
+      "cbdfeae52f228d033debf8f6bccbc18e3dd4f590928f6946789b631574fbd958",
+      "2288d9af568c87ff9673c9730310cb95d507b418277449a7dc8de44a10c4b7b4",
+      "460744383dc0dca423a2481fe4b8aa4edfe55b283b528cbdedd7d705fad220b5",
+      "ea5a3c9b9710fc9946631987ed2c7955c1947a611abd348761ac01595665c939",
+      "bd212f03d27c111b04592f95c319dbfeaac18c91cef46a9bd43429afd8054545",
+      "38accd43c9ad14acb6d557f0c969e23d5de4f02254f0bc140466bc7c2441bfcd",
+      "880819ecc2db69436c42dd83036e5359ae098b9c923b908614cbf9fc23e9161c",
+      "e84389ebb0fd6aab20bbf84421bfd840e552c02e018fe843455961b0d2172cca",
+      "3ef656b969aaa2014910ea9c0efb8186915bbdd06103f019b426845d3db435c5",
+      "2e69c1842113df47890a912c1d3c062b8bd26fec2352ee3d7fb4e2884b17921a",
+      "c7e40977460042912903013c487fc4fb5399d1aa90ed3b45aea7f950ea838c2d",
+      "f9d72c1bf4edcd3b6262fa3789d1d5eb370f1fb637aa33b9b40a36397e567a86",
+      "acbd31497eb765d29dd1cd5ac8d3713bb4045534f8e6cda40b857355c94e62b3",
+      "fc837c006b933c2c0071de21cf596e81b90b0dfdb1fc4ae03a3142b967df1088",
+      "e3f112e94f88bc9beb42ff62931363fac1ed3b4cc9dcf8f9dfe8d393488b8fa8",
+      "c63edc8f6fd12aef48bbf1dd1f7e1ef7267e40844366c8faf5d37de6262b0152",
+      "d65ecb65756cc47b2801a42e1e289b89d4e30e47e04304e3253d7a4bcabb4bb4",
+      "919a03a8a781b8ae7a2f1e01b917c0c597913008aeb26abe4f30526cae31b6c5",
+      "5aae477232fd75069fefb6910926f4848b24602eb82ec5df8062e190c0c104c6",
+      "776ddc8335c5dec5a2c3cc52b3af8f0e004726addc61b5438b5f19415f0a59c4",
+      "7c3ea42ec8e8163550175d7e128e31518d66b734952c03169f9b829e989b540b",
+      "a4ac22a0df97934478f52d9f708ed17297c00aa50858cd924a06526675249d0c",
+      "42ae5b8f95e6fd939c218fd52e2d14de0d04339c3976daceb327a47e03ebad00",
+      "41a50941af0831448f441816d7487ccef969a9eb38969a6817297ba5df397769",
+      "ae01551d623d60aaf42a0744cac0e7cc88471d17204e7ecbf0bb64b669fbac5e",
+      "49ce0a3976dc90e0be41f04a1bee16baea068130fe9766dbb85acd73f4543d85",
+      "52e316755f2a590eae2c3a13943ab4e9d04562f13ec8cb6cfaddde10cb2e4992",
+      "ecee6951f94960db64b13bbf567c82b155f5706808cce359021d7cfba37a8bda",
+      "b21b8a7da5d40fe4dc11d87c69c56f462ca3048efa5f532d152ac61ac65b40a2",
+      "03c7b202a06d53a75cdb4ac988aaf406b7384439f1b26f2dc5560ba997e24796",
+      "c1ea44bc24f5978d16fa78c202eae78778044f443c58f300fbc358c8c84f79e1",
+      "46dc8d36d9cb28c6676934f2f6871d3e5e345ab59c5d8fca0b97d39445c094ec",
+      "fcd1bcc3443eeebf273875697eaabc816d4ceedf332255fd214d862d78b028e2",
+      "445663e019e7ad18ba6e74305ad9d7535a2dff2ecd4099edd13c31af1a97e39d",
+      "e55ada836c0c0235f52559a4b2970f5263e991b091ce799fa999b34fab55a0c9",
+      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
+      "d50ba9f8d416f7efef34a9967c781b9eb2b4a49f9d8a458a34da58fb4ccd214a",
+      "290822e89e6848b727092f8ae091e0a8001cca502ff512a4d6a345007808f539",
+      "d3349d833b0430184b095b9edec6d7d27fe36adbba01f7b00beef11ee20a8e49",
+      "f438b2a3ad5c4625a7f87f0a2f51b25153b3d5c34aaa05c50f8431e7099568dd",
+      "a495428054a675d51fbd4c910c8637da485321135761415d9ad902059d32918b",
+      "454f56e6296d26ac391c932f4548f5129a1c8172a79d561f130e7a25e0b0d685",
+      "06e000e95c425039722b07d91663265d2c18867630e0ec12eec67edc795f4f41",
+      "cb34799cf92b7b719fb36c081ef06b3f0a18f01a2e79ad1d7f38bcec122f94cc",
+      "80a6b48506868e85cff681069c9029c5fd7c3b335c751bf4aa8f467bc4a29b01",
+      "75e16e48f014a3497971956071c6791e4c4de95b51f51a41d0c7d2ed39aa79e0",
+      "0444b223f91b201a5b3df05fd2d6521b7d585febaea29f53a6bb229e24d119ee",
+      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
+      "6c3d9fd5dc03773d906a8fe18df4ec837ef3b8cbec99b09fd235128133e0df83",
+      "5eddc9b9ca1072ce74d259127172f8b6e8d168ce391a32f8be5a7b54055666e3",
+      "fddcc510fefe9c60ae7d25e7814d3def03423cce3d6f78e9e7d983fa775b4be5",
+      "44ebc7a387c8c236ec863472666020bf1dbebf6ca65f28f8dfa36d6334007460",
+      "562fc915541b1e6f74fa8f052ca65958f51f8e72639f332f66d80ff29f3b0c7a",
+      "bccc94fe97414169bec0ba5037e7744bcbe706aef2e3c548bb7fff065844d543",
+      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
+      "9c86cc752acf14e89abf6a400d25e66f84675f3b5cc480635403cf1dcdb925c2",
+      "d688b0793b8af336cd2164816220e2afc03534e9abb51822da876aa346fc9c01",
+      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
+      "e88aa8ce462b469c7e563bd5f68feaf19f1d8345778c6a833848f182bfb7f5d4",
+      "cb77aec034e3a32916226d5391f779dc532b53ad51c94ce164765ea0ee31a639",
+      "8a12c728101553adb2ac2a2702621ec9f3641611506568eccb0664fe0623ffcd",
+      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
+      "f7cad78d278ae86a1f877aa51d642a9e4c498bce2aee138b80b760c7cec48f4d",
+      "7ce4a71ace855ab2f8eee1089f7051286705d466e6c2990b6f358e3bf24070b6",
+      "6026eb24758a6239c8763d4b6c89ba5dfed99858d6b44574e66624c0b31592b3",
+      "94f3bff95a26784974fc85ca11df7ca8164e6878ee98b169e6347105b5f0e1b1",
+      "086c484ddfbb4fcee8cb03ba564bc17e31def60b15533f8814d17acb8f22b5a3",
+      "7de7f0d404fdeb4d5debd801742f1546343e63c34f923e19835d213aa9d0af6a",
+      "5a47ff18fb0cb4ba56e38601388024b333b7d61a673dc75f9c00d679bcb95c9a",
+      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b"
+    ],
+    "priority_overdue_48h_count": 177,
+    "oldest_priority_hours": 1000.4,
+    "ledger_errors": [],
+    "eligible_already_in_inbox": 4,
+    "priority_daily_target": 15,
+    "minimum_priority_batches_at_target": 15,
+    "note": "URL hints only; no candidate deleted, no publication date or investment stance inferred. Reviewed/cooldown rows are retained; changed fingerprints reopen.",
+    "priority_count": 217,
+    "normal_count": 944,
+    "selected_priority_ids": [
+      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
+      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
+      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
+      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
+      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
+      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
+      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
+      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
+      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
+      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
+      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
+      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79"
+    ],
+    "selected_normal_ids": [
+      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
+      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296"
+    ],
+    "candidate_status": {
+      "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 826.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 778.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 215.2,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 212.9,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 206.4,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 1000.4,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 850.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 850.1,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 608.5,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 139.6,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b": {
+        "status": "normal_other",
+        "url_hint": "normal_other",
+        "age_hours": 1066.2,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296": {
+        "status": "normal_other",
+        "url_hint": "normal_other",
+        "age_hours": 1042.2,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/investment-ideas/active-fixed-income",
+      "first_seen": "2026-12-28T12:58:14.786263+00:00",
+      "last_seen": "2026-12-28T12:58:14.786263+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "52299785040-1",
+          "checked_at": "2026-12-28T12:58:14.786263+00:00",
+          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "source_sha256": "eab35aa76237e066c3292a5246e58b254a52103b092e8af1fd745828eea176fc",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "fe08241543a46e228e1064e748b8e9ff837930ce7a15f6690c20f6ac503e89ba",
+      "review_priority": 1
+    },
+    {
+      "id": "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/markets/what-role-do-bonds-play-now",
+      "first_seen": "2026-12-28T12:54:26.842837+00:00",
+      "last_seen": "2026-12-28T12:54:26.842837+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "52299168820-1",
+          "checked_at": "2026-12-28T12:54:26.842837+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "49d93f88ed9cff9c2fe5b5c56de380b7d319dba7ca79a9423f5e338dda7ac2b8",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "66e724fcee0fb2528e9cd0f160f4b3821afb85b2d8dc8d32f42b5fefc69e53c3",
+      "review_priority": 1
+    },
+    {
+      "id": "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-people-suddenly-talking-about-private-credit",
+      "first_seen": "2026-12-28T12:54:26.842837+00:00",
+      "last_seen": "2026-12-28T12:54:26.842837+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "52299168820-1",
+          "checked_at": "2026-12-28T12:54:26.842837+00:00",
+          "source_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "source_sha256": "49d93f88ed9cff9c2fe5b5c56de380b7d319dba7ca79a9423f5e338dda7ac2b8",
+          "truncated": true,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "66e724fcee0fb2528e9cd0f160f4b3821afb85b2d8dc8d32f42b5fefc69e53c3",
+      "review_priority": 1
+    },
+    {
+      "id": "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/it/it/resources/video-library/media/energy-shocks-rising-yields-and-the-case-for-bonds",
+      "first_seen": "2026-12-28T12:54:26.045354+00:00",
+      "last_seen": "2026-12-28T12:54:26.045354+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "52299168820-1",
+          "checked_at": "2026-12-28T12:54:26.045354+00:00",
+          "source_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+          "source_sha256": "ae6c6c5e6e375d948b24947e192d06d9440a2bf2fa6ba1f5b4ee659a191b418a",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7b23a0a38b66ca5ce8c14eea97f9729cd55116a41fd98e12d44e9014654e74af",
+      "review_priority": 0
+    },
+    {
+      "id": "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+      "first_seen": "2026-12-28T12:54:26.045354+00:00",
+      "last_seen": "2026-12-28T12:54:26.045354+00:00",
+      "occurrences": 1,
+      "sources": [
+        {
+          "receipt": "52299168820-1",
+          "checked_at": "2026-12-28T12:54:26.045354+00:00",
+          "source_url": "https://www.pimco.com/it/it/insights/rupture-and-resilience",
+          "source_sha256": "ae6c6c5e6e375d948b24947e192d06d9440a2bf2fa6ba1f5b4ee659a191b418a",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "incremental_hint": {
+        "id": "GO-20261116-154",
+        "title": "Outlook 2026 - Punto di rottura e resilienza: prospettive economiche globali, geopolitica e strategie di investimento obbligazionarie | PIMCO",
+        "priority": "P1",
+        "source_type": "registered_source"
+      },
+      "discovery_fingerprint": "8669ba87d8d04f640847881fccf69eb1981c7d1a87764edcc334c7a63846a365",
+      "review_priority": 1
+    },
+    {
+      "id": "010d69e6a37cc2888e6375777437994a84ba8d37b7279290d9ce32770ce87a79",
+      "manager": "Vontobel Asset Management",
+      "url": "https://www.vontobel.com/contentassets/292ff14522f1420dab4de255427cf993/sfa-investors-outlook-november-2026.pdf",
+      "first_seen": "2026-12-22T17:26:36.467659+00:00",
+      "last_seen": "2026-12-28T05:58:11.849514+00:00",
+      "occurrences": 4,
+      "sources": [
+        {
+          "receipt": "52235585673-1",
+          "checked_at": "2026-12-28T05:58:11.849514+00:00",
+          "source_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/",
+          "source_sha256": "4feb3689ab19138c09ce55c7502d870b6e899ede3712c3e2ab0c4063555bdfae",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "0bcb2fceaf62a1661e8e2476f1d462e444b8cd56d6af7463ceca49f6a206af04",
+      "review_priority": 2
+    },
+    {
+      "id": "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941",
+      "manager": "PGIM",
+      "url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+      "first_seen": "2026-12-19T16:05:28.412665+00:00",
+      "last_seen": "2026-12-27T23:41:20.221400+00:00",
+      "occurrences": 7,
+      "sources": [
+        {
+          "receipt": "52189601248-1",
+          "checked_at": "2026-12-27T23:41:20.221400+00:00",
+          "source_url": "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf",
+          "source_sha256": "6720f5c353a91d38969d649a509499b1f1512505b2dbda898f346ad83cc94954",
+          "truncated": true,
+          "direct": true
+        }
+      ],
+      "incremental_hint": {
+        "id": "GO-20261123-105",
+        "title": "PDF document",
+        "priority": "P1",
+        "source_type": "registered_source"
+      },
+      "discovery_fingerprint": "1a10c35f204d91cc4066df506ca678fc449f3715c09d6d2ff3116b2b4e6d97af",
+      "review_priority": 2
+    },
+    {
+      "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
+      "manager": "M&G Investments",
+      "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+      "first_seen": "2026-12-19T13:47:50.152438+00:00",
+      "last_seen": "2026-12-27T22:01:30.572782+00:00",
+      "occurrences": 7,
+      "sources": [
+        {
+          "receipt": "52177981483-1",
+          "checked_at": "2026-12-27T22:01:30.572782+00:00",
+          "source_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "source_sha256": "25aa67a17a644d28a6a94739736cd6a5d8165ba301043d6dafda4202135b941b",
+          "truncated": false,
+          "direct": true
+        }
+      ],
+      "discovery_fingerprint": "f2b4d20b0b261af07b2d7f221f00a7e21e90e0aff56b0e737c7ee391e0e89387",
+      "review_priority": 1
+    },
+    {
+      "id": "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+      "first_seen": "2026-12-19T22:39:35.755642+00:00",
+      "last_seen": "2026-12-27T14:24:50.290395+00:00",
+      "occurrences": 6,
+      "sources": [
+        {
+          "receipt": "52122368838-1",
+          "checked_at": "2026-12-27T14:24:50.290395+00:00",
+          "source_url": "https://am.jpmorgan.com/au/en/asset-management/liq/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "a025d061e64a5bc17a8d3609d985e42af1a11478b34185f04668e5bd4c09031d",
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b1220642e74e491e0aed8a045fa187f560a13a724a168ecab819779f3b19aed8",
+      "review_priority": 1
+    },
+    {
+      "id": "e5183be1b5cce62827adae3a01fbc91e81650031d2b63b5b459327c78f21ebdd",
+      "manager": "Robeco",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWThBVGR5amJCVzZkM0MzbkFUa0gwYS1wZGI5V2lyem1ZTHVnMElYQ2trSGlzQTctSVdMQ19fbVdHRV9ROWNZQXo4LUFfQkpUWmJmOWlGQ1Z3Q25KdDNHeG1NV1dfbEVQQ09GVWJkbXVuNmE4TElSRXZIZXprdjhXRA?oc=5",
+      "first_seen": "2026-12-03T04:31:45.647152+00:00",
+      "last_seen": "2026-12-03T04:31:45.647152+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261203-009",
+        "title": "Canara Robeco Multi Asset Allocation Fund Review: Plans, NAV, Returns and Portfolio Analysis 2026 - Univest",
+        "priority": "P1",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261203-009",
+          "checked_at": "2026-12-03T04:31:45.647152+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWThBVGR5amJCVzZkM0MzbkFUa0gwYS1wZGI5V2lyem1ZTHVnMElYQ2trSGlzQTctSVdMQ19fbVdHRV9ROWNZQXo4LUFfQkpUWmJmOWlGQ1Z3Q25KdDNHeG1NV1dfbEVQQ09GVWJkbXVuNmE4TElSRXZIZXprdjhXRA?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "7940321c3a76cff8d09ed351f4c3fad79cadb7a235ee5c5354f81ff71e407176",
+      "review_priority": 0
+    },
+    {
+      "id": "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
+      "manager": "Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+      "first_seen": "2026-11-26T02:56:22.696978+00:00",
+      "last_seen": "2026-11-26T02:56:22.696978+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261126-019",
+        "title": "2027 economic and market outlook - Fidelity Investments",
+        "priority": "P1",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261126-019",
+          "checked_at": "2026-11-26T02:56:22.696978+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "b865f7a29983f13bed5cd4db91788cb830d70c531f410529ffbe3cef8a8f8640",
+      "review_priority": 0
+    },
+    {
+      "id": "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
+      "manager": "Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVURNVFhPOXBQbkF5UWVfdkxmOXBJUjFONFZ1TUhHTzJ0UU5DMnJnd0w5VlhqYkVxTzZYUlByN0E5LXRxRlRCTlRWN3pxYV9sMGE2djRyeFh0eUkyaGdjalNidzFUOVN0azhKU3d6bTNwYkVpNW40b1pkaVlVUkpXWWFzMG5LSDY4SHZfQ09SRDRyeTBfbG0xWElUencyd002SW9rMm1od2NoMlgxZDZKOXMxTlFQeTRqN0JrOWgwQkhIWWNESU5TTmZmLTFKdFUyWVdGbXBEYw?oc=5",
+      "first_seen": "2026-11-24T02:54:38.743455+00:00",
+      "last_seen": "2026-11-24T02:54:38.743455+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261124-023",
+        "title": "Schroders Private Markets Investment Outlook Q3 2026: Resilient Despite Geopolitical Uncertainty - BusinessToday Malaysia",
+        "priority": "P1",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261124-023",
+          "checked_at": "2026-11-24T02:54:38.743455+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVURNVFhPOXBQbkF5UWVfdkxmOXBJUjFONFZ1TUhHTzJ0UU5DMnJnd0w5VlhqYkVxTzZYUlByN0E5LXRxRlRCTlRWN3pxYV9sMGE2djRyeFh0eUkyaGdjalNidzFUOVN0azhKU3d6bTNwYkVpNW40b1pkaVlVUkpXWWFzMG5LSDY4SHZfQ09SRDRyeTBfbG0xWElUencyd002SW9rMm1od2NoMlgxZDZKOXMxTlFQeTRqN0JrOWgwQkhIWWNESU5TTmZmLTFKdFUyWVdGbXBEYw?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "09a2165197d609c2d491c16717e2b991281e29a706fad95de400c0758a426428",
+      "review_priority": 0
+    },
+    {
+      "id": "eed86eb4a0ddceaf8019bce128d7d022483347d340f73679eac35532b77361f2",
+      "manager": "Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkZzTmtQUlNJN1BqcTBUOWFNenBLYzMxRjBscU9ENmNsR2ZtU1hiUFRDZDE2ZUQ3a1NHaGhMaER0MEo4TkNpR29yVzdTdmJhejF4LTh5dzJFX1J3ZXdzTkJSRTFnUnZjSmlpSS0tMEY5LV80T1dVN0pDLUozazFBMW96RmhUaE9aNEtVZF9FUXhkQm9hR3FiVXZiY3NxQVREOTNzaGxkcG0xaGZiMm1ndGZtQWM2V2N4UUlWRXVGeHFGdw?oc=5",
+      "first_seen": "2026-11-23T02:57:21.411949+00:00",
+      "last_seen": "2026-11-23T02:57:21.411949+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261123-057",
+        "title": "2026 outlook: Economic upside, stock market downside - Vanguard Research",
+        "priority": "P1",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261123-057",
+          "checked_at": "2026-11-23T02:57:21.411949+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkZzTmtQUlNJN1BqcTBUOWFNenBLYzMxRjBscU9ENmNsR2ZtU1hiUFRDZDE2ZUQ3a1NHaGhMaER0MEo4TkNpR29yVzdTdmJhejF4LTh5dzJFX1J3ZXdzTkJSRTFnUnZjSmlpSS0tMEY5LV80T1dVN0pDLUozazFBMW96RmhUaE9aNEtVZF9FUXhkQm9hR3FiVXZiY3NxQVREOTNzaGxkcG0xaGZiMm1ndGZtQWM2V2N4UUlWRXVGeHFGdw?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "6c077d58899ffe6fc3786ec654b97e2117a36cc3fedb618ffec3f093f83276cc",
+      "review_priority": 0
+    },
+    {
+      "id": "3dc1ceff3b8761b8297f0dea8c4fd94b5f0b37408d05d2ab482259cd14083c4b",
+      "manager": "T. Rowe Price",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUW93TjlwSzA5S2FiaXBEVlRNTW9kSlNXWXFiQ21GVjRBSHVfOUl0WWlza2lBVnpIRXVDTWF2U1N5V3dDYkFIQXItWjV3dnpZazVDczI3eW9RTFg3ZmpDYWxkRFQ5cU5nSVp2VWRSeTFmYXNCdTVPRldaQTNFZllJaDMzUWtfOWNVcVh6TlFqTzZmdHprUzBYOUhyY25xX3FhY3pLcG93OURkLUNYTjNvUHFVeXZRWThHcFR4WFpwOWJjekMzNDVGSnBXNm1rVXAtYWN4Vk5ZZlpadzNQZnVOZy1JczEwQ1dvel9rbFRxZw?oc=5",
+      "first_seen": "2026-11-23T02:57:21.411949+00:00",
+      "last_seen": "2026-11-23T02:57:21.411949+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261123-050",
+        "title": "When AI starts doing the work | 2027 Global Market Outlook - T. Rowe Price",
+        "priority": "P1",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261123-050",
+          "checked_at": "2026-11-23T02:57:21.411949+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUW93TjlwSzA5S2FiaXBEVlRNTW9kSlNXWXFiQ21GVjRBSHVfOUl0WWlza2lBVnpIRXVDTWF2U1N5V3dDYkFIQXItWjV3dnpZazVDczI3eW9RTFg3ZmpDYWxkRFQ5cU5nSVp2VWRSeTFmYXNCdTVPRldaQTNFZllJaDMzUWtfOWNVcVh6TlFqTzZmdHprUzBYOUhyY25xX3FhY3pLcG93OURkLUNYTjNvUHFVeXZRWThHcFR4WFpwOWJjekMzNDVGSnBXNm1rVXAtYWN4Vk5ZZlpadzNQZnVOZy1JczEwQ1dvel9rbFRxZw?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "e1da7c7d48081443bd8ab9c8a251cdd584aed79b99d7d29a4f74a5e723d84c28",
+      "review_priority": 0
+    },
+    {
+      "id": "514ff9d56501099128d0841b2e4a23ae44423b1cd50c59fc0616f84c02c04a7b",
+      "manager": "Janus Henderson Investors",
+      "url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+      "first_seen": "2026-11-16T20:40:49.842176+00:00",
+      "last_seen": "2026-11-16T20:40:49.842176+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261116-120",
+        "title": "Investment Outlook 2026 | Janus Henderson Investors Janus Henderson Investors",
+        "priority": "P1",
+        "source_type": "registered_source"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261116-120",
+          "checked_at": "2026-11-16T20:40:49.842176+00:00",
+          "source_url": "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "34676785006766a3a220c15421733761554f447ccbd3b0860a8a27c157cf181b",
+      "review_priority": 1
+    },
+    {
+      "id": "14269b23b01bf5a7c7500fcadc99ede1932ce11aee0a6458d27c26642e318296",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aFBDbW1HVUdQVFNrYlFsMEs5bVVUQnRuWDE3QlRYbVJKZExsQnN3Z0VNYnNJbnFiS25tNlVkR3pFRXpBXzBaNVNoQWxFcmFuQW5YUkpfWGJqT0l1RXp1Y3Q3bTA?oc=5",
+      "first_seen": "2026-11-15T02:51:15.187088+00:00",
+      "last_seen": "2026-11-15T02:51:15.187088+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261115-066",
+        "title": "\"\"\"National Pension Service Teams Up with J.P. Morgan Asset Management... \"\"\"\"Collaboration Across All Asset Classes\"\"\"\" - 아시아경제\"\"\"",
+        "priority": "P3",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261115-066",
+          "checked_at": "2026-11-15T02:51:15.187088+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aFBDbW1HVUdQVFNrYlFsMEs5bVVUQnRuWDE3QlRYbVJKZExsQnN3Z0VNYnNJbnFiS25tNlVkR3pFRXpBXzBaNVNoQWxFcmFuQW5YUkpfWGJqT0l1RXp1Y3Q3bTA?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "37d53d5bd29fb6b297d718f2dea0a4acf9bb66721f1dd8d2bfd93cf63a90b6c4",
+      "review_priority": 0
+    },
+    {
+      "id": "994606fe245dc53f269f125dce96ab61c308c83da98b5e8207e80d53433c253b",
+      "manager": "Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtQaVR4LUdVRTgxRV9vejN3NUEtYmFrVkFObndIUjFFY3RvQ0x3eENmcXYwbzAwb2JYRERKd3lIX1ItZ2Y5U2loLUtKZ1NMeVhmVFIwZ20ybXJXNnZCU2t6T1Z6YjJFV0RNYURfTmVNbGFEU01uTnBNWHVOdzdrN3Zn?oc=5",
+      "first_seen": "2026-11-14T02:51:38.529249+00:00",
+      "last_seen": "2026-11-14T02:51:38.529249+00:00",
+      "occurrences": 1,
+      "incremental_hint": {
+        "id": "GO-20261114-067",
+        "title": "Bond selloff: What has been causing it and what to know - Fidelity Investments",
+        "priority": "P2",
+        "source_type": "search_candidate"
+      },
+      "sources": [
+        {
+          "receipt": "main:GO-20261114-067",
+          "checked_at": "2026-11-14T02:51:38.529249+00:00",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtQaVR4LUdVRTgxRV9vejN3NUEtYmFrVkFObndIUjFFY3RvQ0x3eENmcXYwbzAwb2JYRERKd3lIX1ItZ2Y5U2loLUtKZ1NMeVhmVFIwZ20ybXJXNnZCU2t6T1Z6YjJFV0RNYURfTmVNbGFEU01uTnBNWHVOdzdrN3Zn?oc=5",
+          "source_sha256": null,
+          "truncated": false,
+          "direct": false
+        }
+      ],
+      "discovery_fingerprint": "1457edd9224f33494a49751b16e385d5458811b8d7bcf77e71ad2fc97f020a97",
+      "review_priority": 0
+    }
+  ]
+}

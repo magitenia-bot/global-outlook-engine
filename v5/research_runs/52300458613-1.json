@@ -1,0 +1,239 @@
+{
+  "run_id": "52300458613-1",
+  "managers": [
+    {
+      "manager": "Amundi",
+      "checked_at": "2026-12-28T13:02:23.821374+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+          "resolved_url": "https://www.amundi.de/institutional/topics/weekly-market-directions",
+          "attempts": [
+            {
+              "at": "2026-12-28T13:02:21.013308+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "cf463691180d9179d0a3c13f1aa7e3d8335b19477e6e5ead744ef48687973e61",
+          "bytes": 135651,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.amundi.de/institutional/2026-investment-outlook-keep-it-turning-1",
+            "https://www.amundi.de/institutional/article/bond-yields-climb-resilient-us-data-keeps-rates-elevated-year-end",
+            "https://www.amundi.de/institutional/article/bond-yields-rise-again-sticky-inflation-and-fiscal-strain-lift-long-dated-rates-investors",
+            "https://www.amundi.de/institutional/article/equities-reach-new-highs-tech-rally-broadens-across-regions-and-sectors-especially-asia",
+            "https://www.amundi.de/institutional/article/high-us-rates-and-debt-costs-sustain-volatility-across-global-bond-markets-and-investor-risks",
+            "https://www.amundi.de/institutional/article/imf-outlook-global-resilience-persistent-inflation-and-market-implications-investors",
+            "https://www.amundi.de/institutional/article/long-term-bond-yields-remain-elevated-volatility-tests-fixed-income-positioning-and-discipline",
+            "https://www.amundi.de/institutional/article/post-election-equity-rotation-reshapes-opportunities-beyond-us-technology-and-ai-linked-stocks",
+            "https://www.amundi.de/institutional/article/record-quarter-equities",
+            "https://www.amundi.de/institutional/2026-capital-market-assumptions",
+            "https://www.amundi.de/institutional/article/after-nearly-three-years-ecb-raises-interest-rates",
+            "https://www.amundi.de/institutional/article/ai-s-reality-check-reinforces-diversification",
+            "https://www.amundi.de/institutional/article/artificial-intelligence-faces-market-reality-check-investors-demand-profitable-returns",
+            "https://www.amundi.de/institutional/article/central-banks-hold-rates-steady-inflation-ai-investment-and-growth-risks-reshape-markets",
+            "https://www.amundi.de/institutional/article/ecb-policy-rates-rise-amid-inflation-risks",
+            "https://www.amundi.de/institutional/article/euro-area-inflation-eases-november-remains-above-ecb-target-amid-persistent-risks",
+            "https://www.amundi.de/institutional/article/fed-hold-policy-guidance-fades-and-markets-price-shifting-short-rate-path-lifting-risk",
+            "https://www.amundi.de/institutional/article/federal-reserve-maintains-firm-stance-inflation-second-rate-hike-year",
+            "https://www.amundi.de/institutional/article/iran-conflict-and-diversification-protecting-portfolios-amid-resilient-growth-and-higher-yields",
+            "https://www.amundi.de/institutional/article/latin-america-gains-ground-diversifier-amid-ai-energy-uncertainty-and-policy-shifts-ahead",
+            "https://www.amundi.de/institutional/article/patience-and-fundamentals-navigating-market-volatility-disciplined-global-approach",
+            "https://www.amundi.de/institutional/article/renewed-imperative-green-transition-energy-security-and-resilience-take-precedence",
+            "https://www.amundi.de/institutional/article/rising-tensions-around-fragile-ceasefire-unsettle-oil-flows-inflation-risks-and-markets",
+            "https://www.amundi.de/institutional/article/rotations-widen-investors-shift-toward-quality-and-diversification",
+            "https://www.amundi.de/institutional/article/strong-us-earnings-growth-broadens-beyond-tech-ai-demand-lifts-sectors-and-quality-guidance",
+            "https://www.amundi.de/institutional/fixed-income",
+            "https://www.amundi.de/institutional/node/1684",
+            "https://www.amundi.de/institutional/topics/weekly-market-directions?page=1",
+            "https://www.amundi.de/institutional/emerging-markets"
+          ],
+          "candidate_links_found": 29,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0
+        },
+        {
+          "url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "resolved_url": "https://research-center.amundi.com/publications/weekly-market-directions",
+          "attempts": [
+            {
+              "at": "2026-12-28T13:02:22.846203+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "39d27828fc48d92de2ab476c14c89a35e4c25d20d492229386934858622675cb",
+          "bytes": 154714,
+          "truncated": false,
+          "candidate_urls": [
+            "https://research-center.amundi.com/topics/fixed-income-fx",
+            "https://research-center.amundi.com/amundi-search?keyword=Equity&search_type=suggestion",
+            "https://research-center.amundi.com/amundi-search?keyword=Fixed%20Income&search_type=suggestion",
+            "https://research-center.amundi.com/topics/equity",
+            "https://research-center.amundi.com/topics/portfolio-strategy",
+            "https://research-center.amundi.com/topics/cross-asset-research",
+            "https://research-center.amundi.com/",
+            "https://research-center.amundi.com/article/2027-investment-outlook",
+            "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+            "https://research-center.amundi.com/article/patience-volatile-markets",
+            "https://research-center.amundi.com/topics/global-outlook",
+            "https://research-center.amundi.com/topics/investment-views",
+            "https://research-center.amundi.com/publications/weekly-market-directions?page=1",
+            "https://research-center.amundi.com/topics/capital-market-assumptions",
+            "https://research-center.amundi.com/topics/economy-markets",
+            "https://research-center.amundi.com/topics/emerging-markets",
+            "https://research-center.amundi.com/topics/portfolio-allocation",
+            "https://research-center.amundi.com/topics/investment-insights"
+          ],
+          "candidate_links_found": 18,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0
+        }
+      ]
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2026-12-28T13:02:24.240087+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "resolved_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/repricing-the-opportunity-set.html",
+          "attempts": [
+            {
+              "at": "2026-12-28T13:02:23.821411+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "30ec16b3d87ec543712f337bd9f966cd9b54700290a5e6211b311b662eab5ced",
+          "bytes": 212082,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/slimmons-take/equity-market-commentary-dec-2026.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/diversity-equity-inclusion.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/campaigns/navigating-the-curve.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/tales-from-the-emerging-world/strength-on-the-frontier.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/capabilities/equity.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/capabilities/fixed-income.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/strategies.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+            "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/global-fixed-income-bulletin/article_repricingtheopportunityset_ltr.pdf",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/about-us/people-and-teams/investment-teams/broad-markets-fixed-income-team.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead-video.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/real-rates-take-the-lead.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-equity-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/global-fixed-income-bulletin.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/consilient-observer/investment-concentration-in-historical-context.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/private-markets-perspectives.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/tales-from-the-emerging-world.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/all-insights.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/altsinfocus.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/big-picture.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/carons-corner.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/consilient-observer.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/liquidity-watch.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/slimmons-take.html",
+            "https://www.morganstanley.com/im/en-us/institutional-investor/insights/series/the-beat.html"
+          ],
+          "candidate_links_found": 26,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0
+        },
+        {
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "resolved_url": "https://www.morganstanley.com/Themes/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-28T13:02:24.054556+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "14abb696c65aa8690a328dd271e04ae062f481f8d7d44c6b4653180f08fdd8e4",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/equity.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/fixed-income.html",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders/thermo-fisher-scientific-chairman-ceo-marc-casper",
+            "https://www.morganstanley.com/insights/videos/robot-almanac/physical-ai-robotics-adam-jonas",
+            "https://www.morganstanley.com/what-we-do",
+            "https://www.morganstanley.com/who-we-serve",
+            "https://www.morganstanley.com/insights/topics/artificial-intelligence",
+            "https://www.morganstanley.com/insights/topics/market-trends",
+            "https://www.morganstanley.com/insights/topics/personal-finance",
+            "https://www.morganstanley.com/insights/topics/public-policy",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders",
+            "https://www.morganstanley.com/insights/videos/hard-lessons",
+            "https://www.morganstanley.com/what-we-do/investment-banking",
+            "https://www.morganstanley.com/what-we-do/research",
+            "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+            "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+            "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+            "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+            "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+            "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+            "https://www.morganstanley.com/insights/institute",
+            "https://www.morganstanley.com/insights/our-series",
+            "https://www.morganstanley.com/insights"
+          ],
+          "candidate_links_found": 33,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0
+        }
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "checked_at": "2026-12-28T13:02:24.783484+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "resolved_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "attempts": [
+            {
+              "at": "2026-12-28T13:02:24.240115+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0c30b2a23f46354a03a8e17df2d82dca718af9963cacf588ed9719ac8929a437",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 53,
+    "attempted_sources": 43,
+    "fetched_sources": 38,
+    "failed_sources": 5,
+    "not_attempted_sources": 10,
+    "managers_attempted": 29,
+    "managers_with_fetched_source": 26,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
