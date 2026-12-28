@@ -37,4 +37,21 @@ class AdaptiveTest(unittest.TestCase):
         self.assertEqual(len(p["suggested_batch_ids"]),15)
         self.assertEqual(p["priority_ids"][0],"0")
         self.assertEqual(len(p["priority_ids"]),25)
-        self.assertEqual(triage_hint("https://example.com/outlook-2027",NOW.date()),"normal_other")
+        self.assertEqual(triage_hint("https://example.com/outlook-2027",NOW.date()),"priority")
+
+    def test_conflicting_complete_hashes_reopen(self):
+        r=row("x","https://example.com/outlook-2027",sources=[
+            {"direct":True,"source_sha256":"a","truncated":False},
+            {"direct":True,"source_sha256":"b","truncated":False}])
+        self.assertFalse(same_revision(r,{"document_sha256":"a"}))
+
+    def test_inbox_hint_never_closes_unreviewed_candidate(self):
+        rows=[row("1","https://example.com/outlook-2027")]
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); inbox=root/"research_curated/lite/inbox";inbox.mkdir(parents=True)
+            (inbox/"existing.json").write_text(json.dumps({"manager":"A","source_url":rows[0]["url"],
+                  "checked_at":"2026-12-26T10:00:00Z","outcome":"validated"}))
+            p=plan(root,rows,NOW)
+        self.assertEqual(p["priority_ids"],["1"])
+        self.assertEqual(p["eligible_already_in_inbox"],1)
+        self.assertEqual(p["candidate_status"]["1"]["existing_inbox_record"]["inbox_file"],"existing.json")

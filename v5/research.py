@@ -7,19 +7,54 @@ import argparse,csv,hashlib,json,re,signal,sqlite3
 from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin,urlsplit
+from urllib.parse import urljoin,urlsplit,unquote,urldefrag
 from urllib.request import Request,urlopen
 from plan import plan,aware
 
 ALIASES={"Janus Henderson":"Janus Henderson Investors","Vontobel":"Vontobel Asset Management","Eurizon Asset Management":"Eurizon"}
 MAX_BYTES=600_000
 FAILURE_COOLDOWN=timedelta(days=7)
+MAX_CANDIDATES=40
+RELEVANT=re.compile(r"outlook|insight|market|allocat|commentar|view|strategy|strategie|prospettiv|"
+                    r"fixed.income|equity|equities|obbligazion|azionari|credit|bond|research|baromet|\.pdf",re.I)
+CORE=re.compile(r"outlook|asset.allocat|investment.view|market.view|positioning|house.view|"
+                r"fixed.income|equity|equities|credit|bond|strategy|strategie|prospettiv|baromet",re.I)
+NAVIGATION={"outlook","insights","view","views","research","markets","news","publications","latest-insights","investment-insights"}
+
 class Links(HTMLParser):
-    def __init__(self): super().__init__();self.urls=[]
+    def __init__(self):
+        super().__init__(); self.urls=[]; self.current=None
     def handle_starttag(self,tag,attrs):
-        if tag=="a":
-            href=dict(attrs).get("href")
-            if href:self.urls.append(href)
+        attrs=dict(attrs)
+        if tag=="a" and attrs.get("href"):
+            self.current=[attrs["href"],(attrs.get("title") or "")+" "+(attrs.get("aria-label") or "")]
+            self.urls.append(self.current)
+    def handle_data(self,data):
+        if self.current is not None and len(self.current[1])<500:
+            self.current[1]+=" "+data[:500]
+    def handle_endtag(self,tag):
+        if tag=="a": self.current=None
+
+def link_rank(url,label,now):
+    """Prioritize document-like links; URL/anchor terms are hints, not dates or views."""
+    path=unquote(urlsplit(url).path).lower().rstrip("/")
+    last=path.rsplit("/",1)[-1]
+    combined=path+" "+label.lower()
+    score=0
+    if CORE.search(combined): score+=4
+    if path.endswith(".pdf"): score+=4
+    if len(re.split(r"[-_]",last))>=3: score+=2
+    if re.search(r"\b"+str(now.year+1)+r"\b",combined): score+=5
+    if re.search(r"\b"+str(now.year)+r"\b",combined): score+=2
+    if last in NAVIGATION: score-=4
+    return score
+
+def source_order(manager,urls,last_attempts):
+    # Registered URLs are never permanently starved by the first two priorities.
+    # Among URLs never attempted, retain the configured priority order.
+    return sorted(urls,key=lambda u:((manager,u) in last_attempts,
+        last_attempts.get((manager,u),(datetime.min.replace(tzinfo=timezone.utc),False))[0],
+        urls.index(u)))
 
 def read_sources(path,extra=None):
     out={}
@@ -52,26 +87,33 @@ def fetch(url):
     finally:
         signal.alarm(0);signal.signal(signal.SIGALRM,original)
 
-def check(url,fetcher=fetch):
+def check(url,fetcher=fetch,now=None,allowed_hosts=()):
+    now=now or datetime.now(timezone.utc)
     attempts=[]
     for _ in range(2):
         tried=datetime.now(timezone.utc).isoformat()
         try:
             raw,final,kind,truncated=fetcher(url)
             if not raw: raise ValueError("empty response")
-            links=[]
+            links={}
             if "html" in kind.lower():
                 parser=Links();parser.feed(raw.decode("utf-8",errors="replace"))
-                host=urlsplit(final).hostname
-                for href in parser.urls:
-                    target=urljoin(final,href)
-                    p=urlsplit(target)
-                    if p.scheme=="https" and p.hostname==host and re.search(r"outlook|insight|market|allocat|commentar|view|\.pdf",p.path,re.I):
-                        links.append(target.split("#",1)[0])
+                hosts={urlsplit(final).hostname,*allowed_hosts}
+                for href,label in parser.urls:
+                    try:
+                        target=urldefrag(urljoin(final,href))[0]
+                        p=urlsplit(target)
+                        if p.scheme=="https" and p.hostname in hosts and not p.username and not p.password and RELEVANT.search(unquote(p.path)+" "+label):
+                            if target==urldefrag(final)[0]: continue
+                            links[target]=max(links.get(target,-100),link_rank(target,label,now))
+                    except ValueError:
+                        continue  # Malformed links do not invalidate an accessible page.
+            ranked=sorted(links,key=lambda u:(-links[u],u))
             attempts.append({"at":tried,"status":"source_fetched"})
             return {"url":url,"resolved_url":final,"attempts":attempts,"status":"candidate_review_required",
                     "content_sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),"truncated":truncated,
-                    "candidate_urls":sorted(set(links))[:20]}
+                    "candidate_urls":ranked[:MAX_CANDIDATES],"candidate_links_found":len(ranked),
+                    "candidate_links_omitted":max(0,len(ranked)-MAX_CANDIDATES)}
         except (OSError,ValueError,TimeoutError) as e:
             attempts.append({"at":tried,"status":"access_error","error":type(e).__name__+": "+str(e)[:180]})
     return {"url":url,"attempts":attempts,"status":"research_failed","candidate_urls":[]}
@@ -113,9 +155,31 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
         m=r["manager"]
         available=[u for u in sources[m] if (m,u) not in blocked]
         if not available: continue
-        results=[check(u,fetcher) for u in available[:2]]
+        # Permit links only on the resolved host or an already registered host of this manager.
+        hosts={urlsplit(u).hostname for u in sources[m]}
+        selected=source_order(m,available,last_attempts)[:2]
+        results=[check(u,fetcher,now,hosts) for u in selected]
         outcome="candidate_review_required" if any(x["status"]=="candidate_review_required" for x in results) else "research_failed"
         receipt["managers"].append({"manager":m,"checked_at":datetime.now(timezone.utc).isoformat(),"outcome":outcome,"sources":results})
+    # Report actual past-24h catalog coverage, not just managers in this batch.
+    latest=dict(last_attempts)
+    for manager in receipt["managers"]:
+        stamp=aware(manager["checked_at"])
+        for src in manager["sources"]:
+            latest[(manager["manager"],src["url"])]=(stamp,src["status"]=="research_failed")
+    catalog={(m,u) for m in roster for u in sources[m]}
+    recent={key for key in catalog if key in latest and latest[key][0]>=now-timedelta(hours=24)}
+    ok={key for key in recent if not latest[key][1]}
+    receipt["coverage_24h"]={
+        "registered_managers":len(roster),"registered_sources":len(catalog),
+        "attempted_sources":len(recent),"fetched_sources":len(ok),"failed_sources":len(recent-ok),
+        "not_attempted_sources":len(catalog-recent),
+        "managers_attempted":len({m for m,u in recent}),
+        "managers_with_fetched_source":len({m for m,u in ok}),
+        "candidate_links_omitted_this_run":sum(src.get("candidate_links_omitted",0)
+            for row in receipt["managers"] for src in row["sources"]),
+        "note":"Source-access coverage only; no semantic view or independent discovery recall."
+    }
     state.mkdir(parents=True,exist_ok=True)
     tmp=receipt_path.with_suffix(".tmp");tmp.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(receipt_path)
     store_receipt(db_path,receipt)

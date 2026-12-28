@@ -51,3 +51,28 @@ GSI retains its existing interface in read-only mode: no additional changes to t
 ### Publication KPI: new view identities
 
 The top-line KPI compares unique active observation IDs with the IDs in the previous verified official baseline on main. It is not net growth in the total, a count of recently dated source documents, or a consensus change. Preserve legacy IDs and the same derived identities used by the release adapter. If the official baseline is unavailable, the count is n.d., not zero. Do not copy the baseline into public build artifacts or add an additions timeline.
+
+
+## Discovery coverage hardening (2026-12-28)
+
+Keep the existing schedules, 30-house roster, two attempts/source and two
+sources/manager per cycle. Within a house, rotate never-attempted and least
+recently attempted registered URLs rather than repeatedly checking only the
+first two source priorities. Prefer investment-relevant, dated-looking and
+annual-outlook links (including next-year outlooks) over alphabetic navigation
+noise. Permit only the resolved host or an existing registered host of the
+same house. Retain up to 40 ranked candidates per source; separately record
+the number found and omitted so caps and partial fetches are visible.
+The research receipt `coverage_24h` and review queue's latest coverage
+distinguish registered, attempted, accessible and failed sources and managers.
+These are access diagnostics, NOT a measure of independent discovery recall,
+document verification, or investment views.
+
+The semantic queue now prioritizes explicit year-outlook URLs even when the
+slug is short, flags exact manager/URL matches in existing curated inbox
+metadata (no automatic closure), reopens conflicting full document hashes,
+and exposes the priority backlog in minimum suggested batches. URL clues
+are never evidence of dates, stance or scope. The existing semantic review
+gate, immutable archive, 40-day active window, official publication and
+consensus remain unchanged. No GRE integration, new service, access changes
+or extraordinary report.

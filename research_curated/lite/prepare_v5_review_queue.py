@@ -45,10 +45,18 @@ def fair_review_order(rows):
 def build(root):
     entries, errors, receipts = {}, [], []
     occurrences = 0
+    latest_coverage = None
+    latest_stamp = ""
     for path in sorted((root / "v5/research_runs").glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         rid = data["run_id"]
         receipts.append(rid)
+        # New receipts expose a rolling source-access diagnostic. Older receipts
+        # are immutable and may not have this optional metadata.
+        stamp=max((m["checked_at"] for m in data["managers"]),default="")
+        if data.get("coverage_24h") is not None and stamp>latest_stamp:
+            latest_coverage={**data["coverage_24h"],"receipt_id":rid,"checked_at":stamp}
+            latest_stamp=stamp
         for manager in data["managers"]:
             name, when = manager["manager"], manager["checked_at"]
             for source in manager["sources"]:
@@ -77,7 +85,7 @@ def build(root):
     result.sort(key=lambda e: (e["last_seen"], e["manager"], e["url"]), reverse=True)
     assert sum(e["occurrences"] for e in result) == occurrences
     assert len({e["id"] for e in result}) == len(result)
-    return {"schema": 1, "review_plan": plan(root,result), "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
+    return {"schema": 1, "review_plan": plan(root,result), "latest_source_coverage_24h":latest_coverage, "note": "Discovery only; index hashes are not document hashes. No semantic validation, date inference, deletion or promotion.", "receipt_ids": receipts, "occurrences": occurrences, "unique_candidates": len(result), "source_errors": errors, "review_order": fair_review_order(result), "candidates": result}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()

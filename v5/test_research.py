@@ -59,3 +59,36 @@ class ResearchTest(unittest.TestCase):
             receipt=scan(root,db,"recovered",1,recovered,now=datetime.now(timezone.utc)+timedelta(days=8))
             self.assertEqual(receipt["managers"][0]["outcome"],"candidate_review_required")
             self.assertTrue((root/"v5/research_runs/first.json").exists())
+
+    def test_rank_recent_outlook_before_lexical_noise(self):
+        target="https://example.com/z/outlook-2027"
+        raw=("".join(f'<a href="/a{i:03}/insights">Insights</a>' for i in range(70))+
+             '<a href="/z/outlook-2027">2027 Investment Outlook</a>'+
+             '<a href="https://evil.example/market-outlook-2027">external</a>'+
+             '<a href="https://[broken">bad</a>').encode()
+        def f(url):return raw,url,"text/html",False
+        result=check("https://example.com/index",f,datetime(2026,12,28,tzinfo=timezone.utc))
+        self.assertIn(target,result["candidate_urls"])
+        self.assertEqual(result["candidate_urls"][0],target)
+        self.assertEqual(result["candidate_links_found"],71)
+        self.assertEqual(result["candidate_links_omitted"],31)
+        self.assertFalse(any("evil.example" in u for u in result["candidate_urls"]))
+
+    def test_rotate_every_registered_source_and_measure_coverage(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);db=root/"test.sqlite"
+            with sqlite3.connect(db) as c:
+                c.execute("CREATE TABLE roster(manager TEXT PRIMARY KEY,days INTEGER)")
+                c.execute("INSERT INTO roster VALUES ('A',1)")
+            (root/"sources.csv").write_text("institution_name,source_url,status,priority\n"+
+                "".join(f"A,https://example.com/{i},active,{i}\n" for i in range(1,5)))
+            def f(url):return b"document",url,"text/html",False
+            a=scan(root,db,"first",1,f)
+            b=scan(root,db,"second",1,f,now=datetime.now(timezone.utc)+timedelta(seconds=2))
+            self.assertEqual({s["url"] for s in a["managers"][0]["sources"]},
+                             {"https://example.com/1","https://example.com/2"})
+            self.assertEqual({s["url"] for s in b["managers"][0]["sources"]},
+                             {"https://example.com/3","https://example.com/4"})
+            self.assertEqual(b["coverage_24h"]["registered_sources"],4)
+            self.assertEqual(b["coverage_24h"]["attempted_sources"],4)
+            self.assertEqual(b["coverage_24h"]["fetched_sources"],4)

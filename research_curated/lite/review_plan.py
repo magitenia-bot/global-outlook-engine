@@ -8,7 +8,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit,unquote,urldefrag
 from zoneinfo import ZoneInfo
 
 TERMINAL={"verified_view","no_new_view","already_reviewed","duplicate","context_only",
@@ -35,13 +35,15 @@ def month_hint(url):
     return date(year,month,1),date(year,month,calendar.monthrange(year,month)[1])
 
 def triage_hint(url,today):
-    p=urlsplit(url);last=p.path.lower().rstrip("/").rsplit("/",1)[-1]
+    p=urlsplit(url);path=unquote(p.path).lower();last=path.rstrip("/").rsplit("/",1)[-1]
     if not last or last in NAV:return "navigation"
     hint=month_hint(url)
     if hint and hint[1]<today-timedelta(days=40):return "old_url_hint"
     # Exact article-like URL or dated/relevant PDF: priority even without a date
     # only if its path suggests investment commentary. A date-like token is not proof.
-    if RELEVANCE.search(p.path) and (len(last.split("-"))>=3 or last.endswith(".pdf") or hint):
+    annual=bool(re.search(r"outlook|investment.view|strategy",path) and
+                re.search(r"\b(?:"+str(today.year)+"|"+str(today.year+1)+r")\b",path))
+    if (RELEVANCE.search(path) and (len(last.split("-"))>=3 or last.endswith(".pdf") or hint)) or annual:
         return "priority"
     if last.endswith(".pdf") or (hint and len(last.split("-"))>=3):return "normal_document"
     return "normal_other"
@@ -66,8 +68,24 @@ def same_revision(row,review):
     body=review.get("document_sha256")
     direct={s.get("source_sha256") for s in row.get("sources",[]) if s.get("direct") and not s.get("truncated")}
     direct.discard(None)
-    if body and direct:return body in direct
+    if body and direct:return direct=={body}  # conflicting complete hashes must reopen
     return bool(review.get("discovery_fingerprint")) and review["discovery_fingerprint"]==row.get("discovery_fingerprint")
+
+def inbox_sources(root,now):
+    """Exact manager/URL metadata for review assistance only: never auto-close."""
+    result={}
+    for path in sorted((root/"research_curated/lite/inbox").glob("*.json")):
+        try:
+            doc=json.loads(path.read_text(encoding="utf-8"))
+            manager,url=doc.get("manager"),doc.get("source_url")
+            stamp=parse_time(doc.get("checked_at"))
+            if not isinstance(manager,str) or not isinstance(url,str) or not stamp or stamp>now:continue
+            key=(manager,urldefrag(url)[0])
+            entry={"checked_at":doc["checked_at"],"outcome":doc.get("outcome"),
+                   "publication_date":doc.get("publication_date"),"inbox_file":path.name}
+            if key not in result or stamp>parse_time(result[key]["checked_at"]):result[key]=entry
+        except (ValueError,TypeError,OSError,AttributeError):continue
+    return result
 
 def active_coverage(root,today):
     try:
@@ -92,6 +110,7 @@ def plan(root,rows,now=None):
     now=now or datetime.now(timezone.utc)
     today=now.astimezone(ZoneInfo("Europe/Rome")).date()
     reviews,errors=load_reviews(root,now);coverage=active_coverage(root,today)
+    known=inbox_sources(root,now)
     counts=Counter();groups=defaultdict(list);overdue=[];details={}
     for row in rows:
         hint=triage_hint(row["url"],today)
@@ -116,7 +135,8 @@ def plan(root,rows,now=None):
         counts[status]+=1;groups[status].append(row)
         age=round((now-since).total_seconds()/3600,1) if since and since<=now else None
         details[row["id"]]={"status":status,"url_hint":hint,"age_hours":age,
-                            "last_review_outcome":review.get("outcome") if review else None}
+                            "last_review_outcome":review.get("outcome") if review else None,
+                            "existing_inbox_record":known.get((row["manager"],urldefrag(row["url"])[0]))}
         if status=="priority" and age is not None and age>=48:
             overdue.append(row["id"])
     priority=fair(groups["priority"],coverage)
@@ -136,4 +156,7 @@ def plan(root,rows,now=None):
             "priority_overdue_48h_ids":overdue,"priority_overdue_48h_count":len(overdue),
             "oldest_priority_hours":max((details[i]["age_hours"] for i in priority if details[i]["age_hours"] is not None),default=None),
             "ledger_errors":errors,"candidate_status":details,
+            "eligible_already_in_inbox":sum(details[i]["existing_inbox_record"] is not None for i in eligible),
+            "priority_daily_target":high_target,
+            "minimum_priority_batches_at_target":((len(priority)+high_target-1)//high_target if high_target else 0),
             "note":"URL hints only; no candidate deleted, no publication date or investment stance inferred. Reviewed/cooldown rows are retained; changed fingerprints reopen."}
