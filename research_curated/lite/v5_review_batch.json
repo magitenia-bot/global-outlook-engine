@@ -1,46 +1,46 @@
 {
   "schema": 1,
   "note": "Compact review input; full discovery queue retains all candidate IDs and source receipts.",
-  "unique_candidates": 1234,
+  "unique_candidates": 1334,
   "incremental_handoff": {
-    "added": 641,
-    "matched": 33,
+    "added": 639,
+    "matched": 35,
     "excluded": 294
   },
   "latest_source_coverage_24h": {
     "registered_managers": 30,
     "registered_sources": 53,
-    "attempted_sources": 43,
-    "fetched_sources": 38,
+    "attempted_sources": 45,
+    "fetched_sources": 40,
     "failed_sources": 5,
-    "not_attempted_sources": 10,
+    "not_attempted_sources": 8,
     "managers_attempted": 29,
     "managers_with_fetched_source": 26,
-    "candidate_links_omitted_this_run": 0,
-    "as_yet_unseen_links_omitted_this_run": 0,
+    "candidate_links_omitted_this_run": 6,
+    "as_yet_unseen_links_omitted_this_run": 6,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52300458613-1",
-    "checked_at": "2026-12-28T13:02:24.783484+00:00"
+    "receipt_id": "52300465697-1",
+    "checked_at": "2026-12-28T13:04:31.598958+00:00"
   },
   "review_plan": {
     "schema": 1,
-    "generated_at": "2026-12-28T13:02:25.246058+00:00",
+    "generated_at": "2026-12-28T13:04:32.007566+00:00",
     "counts": {
-      "navigation": 46,
+      "navigation": 48,
       "normal_document": 24,
-      "normal_other": 920,
+      "normal_other": 1012,
       "old_url_hint": 24,
-      "priority": 217,
-      "retry_cooldown": 1,
-      "reviewed_current": 2
+      "priority": 223,
+      "retry_cooldown": 2,
+      "reviewed_current": 1
     },
     "coverage_known": true,
     "suggested_batch_ids": [
       "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
       "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
       "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
       "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
       "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
       "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
       "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
@@ -58,10 +58,18 @@
       "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
       "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
       "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
-      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db"
+      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
+      "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3"
     ],
     "priority_overdue_48h_ids": [
+      "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
+      "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
+      "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
+      "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
+      "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
+      "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
+      "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
+      "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
       "51d8f0b7e6620632c31bd2a1c9b61a3bb421eed612056219712bd7765b0b280a",
       "1fcfd596ea1a1cb8bd7d3d9857da32a7d24b2f2b8857ed3c6eed63355e50cb42",
       "7c1d78b634c5f57682afb9aa39f2859630e3a54e67d0525939a9aa67f2478549",
@@ -144,20 +152,12 @@
       "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
       "378052d6589d8e04ce6c8de7010f0fb0f9d33ce0febc84ac2c469ebb9c508d64",
       "390bfd966d3430c80010965c01d8bdd8653d09bfbe262e2c0a379704899bb900",
-      "5289e4cd21cfce6bd65fd4d53383c5332746e42d1fbdcc9d32088f045df7c93e",
-      "61c5510723a12f6c12d9b1ebfe10331d635b5ebadc413451d4fe2cc98b995003",
-      "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
-      "a5b144967035918ef87686ec743ebd561c07877c2f3952d9d7f00af43781a6e1",
-      "d735eea64444d81e5b7f05e9af8242daa7e0ec2409348b80324a898f4ffbda91",
-      "42b755c7db05088d3f4807a72d988b314f6d462dbdfbfcf642a0c02a8298ab61",
       "b9ec1ea367fdda633dda7a7c237db6b5be80b79fce9382dc4f03136b3b8fde60",
       "21d288131799f69e645d303aaedf794c8289b53ebbdb7efa471e9a4bd1c383f8",
       "83ed1ba8adc86226941098682cd36e223ee5b4dd648ce4fdb44c7b98e8607d9e",
       "7b212ebce0bb4e81a2ef5885603a44e853bdbd8948dfaa15faad8af57047f58e",
       "6eb921b7f53e25017313c66f9b614d7be7c40210b0bbfdd421a9e009608f7ae8",
       "0a2befc1ad8de5ba50527f53dce3c09103b22386d57a72872567d013afe1e83d",
-      "4404acd9f2e2b44879fd50b49a7743ee6c4c63eb698ef2503a5b47a4f6de9286",
-      "c2a2ea7bb596b5a97adb83935976a14588d0dec03275297b52b56797524ad93d",
       "987bfcdeac9b8e1624a72d33d0e6ea0b30ebbd2be57803074aee22be713ca39c",
       "7aad8bc643f739147b09eaf93cd80627c8b2f6b5f4ab6a7076daa82fe257590b",
       "c4261a206fdb6411849c66f1126d870e28729207c1f2d7ee22dfe1bae4869c6f",
@@ -247,14 +247,14 @@
     "priority_daily_target": 15,
     "minimum_priority_batches_at_target": 15,
     "note": "URL hints only; no candidate deleted, no publication date or investment stance inferred. Reviewed/cooldown rows are retained; changed fingerprints reopen.",
-    "priority_count": 217,
-    "normal_count": 944,
+    "priority_count": 223,
+    "normal_count": 1036,
     "selected_priority_ids": [
       "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab",
       "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717",
       "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
+      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
       "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3",
-      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
       "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51",
       "18a361b318bb47f40b5e2379e327a8d8a4abbd546880e5fdb3c79ecfdec9bf61",
       "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
@@ -274,42 +274,42 @@
       "0352d20edd83014f6e6ba15f3923b1e7f6327cf1660a56087d4c78ab7344e2ab": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
       "95662b14df262131919fb1b5e81ab4c4331950ab0a6d524f845f192647fe1717": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
       "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
+        "last_review_outcome": null,
+        "existing_inbox_record": null
+      },
+      "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631": {
+        "status": "priority",
+        "url_hint": "priority",
+        "age_hours": 0.0,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
       "1f895957a7df7609a31e168b24fbbe4428193ab85a741bc3c401fdbb1fa044a3": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 0.1,
-        "last_review_outcome": null,
-        "existing_inbox_record": null
-      },
-      "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db": {
-        "status": "priority",
-        "url_hint": "priority",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
       "8402a5bd22ff654805b4389b60e6064e49e281126aa88413c947fae0aa742c51": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 826.1,
+        "age_hours": 826.2,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
@@ -323,14 +323,14 @@
       "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 215.2,
+        "age_hours": 215.3,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
       "19380ee356cf77ce7d9d7bb1256a7d350e60a8b0b9a7796a033c2e166ef09941": {
         "status": "priority",
         "url_hint": "priority",
-        "age_hours": 212.9,
+        "age_hours": 213.0,
         "last_review_outcome": null,
         "existing_inbox_record": null
       },
@@ -394,24 +394,24 @@
   },
   "candidates": [
     {
-      "id": "03353dcd3d3748d40f315b27810aab15be2caa986bcb689434d342c95dd546db",
-      "manager": "BlackRock",
-      "url": "https://www.blackrock.com/us/individual/investment-ideas/active-fixed-income",
-      "first_seen": "2026-12-28T12:58:14.786263+00:00",
-      "last_seen": "2026-12-28T12:58:14.786263+00:00",
+      "id": "1c575a6abec6804c96ceac87b3f134ead7ca2409ade5fd2431983d1f81eae631",
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/investment-strategies/multi-asset-solutions/",
+      "first_seen": "2026-12-28T13:04:22.057607+00:00",
+      "last_seen": "2026-12-28T13:04:22.057607+00:00",
       "occurrences": 1,
       "sources": [
         {
-          "receipt": "52299785040-1",
-          "checked_at": "2026-12-28T12:58:14.786263+00:00",
-          "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-          "source_sha256": "eab35aa76237e066c3292a5246e58b254a52103b092e8af1fd745828eea176fc",
+          "receipt": "52300465697-1",
+          "checked_at": "2026-12-28T13:04:22.057607+00:00",
+          "source_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/weekly-market-recap/",
+          "source_sha256": "d7d113d9c82d698c7c0d7bb87fb123774ed101b124acd353d70f9942fb1e288d",
           "truncated": false,
           "direct": false
         }
       ],
-      "discovery_fingerprint": "fe08241543a46e228e1064e748b8e9ff837930ce7a15f6690c20f6ac503e89ba",
-      "review_priority": 1
+      "discovery_fingerprint": "9dbb36ed95d1bb9adb0405046cbb2fd867d69723a8d6889a5248776160ceb79c",
+      "review_priority": 0
     },
     {
       "id": "1cc5c6d2127188bbd5078ab6b9ccb30c9a06a8eec4b5682173a1ee804bc303ee",
