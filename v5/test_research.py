@@ -92,3 +92,14 @@ class ResearchTest(unittest.TestCase):
             self.assertEqual(b["coverage_24h"]["registered_sources"],4)
             self.assertEqual(b["coverage_24h"]["attempted_sources"],4)
             self.assertEqual(b["coverage_24h"]["fetched_sources"],4)
+
+    def test_candidate_cap_rotates_unseen_urls(self):
+        raw="".join(f'<a href="/insights/outlook-2027-{i:03}">Outlook</a>' for i in range(95)).encode()
+        def f(url):return raw,url,"text/html",False
+        exposed=set()
+        for iteration in range(3):
+            r=check("https://example.com/index",f,datetime(2026,12,28,tzinfo=timezone.utc),(),exposed)
+            self.assertLessEqual(len(r["candidate_urls"]),40)
+            exposed.update(r["candidate_urls"])
+        self.assertEqual(len(exposed),95)
+        self.assertEqual(r["candidate_unseen_links_omitted"],0)

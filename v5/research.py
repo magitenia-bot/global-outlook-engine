@@ -87,7 +87,7 @@ def fetch(url):
     finally:
         signal.alarm(0);signal.signal(signal.SIGALRM,original)
 
-def check(url,fetcher=fetch,now=None,allowed_hosts=()):
+def check(url,fetcher=fetch,now=None,allowed_hosts=(),prior_links=()):
     now=now or datetime.now(timezone.utc)
     attempts=[]
     for _ in range(2):
@@ -109,11 +109,22 @@ def check(url,fetcher=fetch,now=None,allowed_hosts=()):
                     except ValueError:
                         continue  # Malformed links do not invalidate an accessible page.
             ranked=sorted(links,key=lambda u:(-links[u],u))
+            # The output cap must not permanently hide the same lower-ranked
+            # URLs. Revisit up to ten leading known links and use the remaining
+            # capacity for previously undiscovered links from this source.
+            known=set(prior_links)
+            unseen=[u for u in ranked if u not in known]
+            seen=[u for u in ranked if u in known]
+            repeat=seen[:min(10,len(seen))]
+            selected=unseen[:MAX_CANDIDATES-len(repeat)]+repeat
+            if len(selected)<MAX_CANDIDATES:
+                selected+=seen[len(repeat):len(repeat)+MAX_CANDIDATES-len(selected)]
             attempts.append({"at":tried,"status":"source_fetched"})
             return {"url":url,"resolved_url":final,"attempts":attempts,"status":"candidate_review_required",
                     "content_sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),"truncated":truncated,
-                    "candidate_urls":ranked[:MAX_CANDIDATES],"candidate_links_found":len(ranked),
-                    "candidate_links_omitted":max(0,len(ranked)-MAX_CANDIDATES)}
+                    "candidate_urls":selected,"candidate_links_found":len(ranked),
+                    "candidate_links_omitted":max(0,len(ranked)-len(selected)),
+                    "candidate_unseen_links_omitted":len(set(unseen)-set(selected))}
         except (OSError,ValueError,TimeoutError) as e:
             attempts.append({"at":tried,"status":"access_error","error":type(e).__name__+": "+str(e)[:180]})
     return {"url":url,"attempts":attempts,"status":"research_failed","candidate_urls":[]}
@@ -129,6 +140,7 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
     now=now or datetime.now(timezone.utc)
     state=root/"v5/research_runs"
     last_attempts={}
+    exposed_links={}
     for p in sorted(state.glob("*.json")):
         previous=json.loads(p.read_text(encoding="utf-8"))
         store_receipt(db_path,previous)
@@ -139,6 +151,7 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
                 stamp=aware(manager.get("checked_at"))
                 if stamp is None or stamp>now: continue
                 key=(manager["manager"],source["url"])
+                exposed_links.setdefault(key,set()).update(source.get("candidate_urls",[]))
                 old=last_attempts.get(key)
                 if old is None or stamp>old[0]:
                     last_attempts[key]=(stamp,source["status"]=="research_failed" and len(source["attempts"])>=2)
@@ -158,7 +171,7 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
         # Permit links only on the resolved host or an already registered host of this manager.
         hosts={urlsplit(u).hostname for u in sources[m]}
         selected=source_order(m,available,last_attempts)[:2]
-        results=[check(u,fetcher,now,hosts) for u in selected]
+        results=[check(u,fetcher,now,hosts,exposed_links.get((m,u),())) for u in selected]
         outcome="candidate_review_required" if any(x["status"]=="candidate_review_required" for x in results) else "research_failed"
         receipt["managers"].append({"manager":m,"checked_at":datetime.now(timezone.utc).isoformat(),"outcome":outcome,"sources":results})
     # Report actual past-24h catalog coverage, not just managers in this batch.
@@ -177,6 +190,8 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
         "managers_attempted":len({m for m,u in recent}),
         "managers_with_fetched_source":len({m for m,u in ok}),
         "candidate_links_omitted_this_run":sum(src.get("candidate_links_omitted",0)
+            for row in receipt["managers"] for src in row["sources"]),
+        "as_yet_unseen_links_omitted_this_run":sum(src.get("candidate_unseen_links_omitted",0)
             for row in receipt["managers"] for src in row["sources"]),
         "note":"Source-access coverage only; no semantic view or independent discovery recall."
     }

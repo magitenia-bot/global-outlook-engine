@@ -63,6 +63,9 @@ annual-outlook links (including next-year outlooks) over alphabetic navigation
 noise. Permit only the resolved host or an existing registered host of the
 same house. Retain up to 40 ranked candidates per source; separately record
 the number found and omitted so caps and partial fetches are visible.
+On later scans reserve at most ten slots for leading previously exposed links
+and use the remaining slots for as-yet unseen links; the receipts are the
+durable memory of exposure. This avoids permanently hiding the same link tail.
 The research receipt `coverage_24h` and review queue's latest coverage
 distinguish registered, attempted, accessible and failed sources and managers.
 These are access diagnostics, NOT a measure of independent discovery recall,
