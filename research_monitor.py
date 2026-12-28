@@ -49,6 +49,10 @@ def names_and_sources():
  scope=json.loads((ROOT/"research_curated/global_outlook_contract.json").read_text(encoding="utf-8"))["research_scope"]
  allowed=set(scope["managers"])
  aliases=scope.get("aliases",{})
+ config=lean_config()
+ if config is not None:
+  if set(config)!=allowed:raise ValueError("Lean roster does not match approved scope")
+  return sorted(allowed),[(1,m,config[m]["primary"]) for m in sorted(allowed)]
  names=set()
  sources={}
  for row in rows(ROOT/"sources.csv"):
@@ -66,6 +70,9 @@ def names_and_sources():
   key=(canonical,url)
   sources[key]=min(sources.get(key,3),max(1,min(3,priority)))
  return sorted(names),sorted((priority,name,url) for (name,url),priority in sources.items())
+def lean_config():
+ path=ROOT/"v5/lean_sources.json"
+ return json.loads(path.read_text(encoding="utf-8"))["managers"] if path.exists() else None
 def event_key(row):
  return (row.get("manager"),row.get("document_url"),row.get("content_hash"))
 def append_event(row,existing_keys=None):
@@ -91,6 +98,9 @@ def main():
  mode=os.environ.get("RESEARCH_MODE","hourly")
  state=json.loads(STATE.read_text()) if STATE.exists() else {"hashes":{},"cursor":0,"search_cursor":0}
  names,sources=names_and_sources()
+ lean=lean_config()
+ fetched_managers=set();attempted_managers=set();fallback_attempted=set()
+ last_changed=state.setdefault("lean_last_changed",{})
  cursor=int(state.get("cursor",0)); search_cursor=int(state.get("search_cursor",0))
  examined=changed=source_errors=partial_scans=successful_scans=0
  searches=successful_searches=search_errors=search_new_records=0
@@ -101,13 +111,16 @@ def main():
  state["cursor"]=(cursor+len(chosen))%len(sources) if sources else 0
  for _,name,url in chosen:
   examined+=1
+  attempted_managers.add(name)
   try:
    final,body,ctype,partial=request(url)
    successful_scans+=1
+   fetched_managers.add(name)
    if partial:partial_scans+=1
    digest=hashlib.sha256(body).hexdigest()
    key=hashlib.sha256((name+"|"+url).encode()).hexdigest()
    if state["hashes"].get(key)!=digest:
+    last_changed[name]=now.isoformat()
     title="PDF document" if "pdf" in ctype else ""
     if not title:
      parser=PageTitle();parser.feed(body.decode("utf-8","replace"));title=" ".join(parser.title).strip()[:240]
@@ -119,11 +132,20 @@ def main():
    category=("throttled" if code==429 else "access_restricted" if code in (401,403) else "redirect_error" if code in (301,302,303,307,308) else "other_error")
    issues.append({"manager":name,"source_url":url,"category":category,"http_code":code,"message":str(e)[:180]})
    print("SOURCE_ERROR",category,name,url,type(e).__name__,str(e)[:120])
+   if lean is not None and name not in fallback_attempted and lean[name].get("fallback"):
+    fallback_attempted.add(name)
+    chosen.append((2,name,lean[name]["fallback"][0]))
   time.sleep(0.15)
  # Daily discovery uses public news RSS search. A result is only a candidate, never a validated view.
  if mode=="daily" and names:
-  selected=[names[(search_cursor+i)%len(names)] for i in range(min(MAX_SEARCH,len(names)))]
-  state["search_cursor"]=(search_cursor+len(selected))%len(names)
+  if lean is not None:
+   def stale(name):
+    try:return (now-dt.datetime.fromisoformat(last_changed[name])).days>=7
+    except (ValueError,TypeError,KeyError):return True
+   names_for_search=[n for n in names if n not in fetched_managers or stale(n)]
+  else:names_for_search=names
+  selected=[names_for_search[(search_cursor+i)%len(names_for_search)] for i in range(min(MAX_SEARCH,len(names_for_search)))] if names_for_search else []
+  state["search_cursor"]=(search_cursor+len(selected))%len(names_for_search) if names_for_search else 0
   for name in selected:
    searches+=1
    query=urllib.parse.quote(discovery_query(name,now))
@@ -146,7 +168,7 @@ def main():
     print("DISCOVERY_ERROR",name,type(e).__name__,str(e)[:120])
    time.sleep(0.15)
  STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
- (OUT/"last_run.json").write_text(json.dumps({"utc":now.isoformat(),"mode":mode,"registered_managers":len(names),"registered_sources":len(sources),"sources_checked":examined,"sources_successfully_read":successful_scans,"sources_failed":source_errors,"source_catalog_coverage_percent":round(100*examined/len(sources),1) if sources else 0,"priority1_registered":sum(x[0]==1 for x in sources),"priority2_registered":sum(x[0]==2 for x in sources),"priority3_registered":sum(x[0]==3 for x in sources),"source_scan_policy":"rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading","new_records":changed,"partial_scans":partial_scans,"errors":source_errors+search_errors,"searches_attempted":searches,"searches_successfully_read":successful_searches,"searches_failed":search_errors,"search_new_records":search_new_records,"error_categories":{category:sum(i["category"]==category for i in issues) for category in ("access_restricted","throttled","redirect_error","other_error","search_error")},"view_classifications_created":0},indent=2)+"\n",encoding="utf-8")
+ (OUT/"last_run.json").write_text(json.dumps({"utc":now.isoformat(),"mode":mode,"registered_managers":len(names),"registered_sources":len(sources),"sources_checked":examined,"sources_successfully_read":successful_scans,"sources_failed":source_errors,"source_catalog_coverage_percent":round(100*len(attempted_managers)/len(names),1) if names else 0,"primary_managers_attempted":len(attempted_managers),"managers_with_access":len(fetched_managers),"fallback_attempted":len(fallback_attempted),"research_profile":"5.1-lean" if lean else "legacy","priority1_registered":sum(x[0]==1 for x in sources),"priority2_registered":sum(x[0]==2 for x in sources),"priority3_registered":sum(x[0]==3 for x in sources),"source_scan_policy":"One strategic source per house; alternate on failure; RSS daily only for gaps/stale sources" if lean else "rotating catalog; each run covers up to 80 registered URLs; no view classified without source reading","new_records":changed,"partial_scans":partial_scans,"errors":source_errors+search_errors,"searches_attempted":searches,"searches_successfully_read":successful_searches,"searches_failed":search_errors,"search_new_records":search_new_records,"error_categories":{category:sum(i["category"]==category for i in issues) for category in ("access_restricted","throttled","redirect_error","other_error","search_error")},"view_classifications_created":0},indent=2)+"\n",encoding="utf-8")
  (OUT/"last_errors.json").write_text(json.dumps({"utc":now.isoformat(),"issues":issues},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
  print("RESULT",mode,"managers",len(names),"sources",len(sources),"checked",examined,"new",changed,"partial",partial_scans,"errors",source_errors+search_errors)
 if __name__=="__main__":main()
