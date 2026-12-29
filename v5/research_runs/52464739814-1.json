@@ -1,0 +1,141 @@
+{
+  "run_id": "52464739814-1",
+  "managers": [
+    {
+      "manager": "Vanguard",
+      "checked_at": "2026-12-29T06:29:40.473414+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "resolved_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "attempts": [
+            {
+              "at": "2026-12-29T06:29:40.081799+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0b8bcce454ba871dfc4137e588b93845052d56b4aa7eac063b891e6817479823",
+          "bytes": 81200,
+          "truncated": false,
+          "candidate_urls": [
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/how-stock-bond-valuations-changed.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-united-states.html",
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html"
+          ],
+          "candidate_links_found": 5,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Nomura Asset Management",
+      "checked_at": "2026-12-29T06:29:42.297379+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
+          "resolved_url": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
+          "attempts": [
+            {
+              "at": "2026-12-29T06:29:40.473450+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "99387596b9fadb1ea001b52532308521e5d4a73205d0c2e348b9c87565bce2c7",
+          "bytes": 282181,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "PGIM",
+      "checked_at": "2026-12-29T06:29:42.542445+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "resolved_url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-29T06:29:42.297414+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "5791b8f152e0a4ccd6690a8f1f5302159d92cf5039eb34cfabe35060f2fe3369",
+          "bytes": 243272,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pgim.com/us/en/individual/about-us/diversity-equity-inclusion",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/mutual-funds/pgim-short-duration-multi-sector-bond-fund",
+            "https://www.pgim.com/content/pgim/language-masters/en/individual/investment-capabilities/asset-class-capabilities/fixed-income",
+            "https://www.pgim.com/content/pgim/us/en/individual/investment-capabilities/asset-class-capabilities/equity",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/asset-class-capabilities/equity",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/asset-class-capabilities/fixed-income",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/sma/direct-indexing",
+            "https://www.pgim.com/us/en/individual/insights/thought-leadership/on-the-markets",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/Spotlight/evergreen-alternative-investments",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/mutual-funds/PGIM-Institutional-Money-Market-Fund",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/mutual-funds/pgim-core-government-money-market-fund",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/mutual-funds/pgim-government-money-market-fund",
+            "https://www.pgim.com/content/pgim/us/en/individual/investment-capabilities/asset-class-capabilities/alternatives",
+            "https://www.pgim.com/content/pgim/us/en/individual/investment-capabilities/products/alternatives",
+            "https://www.pgim.com/us/en/individual/insights/thought-leadership/outthinking-investor",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/asset-class-capabilities/alternatives",
+            "https://www.pgim.com/us/en/individual/investment-capabilities/products/alternatives",
+            "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
+            "https://www.pgim.com/content/pgim/us/en/intermediary/insights/market-portfolio/outlooks",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/on-the-markets",
+            "https://www.pgim.com/us/en/individual/insights/annual-best-ideas",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/adding-non-core-funds-to-improve-participant-portfolios",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/breakeven-returns-for-delayed-social-security-claiming",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/defined-contribution-landscape",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/delaying-social-security-retirement-benefits-bridge-to-better-outcomes-defined-contribution-plans",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/enhancing-core-menus-to-help-get-401ks-better-shape-for-retirement",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/retirement-income-beliefs-roadmap-to-optimal-solutions",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/spending-flexibility-optimal-portfolio-risk-levels",
+            "https://www.pgim.com/us/en/individual/insights/dc-solutions-insights/value-personalized-guidance",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-market-review",
+            "https://www.pgim.com/us/en/individual/insights/featured/weekly-view-from-the-desk",
+            "https://www.pgim.com/content/pgim/us/en/individual/about-us/overview",
+            "https://www.pgim.com/us/en/individual/about-us/overview",
+            "https://www.pgim.com/content/pgim/us/en/individual/insights/thought-leadership/latest-insights",
+            "https://www.pgim.com/us/en/individual/insights/thought-leadership/latest-insights"
+          ],
+          "candidate_links_found": 36,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 38,
+    "fetched_sources": 31,
+    "failed_sources": 7,
+    "not_attempted_sources": 40,
+    "managers_attempted": 27,
+    "managers_with_fetched_source": 24,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}

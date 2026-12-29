@@ -1,16 +1,16 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-29T00:57:42.282879+00:00",
+  "generated_at": "2026-12-29T06:29:43.063041+00:00",
   "managers": 30,
   "managers_with_documents": 30,
   "documents_selected": 35,
-  "discovery_candidates": 1411,
+  "discovery_candidates": 1430,
   "triage_counts": {
-    "non_strategico": 786,
-    "indice": 108,
-    "eligible": 276,
-    "rumore": 16,
+    "rumore": 23,
+    "indice": 113,
+    "non_strategico": 792,
+    "eligible": 277,
     "gia_esaminato": 1,
     "indizio_storico": 15,
     "gia_in_inbox": 3,
@@ -519,9 +519,9 @@
           "topic": "macro_altro",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "14d085b67f7a0578ec5ce41128305c21025940f9a4832f5bb78392130759b6b1",
-          "first_seen": "2026-12-28T13:30:40.540026+00:00",
-          "last_seen": "2026-12-28T13:30:40.540026+00:00",
+          "discovery_fingerprint": "d88c7e6ed8e1d50b68d0b43b5e4777368bec2244998dfd51d7729e23e3811618",
+          "first_seen": "2026-12-29T06:29:42.297379+00:00",
+          "last_seen": "2026-12-29T06:29:42.297379+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -543,9 +543,9 @@
           "topic": "strategia",
           "score": 73,
           "source_type": "official",
-          "discovery_fingerprint": "ad6ee5e62ba5584ebc5f7f470d72564491021f440cc42cc9ebd8bef25d7f6e2a",
+          "discovery_fingerprint": "b8871de7965d314707dfb94839f8d593bf8fc60fb8eba0bf6c173ec611c7dd33",
           "first_seen": "2026-12-19T16:05:28.412665+00:00",
-          "last_seen": "2026-12-27T23:41:20.221400+00:00",
+          "last_seen": "2026-12-29T06:29:42.542445+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -768,14 +768,14 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "88a75685b89e5334d81a1e3184c77413bfdb2bc2e41c5893191a2f5fbf6d8041",
+          "discovery_fingerprint": "feca00e4cbb157b10875311fa21629bcd20796c3be628480082f98fe33342eef",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2026-12-27T23:41:17.056491+00:00",
+          "last_seen": "2026-12-29T06:29:40.473414+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
-      "eligible_documents": 11,
+      "eligible_documents": 12,
       "status": "documents_selected"
     },
     {
@@ -835,21 +835,21 @@
     "registered_sources": 78,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 40,
-    "fetched_sources": 32,
-    "failed_sources": 8,
-    "not_attempted_sources": 38,
+    "attempted_sources": 38,
+    "fetched_sources": 31,
+    "failed_sources": 7,
+    "not_attempted_sources": 40,
     "managers_attempted": 27,
     "managers_with_fetched_source": 24,
     "candidate_links_omitted_this_run": 0,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52421089052-1",
-    "checked_at": "2026-12-29T00:57:41.781550+00:00"
+    "receipt_id": "52464739814-1",
+    "checked_at": "2026-12-29T06:29:42.542445+00:00"
   },
   "incremental_handoff": {
-    "added": 647,
-    "matched": 38,
+    "added": 646,
+    "matched": 39,
     "excluded": 294
   }
 }
