@@ -1,0 +1,141 @@
+{
+  "run_id": "52478365992-1",
+  "managers": [
+    {
+      "manager": "DWS",
+      "checked_at": "2026-12-29T08:06:00.540255+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-29T08:05:58.227702+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d0f20bfeea403190f32bf643d600aa0ccb02335d8719d70d7622570c6903aebf",
+          "bytes": 297115,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "resolved_url": "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/",
+          "attempts": [
+            {
+              "at": "2026-12-29T08:05:59.545661+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0f875a85493db9d24c4e17597b77d2037393f3c388e8bc5a2e3de46bc5bb5161",
+          "bytes": 282385,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "Janus Henderson Investors",
+      "checked_at": "2026-12-29T08:06:00.721203+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "resolved_url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
+          "attempts": [
+            {
+              "at": "2026-12-29T08:06:00.540280+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "30e408442a3e6cb87c9afe2c3ad9e884bed6d074c443d748f76e17a101dfd49c",
+          "bytes": 394661,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.janushenderson.com/en-ie/advisor/capabilities/portfolio-construction-and-strategy/",
+            "https://www.janushenderson.com/en-ie/advisor/capabilities/equity/",
+            "https://www.janushenderson.com/en-ie/advisor/capabilities/fixed-income/",
+            "https://www.janushenderson.com/en-ie/advisor/capabilities/thematic-investing/sustainable-equity/",
+            "https://www.janushenderson.com/en-ie/advisor/capabilities/",
+            "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/UserWay Platform",
+            "https://www.janushenderson.com/en-ie/advisor/insights/investment-outlook",
+            "https://www.janushenderson.com/en-ie/advisor/etfs/securitised-markets/",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=features-outlooks",
+            "https://www.janushenderson.com/en-ie/advisor/insights/webcasts/",
+            "https://www.janushenderson.com/en-ie/advisor/insights",
+            "https://www.janushenderson.com/en-ie/advisor/insights/",
+            "https://www.janushenderson.com/en-ie/advisor/insights/?chip=timely-topical"
+          ],
+          "candidate_links_found": 13,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Vontobel Asset Management",
+      "checked_at": "2026-12-29T08:06:02.144597+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+          "resolved_url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
+          "attempts": [
+            {
+              "at": "2026-12-29T08:06:00.721235+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "79411912d52cc80626906dca0fb8fe5d80a1b380af188a9958b88f4779b29587",
+          "bytes": 554384,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.vontobel.com/contentassets/2630f6fe7c704bb6b2927f9668172784/december-2026-sfa-investors-outlook-running-hot-and-cold.pdf",
+            "https://www.vontobel.com/siteassets/legal-notice/us-privacy-policy-notice/49_us-privacy-notice.pdf",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=36279",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51200",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=51384",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52882",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=52883",
+            "https://www.vontobel.com/en-us/insights/us-investment-insights/?author=53557"
+          ],
+          "candidate_links_found": 9,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 42,
+    "fetched_sources": 35,
+    "failed_sources": 7,
+    "not_attempted_sources": 36,
+    "managers_attempted": 30,
+    "managers_with_fetched_source": 27,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
