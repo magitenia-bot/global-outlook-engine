@@ -1,8 +1,8 @@
 {
-  "analysis_cutoff": "2026-11-18",
-  "analysis_sha256": "4ae51e9515d217060656652addab91edaf50dee2b8c8d76ef19c8211967958af",
+  "analysis_cutoff": "2026-11-19",
+  "analysis_sha256": "eab453bf88494670faa06b5567a3907ed1d8151f5e961ef82ed4953bf3046469",
   "comparable_groups": [],
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "descriptive_view": {
     "label": "La mia lettura è selettiva: le indicazioni favorevoli non sono generalizzate a tutte le classi di investimento.",
     "notes": [
@@ -219,9 +219,9 @@
       "positive": 6
     }
   },
-  "edition": "52235585673-1",
-  "html_sha256": "a909882e8977d1210f19721aa13ab70dbed2607e198c2f1edea4ac2cb2082d16",
-  "html_size": 759260,
+  "edition": "52464739814-1",
+  "html_sha256": "0c3152e9bc819d01e44480b596ea92785ea4de5a58e270c1e53a3fa3f473943d",
+  "html_size": 767647,
   "market_view": {
     "confidence": "Non determinabile a livello aggregato",
     "counts": {
@@ -239,20 +239,20 @@
     "comparable_group_count": 0,
     "manager_count": 24,
     "scope_manager_count": 30,
-    "view_count": 177
+    "view_count": 180
   },
-  "produced_at_local": "2026-12-28T06:58:14.550575+01:00",
+  "produced_at_local": "2026-12-29T07:29:45.412177+01:00",
   "publication_verified": {
-    "analytical_day": "2026-12-28",
-    "checked_at_utc": "2026-12-28T10:26:30.265413+00:00",
-    "generated_at": "2026-12-28T06:58:14.550575+01:00",
-    "html_sha256": "a909882e8977d1210f19721aa13ab70dbed2607e198c2f1edea4ac2cb2082d16",
+    "analytical_day": "2026-12-29",
+    "checked_at_utc": "2026-12-29T06:32:02.391000+00:00",
+    "generated_at": "2026-12-29T07:29:45.412177+01:00",
+    "html_sha256": "0c3152e9bc819d01e44480b596ea92785ea4de5a58e270c1e53a3fa3f473943d",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "150b6df083625c1573e2c5e65fbb330d9849bafd"
+    "publisher_verified_commit": "fc322733bdc58df1c736feb9f2677c22f7351fa7"
   },
   "release_mode": "daily_0700",
   "release_status": "official",
@@ -295,15 +295,15 @@
   ],
   "shadow_publication": {
     "attempts": 2,
-    "date": "2026-12-28",
-    "edition": "52235585673-1",
-    "relative_path": "editions/52235585673-1.html",
-    "sha256": "a909882e8977d1210f19721aa13ab70dbed2607e198c2f1edea4ac2cb2082d16",
-    "size": 759260,
+    "date": "2026-12-29",
+    "edition": "52464739814-1",
+    "relative_path": "editions/52464739814-1.html",
+    "sha256": "0c3152e9bc819d01e44480b596ea92785ea4de5a58e270c1e53a3fa3f473943d",
+    "size": 767647,
     "status": "verified",
-    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52235585673-1.html"
+    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52464739814-1.html"
   },
-  "version": 16,
+  "version": 17,
   "view_ids": [
     "490",
     "488",
@@ -340,20 +340,24 @@
     "520",
     "265",
     "321",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:586a4ad48669062cc5ad2c60f433906115ed289b48a4bb135fc5358578cf2c56",
     "298",
     "338",
     "297",
     "345",
     "344",
     "295",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:4f7eeae67591e4ee24fcb167dbf16de0c024747dea4e3d878b5b3d411a6c6342",
     "343",
     "342",
     "349",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:37f25737e9b848fc23335d0d013bf62a39ca1d932239681ac403b2405b66e2e9",
     "341",
     "339",
     "347",
     "346",
     "296",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:13c112a41eab663c712ef556637f70c3beb937a6075bf26607cdecf651486e94",
     "348",
     "299",
     "340",
@@ -474,7 +478,6 @@
     "328",
     "329",
     "new:1651491b1f1cdac82d995c747dfccbd55b1fd872f816860749f1b5fd1a1e0f0e:009181237adade8d0a17b22bff501c0b3741a1074133602609741f9e0c3951d0",
-    "304",
     "500",
     "501",
     "504",
