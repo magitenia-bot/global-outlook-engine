@@ -1,0 +1,161 @@
+{
+  "run_id": "52563962115-1",
+  "managers": [
+    {
+      "manager": "Franklin Templeton",
+      "checked_at": "2026-12-29T16:29:01.500910+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "resolved_url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "attempts": [
+            {
+              "at": "2026-12-29T16:29:01.050341+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "ef443758a8ba178a577fdf67bdda29e7620e703d16e73b5fda38c284e164c057",
+          "bytes": 66585,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.franklintempleton.com/institutional/articles/en/2026/12/2027-capital-market-expectations-seeking-diversification-in-the-ai-decade",
+          "resolved_url": "https://www.franklintempleton.com/institutional/articles/en/2026/12/2027-capital-market-expectations-seeking-diversification-in-the-ai-decade",
+          "attempts": [
+            {
+              "at": "2026-12-29T16:29:01.416932+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "1ced9d270a2462b5ac6a918ef35b5cbed7a3e751b2ccf1f45d0b40176a36f0d9",
+          "bytes": 41729,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-29T16:29:02.135008+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2026-12-29T16:29:01.500950+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0967229ba1331fca1efb4b88f380ad4e78fc456c15721d7c02c277c5ab25b572",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics"
+          ],
+          "candidate_links_found": 2,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Wellington Management",
+      "checked_at": "2026-12-29T16:29:02.428833+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+          "resolved_url": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-29T16:29:02.135033+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f6201023a347b6f03f0346a70d17f97bab2c7b2818b3d259dff5b54a8ece5834",
+          "bytes": 263473,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.wellington.com/en/insights/insurance-asset-allocation-outlook-q4-2026",
+            "https://www.wellington.com/en/insights/2027-allocator-checklist",
+            "https://www.wellington.com/en/insights/setting-roa-assumptions-for-us-pension-plans",
+            "https://www.wellington.com/en/about-us/diversity-equity-and-inclusion",
+            "https://www.wellington.com/en/capabilities/investment-strategy-solutions",
+            "https://www.wellington.com/en/insights/global-economic-outlook",
+            "https://www.wellington.com/en/insights/markets-and-outlooks",
+            "https://www.wellington.com/en/insights/quarterly-asset-allocation-outlook",
+            "https://www.wellington.com/en/insights/topics.category/display/series/asset-allocation-outlook",
+            "https://www.wellington.com/en/insights/topics.category/display/series/insurance-asset-allocation-outlook",
+            "https://www.wellington.com/en/insights/topics.category/display/series/quarterly-asset-allocation-outlook",
+            "https://www.wellington.com/en/capabilities/equity",
+            "https://www.wellington.com/en/capabilities/fixed-income",
+            "https://www.wellington.com/en/insights/equity",
+            "https://www.wellington.com/en/insights/fixed-income",
+            "https://www.wellington.com/en/insights/investment-outlook",
+            "https://www.wellington.com/en/insights/topics.category/display/asset-class/equity",
+            "https://www.wellington.com/en/insights/topics.category/display/asset-class/fixed-income",
+            "https://www.wellington.com/en/insights/topics.category/display/series/outlooks",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/portfolio-strategy",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/portfolio-strategy/asset-allocation",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/portfolio-strategy/manager-selection",
+            "https://www.wellington.com/en/insights/ai-powered-cyberattacks-investment-risks",
+            "https://www.wellington.com/en/insights/chart-in-focus-hybrid-capital",
+            "https://www.wellington.com/en/insights/index-is-not-a-fiduciary",
+            "https://www.wellington.com/en/insights/quarterly-market-review",
+            "https://www.wellington.com/en/insights/top-of-mind-surprise",
+            "https://www.wellington.com/en/insights/topics.category/display/series/chart-in-focus",
+            "https://www.wellington.com/en/insights/topics.category/display/series/quarterly-market-review",
+            "https://www.wellington.com/en/insights/topics.category/display/series/top-of-mind",
+            "https://www.wellington.com/en/insights/topics.category/display/sourced-group/liability-driven-investing",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/innovation/artificial-intelligence-ai",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/macro-and-market",
+            "https://www.wellington.com/en/insights/topics.category/display/topic/macro-and-market/age-of-resilience",
+            "https://www.wellington.com/en/insights/total-portfolio-approach-mindset",
+            "https://www.wellington.com/en/insights/washington-and-the-world",
+            "https://www.wellington.com/en/capabilities/private-investing",
+            "https://www.wellington.com/en/insights/ai-wellington",
+            "https://www.wellington.com/en/insights/alternatives",
+            "https://www.wellington.com/en/insights/articles"
+          ],
+          "candidate_links_found": 84,
+          "candidate_links_omitted": 44,
+          "candidate_unseen_links_omitted": 44,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 14,
+    "fetched_sources": 14,
+    "failed_sources": 0,
+    "not_attempted_sources": 64,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 44,
+    "as_yet_unseen_links_omitted_this_run": 44,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}

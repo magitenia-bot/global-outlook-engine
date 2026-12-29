@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-29T08:06:02.787760+00:00",
+  "generated_at": "2026-12-29T16:29:02.983120+00:00",
   "managers": 30,
   "managers_with_documents": 30,
   "documents_selected": 35,
-  "discovery_candidates": 1436,
+  "discovery_candidates": 1492,
   "triage_counts": {
+    "non_strategico": 821,
+    "indice": 128,
+    "eligible": 288,
+    "secondaria_non_prioritaria": 185,
     "rumore": 23,
-    "eligible": 278,
-    "non_strategico": 794,
-    "indice": 116,
     "gia_esaminato": 1,
     "indizio_storico": 15,
     "gia_in_inbox": 3,
-    "secondaria_non_prioritaria": 178,
     "archivio": 28
   },
   "dossiers": [
@@ -284,14 +284,14 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "ce082661916bbb94ffdede4add6399b236b52ed7734466b95531beccedf355c2",
-          "first_seen": "2026-12-28T13:30:40.540026+00:00",
-          "last_seen": "2026-12-28T13:30:40.540026+00:00",
+          "discovery_fingerprint": "c6a6e47bcb0a3fe994e96271f4f871dddc6584ef52856eb5a1c26666022f27ab",
+          "first_seen": "2026-12-29T16:29:01.500910+00:00",
+          "last_seen": "2026-12-29T16:29:01.500910+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
-      "eligible_documents": 5,
+      "eligible_documents": 6,
       "status": "documents_selected"
     },
     {
@@ -377,7 +377,7 @@
           "configured_primary": true
         }
       ],
-      "eligible_documents": 20,
+      "eligible_documents": 21,
       "status": "documents_selected"
     },
     {
@@ -653,7 +653,7 @@
           "configured_primary": false
         }
       ],
-      "eligible_documents": 13,
+      "eligible_documents": 14,
       "status": "documents_selected"
     },
     {
@@ -727,7 +727,7 @@
           "last_seen": null
         }
       ],
-      "eligible_documents": 29,
+      "eligible_documents": 31,
       "status": "documents_selected"
     },
     {
@@ -817,14 +817,14 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "485d1100de44d786d23315072471e0b2ae2ba8e9c72f6794e049ec3e31f2ff46",
-          "first_seen": "2026-12-28T13:30:40.540026+00:00",
-          "last_seen": "2026-12-28T13:30:40.540026+00:00",
+          "discovery_fingerprint": "30ec529132d63a8519e57ca6d7844232c72eb3e4782c8398081ca686243ebed8",
+          "first_seen": "2026-12-29T16:29:02.428833+00:00",
+          "last_seen": "2026-12-29T16:29:02.428833+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
-      "eligible_documents": 10,
+      "eligible_documents": 15,
       "status": "documents_selected"
     }
   ],
@@ -835,21 +835,21 @@
     "registered_sources": 78,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 42,
-    "fetched_sources": 35,
-    "failed_sources": 7,
-    "not_attempted_sources": 36,
-    "managers_attempted": 30,
-    "managers_with_fetched_source": 27,
-    "candidate_links_omitted_this_run": 0,
-    "as_yet_unseen_links_omitted_this_run": 0,
+    "attempted_sources": 14,
+    "fetched_sources": 14,
+    "failed_sources": 0,
+    "not_attempted_sources": 64,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 44,
+    "as_yet_unseen_links_omitted_this_run": 44,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52478365992-1",
-    "checked_at": "2026-12-29T08:06:02.144597+00:00"
+    "receipt_id": "52563962115-1",
+    "checked_at": "2026-12-29T16:29:02.428833+00:00"
   },
   "incremental_handoff": {
-    "added": 645,
-    "matched": 40,
+    "added": 658,
+    "matched": 42,
     "excluded": 294
   }
 }
