@@ -1,0 +1,193 @@
+{
+  "run_id": "52743087777-1",
+  "managers": [
+    {
+      "manager": "Amundi",
+      "checked_at": "2026-12-30T11:45:10.108030+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://research-center.amundi.com/publications/global-investment-views",
+          "resolved_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-30T11:45:08.084763+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "573c0410ad6c8d78c2d94235a9f92c441d7a22a1d305596c651249aca0eae7f4",
+          "bytes": 155950,
+          "truncated": false,
+          "candidate_urls": [
+            "https://research-center.amundi.com/article/global-investment-views-january-2027",
+            "https://research-center.amundi.com/topics/fixed-income-fx",
+            "https://research-center.amundi.com/amundi-search?keyword=Equity&search_type=suggestion",
+            "https://research-center.amundi.com/amundi-search?keyword=Fixed%20Income&search_type=suggestion",
+            "https://research-center.amundi.com/topics/equity",
+            "https://research-center.amundi.com/topics/portfolio-strategy",
+            "https://research-center.amundi.com/topics/cross-asset-research",
+            "https://research-center.amundi.com/",
+            "https://research-center.amundi.com/article/2027-investment-outlook",
+            "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+            "https://research-center.amundi.com/article/global-investment-views-august-2026",
+            "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "https://research-center.amundi.com/article/global-investment-views-july-2026",
+            "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "https://research-center.amundi.com/article/global-investment-views-october-2026",
+            "https://research-center.amundi.com/article/global-investment-views-september-2026",
+            "https://research-center.amundi.com/publications/global-investment-views?page=1",
+            "https://research-center.amundi.com/topics/global-outlook",
+            "https://research-center.amundi.com/topics/investment-views",
+            "https://research-center.amundi.com/topics/capital-market-assumptions",
+            "https://research-center.amundi.com/topics/economy-markets",
+            "https://research-center.amundi.com/topics/emerging-markets",
+            "https://research-center.amundi.com/topics/portfolio-allocation",
+            "https://research-center.amundi.com/topics/investment-insights"
+          ],
+          "candidate_links_found": 24,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2026-12-30T11:45:10.317957+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "resolved_url": "https://www.morganstanley.com/Themes/outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-30T11:45:10.108067+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d8b82546391837abf29ed792ba934e150504e5acb8bbb3389be6cc3a3513d0fe",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+            "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+            "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/equity.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/fixed-income.html",
+            "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+            "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+            "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders/thermo-fisher-scientific-chairman-ceo-marc-casper",
+            "https://www.morganstanley.com/insights/videos/robot-almanac/physical-ai-robotics-adam-jonas",
+            "https://www.morganstanley.com/what-we-do",
+            "https://www.morganstanley.com/who-we-serve",
+            "https://www.morganstanley.com/insights/institute",
+            "https://www.morganstanley.com/insights/our-series",
+            "https://www.morganstanley.com/insights/topics/artificial-intelligence",
+            "https://www.morganstanley.com/insights/topics/market-trends",
+            "https://www.morganstanley.com/insights/topics/personal-finance",
+            "https://www.morganstanley.com/insights/topics/public-policy",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders",
+            "https://www.morganstanley.com/insights/videos/hard-lessons",
+            "https://www.morganstanley.com/what-we-do/investment-banking",
+            "https://www.morganstanley.com/insights",
+            "https://www.morganstanley.com/what-we-do/research"
+          ],
+          "candidate_links_found": 33,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "checked_at": "2026-12-30T11:45:11.214763+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "resolved_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "attempts": [
+            {
+              "at": "2026-12-30T11:45:10.317987+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "7f41c607cb433a5ceb6925bf7387aea0a2106c7024dc296233e58db9bc9b6019",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+          "resolved_url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-30T11:45:10.803165+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "500ff32dd2beed949fd28e6c11b449cdfe59d1b2a343194ddab5b4d85129f76e",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://am.gs.com/en-int/advisors/insights/list?capability=fixed-income",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=private-credit",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=active-etfs",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=emerging-markets",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=etfs",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=external-investing",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=hedge-funds-and-liquid-alternatives",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=infrastructure",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=multi-asset",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=public-investing",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=secondaries",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=alternatives&capability=alternatives",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=disruptive-technology",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=geopolitics",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=macroeconomics",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=portfolio-construction&capability=portfolio-construction"
+          ],
+          "candidate_links_found": 16,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 14,
+    "fetched_sources": 14,
+    "failed_sources": 0,
+    "not_attempted_sources": 64,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
