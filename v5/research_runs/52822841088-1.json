@@ -1,0 +1,172 @@
+{
+  "run_id": "52822841088-1",
+  "managers": [
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "checked_at": "2026-12-30T19:24:35.712589+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "resolved_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "attempts": [
+            {
+              "at": "2026-12-30T19:24:34.918660+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "283705126b01bd11e23368556569d1b1f3422b1c54638a083bb738d89910d831",
+          "bytes": 301204,
+          "truncated": false,
+          "candidate_urls": [
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/our-managed-reserves-strategy/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/strategic-investment-advisory-group/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/about-us/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/market-updates/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/currency/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/sustainable-investing/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/my-collections/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/resources/",
+            "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/capitalizing-on-prime-money-market-funds/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/"
+          ],
+          "candidate_links_found": 31,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "checked_at": "2026-12-30T19:24:36.474739+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+          "resolved_url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+          "attempts": [
+            {
+              "at": "2026-12-30T19:24:35.712622+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d46efbad541fc50fd4a0094d6d6aba15a873199251c8ed4cd912803a42cb0367",
+          "bytes": 136425,
+          "truncated": false,
+          "candidate_urls": [
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/-/media/files/attachments/common/2027-global-investment-outlook.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/-/media/files/attachments/common/2027-investment-outlook-tipping-points-slidepack.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/equity-insights-december-2026",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/fixed-income-insights-q4-2026-part-two",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/common/complaints-handling-policy.PDF",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/common/privacy-policy-notice-amfr-en.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/esg-and-ri-strategies",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/videos-and-webinars",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/nordics/common/privacy-notice.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/equities",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/fixed-income",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/multi-asset-insights-november-2026",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/investment-insights"
+          ],
+          "candidate_links_found": 15,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "checked_at": "2026-12-30T19:24:37.150966+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+          "resolved_url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+          "attempts": [
+            {
+              "at": "2026-12-30T19:24:36.474769+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "db4d8f08162b7ac398919c56105560a444593ad609cdc0b756f207069bd6c79e",
+          "bytes": 363412,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-1-Asset-Allocation-Summary.jpg",
+            "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-2-Technology-sector-was-the-main-detractor-to-US-equity-performance-rebased-100-as-of-30-September-2026.jpg",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/direct-private-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/private-equity-secondaries/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/thematic-private-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/real-estate/real-estate-equity/",
+            "https://www.bnpparibas-am.com/en/tag/equity/",
+            "https://www.bnpparibas-am.com/en/tag/fixed-income/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/alternative-credit/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/infrastructure/infrastructure-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/about-liquid/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/investment-expertise-liquid/asset-classes/equities/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/investment-expertise-liquid/asset-classes/fixed-income/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/avoiding-locking-in-your-losses/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/behavioural-bias-when-investing/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/buying-at-the-dip/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/long-term-investing/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/managing-market-driven-emotions-en-hk/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/the-benefits-of-investing-regularly/",
+            "https://www.bnpparibas-am.com/en/",
+            "https://www.bnpparibas-am.com/en/how-we-think/insights-11/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/insights-alts/",
+            "https://www.bnpparibas-am.com/en/insights"
+          ],
+          "candidate_links_found": 25,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 13,
+    "fetched_sources": 13,
+    "failed_sources": 0,
+    "not_attempted_sources": 65,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}

@@ -1,17 +1,17 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-30T11:45:11.830994+00:00",
+  "generated_at": "2026-12-30T19:24:37.647730+00:00",
   "managers": 30,
   "managers_with_documents": 30,
-  "documents_selected": 35,
-  "discovery_candidates": 1564,
+  "documents_selected": 36,
+  "discovery_candidates": 1616,
   "triage_counts": {
-    "eligible": 300,
-    "non_strategico": 879,
-    "indice": 130,
+    "eligible": 306,
+    "indice": 149,
+    "non_strategico": 904,
+    "rumore": 25,
     "gia_in_inbox": 3,
-    "rumore": 23,
     "secondaria_non_prioritaria": 185,
     "gia_esaminato": 1,
     "indizio_storico": 15,
@@ -99,14 +99,27 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "71ef73487815cf24c81f0b517252849166ad5f1e18e6a3950059f01a3621174f",
-          "first_seen": "2026-12-28T13:30:40.540026+00:00",
-          "last_seen": "2026-12-28T13:30:40.540026+00:00",
+          "discovery_fingerprint": "85c2016205c367002f91ffb99c1f31d9e26d1e1e7b09767558e0a8d8813eedcb",
+          "first_seen": "2026-12-30T19:24:37.150966+00:00",
+          "last_seen": "2026-12-30T19:24:37.150966+00:00",
           "date_hint_only": true,
           "configured_primary": true
+        },
+        {
+          "id": "3b54370952c7980df22dac45882a8f0d18daa686ba126d0c3c6e720512039f8d",
+          "url": "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-2-Technology-sector-was-the-main-detractor-to-US-equity-performance-rebased-100-as-of-30-September-2026.jpg",
+          "title": null,
+          "topic": "azionario",
+          "score": 39,
+          "source_type": "official",
+          "discovery_fingerprint": "aeeb208eb0f45c885b4f45914d3f961da059a6fa6e8314dbdeb51488a5c291bc",
+          "first_seen": "2026-12-30T19:24:37.150966+00:00",
+          "last_seen": "2026-12-30T19:24:37.150966+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
         }
       ],
-      "eligible_documents": 16,
+      "eligible_documents": 18,
       "status": "documents_selected"
     },
     {
@@ -333,27 +346,27 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "c027733ffd7389d078a24c36253527db4b6f60c83aa041cc6473fcd72f3631d3",
-          "first_seen": "2026-12-28T13:30:40.540026+00:00",
-          "last_seen": "2026-12-28T13:30:40.540026+00:00",
+          "discovery_fingerprint": "2467366922eb735ae9294293452273eb3b3b3b709470304f53a03015ba1e1dbb",
+          "first_seen": "2026-12-30T19:24:36.474739+00:00",
+          "last_seen": "2026-12-30T19:24:36.474739+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
         {
-          "id": "4479ffc94a36bcd203bfd4c06b869416d2546f3fe5b8431a597335ab162dc6de",
-          "url": "https://mena.assetmanagement.hsbc.com/en/intermediary/news-and-insights/equity-insights-december-2026",
+          "id": "7e9f1366380e21a9066b083a1e9fbc88b88c1540bd945941de1e0905ec187711",
+          "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/equity-insights-december-2026",
           "title": null,
           "topic": "azionario",
-          "score": 36,
+          "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "f53a50d45789f217b6c24ed3bacaa00361dc7ce9516917c6167366999170d66e",
-          "first_seen": "2026-12-19T22:39:37.155979+00:00",
-          "last_seen": "2026-12-28T13:04:31.598958+00:00",
+          "discovery_fingerprint": "5d7f1f64f37a4d645877fc83dd3596026dea15c080aab9a168c2dea2d19b9fe2",
+          "first_seen": "2026-12-30T19:24:36.474739+00:00",
+          "last_seen": "2026-12-30T19:24:36.474739+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
       ],
-      "eligible_documents": 5,
+      "eligible_documents": 9,
       "status": "documents_selected"
     },
     {
@@ -398,7 +411,7 @@
           "source_type": "official",
           "discovery_fingerprint": "7c61fa8042429ed365fe04d77d634ba17fc0f11dce10433669129fb1037141e3",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2026-12-27T14:24:50.290395+00:00",
+          "last_seen": "2026-12-30T19:24:35.712589+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -835,21 +848,21 @@
     "registered_sources": 78,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 14,
-    "fetched_sources": 14,
+    "attempted_sources": 13,
+    "fetched_sources": 13,
     "failed_sources": 0,
-    "not_attempted_sources": 64,
+    "not_attempted_sources": 65,
     "managers_attempted": 12,
     "managers_with_fetched_source": 12,
     "candidate_links_omitted_this_run": 0,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52743087777-1",
-    "checked_at": "2026-12-30T11:45:11.214763+00:00"
+    "receipt_id": "52822841088-1",
+    "checked_at": "2026-12-30T19:24:37.150966+00:00"
   },
   "incremental_handoff": {
-    "added": 661,
-    "matched": 44,
+    "added": 659,
+    "matched": 46,
     "excluded": 294
   }
 }
