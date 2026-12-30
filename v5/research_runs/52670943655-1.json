@@ -1,0 +1,176 @@
+{
+  "run_id": "52670943655-1",
+  "managers": [
+    {
+      "manager": "BlackRock",
+      "checked_at": "2026-12-30T03:26:48.333956+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-30T03:26:47.866996+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "f3354f85fb3c9afbdf1c96a66612c4791320432f46c9f7cbf50a53f660b26722",
+          "bytes": 338375,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ],
+          "candidate_links_found": 15,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "checked_at": "2026-12-30T03:26:50.879211+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights/outlook-2027",
+          "resolved_url": "https://www.allianzgi.com/en/insights/outlook-2027",
+          "attempts": [
+            {
+              "at": "2026-12-30T03:26:48.334001+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "844ffb728586187831ce25bf1ac9591a4a58b23eb959ed9ed3ce340528ea8815",
+          "bytes": 232452,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Frederik Fischer",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Georgios Georgiou",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Igor Lukin",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Jenny Zeng",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Jingjing Chai",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+            "https://www.allianzgi.com/en/insights/critical-commodities-gold-price-outlook",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+            "https://www.allianzgi.com/en/capability-landing/equities",
+            "https://www.allianzgi.com/en/capability-landing/equities/systematic-equity",
+            "https://www.allianzgi.com/en/capability-landing/fixed-income",
+            "https://www.allianzgi.com/en/capability-landing/private-markets",
+            "https://www.allianzgi.com/en/credits",
+            "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+            "https://www.allianzgi.com/en/insights/powering-european-resilience",
+            "https://www.allianzgi.com/en/insights/the-china-briefing",
+            "https://www.allianzgi.com/en/insights/the-india-briefing",
+            "https://www.allianzgi.com/en/insights/two-minute-tech",
+            "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
+            "https://www.allianzgi.com/en/insights/sustainability-blog",
+            "https://www.allianzgi.com/en/capability-landing/research"
+          ],
+          "candidate_links_found": 22,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "checked_at": "2026-12-30T03:26:52.013114+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "resolved_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "attempts": [
+            {
+              "at": "2026-12-30T03:26:50.879248+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "31cc0d2fb39443bb12e26abafa1a16c7506d3a17bcbf2fc811731b888ea71b73",
+          "bytes": 538872,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-managed-futures-strategy-etf.html",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf.html",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-total-return-bond-etf.html",
+            "https://www.invesco.com/us/en/financial-products/mutual-funds/invesco-international-bond-fund-class-a.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/bulletshares-fixed-income-etfs.html",
+            "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts.html",
+            "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+            "https://www.invesco.com/bond-ladder/",
+            "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-credit.html",
+            "https://www.invesco.com/us/en/solutions/equities.html",
+            "https://www.invesco.com/us/en/solutions/equities/fundamental-equities.html",
+            "https://www.invesco.com/us/en/solutions/fixed-income.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/fixed-income.html",
+            "https://www.invesco.com/us/en/solutions/investment-grade.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts/equities.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts/fixed-income.html",
+            "https://www.invesco.com/us/en/strategies/alternatives/real-estate.html",
+            "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+            "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+            "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+            "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+            "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+            "https://www.invesco.com/us/contentdetail?contentId=4fef4f7c46771410VgnVCM100000c2f1bf0aRCRD",
+            "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+            "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+            "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+            "https://www.invesco.com/us/en/solutions/alternatives.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+            "https://www.invesco.com/us/en/solutions/education-savings.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+            "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview"
+          ],
+          "candidate_links_found": 38,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 17,
+    "fetched_sources": 17,
+    "failed_sources": 0,
+    "not_attempted_sources": 61,
+    "managers_attempted": 15,
+    "managers_with_fetched_source": 15,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
