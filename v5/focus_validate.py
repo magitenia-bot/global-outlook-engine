@@ -98,6 +98,14 @@ def inspect(raw, url, kind, manager, cfg, now):
     """Return (result, document). All unsupported layouts go to semantic review."""
     if host(url) not in official_hosts(cfg): return 'secondary_or_untrusted',None
     if 'html' not in kind.lower() or not raw or len(raw)>LIMIT: return 'unsupported_content',None
+    if manager=='BlackRock':
+        from focus_blackrock import URL,extract
+        if url.rstrip('/')==URL:
+            outcome,doc=extract(raw,url,now)
+            if doc:
+                validate(doc,CORE)
+                for v in doc['views']:validate_view(doc,v)
+            return outcome,doc
     parser=Document(); parser.feed(raw.decode('utf-8',errors='strict')); parser.close()
     if parser.invalid or (parser.articles!=1 and not (parser.articles==0 and parser.mains==1)) or not parser.title.strip(): return 'ambiguous_layout',None
     if not parser.dates or len({d[:10] for d in parser.dates})!=1: return 'missing_or_conflicting_date',None
@@ -145,7 +153,10 @@ def run(root,receipt,now=None,fetcher=fetch):
             children.extend(s.get('candidate_urls',[]))
         def rank(u):
             p=urlsplit(u).path.casefold(); return (bool(re.search(r'asset.allocat|house.view|positioning|baromet|investment.views',p)),bool(re.search(r'outlook|202[67]',p)),len(p))
-        targets=list(dict.fromkeys(targets+sorted(set(children)-set(targets), key=rank, reverse=True)[:2]))
+        targets=list(dict.fromkeys(targets+sorted(set(children)-set(targets), key=lambda u:(rank(u),u), reverse=True)[:2]))
+        if m=='BlackRock':
+            from focus_blackrock import URL
+            if URL in c.get('fallback',[]):targets=list(dict.fromkeys(targets+[URL]))
         for u in targets:
             outcome='secondary_or_untrusted'; doc=None
             try:

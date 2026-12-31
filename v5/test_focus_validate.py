@@ -43,3 +43,8 @@ class FocusTest(unittest.TestCase):
     def test_configured_secondary(self):
         cfg={'primary':'https://example.com/house','fallback':['https://other.example/story'],'secondary_hosts':['other.example']}
         self.assertNotIn('other.example',official_hosts(cfg))
+    def test_bii_adapter(self):
+        from focus_blackrock import URL,extract
+        raw=b'<title>BlackRock Investment Institute</title><p>Six- to 12-month tactical positioning, December 2026</p><p>Views are from a U.S. dollar perspective</p><table><tr><th>Asset</th><th></th><th>Tactical view</th><th>Commentary</th></tr><tr><td>Equities</td></tr><tr><td>United States</td><td></td><td><img alt="United States: tactical Overweight +1"></td><td>We turn overweight.</td></tr><tr><td>Europe</td><td></td><td><img alt="Europe: tactical Neutral"></td><td>We are overweight.</td></tr></table>'
+        status,doc=extract(raw,URL,NOW); self.assertEqual(status,'partial_review');self.assertEqual(len(doc['views']),1);self.assertEqual(doc['views'][0]['asset'],'Azionario USA')
+        self.assertEqual(extract(raw.replace(b'We turn overweight.',b'We turn neutral.'),URL,NOW)[0],'no_matching_explicit_rows')
