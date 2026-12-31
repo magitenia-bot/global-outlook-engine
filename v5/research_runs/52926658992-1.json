@@ -1,0 +1,200 @@
+{
+  "run_id": "52926658992-1",
+  "managers": [
+    {
+      "manager": "Capital Group",
+      "checked_at": "2026-12-31T07:52:26.996024+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "resolved_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "attempts": [
+            {
+              "at": "2026-12-31T07:52:26.795955+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "bb1808a40b920f8ab378d121aabc61f1e7b2cf1a23623bcfd882419a2a29d942",
+          "bytes": 213383,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/investments/fixed-income-approach.html",
+            "https://www.capitalgroup.com/institutional/investments/international-equity-experience.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+            "https://www.capitalgroup.com/institutional/investments/strategies/returns",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=equity",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=fixed-income",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=multi-asset",
+            "https://www.capitalgroup.com/institutional/investments/strategies?default=trueult=true",
+            "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
+            "https://www.capitalgroup.com/institutional/insights.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
+            "https://www.capitalgroup.com/institutional/insights/podcast.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars.html",
+            "https://www.capitalgroup.com/institutional/insights/white-papers.html",
+            "https://www.capitalgroup.com/institutional/investments/emerging-markets.html",
+            "https://www.capitalgroup.com/institutional/investments/screener"
+          ],
+          "candidate_links_found": 23,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity Investments",
+      "checked_at": "2026-12-31T07:52:28.408215+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
+          "attempts": [
+            {
+              "at": "2026-12-31T07:52:26.996048+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            },
+            {
+              "at": "2026-12-31T07:52:27.421575+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 404: Not Found"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook",
+          "resolved_url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-31T07:52:27.700449+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "04dea976ee0bcc4d0ae805dd5d8c082123e01707b73285c10843d2d0c034ad0c",
+          "bytes": 119790,
+          "truncated": false,
+          "candidate_urls": [
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/secular-outlook-for-global-growth-the-next-20-years",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/high-income-fixed-income",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/investment-grade-fixed-income",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/sustainable-investing-esg",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/tools-and-services/portfolio-quick-check",
+            "https://institutional.fidelity.com/app/item/RD_13569_45301.html",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/asset-allocation",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/domestic-equity",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/international-equity",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/active-etfs",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/artificial-intelligence",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/factor-investing",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/quantitative-investing",
+            "https://institutional.fidelity.com/advisors/investment-solutions/strategies/thematic-investing",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/investment-strategies",
+            "https://institutional.fidelity.com/advisors/insights/spotlights/alternatives-education-program",
+            "https://institutional.fidelity.com/app/tabbed/dailypricing/FIIS_PP_SP28_DPL3.html?tab=dailypricing&productLineId=3&navId=325&previousDay=true",
+            "https://institutional.fidelity.com/advisors/insights/results?author=jacob-weinstein",
+            "https://institutional.fidelity.com/advisors/insights/results?author=kana-norimoto",
+            "https://institutional.fidelity.com/advisors/insights/results?tagname=capital-market-assumptions",
+            "https://institutional.fidelity.com/advisors/insights/spotlights",
+            "https://institutional.fidelity.com/advisors/insights/topics",
+            "https://institutional.fidelity.com/advisors/insights/topics/market-commentary",
+            "https://institutional.fidelity.com/advisors/insights/webinars",
+            "https://institutional.fidelity.com/advisors/investment-solutions",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes",
+            "https://institutional.fidelity.com/advisors/investment-solutions/asset-classes/money-market",
+            "https://institutional.fidelity.com/advisors/portfolio-construction",
+            "https://institutional.fidelity.com/advisors/portfolio-construction/portfolio-insights",
+            "https://institutional.fidelity.com/advisors/insights",
+            "https://institutional.fidelity.com/app/literature/view?itemCode=9923867&renditionType=PDF"
+          ],
+          "candidate_links_found": 32,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "M&G Investments",
+      "checked_at": "2026-12-31T07:52:29.918288+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "resolved_url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
+          "attempts": [
+            {
+              "at": "2026-12-31T07:52:28.408243+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "2d077f65303123865d008334fe0d0c04fdf360bc56cac3ceacac9f925012e42d",
+          "bytes": 390581,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.mandg.com/adviser/about/weekly-market-updates",
+            "https://www.mandg.com/adviser/online-services/prudential-investment-plan",
+            "https://www.mandg.com/adviser/products/investments/international-investment-bond",
+            "https://www.mandg.com/adviser/products/investments/international-portfolio-bond",
+            "https://www.mandg.com/adviser/services/insights/prufund-saa-review-2025",
+            "https://www.mandg.com/adviser/products/investments/investment-plan",
+            "https://www.mandg.com/adviser/services/document-centre?t=mandg%3Aadviser%2Fdocument-centre%2Fproduct-doc-centre%2Finvestment-bonds%2Finternational-portfolio-bond",
+            "https://www.mandg.com/adviser/services/document-centre?t=mandg%3Aadviser%2Fdocument-centre%2Fproduct-doc-centre%2Finvestment-bonds%2Fprudential-international-investment-bond",
+            "https://www.mandg.com/adviser/services/document-centre?t=mandg%3Aadviser%2Fdocument-centre%2Fproduct-doc-centre%2Finvestment-bonds%2Fprudential-investment-plan-%28onshore-bond%29",
+            "https://www.mandg.com/adviser/services/signatureless/international-bonds",
+            "https://www.mandg.com/adviser/services/signatureless/onshore-bonds",
+            "https://www.mandg.com/assets/shared/documents/en/tio271201.pdf",
+            "https://www.mandg.com/adviser/funds/risk-managed-range",
+            "https://www.mandg.com/adviser/services/insights/on-demand-events",
+            "https://www.mandg.com/adviser/site-information/legal-notice/corporate-regulatory-information",
+            "https://www.mandg.com/adviser/about/expertise/lighthouse",
+            "https://www.mandg.com/adviser/funds/prufund",
+            "https://www.mandg.com/adviser/funds/with-profits",
+            "https://www.mandg.com/adviser/investment-solutions/mps",
+            "https://www.mandg.com/adviser/online-services",
+            "https://www.mandg.com/adviser/online-services/help-support",
+            "https://www.mandg.com/adviser/online-services/retirement-account",
+            "https://www.mandg.com/adviser/services/document-centre",
+            "https://www.mandg.com/adviser/tech-matters",
+            "https://www.mandg.com/adviser/tools-calculators",
+            "https://www.mandg.com/adviser/services/insights"
+          ],
+          "candidate_links_found": 26,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 20,
+    "fetched_sources": 13,
+    "failed_sources": 7,
+    "not_attempted_sources": 58,
+    "managers_attempted": 15,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
