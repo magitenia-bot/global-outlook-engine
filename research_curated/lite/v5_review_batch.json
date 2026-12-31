@@ -1,21 +1,19 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-31T11:27:22.558982+00:00",
-  "managers": 30,
-  "managers_with_documents": 30,
-  "documents_selected": 36,
-  "discovery_candidates": 1686,
+  "generated_at": "2026-12-31T11:29:43.928554+00:00",
+  "managers": 17,
+  "managers_with_documents": 17,
+  "documents_selected": 21,
+  "discovery_candidates": 1688,
   "triage_counts": {
-    "non_strategico": 957,
-    "eligible": 317,
-    "indice": 155,
-    "rumore": 25,
+    "non_strategico": 611,
+    "eligible": 199,
+    "indice": 99,
+    "rumore": 9,
     "gia_in_inbox": 3,
-    "gia_esaminato": 1,
-    "indizio_storico": 15,
-    "secondaria_non_prioritaria": 185,
-    "archivio": 28
+    "secondaria_non_prioritaria": 115,
+    "archivio": 12
   },
   "dossiers": [
     {
@@ -33,9 +31,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "7093687dbe8088f97f5dfed8b01dd8f4cfd1c835d615ca2320c21afb2c68d95d",
+          "discovery_fingerprint": "c44c06187fe5dcd4df4d6eab261ff34c8596941f53932bc261cfa8f13290edee",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2026-12-31T11:27:05.260831+00:00",
+          "last_seen": "2026-12-31T11:29:16.181730+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -76,7 +74,7 @@
           "source_type": "official",
           "discovery_fingerprint": "dcd81e8e5c1db8eb58a518fecb4688fb492110e5e995f22bb588cb14dbde0f5b",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2026-12-31T11:27:06.936189+00:00",
+          "last_seen": "2026-12-31T11:29:18.878254+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -99,9 +97,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "54698447f222effa02747a26ef22c87ea73b187715913bd64cffdcf0517d8236",
+          "discovery_fingerprint": "ed8dfc1ffffd9db7cd2943b1f9561e88f3d666d10f663951d724c830655a06cf",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T11:27:09.342919+00:00",
+          "last_seen": "2026-12-31T11:29:21.777894+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -112,9 +110,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "01d388beadd127a48ebf3886757d7793670fcd596a879e1bcaf918dbbd094220",
+          "discovery_fingerprint": "808e6d2cc99612fb540c6bdbed70d5e7d9b2336c187bfd2943dd1251e71e7eba",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T11:27:09.342919+00:00",
+          "last_seen": "2026-12-31T11:29:21.777894+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -136,9 +134,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "3cf2a77c7617536b481307858facae2ac77df1e0bffd04e85e0bf27f0c990e44",
+          "discovery_fingerprint": "e1528a47d1b5470186775b151e07151241a2eef2fab93a651a0d6b4798cc456c",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:27:22.039715+00:00",
+          "last_seen": "2026-12-31T11:29:43.499017+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -149,9 +147,9 @@
           "topic": "macro_altro",
           "score": 36,
           "source_type": "official",
-          "discovery_fingerprint": "87d5f94230df3a8862ec1d903dfd5d853a14fe0371479ffa4b18ebef79397708",
+          "discovery_fingerprint": "c7c0d3b0a980aad990b02687335cc6c341644934c1076765fc6287a0cdac4c1a",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:27:22.039715+00:00",
+          "last_seen": "2026-12-31T11:29:43.499017+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -173,38 +171,14 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "870bd9cbde2c2a961383328310638bcdc43890e7eef25acaddfa4cbfe4216d1b",
+          "discovery_fingerprint": "22237de61733dea8848314ecb536fa91e4e4fc70906a3f76a470d700bdee2b32",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2026-12-31T11:27:19.187221+00:00",
+          "last_seen": "2026-12-31T11:29:39.929120+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 14,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "DWS",
-      "strategic_source": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-      "fallback_sources": [
-        "https://funds.deutsche-am.com/it-it/informare/mercati/market-outlook/Mercato-e-macro/"
-      ],
-      "documents": [
-        {
-          "id": "a1103d0e0b64a61df2cba55251bd8a8d185bb0dadad1a4d9b4f812fd9b72b3a8",
-          "url": "https://funds.deutsche-am.com/en-ch/inform/markets/market-outlook/market-and-macro/",
-          "title": "Market Outlook - November 2026 | DWS by Deutsche Asset Management",
-          "topic": "strategia",
-          "score": 75,
-          "source_type": "official",
-          "discovery_fingerprint": "9c3dd1a9c6aa9ff812f128084b7a5ae6b4842a88001119a410e7d3a28e0702f1",
-          "first_seen": "2026-12-22T17:26:32.416328+00:00",
-          "last_seen": "2026-12-29T08:06:00.540255+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 6,
       "status": "documents_selected"
     },
     {
@@ -258,30 +232,6 @@
       "status": "documents_selected"
     },
     {
-      "manager": "Fidelity Investments",
-      "strategic_source": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "fallback_sources": [
-        "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook"
-      ],
-      "documents": [
-        {
-          "id": "e65d2cd5ccbd27c31c209382e5738786ac52438281a8fb6ee70473c4a7d4d695",
-          "url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-          "title": "Quarterly Market Update",
-          "topic": "strategia",
-          "score": 59,
-          "source_type": "official",
-          "discovery_fingerprint": "5668f9fa5e0708c1ebaaa43f6fdfb18024194f4d17347f1f67c31cf445c5ac33",
-          "first_seen": "2026-12-19T13:47:49.744680+00:00",
-          "last_seen": "2026-12-29T00:57:40.697543+00:00",
-          "date_hint_only": false,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 8,
-      "status": "documents_selected"
-    },
-    {
       "manager": "Franklin Templeton",
       "strategic_source": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
       "fallback_sources": [
@@ -299,7 +249,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2026-12-31T11:27:20.104469+00:00",
+          "last_seen": "2026-12-31T11:29:40.381757+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -321,9 +271,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "befb1bcecbd388e95829677c6c07649e59a54ca93b85cafae0dcb3be9723da74",
+          "discovery_fingerprint": "87b94ec7646e0bed703f3fc51afc087a49f020a5e76fd4855b709490358fb1e8",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2026-12-31T11:27:07.764523+00:00",
+          "last_seen": "2026-12-31T11:29:20.230123+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -346,9 +296,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "0ba7feaea3570bfbb62f7595c16188c02040b140d7cd4e5befcd062aa81d654e",
+          "discovery_fingerprint": "8bfebdcc511b56310e3e5480087e39e8d29f20291008b4c6c45981499438d79a",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:27:09.167563+00:00",
+          "last_seen": "2026-12-31T11:29:21.506361+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -359,9 +309,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "350b6ad432b09149ce16422596cbc9dd79a9f02967a4e507dd58730a6fb56d9f",
+          "discovery_fingerprint": "08616780ef7bfb92e5bc9c362bc58e14f21c9801e0a7189c0ee90f26ae648b68",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:27:09.167563+00:00",
+          "last_seen": "2026-12-31T11:29:21.506361+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -383,9 +333,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "01e6da7a7e985cab137701f2de75787dbac6beed12f44f62103526303300520e",
+          "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2026-12-31T11:27:05.645194+00:00",
+          "last_seen": "2026-12-31T11:29:17.761397+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -411,62 +361,12 @@
           "source_type": "official",
           "discovery_fingerprint": "0bef26f3a2bfb015b391a434cce3598b822d133925d8a6ce35c41ec5517ad574",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2026-12-31T11:27:08.051324+00:00",
+          "last_seen": "2026-12-31T11:29:20.654005+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
       ],
       "eligible_documents": 8,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Janus Henderson Investors",
-      "strategic_source": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-      "fallback_sources": [
-        "https://www.janushenderson.com/en-ch/investor/article/shorter-duration-global-bonds-as-a-prescription-for-concentrated-and-volatile-markets/",
-        "https://www.janushenderson.com/corporate/insights/investment-outlook-2026/",
-        "https://www.janushenderson.com/it-it/advisor/insights/mid-year-investment-outlook/"
-      ],
-      "documents": [
-        {
-          "id": "47a5af29bc23c806e986b2788c42ba4a7922bd9b61c791c282b1cba4dbb9b3df",
-          "url": "https://www.janushenderson.com/en-ie/advisor/article/investment-outlook-2027-market-gps/",
-          "title": "Investment Outlook 2027: Market GPS - Janus Henderson Investors - Ireland Professional Advisor Janus Henderson Investors",
-          "topic": "strategia",
-          "score": 74,
-          "source_type": "official",
-          "discovery_fingerprint": "3d99089f0e46e4ced2c455395a45e37cf5065df6aca89d1ef662b6de5807a211",
-          "first_seen": "2026-12-22T17:26:35.546011+00:00",
-          "last_seen": "2026-12-29T08:06:00.721203+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 2,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "M&G Investments",
-      "strategic_source": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-      "fallback_sources": [
-        "https://www.mandg.com/adviser/about/expertise/lighthouse/2027-asset-class-outlook"
-      ],
-      "documents": [
-        {
-          "id": "2808d169d4d09bf465a6f64115276443b3d5e288dfd1548ea931e8a94a119328",
-          "url": "https://www.mandg.com/adviser/services/insights/investment-markets-outlook",
-          "title": null,
-          "topic": "strategia",
-          "score": 59,
-          "source_type": "official",
-          "discovery_fingerprint": "62cc931e0c0c4c486495ec3e18a5e6124463dffdbd0ab490801624a4fec41c23",
-          "first_seen": "2026-12-19T13:47:50.152438+00:00",
-          "last_seen": "2026-12-31T07:52:29.918288+00:00",
-          "date_hint_only": false,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 1,
       "status": "documents_selected"
     },
     {
@@ -483,87 +383,14 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "6c5067c2b2515dbfe6f9b517e2184d0295d10941846757912f55bf459379b2f0",
+          "discovery_fingerprint": "c8e40bd8caf9be295653ce6eea91469ab18d09d99f05d01b30704f93b9f58244",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2026-12-31T11:27:07.290849+00:00",
+          "last_seen": "2026-12-31T11:29:19.196658+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 16,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Ninety One",
-      "strategic_source": "https://ninetyone.com/en/italy/insights/2026-investment-views",
-      "fallback_sources": [
-        "https://ninetyone.com/en/insights/2026-investment-views"
-      ],
-      "documents": [
-        {
-          "id": "e494e9e14b7cbbd6f067c9999d11ed9c3503c75c13f170ab1d9839623d2a135a",
-          "url": "https://ninetyone.com/en/italy/insights/2026-investment-views",
-          "title": null,
-          "topic": "strategia",
-          "score": 100,
-          "source_type": "official",
-          "configured_primary": true,
-          "configuration_only": true,
-          "date_hint_only": false,
-          "discovery_fingerprint": null,
-          "first_seen": null,
-          "last_seen": null
-        }
-      ],
-      "eligible_documents": 0,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Nomura Asset Management",
-      "strategic_source": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
-      "fallback_sources": [
-        "https://www.nomura-am.co.jp/news/20261105111133010296.html"
-      ],
-      "documents": [
-        {
-          "id": "a2d07c1e91d153c4addd0f9efcd008f67fe859af4aad7b367d12ee1d3e465326",
-          "url": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261218_04.pdf",
-          "title": "PDF document",
-          "topic": "macro_altro",
-          "score": 59,
-          "source_type": "official",
-          "discovery_fingerprint": "d88c7e6ed8e1d50b68d0b43b5e4777368bec2244998dfd51d7729e23e3811618",
-          "first_seen": "2026-12-29T06:29:42.297379+00:00",
-          "last_seen": "2026-12-29T06:29:42.297379+00:00",
-          "date_hint_only": false,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 1,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "PGIM",
-      "strategic_source": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-      "fallback_sources": [
-        "https://www.pgim.com/content/dam/pgim/us/en/pgim-center/active/documents/campaigns/PGIM_2027%20Global%20Market%20Outlook.pdf"
-      ],
-      "documents": [
-        {
-          "id": "7604558f1ac7ac3182f052c56bad6a2070aa940fcde2a2f71bc04940f3ec3012",
-          "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks",
-          "title": "Year Ahead 2027 - 12-Month Global Outlook",
-          "topic": "strategia",
-          "score": 73,
-          "source_type": "official",
-          "discovery_fingerprint": "b8871de7965d314707dfb94839f8d593bf8fc60fb8eba0bf6c173ec611c7dd33",
-          "first_seen": "2026-12-19T16:05:28.412665+00:00",
-          "last_seen": "2026-12-29T06:29:42.542445+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 14,
       "status": "documents_selected"
     },
     {
@@ -582,9 +409,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "a3cae88274c4c607d45c6152aa126b7fa8602970c54da1d6df568bf0db153d4f",
+          "discovery_fingerprint": "58da6ca49240d15ce0001fcb047339b1c77bafff8f464d003268fbf317b3cc2f",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2026-12-31T11:27:21.076517+00:00",
+          "last_seen": "2026-12-31T11:29:41.793865+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -619,81 +446,6 @@
       "status": "documents_selected"
     },
     {
-      "manager": "Robeco",
-      "strategic_source": "https://www.robeco.com/en-int/themes/market-outlooks",
-      "fallback_sources": [
-        "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
-        "https://www.robeco.com/en-int/media/press-release/robeco-publishes-2026-outlook-the-synchronized-shift"
-      ],
-      "documents": [
-        {
-          "id": "908114cf54883da356728516805d749c4ec7fd2ffb4243bca471edb398b45048",
-          "url": "https://www.robeco.com/en-int/themes/market-outlooks",
-          "title": "Market Outlooks | Robeco Global",
-          "topic": "strategia",
-          "score": 59,
-          "source_type": "official",
-          "discovery_fingerprint": "d8a6b7eee8c35c6a750d1b0cb1c2e02b718accc5de5b25fa8d707b7f8a7e9f09",
-          "first_seen": "2026-12-19T13:45:12.023521+00:00",
-          "last_seen": "2026-12-31T00:59:10.372522+00:00",
-          "date_hint_only": false,
-          "configured_primary": true
-        },
-        {
-          "id": "7f48829602f903638bb51738aa4e1e7ec79b8842f57748bdadaab4f041034b05",
-          "url": "https://www.robeco.com/en-int/insights/2026/11/could-french-bond-stress-change-the-ecbs-course",
-          "title": null,
-          "topic": "obbligazionario",
-          "score": 36,
-          "source_type": "official",
-          "discovery_fingerprint": "7fb2abef33a7b18aff0342f14cd6548b9605b9feeff0ca89955d47c09151696d",
-          "first_seen": "2026-12-19T22:56:18.355110+00:00",
-          "last_seen": "2026-12-27T19:36:41.915937+00:00",
-          "date_hint_only": true,
-          "configured_primary": false
-        },
-        {
-          "id": "f13255a8bc49b1375e89852e424660fc4f6ee7846be718e64b6966db706eebf4",
-          "url": "https://www.robeco.com/en-int/insights/2026/11/us-stock-market-rotation-broadens-beyond-ai-after-democratic-sweep",
-          "title": null,
-          "topic": "azionario",
-          "score": 36,
-          "source_type": "official",
-          "discovery_fingerprint": "8eed71486118113d13cfeb100b821c6d1d02dcf682a1cbae37982203e6a36b6b",
-          "first_seen": "2026-12-19T13:45:12.023521+00:00",
-          "last_seen": "2026-12-31T00:59:10.372522+00:00",
-          "date_hint_only": true,
-          "configured_primary": false
-        }
-      ],
-      "eligible_documents": 15,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Schroders",
-      "strategic_source": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-      "fallback_sources": [
-        "https://www.schroders.com/it-it/it/investitori-privati/outlook/"
-      ],
-      "documents": [
-        {
-          "id": "9ca6c84c3287f23fdac8ad1414a9e956522435a1ec30c67fc3e416f50b43b59b",
-          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
-          "title": "Schroders Investment Outlook 2027 | Schroders global",
-          "topic": "strategia",
-          "score": 73,
-          "source_type": "official",
-          "discovery_fingerprint": "351324e181af8b11008d401acf9fc2391f82e2f8893a54ba77512d21a210c7a7",
-          "first_seen": "2026-12-19T13:45:13.422391+00:00",
-          "last_seen": "2026-12-31T00:59:09.746797+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 13,
-      "status": "documents_selected"
-    },
-    {
       "manager": "State Street Investment Management",
       "strategic_source": "https://www.ssga.com/us/en/institutional/insights/the-markets",
       "fallback_sources": [
@@ -719,55 +471,6 @@
       "status": "documents_selected"
     },
     {
-      "manager": "T. Rowe Price",
-      "strategic_source": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
-      "fallback_sources": [
-        "https://www.troweprice.com/financial-intermediary/it/it/lp/global-market-outlook.html?fm_li_creative_id=1486534424&placementguid=psm_UK_adv_LinkedIn_WMR_globe_gold_030826"
-      ],
-      "documents": [
-        {
-          "id": "9db08dfbac54f7e35b3462a5f39c42f45855b42a91e4c22938e3c2054b4dfa10",
-          "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
-          "title": null,
-          "topic": "strategia",
-          "score": 100,
-          "source_type": "official",
-          "configured_primary": true,
-          "configuration_only": true,
-          "date_hint_only": false,
-          "discovery_fingerprint": null,
-          "first_seen": null,
-          "last_seen": null
-        }
-      ],
-      "eligible_documents": 33,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "UBS Asset Management",
-      "strategic_source": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
-      "fallback_sources": [
-        "https://www.ubs.com/it/it/assetmanagement/insights/market-updates/articles/macro-quarterly-q4-2026.html"
-      ],
-      "documents": [
-        {
-          "id": "2579611d7c304ab33961e83c8c81cac1e855e79e2afc70dd9c971bcf2968beba",
-          "url": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
-          "title": "Are bonds a hedge to equities again? | UBS Global",
-          "topic": "strategia",
-          "score": 76,
-          "source_type": "official",
-          "discovery_fingerprint": "91cb6523dffb66c50d325b6f29d120132192a2e40804d6e421f77a627f56a2ef",
-          "first_seen": "2026-12-28T13:31:01.281171+00:00",
-          "last_seen": "2026-12-31T00:59:08.747913+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 6,
-      "status": "documents_selected"
-    },
-    {
       "manager": "Vanguard",
       "strategic_source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
       "fallback_sources": [
@@ -781,63 +484,14 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "f2d8877484b48007dc163add635b8e85104ffda2ae46aa799458667dc2288c53",
+          "discovery_fingerprint": "4ab17e119cefe29ef3a0c0d7e7ad3d68e8d0a5e0350ad2e44b2fc06e5ad58ceb",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2026-12-31T11:27:19.712040+00:00",
+          "last_seen": "2026-12-31T11:29:40.143447+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 12,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Vontobel Asset Management",
-      "strategic_source": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
-      "fallback_sources": [
-        "https://www.vontobel.com/en-ch/insights/special-cio-update-investment-outlook-2027/",
-        "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-november-2026/"
-      ],
-      "documents": [
-        {
-          "id": "53548fe91134eb542ed10a8248b750725b12006ea103188da1ba42b4f1fa657a",
-          "url": "https://www.vontobel.com/en-us/insights/us-investment-insights/investors-outlook-december-2026/",
-          "title": "Investors’ Outlook December 2026 | Vontobel",
-          "topic": "strategia",
-          "score": 77,
-          "source_type": "official",
-          "discovery_fingerprint": "d15350988e72041ef399b487cc3de7f712e647548d2ffb4d54c37697eff07f6a",
-          "first_seen": "2026-12-29T08:06:02.144597+00:00",
-          "last_seen": "2026-12-29T08:06:02.144597+00:00",
-          "date_hint_only": true,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 4,
-      "status": "documents_selected"
-    },
-    {
-      "manager": "Wellington Management",
-      "strategic_source": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
-      "fallback_sources": [
-        "https://www.wellington.com/it-it/investitori-professionali/approfondimenti/outlook-asset-allocation-ottobre-2026"
-      ],
-      "documents": [
-        {
-          "id": "f9947944b87dab3e212f26c99a9aec7b40ed03a4f73f7e82a868060351082b0d",
-          "url": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
-          "title": "Asset Allocation Outlook | Wellington Management",
-          "topic": "strategia",
-          "score": 67,
-          "source_type": "official",
-          "discovery_fingerprint": "30ec529132d63a8519e57ca6d7844232c72eb3e4782c8398081ca686243ebed8",
-          "first_seen": "2026-12-29T16:29:02.428833+00:00",
-          "last_seen": "2026-12-29T16:29:02.428833+00:00",
-          "date_hint_only": false,
-          "configured_primary": true
-        }
-      ],
-      "eligible_documents": 15,
       "status": "documents_selected"
     }
   ],
@@ -848,17 +502,17 @@
     "registered_sources": 78,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 31,
-    "fetched_sources": 23,
+    "attempted_sources": 32,
+    "fetched_sources": 24,
     "failed_sources": 8,
-    "not_attempted_sources": 47,
+    "not_attempted_sources": 46,
     "managers_attempted": 23,
     "managers_with_fetched_source": 20,
     "candidate_links_omitted_this_run": 95,
-    "as_yet_unseen_links_omitted_this_run": 2,
+    "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52956212897-1",
-    "checked_at": "2026-12-31T11:27:22.039715+00:00"
+    "receipt_id": "52956370788-1",
+    "checked_at": "2026-12-31T11:29:43.499017+00:00"
   },
   "incremental_handoff": {
     "added": 661,
