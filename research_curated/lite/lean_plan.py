@@ -29,6 +29,7 @@ def rank(row, cfg, now, known, reviews):
     url=row["url"];p=urlsplit(url);path=unquote(p.path).lower()
     title=(row.get("incremental_hint") or {}).get("title","")
     text=path+" "+title
+    if re.search(r"\.(?:jpe?g|png|gif|webp|svg|ico|css|js|woff2?|mp4|mp3)$",path,re.I):return None,"non_documento"
     if NOISE.search(path):return None,"rumore"
     review=reviews.get(row["id"])
     if review and review.get("outcome") in TERMINAL and same_revision(row,review):
