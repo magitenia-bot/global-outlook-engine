@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-31T11:50:17.639100+00:00",
+  "generated_at": "2026-12-31T11:53:08.186136+00:00",
   "managers": 17,
   "managers_with_documents": 17,
-  "documents_selected": 20,
-  "discovery_candidates": 1703,
+  "documents_selected": 21,
+  "discovery_candidates": 1713,
   "triage_counts": {
-    "non_strategico": 616,
-    "eligible": 202,
-    "indice": 104,
+    "non_strategico": 618,
+    "eligible": 204,
+    "indice": 110,
     "rumore": 9,
     "non_documento": 2,
     "gia_in_inbox": 3,
@@ -32,9 +32,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "f9b368edb7741f25b19c2f89196c0b4546adc150328485b04f6016235c4f8381",
+          "discovery_fingerprint": "2ad6b6afdf57f68d2995a57deb4f55328a94befdf5d11cbf2e0df314b957f2fe",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2026-12-31T11:49:54.411683+00:00",
+          "last_seen": "2026-12-31T11:52:52.152008+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -73,9 +73,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "ba5860910fc0d5297e77bf7af1040dfe2eef36c4836467c5db1730761420c3ec",
+          "discovery_fingerprint": "248515cb91b6a560cc9325d20f6cafd889a8a68ad69fbc28cee392899f173e31",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2026-12-31T11:49:56.724189+00:00",
+          "last_seen": "2026-12-31T11:52:56.271654+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -100,7 +100,7 @@
           "source_type": "official",
           "discovery_fingerprint": "094ba2f1ac0ff09450d0cb8fca01cc52d495337cf96e187c2172023fb3318a61",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T11:49:59.424931+00:00",
+          "last_seen": "2026-12-31T11:52:58.759567+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -122,9 +122,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "d836063980627560a076a8ebeab09a9cdcd58f2ecbad774fcc3afaa5a07d3974",
+          "discovery_fingerprint": "a232f68da37c498ce05e5ce64850319e2c7d1df8717b868fe034c28b379db2f3",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:50:16.940499+00:00",
+          "last_seen": "2026-12-31T11:53:07.556093+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -135,9 +135,9 @@
           "topic": "macro_altro",
           "score": 36,
           "source_type": "official",
-          "discovery_fingerprint": "b9f82407a94fad78b7015246968efedb6ea1ddf99cb14151cc77b374b2b88ac5",
+          "discovery_fingerprint": "9fc6f8598c06589fd7657c6c09b4528c12ff496846672ef9617d9cc880409401",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:50:16.940499+00:00",
+          "last_seen": "2026-12-31T11:53:07.556093+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -159,9 +159,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "0afe5299ca03193286faa58eae6b23ea45d4044d14c046c1a66fe0b3f3ea39e4",
+          "discovery_fingerprint": "5d0d0cf6ee2f5426aed2c89befab933f4b7e83b81717d970d795e999cf2f9dec",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2026-12-31T11:50:13.396559+00:00",
+          "last_seen": "2026-12-31T11:53:04.401458+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -178,18 +178,17 @@
       ],
       "documents": [
         {
-          "id": "c821ec96bacea7252d76d9eb6517108a75dfe1b6b23058777d362cdd8b55aef0",
-          "url": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
+          "id": "7375d3def6df551104d70d1ccc3b3854904f5788aeb00782a5294cdc2b11135a",
+          "url": "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
           "title": null,
           "topic": "strategia",
-          "score": 100,
-          "source_type": "official",
-          "configured_primary": true,
-          "configuration_only": true,
+          "score": 25,
+          "source_type": "secondary_candidate",
+          "discovery_fingerprint": "f2541b0237c739c86ff3a49c8f3e9854684d26be7387df7b21a9d4b91ff220b3",
+          "first_seen": "2026-12-31T11:41:10.231400+00:00",
+          "last_seen": "2026-12-31T11:53:04.211865+00:00",
           "date_hint_only": false,
-          "discovery_fingerprint": null,
-          "first_seen": null,
-          "last_seen": null
+          "configured_primary": false
         }
       ],
       "eligible_documents": 5,
@@ -238,7 +237,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2026-12-31T11:50:14.087809+00:00",
+          "last_seen": "2026-12-31T11:53:04.977897+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -260,9 +259,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "31beff5d91e6c4090fc6725af817a966aee5dc2c23bac6fd3256607c1aa72be6",
+          "discovery_fingerprint": "7da11aafd387352b61d85622e71c26d079eafa0fc418b3e2bf60678968a3ccbd",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2026-12-31T11:49:57.907546+00:00",
+          "last_seen": "2026-12-31T11:52:57.369637+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -285,9 +284,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "1eb9b700df119f1a549b2690391f952483af64f908f3c53a10ca86cbc4293fa8",
+          "discovery_fingerprint": "f2e99db4aec7cd1b6be301b650753407a29d5f01003dd2bb321803f534fe8616",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:49:59.095007+00:00",
+          "last_seen": "2026-12-31T11:52:58.544633+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -298,9 +297,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "7687b68c0b9e31a235208fc8b3506fbea7fabfb3a8991ea8d244e6eb3e3d5878",
+          "discovery_fingerprint": "10b1cd5c806f0594e789f850c8438b1251358cae1a9c64e08e1537ba8e215c72",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:49:59.095007+00:00",
+          "last_seen": "2026-12-31T11:52:58.544633+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -322,9 +321,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e",
+          "discovery_fingerprint": "01e6da7a7e985cab137701f2de75787dbac6beed12f44f62103526303300520e",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2026-12-31T11:49:55.909158+00:00",
+          "last_seen": "2026-12-31T11:52:53.298340+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -350,7 +349,7 @@
           "source_type": "official",
           "discovery_fingerprint": "0bef26f3a2bfb015b391a434cce3598b822d133925d8a6ce35c41ec5517ad574",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2026-12-31T11:49:58.208991+00:00",
+          "last_seen": "2026-12-31T11:52:57.519971+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -372,9 +371,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "6a4a778f46c783b9fbae113edf11898cfdfcd4680d8ab231cc4fa69fba3b321b",
+          "discovery_fingerprint": "231fb859456b96cd540c75446c70e52776caf2d5d2a332da0badf197f511aca5",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2026-12-31T11:49:57.040142+00:00",
+          "last_seen": "2026-12-31T11:52:56.540150+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -398,9 +397,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "f8e543cc957fb3398d6ef6baa66af88f3c781ff0e8235d6d2a278f7ae77e78b0",
+          "discovery_fingerprint": "ac59b4d0426af4694ad150bc311b76f6625d2bbf94000b38d21be49b00ac4b8a",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2026-12-31T11:50:15.542129+00:00",
+          "last_seen": "2026-12-31T11:53:06.212708+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -415,25 +414,39 @@
         "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027",
         "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
         "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
-        "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027"
+        "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2027/annual-outlook-per-il-2027",
+        "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/corporate-bonds-to-beat-equities-on-risk-adjusted-basis-in-2027/394510",
+        "https://www.investmentofficer.nl/nl/partners/pictet-asset-management/pictet-am-het-beleggingslandschap-2027"
       ],
       "documents": [
         {
-          "id": "da47699ac2cdb7bb46ab611723b4ce27a8414cc30e5f284935d3ed761ccc8c7a",
-          "url": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+          "id": "9d8285ca7587c5dc843b64fc8d312fe0e379d13bf7f8021223aa00599a411a92",
+          "url": "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/corporate-bonds-to-beat-equities-on-risk-adjusted-basis-in-2027/394510",
+          "title": null,
+          "topic": "obbligazionario",
+          "score": 26,
+          "source_type": "secondary_candidate",
+          "discovery_fingerprint": "7656ff29560d0240eb37e33b7de6078d331a979a6a1eb4e30d2757498997871a",
+          "first_seen": "2026-12-31T11:52:59.177857+00:00",
+          "last_seen": "2026-12-31T11:52:59.177857+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
+        },
+        {
+          "id": "bcd2f12fc85b9dc1196af13a614d68ec881112d3c603dd878d4670b8a7252549",
+          "url": "https://am.pictet.com/ca/en/investment-views/multi-asset/2027/annual-outlook-for-2027",
           "title": null,
           "topic": "strategia",
-          "score": 100,
+          "score": 46,
           "source_type": "official",
-          "configured_primary": true,
-          "configuration_only": true,
-          "date_hint_only": false,
-          "discovery_fingerprint": null,
-          "first_seen": null,
-          "last_seen": null
+          "discovery_fingerprint": "a9c22d29ea00f09964c65ec9d503a95ee137a9490c49b36a60d0ca34ead1bdda",
+          "first_seen": "2026-12-31T11:52:59.177857+00:00",
+          "last_seen": "2026-12-31T11:52:59.177857+00:00",
+          "date_hint_only": true,
+          "configured_primary": false
         }
       ],
-      "eligible_documents": 1,
+      "eligible_documents": 3,
       "status": "documents_selected"
     },
     {
@@ -475,9 +488,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "a0c360d32aa3012b5da552802ca90a0d1256e4c3384d707d8b0d13e50376c12e",
+          "discovery_fingerprint": "dfbce882e4b0616f915024c6418d8f80004f8a0f85f886489eae8d3a05d718ca",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2026-12-31T11:50:13.701205+00:00",
+          "last_seen": "2026-12-31T11:53:04.851089+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -490,20 +503,20 @@
   "notes": "Operational selection only; historic candidates remain in raw receipts and main archive. No age inferred from URL, no obligation to empty backlog, no global review quota. Review all useful new views in each selected source; verify 40-day window and attribution before ingestion.",
   "latest_source_coverage_24h": {
     "registered_managers": 30,
-    "registered_sources": 81,
+    "registered_sources": 83,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 35,
-    "fetched_sources": 25,
+    "attempted_sources": 36,
+    "fetched_sources": 26,
     "failed_sources": 10,
-    "not_attempted_sources": 46,
+    "not_attempted_sources": 47,
     "managers_attempted": 23,
-    "managers_with_fetched_source": 21,
+    "managers_with_fetched_source": 22,
     "candidate_links_omitted_this_run": 95,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52959288976-1",
-    "checked_at": "2026-12-31T11:50:16.940499+00:00"
+    "receipt_id": "52959684339-1",
+    "checked_at": "2026-12-31T11:53:07.556093+00:00"
   },
   "incremental_handoff": {
     "added": 661,
