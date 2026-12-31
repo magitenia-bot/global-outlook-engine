@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-31T11:29:43.928554+00:00",
+  "generated_at": "2026-12-31T11:41:15.745572+00:00",
   "managers": 17,
   "managers_with_documents": 17,
   "documents_selected": 21,
-  "discovery_candidates": 1688,
+  "discovery_candidates": 1703,
   "triage_counts": {
-    "non_strategico": 611,
-    "eligible": 199,
-    "indice": 99,
+    "non_strategico": 616,
+    "eligible": 204,
+    "indice": 104,
     "rumore": 9,
     "gia_in_inbox": 3,
     "secondaria_non_prioritaria": 115,
@@ -31,9 +31,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "c44c06187fe5dcd4df4d6eab261ff34c8596941f53932bc261cfa8f13290edee",
+          "discovery_fingerprint": "db706c26cfca75c16849caaf8282ddee4b4478c3defc97d27ee803c306106604",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2026-12-31T11:29:16.181730+00:00",
+          "last_seen": "2026-12-31T11:40:58.544103+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -72,9 +72,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "dcd81e8e5c1db8eb58a518fecb4688fb492110e5e995f22bb588cb14dbde0f5b",
+          "discovery_fingerprint": "ba5860910fc0d5297e77bf7af1040dfe2eef36c4836467c5db1730761420c3ec",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2026-12-31T11:29:18.878254+00:00",
+          "last_seen": "2026-12-31T11:41:00.187594+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -97,9 +97,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "ed8dfc1ffffd9db7cd2943b1f9561e88f3d666d10f663951d724c830655a06cf",
+          "discovery_fingerprint": "094ba2f1ac0ff09450d0cb8fca01cc52d495337cf96e187c2172023fb3318a61",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T11:29:21.777894+00:00",
+          "last_seen": "2026-12-31T11:41:02.632216+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -110,9 +110,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "808e6d2cc99612fb540c6bdbed70d5e7d9b2336c187bfd2943dd1251e71e7eba",
+          "discovery_fingerprint": "fd80e3ec9a43e288bc248eeb5b232a09b2d229aef52f6fafa200614555e21267",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T11:29:21.777894+00:00",
+          "last_seen": "2026-12-31T11:41:02.632216+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -134,9 +134,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "e1528a47d1b5470186775b151e07151241a2eef2fab93a651a0d6b4798cc456c",
+          "discovery_fingerprint": "cf67c0f51b1e4a7cd85802558d37e225daf7d8a6405b715022bb5380339aa619",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:29:43.499017+00:00",
+          "last_seen": "2026-12-31T11:41:15.158034+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -147,9 +147,9 @@
           "topic": "macro_altro",
           "score": 36,
           "source_type": "official",
-          "discovery_fingerprint": "c7c0d3b0a980aad990b02687335cc6c341644934c1076765fc6287a0cdac4c1a",
+          "discovery_fingerprint": "8e03df876ea1740c61c4160fddb46872c068492b85e810750c559c497179096b",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T11:29:43.499017+00:00",
+          "last_seen": "2026-12-31T11:41:15.158034+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -171,9 +171,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "22237de61733dea8848314ecb536fa91e4e4fc70906a3f76a470d700bdee2b32",
+          "discovery_fingerprint": "246b31dcc25b68ec69aa2bd07fe55d4c747cff4de35a7923d58f2b29e6a7b020",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2026-12-31T11:29:39.929120+00:00",
+          "last_seen": "2026-12-31T11:41:10.471559+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -183,14 +183,15 @@
     },
     {
       "manager": "Eurizon",
-      "strategic_source": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+      "strategic_source": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
       "fallback_sources": [
+        "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
         "https://www.eurizoncapital.com/it-IT/analisi-mercati"
       ],
       "documents": [
         {
-          "id": "5fb996759b7c0e083c639af7469c0d29eec273d8b7f5a3a6e808b866112cec0b",
-          "url": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+          "id": "c821ec96bacea7252d76d9eb6517108a75dfe1b6b23058777d362cdd8b55aef0",
+          "url": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
           "title": null,
           "topic": "strategia",
           "score": 100,
@@ -203,7 +204,7 @@
           "last_seen": null
         }
       ],
-      "eligible_documents": 0,
+      "eligible_documents": 5,
       "status": "documents_selected"
     },
     {
@@ -249,7 +250,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2026-12-31T11:29:40.381757+00:00",
+          "last_seen": "2026-12-31T11:41:11.077239+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -271,9 +272,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "87b94ec7646e0bed703f3fc51afc087a49f020a5e76fd4855b709490358fb1e8",
+          "discovery_fingerprint": "4c8c45db4026ef8b123eaf8861583dbff3ac5e375695f715a70312dbf572f863",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2026-12-31T11:29:20.230123+00:00",
+          "last_seen": "2026-12-31T11:41:01.191686+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -296,9 +297,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "8bfebdcc511b56310e3e5480087e39e8d29f20291008b4c6c45981499438d79a",
+          "discovery_fingerprint": "c52504c99e0eefe28977c052dfa9b5ddada31298cc1bf4b0fe6d43972523b5bb",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:29:21.506361+00:00",
+          "last_seen": "2026-12-31T11:41:02.355178+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -309,9 +310,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "08616780ef7bfb92e5bc9c362bc58e14f21c9801e0a7189c0ee90f26ae648b68",
+          "discovery_fingerprint": "b987ee4d1ee0f404a9330eb23070cf2f48586ea60650a0ed181fd122a57661f5",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T11:29:21.506361+00:00",
+          "last_seen": "2026-12-31T11:41:02.355178+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -335,7 +336,7 @@
           "source_type": "official",
           "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2026-12-31T11:29:17.761397+00:00",
+          "last_seen": "2026-12-31T11:40:59.162318+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -361,7 +362,7 @@
           "source_type": "official",
           "discovery_fingerprint": "0bef26f3a2bfb015b391a434cce3598b822d133925d8a6ce35c41ec5517ad574",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2026-12-31T11:29:20.654005+00:00",
+          "last_seen": "2026-12-31T11:41:01.403211+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -383,9 +384,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "c8e40bd8caf9be295653ce6eea91469ab18d09d99f05d01b30704f93b9f58244",
+          "discovery_fingerprint": "c6591921bc9d79ccc0874b4b29a2133126793c179e52c830f5679d815faf4296",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2026-12-31T11:29:19.196658+00:00",
+          "last_seen": "2026-12-31T11:41:00.446458+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -409,9 +410,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "58da6ca49240d15ce0001fcb047339b1c77bafff8f464d003268fbf317b3cc2f",
+          "discovery_fingerprint": "3dbbaf1b1e090228e658c7bd0d4d26febd39bfbbf4dfc87c778b0db32542a0e8",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2026-12-31T11:29:41.793865+00:00",
+          "last_seen": "2026-12-31T11:41:12.744596+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -423,6 +424,7 @@
       "manager": "Pictet Asset Management",
       "strategic_source": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
       "fallback_sources": [
+        "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027",
         "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
         "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre"
       ],
@@ -484,9 +486,9 @@
           "topic": "strategia",
           "score": 59,
           "source_type": "official",
-          "discovery_fingerprint": "4ab17e119cefe29ef3a0c0d7e7ad3d68e8d0a5e0350ad2e44b2fc06e5ad58ceb",
+          "discovery_fingerprint": "79f366927354b508ce6bd434d9f2aed5bf10be652771967341884dc434dde048",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2026-12-31T11:29:40.143447+00:00",
+          "last_seen": "2026-12-31T11:41:10.725053+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -499,20 +501,20 @@
   "notes": "Operational selection only; historic candidates remain in raw receipts and main archive. No age inferred from URL, no obligation to empty backlog, no global review quota. Review all useful new views in each selected source; verify 40-day window and attribution before ingestion.",
   "latest_source_coverage_24h": {
     "registered_managers": 30,
-    "registered_sources": 78,
+    "registered_sources": 80,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 32,
-    "fetched_sources": 24,
-    "failed_sources": 8,
+    "attempted_sources": 34,
+    "fetched_sources": 25,
+    "failed_sources": 9,
     "not_attempted_sources": 46,
     "managers_attempted": 23,
-    "managers_with_fetched_source": 20,
+    "managers_with_fetched_source": 21,
     "candidate_links_omitted_this_run": 95,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52956370788-1",
-    "checked_at": "2026-12-31T11:29:43.499017+00:00"
+    "receipt_id": "52958093172-1",
+    "checked_at": "2026-12-31T11:41:15.158034+00:00"
   },
   "incremental_handoff": {
     "added": 661,
