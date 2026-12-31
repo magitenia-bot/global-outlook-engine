@@ -1,0 +1,126 @@
+{
+  "run_id": "52952837696-1",
+  "managers": [
+    {
+      "manager": "Vanguard",
+      "checked_at": "2026-12-31T11:02:54.436185+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "resolved_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:02:54.147962+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0474d12d61dc696930e048da27af03f40b8c5eef79b52aae1860a2193c4cb017",
+          "bytes": 81201,
+          "truncated": false,
+          "candidate_urls": [
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/how-stock-bond-valuations-changed.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-united-states.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html"
+          ],
+          "candidate_links_found": 5,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Franklin Templeton",
+      "checked_at": "2026-12-31T11:02:54.870621+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "resolved_url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:02:54.436223+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "1f37e692f8b7bb15ae0ba4ec8b83edb104bca3e0f39a7b9e247c849841cab054",
+          "bytes": 66538,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "resolved_url": "https://www.franklintempleton.com/corporate/articles/2025/institute/global-investment-outlook-2026-and-beyond",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:02:54.609107+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c3bd19016981904df0ac8080b3ea62c07ad70b939f4d738fa5d8b3f9bb42cbc7",
+          "bytes": 3044,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2026-12-31T11:02:55.273025+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:02:54.870659+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d6032241b28887ba7b2b9060a75460b1cee063de611c4c69253e3a1ab27a4619",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics"
+          ],
+          "candidate_links_found": 2,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 24,
+    "fetched_sources": 17,
+    "failed_sources": 7,
+    "not_attempted_sources": 54,
+    "managers_attempted": 18,
+    "managers_with_fetched_source": 15,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
