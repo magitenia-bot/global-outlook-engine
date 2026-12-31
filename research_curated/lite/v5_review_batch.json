@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-31T00:59:10.747391+00:00",
+  "generated_at": "2026-12-31T06:28:46.399428+00:00",
   "managers": 30,
   "managers_with_documents": 30,
   "documents_selected": 36,
@@ -848,17 +848,17 @@
     "registered_sources": 78,
     "primary_sources": 30,
     "mode": "lean",
-    "attempted_sources": 13,
-    "fetched_sources": 13,
-    "failed_sources": 0,
-    "not_attempted_sources": 65,
+    "attempted_sources": 16,
+    "fetched_sources": 10,
+    "failed_sources": 6,
+    "not_attempted_sources": 62,
     "managers_attempted": 12,
-    "managers_with_fetched_source": 12,
+    "managers_with_fetched_source": 9,
     "candidate_links_omitted_this_run": 0,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52874819777-1",
-    "checked_at": "2026-12-31T00:59:10.372522+00:00"
+    "receipt_id": "52915991060-1",
+    "checked_at": "2026-12-31T06:28:45.715948+00:00"
   },
   "incremental_handoff": {
     "added": 659,

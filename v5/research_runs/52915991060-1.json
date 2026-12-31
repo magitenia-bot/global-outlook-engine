@@ -1,0 +1,149 @@
+{
+  "run_id": "52915991060-1",
+  "managers": [
+    {
+      "manager": "Ninety One",
+      "checked_at": "2026-12-31T06:28:32.307028+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://ninetyone.com/en/italy/insights/2026-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:32.089341+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-31T06:28:32.183146+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://ninetyone.com/en/insights/2026-investment-views",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:32.237888+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-31T06:28:32.264724+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "checked_at": "2026-12-31T06:28:32.474801+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:32.307094+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-31T06:28:32.372141+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:32.410713+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2026-12-31T06:28:32.435121+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "Eurizon",
+      "checked_at": "2026-12-31T06:28:45.715948+00:00",
+      "outcome": "research_failed",
+      "sources": [
+        {
+          "url": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:32.474857+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            },
+            {
+              "at": "2026-12-31T06:28:35.962285+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.eurizoncapital.com/it-IT/analisi-mercati",
+          "attempts": [
+            {
+              "at": "2026-12-31T06:28:39.330551+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            },
+            {
+              "at": "2026-12-31T06:28:42.480688+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "fallback"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 16,
+    "fetched_sources": 10,
+    "failed_sources": 6,
+    "not_attempted_sources": 62,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 9,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
