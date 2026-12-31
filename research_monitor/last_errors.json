@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-31T09:21:54.794478+00:00",
+  "utc": "2026-12-31T17:52:10.811489+00:00",
   "issues": [
     {
       "manager": "Eurizon",
@@ -7,13 +7,6 @@
       "category": "redirect_error",
       "http_code": 302,
       "message": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
-    },
-    {
-      "manager": "Fidelity Investments",
-      "source_url": "https://institutional.fidelity.com/advisors/insights/series/quarterly-market-update",
-      "category": "other_error",
-      "http_code": 404,
-      "message": "HTTP Error 404: Not Found"
     },
     {
       "manager": "Ninety One",
