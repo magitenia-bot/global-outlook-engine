@@ -31,24 +31,26 @@ def host(url):
     return p.hostname
 
 def official_hosts(cfg):
-    return {host(u) for u in [cfg['primary'], *cfg.get('fallback',[])]} - SECONDARY - {None}
+    return {host(u) for u in [cfg['primary'], *cfg.get('fallback',[])]} - SECONDARY - set(cfg.get('secondary_hosts',[])) - {None}
 
 class Document(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.dates=[]; self.title=''; self.in_title=False; self.article=0; self.articles=0
-        self.tables=[]; self.table=None; self.row=None; self.cell=None; self.caption=False; self.invalid=False
+        self.main=0; self.mains=0; self.tables=[]; self.table=None; self.row=None; self.cell=None; self.caption=False; self.invalid=False
         self.hidden=0
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag in ('script','style','template','noscript'): self.hidden+=1; return
         if self.hidden: return
-        if tag=='meta' and a.get('property','').casefold()=='article:published_time': self.dates.append(a.get('content',''))
+        if tag=='meta' and (a.get('property','').casefold()=='article:published_time' or a.get('itemprop','').casefold()=='datepublished'): self.dates.append(a.get('content',''))
+        if tag=='time' and a.get('itemprop','').casefold()=='datepublished': self.dates.append(a.get('datetime',''))
+        if tag=='main': self.main+=1; self.mains+=1
         if tag=='title': self.in_title=True
         if tag=='article': self.article+=1; self.articles+=1
-        if tag=='table' and self.article:
+        if tag=='table' and (self.article or self.main):
             if self.table is not None: self.invalid=True; return
-            self.table={'caption':'','rows':[]}; self.caption=False
+            self.table={'caption':'','rows':[],'inside_article':bool(self.article)}; self.caption=False
         if self.table is None: return
         if tag=='caption': self.caption=True
         if tag=='tr': self.row=[]
@@ -72,6 +74,7 @@ class Document(HTMLParser):
         if tag=='table' and self.table is not None:
             self.tables.append(self.table); self.table=None
         if tag=='article': self.article=max(0,self.article-1)
+        if tag=='main': self.main=max(0,self.main-1)
 
 class Guard(HTTPRedirectHandler):
     def __init__(self, allowed): self.allowed=allowed
@@ -96,18 +99,21 @@ def inspect(raw, url, kind, manager, cfg, now):
     if host(url) not in official_hosts(cfg): return 'secondary_or_untrusted',None
     if 'html' not in kind.lower() or not raw or len(raw)>LIMIT: return 'unsupported_content',None
     parser=Document(); parser.feed(raw.decode('utf-8',errors='strict')); parser.close()
-    if parser.invalid or parser.articles!=1 or not parser.title.strip(): return 'ambiguous_layout',None
-    if len(set(parser.dates))!=1: return 'missing_or_conflicting_date',None
+    if parser.invalid or (parser.articles!=1 and not (parser.articles==0 and parser.mains==1)) or not parser.title.strip(): return 'ambiguous_layout',None
+    if not parser.dates or len({d[:10] for d in parser.dates})!=1: return 'missing_or_conflicting_date',None
     stamp=parser.dates[0]
     try:
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T.+)?',stamp): raise ValueError('not exact date')
         pub=date.fromisoformat(stamp[:10])
-        if len(stamp)>10: datetime.fromisoformat(stamp.replace('Z','+00:00'))
+        for value in parser.dates:
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T.+)?',value): raise ValueError('not exact date')
+            if len(value)>10: datetime.fromisoformat(value.replace('Z','+00:00'))
     except ValueError: return 'invalid_date',None
     today=now.astimezone(ZoneInfo('Europe/Rome')).date()
     if not today-timedelta(days=MAX_VIEW_AGE_DAYS)<=pub<=today: return 'outside_window',None
     views={}; unresolved=False
     for n,table in enumerate(parser.tables,1):
+        if parser.articles and not table['inside_article']: continue
         if norm(table['caption']) not in CAPTIONS: continue
         rows=table['rows']
         if not rows or tuple(norm(s) for t,s in rows[0]) not in HEADERS or any(t!='th' for t,s in rows[0]):

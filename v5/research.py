@@ -192,7 +192,13 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
                        for u in result.get("candidate_urls",[]))
             direct_doc=bool(re.search(r"outlook[-_/]20\d{2}|20\d{2}[-_/]|\.pdf(?:$|\?)|investment-view|positioning",primary,re.I))
             if len(available)>1 and (result["status"]=="research_failed" or not useful and not direct_doc):
-                fallback=source_order(m,available[1:],last_attempts)[0]
+                fallbacks=source_order(m,available[1:],last_attempts)
+                # When the primary blocks automated access, use registered attributed secondary articles first.
+                secondary_hosts=set(lean[m].get("secondary_hosts",[]))
+                secondary=[u for u in available[1:] if urlsplit(u).hostname in secondary_hosts]
+                if result["status"]=="research_failed" and secondary:
+                    fallbacks=secondary+[u for u in fallbacks if u not in secondary]
+                fallback=fallbacks[0]
                 alt=check(fallback,fetcher,now,hosts,exposed_links.get((m,fallback),()))
                 alt["source_role"]="fallback";results.append(alt)
         outcome="candidate_review_required" if any(x["status"]=="candidate_review_required" for x in results) else "research_failed"

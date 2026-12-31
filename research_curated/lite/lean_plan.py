@@ -101,7 +101,12 @@ def build(root,rows,config,now=None):
                     "configuration_only":True,"date_hint_only":False,
                     "discovery_fingerprint":None,"first_seen":None,"last_seen":None}
         if configured or ranked:
-            lead=configured or next(iter(unique.values()));selected=[lead]
+            lead=configured or next(iter(unique.values()))
+            # A fetched registered secondary article outranks an inaccessible configuration-only pointer.
+            if configured and configured.get("configuration_only"):
+                observed_secondary=next((x for x in unique.values() if urlsplit(x["url"]).hostname in set(cfg.get("secondary_hosts",[])) and clean(x["url"]) in {clean(u) for u in cfg.get("fallback",[]) }),None)
+                if observed_secondary:lead=observed_secondary
+            selected=[lead]
             for family,docs in families.items():
                 if family==lead["topic"]:continue
                 best=docs[0]

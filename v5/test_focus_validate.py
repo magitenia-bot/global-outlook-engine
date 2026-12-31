@@ -36,3 +36,10 @@ class FocusTest(unittest.TestCase):
     def test_duplicate_row(self):
         s=sample(rows='<tr><td>Gold</td><td>Neutral</td></tr>'*2); self.assertEqual(len(check(s)[1]['views']),1)
     def test_no_fake_neutral(self): self.assertEqual(check(sample(rows='<tr><td>Gold</td><td></td></tr>'))[0],'no_explicit_table')
+    def test_single_main_document(self):
+        self.assertEqual(check(sample().replace(b'article>',b'main>'))[0],'validated')
+    def test_schema_date(self):
+        self.assertEqual(check(sample().replace(b'property="article:published_time"',b'itemprop="datePublished"'))[0],'validated')
+    def test_configured_secondary(self):
+        cfg={'primary':'https://example.com/house','fallback':['https://other.example/story'],'secondary_hosts':['other.example']}
+        self.assertNotIn('other.example',official_hosts(cfg))
