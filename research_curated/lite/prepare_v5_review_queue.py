@@ -162,6 +162,7 @@ if __name__ == "__main__":
     if lean_path.exists() and args.batch_output:
         from lean_plan import build as lean_build
         config=json.loads(lean_path.read_text(encoding="utf-8"))["managers"]
+        config={m:v for m,v in config.items() if m in ["Allianz Global Investors","Amundi","BNP Paribas Asset Management","BlackRock","Capital Group","Eurizon","Fidelity International","Franklin Templeton","Goldman Sachs Asset Management","HSBC Asset Management","Invesco","J.P. Morgan Asset Management","Morgan Stanley Investment Management","PIMCO","Pictet Asset Management","State Street Investment Management","Vanguard"]}
         batch=lean_build(args.root,q["candidates"],config)
         batch["latest_source_coverage_24h"]=q["latest_source_coverage_24h"]
         batch["incremental_handoff"]=q["incremental_handoff"]
