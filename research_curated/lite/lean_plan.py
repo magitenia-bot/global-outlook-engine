@@ -35,7 +35,8 @@ def rank(row, cfg, now, known, reviews):
     if review and review.get("outcome") in TERMINAL and same_revision(row,review):
         return None,"gia_esaminato"
     sources=[cfg["primary"],*cfg.get("fallback",[])]
-    official=p.hostname in {urlsplit(u).hostname for u in sources}
+    secondary_hosts=set(cfg.get("secondary_hosts",[]))
+    official=p.hostname in {urlsplit(u).hostname for u in sources} and p.hostname not in secondary_hosts
     primary=clean(url)==clean(cfg["primary"])
     family=topic(text)
     if not family:return None,"non_strategico"
@@ -53,7 +54,7 @@ def rank(row, cfg, now, known, reviews):
     if known_doc and not primary and not (review and not same_revision(row,review)):
         return None,"gia_in_inbox"
     if not primary and age>40 and not dated and not year:return None,"archivio"
-    if not official and (row.get("incremental_hint") or {}).get("priority")!="P1":
+    if not official and p.hostname not in secondary_hosts and (row.get("incremental_hint") or {}).get("priority")!="P1":
         return None,"secondaria_non_prioritaria"
     last=path.rstrip("/").rsplit("/",1)[-1]
     article=bool(dated or year or path.endswith(".pdf") or len(last.split("-"))>=4)
