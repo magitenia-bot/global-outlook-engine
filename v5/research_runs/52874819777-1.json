@@ -1,0 +1,150 @@
+{
+  "run_id": "52874819777-1",
+  "managers": [
+    {
+      "manager": "UBS Asset Management",
+      "checked_at": "2026-12-31T00:59:08.747913+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+          "resolved_url": "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+          "attempts": [
+            {
+              "at": "2026-12-31T00:59:07.100844+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c083f0f75b9651c4a7cc0e0aa6e0c4accdc34119fecfae73a78daba855d7c3fc",
+          "bytes": 166696,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027/_jcr_content/root.1231800440.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9ub2luZGV4L3N0YXRpYy9pbnNpZ2h0L21hcmtldC11cGRhdGVzL2RvY3MvbWFjcm8tcXVhcnRlcmx5LWVuLnBkZg==/macro-quarterly-en.pdf",
+            "https://www.ubs.com/global/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027/_jcr_content/root/contentarea/mainpar/gridcontrol_copy_cop/col_1/inner_copy/col_1/linklistnewlook_copy/actionbutton_copy_co.1646233378.file/PS9jb250ZW50L2RhbS9hc3NldHMvYXNzZXQtbWFuYWdlbWVudC1yZWltYWdpbmVkL2dsb2JhbC9ub2luZGV4L3N0YXRpYy9pbnNpZ2h0L21hcmtldC11cGRhdGVzL2RvY3MvbWFjcm8tcXVhcnRlcmx5LWVuLnBkZg==/macro-quarterly-en.pdf",
+            "https://www.ubs.com/global/en/assetmanagement/insights/investment-outlook/the-red-thread.html",
+            "https://www.ubs.com/global/en/assetmanagement/insights/thematic-viewpoints/apac-and-emerging.html",
+            "https://www.ubs.com/global/en/assetmanagement/insights/thematic-viewpoints/sustainable-impact-investing.html",
+            "https://www.ubs.com/global/en/assetmanagement/insights.html",
+            "https://www.ubs.com/global/en/assetmanagement/insights/market-updates.html",
+            "https://www.ubs.com/global/en/assetmanagement/insights/thematic-viewpoints/alternatives.html"
+          ],
+          "candidate_links_found": 8,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Schroders",
+      "checked_at": "2026-12-31T00:59:09.746797+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "resolved_url": "https://www.schroders.com/it-it/it/investitori-privati/outlook-2027/",
+          "attempts": [
+            {
+              "at": "2026-12-31T00:59:08.747941+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "197ff5e2ac7b4e3136a593d9966ea400381d713ece790e00972e69ca19fec902",
+          "bytes": 348164,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.schroders.com/it-it/it/investitori-privati/cosa-facciamo/il-vantaggio-attivo/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/comunicazioni-agli-investitori/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/comunicazioni-agli-investitori/transfer-agency-system-change/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/la-nostra-offerta-sostenibile-e-a-impatto/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/come-sottoscrivere/calendario-dividendi/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/comunicazioni-agli-investitori/banking-faq/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/documenti-legali/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/eltif/",
+            "https://www.schroders.com/it-it/it/investitori-privati/fondi-e-strategie/modulistica/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/mercati/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/private-assets/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/",
+            "https://www.schroders.com/it-it/it/investitori-privati/view/?topic=Economia"
+          ],
+          "candidate_links_found": 13,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Robeco",
+      "checked_at": "2026-12-31T00:59:10.372522+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "resolved_url": "https://www.robeco.com/en-int/themes/market-outlooks",
+          "attempts": [
+            {
+              "at": "2026-12-31T00:59:09.746830+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "b44f34db6e07783524b8bca816b2cb025657afb59e75ce73fb0e8ffa616649ce",
+          "bytes": 329097,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+            "https://www.robeco.com/en-int/2026-investment-outlook",
+            "https://www.robeco.com/en-int/insights/2026/01/equity-outlook-a-positive-set-up",
+            "https://www.robeco.com/en-int/insights/2026/03/credit-outlook-halo-is-it-me-youre-looking-for",
+            "https://www.robeco.com/en-int/insights/2026/03/fixed-income-outlook-flashback",
+            "https://www.robeco.com/en-int/insights/2026/06/credit-outlook-when-pollyanna-met-cassandra",
+            "https://www.robeco.com/en-int/insights/2026/06/equity-outlook-reaching-for-the-stars",
+            "https://www.robeco.com/en-int/insights/2026/06/fixed-income-outlook-unlocked",
+            "https://www.robeco.com/en-int/insights/2025/12/credit-outlook-beauty-in-the-ai-of-the-bondholder",
+            "https://www.robeco.com/en-int/insights/2025/12/the-strange-case-of-dr-equity-and-mr-hy-de",
+            "https://www.robeco.com/en-int/insights/market-view-outlook",
+            "https://www.robeco.com/en-int/about-us/key-strengths/credit-investing",
+            "https://www.robeco.com/en-int/insights/2026/02/shiny-objects-solid-returns",
+            "https://www.robeco.com/en-int/insights/2026/03/the-achilles-heel-for-the-everything-rally-a-dollar-comeback",
+            "https://www.robeco.com/en-int/insights/2026/06/why-markets-are-watching-rising-defense-spending",
+            "https://www.robeco.com/en-int/insights/2026/07/the-new-scarcity-diversification",
+            "https://www.robeco.com/en-int/insights/2026/09/5-year-expected-returns-the-great-rewiring",
+            "https://www.robeco.com/en-int/insights/2026/11/us-stock-market-rotation-broadens-beyond-ai-after-democratic-sweep",
+            "https://www.robeco.com/en-int/products/strategies",
+            "https://www.robeco.com/en-int/about-us/key-strengths/emerging-markets",
+            "https://www.robeco.com/en-int/insights/education",
+            "https://www.robeco.com/en-int/insights/monthly-newsletter",
+            "https://www.robeco.com/en-int/insights/top-stories",
+            "https://www.robeco.com/en-int/insights/webinars-events",
+            "https://www.robeco.com/en-int/insights",
+            "https://www.robeco.com/en-int/insights/latest-insights",
+            "https://www.robeco.com/en-int/insights?f=4Kre1p9VcxlpvYDqOZ3Hou",
+            "https://www.robeco.com/en-int/insights?f=6k9v78bP54Piymw9zA08tR"
+          ],
+          "candidate_links_found": 28,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 13,
+    "fetched_sources": 13,
+    "failed_sources": 0,
+    "not_attempted_sources": 65,
+    "managers_attempted": 12,
+    "managers_with_fetched_source": 12,
+    "candidate_links_omitted_this_run": 0,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
