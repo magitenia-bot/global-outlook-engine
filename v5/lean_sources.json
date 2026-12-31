@@ -45,8 +45,9 @@
       ]
     },
     "Eurizon": {
-      "primary": "https://www.eurizoncapital.com/it-IT/Analisi-sui-Mercati/The-Globe",
+      "primary": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
       "fallback": [
+        "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
         "https://www.eurizoncapital.com/it-IT/analisi-mercati"
       ]
     },
@@ -146,6 +147,7 @@
     "Pictet Asset Management": {
       "primary": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
       "fallback": [
+        "https://am.pictet.com/it/it/advisors/analisi-di-mercato/2026/annual-outlook-per-il-2027",
         "https://am.pictet.com/sg/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
         "https://am.pictet.com/it/it/intermediaries/analisi-di-mercato/multi-asset/2026/barometro-dei-mercati-finanziari-previsioni-di-novembre"
       ]
