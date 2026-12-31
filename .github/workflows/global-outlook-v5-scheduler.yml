@@ -16,7 +16,7 @@ jobs:
   qa:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - name: Choose hourly research or morning candidate
         id: mode
@@ -67,13 +67,22 @@ jobs:
       - name: Discover next sources and persist receipt
         if: steps.mode.outputs.research == 'true'
         run: |
-          python v5/research.py --db shadow.sqlite --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
+          python v5/research.py --db shadow.sqlite --limit 17 --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
           git config user.name "global-outlook-shadow[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          # Focus 5.2: preserve the discovery receipt even when semantic extraction fails.
+          focus="v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          gate="v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-gate.json"
+          if python v5/focus_validate.py --receipt "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --output "$focus" && python v5/focus_promote.py --receipt "$focus" --baseline shadow-consensus.json --output "$gate" --apply; then
+            git add "$focus" "$gate" research_curated/lite/inbox
+          else
+            echo "::warning::Focus validation unavailable; retain prior verified views and continue ordinary release."
+            if [[ -f "$focus" ]]; then git add "$focus"; fi
+          fi
           # Queue is a read-only projection of public discovery, never a release gate.
           incremental="$(mktemp)"
-          if git fetch --no-tags origin refs/heads/main && git show FETCH_HEAD:research_curated/review_queue.csv > "$incremental" && python research_curated/lite/prepare_v5_review_queue.py --incremental-queue "$incremental" --output research_curated/lite/v5_review_queue.json --batch-output research_curated/lite/v5_review_batch.json; then
+          if git fetch --no-tags origin refs/heads/main && git show FETCH_HEAD:research_curated/review_queue.csv > "$incremental" && python research_curated/lite/prepare_v5_review_queue.py --incremental-queue "$incremental" --output research_curated/lite/v5_review_queue.json --batch-output research_curated/lite/v5_review_batch.json --focus-receipt "$focus" --focus-gate "$gate"; then
             git add research_curated/lite/v5_review_queue.json research_curated/lite/v5_review_batch.json
           else
             echo "::warning::Combined discovery queue unavailable; preserving the raw receipt and preceding queue."
@@ -130,6 +139,7 @@ jobs:
             shadow-report.html
             shadow-consensus.json
             shadow-research.json
+            v5/focus_runs/${{ github.run_id }}-${{ github.run_attempt }}*.json
             shadow-manifest.json
             shadow-publication.json
             shadow.sqlite
