@@ -48,3 +48,10 @@ class FocusTest(unittest.TestCase):
         raw=b'<title>BlackRock Investment Institute</title><p>Six- to 12-month tactical positioning, December 2026</p><p>Views are from a U.S. dollar perspective</p><table><tr><th>Asset</th><th></th><th>Tactical view</th><th>Commentary</th></tr><tr><td>Equities</td></tr><tr><td>United States</td><td></td><td><img alt="United States: tactical Overweight +1"></td><td>We turn overweight.</td></tr><tr><td>Europe</td><td></td><td><img alt="Europe: tactical Neutral"></td><td>We are overweight.</td></tr></table>'
         status,doc=extract(raw,URL,NOW); self.assertEqual(status,'partial_review');self.assertEqual(len(doc['views']),1);self.assertEqual(doc['views'][0]['asset'],'Azionario USA')
         self.assertEqual(extract(raw.replace(b'We turn overweight.',b'We turn neutral.'),URL,NOW)[0],'no_matching_explicit_rows')
+    def test_promotion_duplicate_and_conflict(self):
+        from focus_promote import plan
+        from focus_validate import CORE
+        _,doc=check(sample()); r={'managers_attempted':len(CORE),'documents':[doc]}; cfg={M:CFG}
+        baseline={'coverage':[{}]*30,'active_views':[{'manager':M,'asset':'Azionario globale','publication_date':'2026-12-01','stance':'positive'},{'manager':M,'asset':'Oro','publication_date':'2026-12-01','stance':'negative'}]}
+        counts,docs=plan(r,baseline,cfg,NOW.date());self.assertEqual(counts['duplicates'],1);self.assertEqual(counts['ambiguous'],1);self.assertFalse(docs)
+        counts,docs=plan(r,dict(baseline,active_views=[]),cfg,NOW.date());self.assertEqual(counts['new'],2);self.assertEqual(len(docs),1)
