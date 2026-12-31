@@ -1,0 +1,168 @@
+{
+  "run_id": "52954854480-1",
+  "managers": [
+    {
+      "manager": "PIMCO",
+      "checked_at": "2026-12-31T11:17:10.860241+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+          "resolved_url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:17:09.951822+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0d77bfddae6b9d8982541a5986563e2ee0385543122605af91033b8db60ed3e5",
+          "bytes": 165519,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/us/en/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/us/en/insights/rupture-and-resilience",
+            "https://www.pimco.com/us/en/investment-strategies/tax-efficient-investing",
+            "https://www.pimco.com/us/en/investment-strategies/alternative-investments",
+            "https://www.pimco.com/us/en/investment-strategies/core-bonds",
+            "https://www.pimco.com/us/en/investment-strategies/etfs",
+            "https://www.pimco.com/us/en/investment-strategies/interval-funds",
+            "https://www.pimco.com/us/en/investment-strategies/investment-strategies",
+            "https://www.pimco.com/us/en/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/us/en/insights",
+            "https://www.pimco.com/us/en/product-finder"
+          ],
+          "candidate_links_found": 12,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2026-12-31T11:17:11.347291+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:17:10.860272+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "22175f221ec65bb6676cf4055bf12d5669fce7cfc6e2e96be3954c1d94641a15",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/markets/global/markets-tread-water-amid-widespread-uncertainty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/mood-shift-this-is-why-stock-markets-have-turned-negative-again",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/new-high-for-ftse-100-as-tech-tumbles",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/no-summer-break-for-investors-in-volatile-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/oil-reflects-the-ebb-and-flow-of-gulf-tensions",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/precious-metals-how-to-navigate-a-bubble",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/preparing-for-inflation",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/save-or-invest-3-charts-to-help-you-decide",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/shares-cling-onto-the-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/shares-shrug-off-looming-rate-hikes",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/short-term-pain-long-term-gain",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/still-waiting-for-the-crash-this-is-whats-holding-markets-up",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/stock-markets-face-inflation-test",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/stocks-hit-all-time-highs",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/tech-stocks-are-back-on-the-front-foot",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/tech-stocks-back-on-the-front-foot",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/the-cheapest-stock-markets-in-the-world",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/the-hidden-risk-behind-the-next-market-correction",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/the-hidden-risk-of-passive-investing",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/two-way-pull-continues",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/us-in-focus-as-our-summer-break-winds-up",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/visions-of-a-jobs-apocalypse-are-greatly-exaggerated",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/weary-investors-sit-on-their-hands",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/what-warren-buffett-says-and-does-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/when-the-market-reacts-positively-to-bad-news-we-should-pay-attention",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-gold-and-bitcoin-rising-together",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-good-investments-can-turn-into-costly-mistakes",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-market-timing-is-harder-than-investors-think",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-physical-ai-is-the-next-investment-frontier",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-the-rising-cost-of-capital-matters-for-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-2",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-3",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bulls-bears-and-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/can-shares-live-with-rising-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/doing-nothing-is-the-best-strategy-when-markets-go-wild",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/shares-climb-a-bond-market-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/what-5-bond-yields-mean-for-stock-market-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-people-suddenly-talking-about-private-credit"
+          ],
+          "candidate_links_found": 135,
+          "candidate_links_omitted": 95,
+          "candidate_unseen_links_omitted": 32,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "BlackRock",
+      "checked_at": "2026-12-31T11:17:11.777454+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2026-12-31T11:17:11.347321+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "c14f5af936b5ead0e567fe7a514332d44363de972b02473221b2f577c4ca6f74",
+          "bytes": 338368,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ],
+          "candidate_links_found": 15,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 78,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 27,
+    "fetched_sources": 20,
+    "failed_sources": 7,
+    "not_attempted_sources": 51,
+    "managers_attempted": 21,
+    "managers_with_fetched_source": 18,
+    "candidate_links_omitted_this_run": 95,
+    "as_yet_unseen_links_omitted_this_run": 32,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
