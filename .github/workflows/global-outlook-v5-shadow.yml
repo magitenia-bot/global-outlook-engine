@@ -33,7 +33,7 @@ jobs:
             global-outlook-v5-shadow-db-
       - run: python v5/bootstrap.py --db shadow.sqlite
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
-      - name: Discover next sources and persist receipt
+      - name: Discover next sources and persist receipt (Focus 5.2)
         run: |
           python v5/research.py --db shadow.sqlite --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
           git config user.name "global-outlook-shadow[bot]"
