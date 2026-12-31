@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2026-12-31T16:17:59.897901+00:00",
+  "generated_at": "2026-12-31T22:37:58.610477+00:00",
   "managers": 17,
   "managers_with_documents": 17,
   "documents_selected": 21,
@@ -32,9 +32,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "3364b270c2cea42f9416403d4a1d211e4842da52480334f338be2617f5131d6a",
+          "discovery_fingerprint": "2d8aaf921fa049f12ef8faf82d57503d630ad0a7412be8e0450993486031b1e6",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2026-12-31T16:17:11.927847+00:00",
+          "last_seen": "2026-12-31T22:37:06.253941+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -43,7 +43,7 @@
           "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-november-2026?q=Jenny Zeng",
           "title": null,
           "topic": "obbligazionario",
-          "score": 36,
+          "score": 35,
           "source_type": "official",
           "discovery_fingerprint": "fd69534ff4b46408f3bebe1d0c058e628992454376d2c55852540d2424ad830c",
           "first_seen": "2026-12-19T20:47:43.634417+00:00",
@@ -72,11 +72,11 @@
           "url": "https://research-center.amundi.com/publications/global-investment-views",
           "title": null,
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "167dcb8a54123ffb8f8bdd3ad7b75ff260531910997ece58ea37e4a6aa9d65df",
+          "discovery_fingerprint": "dfd4222046ee190a7cf257a25a82adbf65a005695388f86b36cfe44654e402b9",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2026-12-31T16:17:13.535223+00:00",
+          "last_seen": "2026-12-31T22:37:08.952482+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -100,9 +100,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "76829a3d1ef04bf8d525bc80eeb826b6335570d9d02f10b0d4a829895eff337c",
+          "discovery_fingerprint": "85983ed3a9c5ef957c108489e5c6c5fc22e17a4baebff21eea2946a3d5f8f23f",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2026-12-31T16:17:15.750934+00:00",
+          "last_seen": "2026-12-31T22:37:11.535387+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -123,11 +123,11 @@
           "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
           "title": "Weekly market commentary | BlackRock Home",
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "068e8faa9befb3353c093b9033e45449cbcc9bbd3ba5e9026517e590ddf22b89",
+          "discovery_fingerprint": "37b2461e21fd56ea186ba4ec46bb52edbfdf1dcaace4888f2e48ce54fc3578da",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T16:17:24.966335+00:00",
+          "last_seen": "2026-12-31T22:37:21.982892+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -136,11 +136,11 @@
           "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
           "title": null,
           "topic": "macro_altro",
-          "score": 36,
+          "score": 35,
           "source_type": "official",
-          "discovery_fingerprint": "5a70df5a6eaa207bfdb5fdb2ac83ca038215053146b6582457297a2c7451b386",
+          "discovery_fingerprint": "47a8abe60867f86895eb23d656650ece10eb082c8b3683e82894dcccfa0b04ea",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2026-12-31T16:17:24.966335+00:00",
+          "last_seen": "2026-12-31T22:37:21.982892+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -174,9 +174,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "9dd8f141d368e72fb0596a11103e13e6d068c9a7962ba34b2a8dcaac8d37f8a3",
+          "discovery_fingerprint": "1c26c87a0b8d8271b0d78f4e821edc4b429699ddc4a97d8a1a8bd586dcf5920f",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2026-12-31T16:17:21.353807+00:00",
+          "last_seen": "2026-12-31T22:37:18.443309+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -202,7 +202,7 @@
           "source_type": "secondary_candidate",
           "discovery_fingerprint": "f2541b0237c739c86ff3a49c8f3e9854684d26be7387df7b21a9d4b91ff220b3",
           "first_seen": "2026-12-31T11:41:10.231400+00:00",
-          "last_seen": "2026-12-31T16:17:20.854607+00:00",
+          "last_seen": "2026-12-31T22:37:18.047442+00:00",
           "date_hint_only": false,
           "configured_primary": false
         }
@@ -255,7 +255,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2026-12-31T16:17:22.138694+00:00",
+          "last_seen": "2026-12-31T22:37:19.167381+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -276,11 +276,11 @@
           "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
           "title": null,
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "60922f60e950ff91cc7e5dfbfe6670c91d6625da9c88cd33013d319aebbfee8f",
+          "discovery_fingerprint": "a1d7daa683cbf406fbedf22ab7614f9628ecb3242f14ecb8a67ac0ae2bed93af",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2026-12-31T16:17:14.387504+00:00",
+          "last_seen": "2026-12-31T22:37:10.273904+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -304,9 +304,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "7c5c7eb1940c8aa2811bb7904a962015737f6621b3442dcae23497f1b5cf2e8a",
+          "discovery_fingerprint": "27edd51175479d9e2aef7b4abdf6daa490ad57190adf238ac46905245fb0608e",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T16:17:15.604895+00:00",
+          "last_seen": "2026-12-31T22:37:11.336828+00:00",
           "date_hint_only": true,
           "configured_primary": true
         },
@@ -317,9 +317,9 @@
           "topic": "azionario",
           "score": 39,
           "source_type": "official",
-          "discovery_fingerprint": "5f0ca3910d35490dcc4d2b0ba1c3c254307e03a76f864ffd753738932df61987",
+          "discovery_fingerprint": "9c6efb4337004cc483b59bc931d2a9d9d9f05b1c635ce60f6c67ea16bdde0ec9",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2026-12-31T16:17:15.604895+00:00",
+          "last_seen": "2026-12-31T22:37:11.336828+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -340,11 +340,11 @@
           "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
           "title": "2026 Midyear investment outlook | Invesco US",
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
           "discovery_fingerprint": "0ab5e8474906679a5970a1ec37bc114085e6db91f4a83f48fba4c60d5bc1887e",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2026-12-31T16:17:12.994045+00:00",
+          "last_seen": "2026-12-31T22:37:07.154399+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -369,9 +369,9 @@
           "topic": "strategia",
           "score": 73,
           "source_type": "official",
-          "discovery_fingerprint": "0bef26f3a2bfb015b391a434cce3598b822d133925d8a6ce35c41ec5517ad574",
+          "discovery_fingerprint": "7c61fa8042429ed365fe04d77d634ba17fc0f11dce10433669129fb1037141e3",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2026-12-31T16:17:14.690661+00:00",
+          "last_seen": "2026-12-31T22:37:10.520143+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -392,11 +392,11 @@
           "url": "https://www.morganstanley.com/Themes/outlooks",
           "title": null,
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "68d535d81ef890bd956dad5ac4c515ebaa2bb9d991b69f9fe1346d9109140b2f",
+          "discovery_fingerprint": "fd0ac573a968080b870a8eb6fcee18850d68743b734a67993a9e23380af16c24",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2026-12-31T16:17:13.803090+00:00",
+          "last_seen": "2026-12-31T22:37:09.279209+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -421,9 +421,9 @@
           "topic": "strategia",
           "score": 76,
           "source_type": "official",
-          "discovery_fingerprint": "d899cfb8fb7151414cff7b4afc74386b33c16e906ff6225760932611d901adee",
+          "discovery_fingerprint": "fb128488f12c0044029e2a3befa74b56777e70ed49d57aff4b037631dabc6583",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2026-12-31T16:17:23.627921+00:00",
+          "last_seen": "2026-12-31T22:37:20.694669+00:00",
           "date_hint_only": true,
           "configured_primary": true
         }
@@ -451,9 +451,9 @@
           "topic": "obbligazionario",
           "score": 26,
           "source_type": "secondary_candidate",
-          "discovery_fingerprint": "1937a4143177b6ac42e74af9c7b91b1df4d23523b65ebfb67ca6b101a2b3c51a",
+          "discovery_fingerprint": "a82194e97511802e2d17a1d2aad979687f55e68cf8316a108fc140705b0c9dee",
           "first_seen": "2026-12-31T11:52:59.177857+00:00",
-          "last_seen": "2026-12-31T16:17:16.323072+00:00",
+          "last_seen": "2026-12-31T22:37:12.377253+00:00",
           "date_hint_only": true,
           "configured_primary": false
         },
@@ -464,9 +464,9 @@
           "topic": "strategia",
           "score": 46,
           "source_type": "official",
-          "discovery_fingerprint": "25d7accd94d70756600fcd6f198442d0a38eb3c01a135e5957e25a92589f2606",
+          "discovery_fingerprint": "25480a4ab18f04bfeec48ae4bb393d82aeccde6f229e4ce7179678098f3e0958",
           "first_seen": "2026-12-31T11:52:59.177857+00:00",
-          "last_seen": "2026-12-31T16:17:16.323072+00:00",
+          "last_seen": "2026-12-31T22:37:12.377253+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -513,11 +513,11 @@
           "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
           "title": "Vanguard Capital Markets Model® forecasts | Vanguard",
           "topic": "strategia",
-          "score": 59,
+          "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "08da6cb1e232b07fa96c44fdd65482267de1049b884737d8f78631c31da42476",
+          "discovery_fingerprint": "c28ac193100d5c530d64d82e9a2d35452f2c754db4fda3e94606e2b0b3adc109",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2026-12-31T16:17:21.657064+00:00",
+          "last_seen": "2026-12-31T22:37:18.799165+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -543,8 +543,8 @@
     "candidate_links_omitted_this_run": 95,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "52997945911-1",
-    "checked_at": "2026-12-31T16:17:24.966335+00:00"
+    "receipt_id": "53049562322-1",
+    "checked_at": "2026-12-31T22:37:21.982892+00:00"
   },
   "incremental_handoff": {
     "added": 661,
@@ -552,7 +552,7 @@
     "excluded": 294
   },
   "focus_validation": {
-    "run_id": "52997945911-1",
+    "run_id": "53049562322-1",
     "validated_views": 3,
     "gate": {
       "duplicates": 3,
