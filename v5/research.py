@@ -170,6 +170,9 @@ def scan(root,db_path,run_id,limit=3,fetcher=fetch,now=None):
     for r in plan(db_path,30,now):
         if len(receipt["managers"])>=limit: break
         m=r["manager"]
+        # Focus 5.2: preserve full roster and history; restrict systematic discovery.
+        if lean is not None and m not in ["Allianz Global Investors","Amundi","BNP Paribas Asset Management","BlackRock","Capital Group","Eurizon","Fidelity International","Franklin Templeton","Goldman Sachs Asset Management","HSBC Asset Management","Invesco","J.P. Morgan Asset Management","Morgan Stanley Investment Management","PIMCO","Pictet Asset Management","State Street Investment Management","Vanguard"]:
+            continue
         available=sources[m] if lean is not None else [u for u in sources[m] if (m,u) not in blocked]
         if not available: continue
         # Permit links only on the resolved host or an already registered host of this manager.
