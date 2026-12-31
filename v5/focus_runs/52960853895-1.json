@@ -1,0 +1,386 @@
+{
+  "run_id": "52960853895-1",
+  "mode": "shadow_only",
+  "managers_attempted": 17,
+  "documents_checked": 52,
+  "outcomes": {
+    "missing_or_conflicting_date": 15,
+    "ambiguous_layout": 23,
+    "outside_window": 2,
+    "unsupported_content": 5,
+    "secondary_or_untrusted": 5,
+    "access_or_parse_error": 1,
+    "partial_review": 1
+  },
+  "validated_documents": 1,
+  "validated_views": 3,
+  "seconds": 31.8,
+  "results": [
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/critical-commodities-gold-price-outlook",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf.html",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/global-investment-views",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/global-investment-views-september-2026",
+      "outcome": "outside_window",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
+      "outcome": "outside_window",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/Themes/outlooks",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/list?theme=portfolio-construction&capability=portfolio-construction",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/list?theme=macroeconomics",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/videos-and-webinars",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/investment-insights",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-1-Asset-Allocation-Summary.jpg",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-2-Technology-sector-was-the-main-detractor-to-US-equity-performance-rebased-100-as-of-30-September-2026.jpg",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "url": "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/corporate-bonds-to-beat-equities-on-risk-adjusted-basis-in-2027/394510",
+      "outcome": "secondary_or_untrusted",
+      "views": 0
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "url": "https://am.pictet.com/ca/en/investment-views/multi-asset/2027/annual-outlook-for-2027",
+      "outcome": "access_or_parse_error",
+      "views": 0
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "url": "https://www.benefitsandpensionsmonitor.com/investments/equity-market/us-equity-concentration-poses-portfolio-dilemma-for-pension-plans/394371",
+      "outcome": "secondary_or_untrusted",
+      "views": 0
+    },
+    {
+      "manager": "Eurizon",
+      "url": "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
+      "outcome": "secondary_or_untrusted",
+      "views": 0
+    },
+    {
+      "manager": "Eurizon",
+      "url": "https://www.we-wealth.com/news/bnp-paribas-outlook-2027-crescita-inflazione-tassi",
+      "outcome": "secondary_or_untrusted",
+      "views": 0
+    },
+    {
+      "manager": "Eurizon",
+      "url": "https://www.we-wealth.com/news/t-rowe-price-outlook-2027-corsa-ai-capitali",
+      "outcome": "secondary_or_untrusted",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/institutional/articles/en/2026/12/2027-capital-market-expectations-seeking-diversification-in-the-ai-decade",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/investment-strategies/tax-efficient-investing",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-3",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "outcome": "partial_review",
+      "views": 3
+    }
+  ],
+  "documents": [
+    {
+      "schema": "5.1-lean",
+      "manager": "BlackRock",
+      "source_url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+      "publication_date": "2026-12",
+      "document_title": "Weekly market commentary | BlackRock Investment Institute",
+      "checked_at": "2026-12-31T13:02:21.063246+01:00",
+      "outcome": "validated",
+      "source_type": "official",
+      "attribution_verified": true,
+      "team": "BlackRock Investment Institute",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "evidence": "USD tactical table: United States — overweight (label and commentary agree).",
+          "evidence_verified": true,
+          "explicit_stance": true,
+          "explicit_neutral": false,
+          "view_kind": "allocation",
+          "horizon": "6-12 mesi",
+          "mandate": "BlackRock Investment Institute, USD tactical",
+          "evidence_locator": "Asset class implications, row 3"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "neutral",
+          "evidence": "USD tactical table: Europe — neutral (label and commentary agree).",
+          "evidence_verified": true,
+          "explicit_stance": true,
+          "explicit_neutral": true,
+          "view_kind": "allocation",
+          "horizon": "6-12 mesi",
+          "mandate": "BlackRock Investment Institute, USD tactical",
+          "evidence_locator": "Asset class implications, row 4"
+        },
+        {
+          "asset": "Governativi USA MLT",
+          "stance": "neutral",
+          "evidence": "USD tactical table: Long U.S. Treasuries — neutral (label and commentary agree).",
+          "evidence_verified": true,
+          "explicit_stance": true,
+          "explicit_neutral": true,
+          "view_kind": "allocation",
+          "horizon": "6-12 mesi",
+          "mandate": "BlackRock Investment Institute, USD tactical",
+          "evidence_locator": "Asset class implications, row 11"
+        }
+      ],
+      "validation_method": "focus-5.2-bii-usd-table",
+      "content_sha256": "9b325196b794ec9919f2fbba9df5db91c33b20a874d49c3cad0e6b9adae6bea2"
+    }
+  ]
+}
