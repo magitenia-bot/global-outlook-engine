@@ -13,7 +13,7 @@ jobs:
   qa:
     if: github.ref == 'refs/heads/global-outlook-5-rebuild'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +35,7 @@ jobs:
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
       - name: Discover next sources and persist receipt (Focus 5.2)
         run: |
-          python v5/research.py --db shadow.sqlite --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
+          python v5/research.py --db shadow.sqlite --limit 17 --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" > shadow-research.json
           git config user.name "global-outlook-shadow[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
