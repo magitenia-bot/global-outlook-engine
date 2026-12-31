@@ -156,6 +156,8 @@ if __name__ == "__main__":
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--incremental-queue",type=Path)
     p.add_argument("--batch-output",type=Path)
+    p.add_argument("--focus-receipt",type=Path)
+    p.add_argument("--focus-gate",type=Path)
     args=p.parse_args()
     q=build(args.root,args.incremental_queue)
     lean_path=args.root/"v5/lean_sources.json"
@@ -166,6 +168,22 @@ if __name__ == "__main__":
         batch=lean_build(args.root,q["candidates"],config)
         batch["latest_source_coverage_24h"]=q["latest_source_coverage_24h"]
         batch["incremental_handoff"]=q["incremental_handoff"]
+        if args.focus_receipt and args.focus_gate and args.focus_receipt.exists() and args.focus_gate.exists():
+            from lean_plan import clean
+            focus=json.loads(args.focus_receipt.read_text(encoding="utf-8"))
+            gate=json.loads(args.focus_gate.read_text(encoding="utf-8"))
+            if gate.get("applied") is True and focus.get("managers_attempted")==17:
+                fully={(r["manager"],clean(r["url"])) for r in focus["results"] if r["outcome"]=="validated" and r["views"]>0}
+                if gate.get("ambiguous"):fully=set()
+                for dossier in batch["dossiers"]:
+                    m=dossier["manager"]
+                    dossier["deterministic_review"]=[{"url":d["source_url"],"checked_assets":[v["asset"] for v in d["views"]],"publication_date":d["publication_date"],"review_only_unresolved":not bool(gate.get("ambiguous"))} for d in focus["documents"] if d["manager"]==m]
+                    dossier["documents"]=[d for d in dossier["documents"] if (m,clean(d["url"])) not in fully]
+                    if not dossier["documents"]:dossier["status"]="source_check_if_needed"
+                batch["documents_selected"]=sum(len(d["documents"]) for d in batch["dossiers"])
+                batch["managers_with_documents"]=sum(bool(d["documents"]) for d in batch["dossiers"])
+                batch["focus_validation"]={"run_id":focus["run_id"],"validated_views":focus["validated_views"],"gate":gate}
+                batch["notes"]+=" Focus: consultare deterministic_review; non rivalidare le righe già verificate e accettate dal gate. Rivedere soltanto i casi irrisolti o ambigui e le fonti secondarie attribuite."
         # The historical full queue is preserved; receipts and main queue
         # retain every discovery. Only the small operational dossier changes.
         write_atomic(args.batch_output,batch)
