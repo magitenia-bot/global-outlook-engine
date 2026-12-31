@@ -1,0 +1,289 @@
+{
+  "run_id": "52959288976-1",
+  "mode": "shadow_only",
+  "managers_attempted": 17,
+  "documents_checked": 45,
+  "outcomes": {
+    "missing_or_conflicting_date": 6,
+    "ambiguous_layout": 32,
+    "outside_window": 1,
+    "no_explicit_table": 1,
+    "unsupported_content": 5
+  },
+  "validated_documents": 0,
+  "validated_views": 0,
+  "seconds": 33.9,
+  "results": [
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/outlook-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/critical-commodities-gold-price-outlook",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Allianz Global Investors",
+      "url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Invesco",
+      "url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/publications/global-investment-views",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/global-investment-views-september-2026",
+      "outcome": "outside_window",
+      "views": 0
+    },
+    {
+      "manager": "Amundi",
+      "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "outcome": "no_explicit_table",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/Themes/outlooks",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/list?capability=multi-asset",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "url": "https://am.gs.com/en-int/advisors/insights/list?capability=fixed-income",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/investment-insights",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/videos-and-webinars",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-1-Asset-Allocation-Summary.jpg",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "url": "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-2-Technology-sector-was-the-main-detractor-to-US-equity-performance-rebased-100-as-of-30-September-2026.jpg",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Capital Group",
+      "url": "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    },
+    {
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Franklin Templeton",
+      "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "State Street Investment Management",
+      "url": "https://www.ssga.com/insights?g=market-news%3Amacroeconomics",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+      "outcome": "missing_or_conflicting_date",
+      "views": 0
+    },
+    {
+      "manager": "PIMCO",
+      "url": "https://www.pimco.com/us/en/investment-strategies/alternative-investments",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "Fidelity International",
+      "url": "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-3",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+      "outcome": "ambiguous_layout",
+      "views": 0
+    },
+    {
+      "manager": "BlackRock",
+      "url": "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+      "outcome": "unsupported_content",
+      "views": 0
+    }
+  ],
+  "documents": []
+}
