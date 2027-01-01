@@ -1,8 +1,8 @@
 {
-  "analysis_cutoff": "2026-11-21",
-  "analysis_sha256": "1a7ab700651e271eb8333dc8124e0082870e225f2bafaa2f7e11391f30923eaf",
+  "analysis_cutoff": "2026-11-22",
+  "analysis_sha256": "7ea544884a10116507c3b128369693eda63fabbf8b6f13045d8fc41ea0d0f83f",
   "comparable_groups": [],
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "descriptive_view": {
     "label": "La mia lettura è selettiva: le indicazioni favorevoli non sono generalizzate a tutte le classi di investimento.",
     "notes": [
@@ -216,9 +216,9 @@
       "positive": 4
     }
   },
-  "edition": "52915991060-1",
-  "html_sha256": "64f17849277bb262b01e9be4dfc6398e3d2d2e843cb0359d1eeefe9cc4bf990e",
-  "html_size": 749523,
+  "edition": "53083826897-1",
+  "html_sha256": "60c99aa6472c62cf0a45f53ce4f606fa25ef44222a9ff9c2fce6d55e5fe2e844",
+  "html_size": 751062,
   "market_view": {
     "confidence": "Non determinabile a livello aggregato",
     "counts": {
@@ -238,18 +238,18 @@
     "scope_manager_count": 30,
     "view_count": 164
   },
-  "produced_at_local": "2026-12-31T07:28:48.678654+01:00",
+  "produced_at_local": "2027-01-01T04:44:07.147025+01:00",
   "publication_verified": {
-    "analytical_day": "2026-12-31",
-    "checked_at_utc": "2026-12-31T06:31:34.305424+00:00",
-    "generated_at": "2026-12-31T07:28:48.678654+01:00",
-    "html_sha256": "64f17849277bb262b01e9be4dfc6398e3d2d2e843cb0359d1eeefe9cc4bf990e",
+    "analytical_day": "2027-01-01",
+    "checked_at_utc": "2027-01-01T06:26:57.526280+00:00",
+    "generated_at": "2027-01-01T04:44:07.147025+01:00",
+    "html_sha256": "60c99aa6472c62cf0a45f53ce4f606fa25ef44222a9ff9c2fce6d55e5fe2e844",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "dea268edc46031bee5e9ff4ba53852ce78a62118"
+    "publisher_verified_commit": "9eb0fbb3f2bf14e4b7023cb5541907029f6405d5"
   },
   "release_mode": "daily_0700",
   "release_status": "official",
@@ -292,15 +292,15 @@
   ],
   "shadow_publication": {
     "attempts": 2,
-    "date": "2026-12-31",
-    "edition": "52915991060-1",
-    "relative_path": "editions/52915991060-1.html",
-    "sha256": "64f17849277bb262b01e9be4dfc6398e3d2d2e843cb0359d1eeefe9cc4bf990e",
-    "size": 749523,
+    "date": "2027-01-01",
+    "edition": "53083826897-1",
+    "relative_path": "editions/53083826897-1.html",
+    "sha256": "60c99aa6472c62cf0a45f53ce4f606fa25ef44222a9ff9c2fce6d55e5fe2e844",
+    "size": 751062,
     "status": "verified",
-    "url": "https://global-outlook-v5-shadow.onrender.com/editions/52915991060-1.html"
+    "url": "https://global-outlook-v5-shadow.onrender.com/editions/53083826897-1.html"
   },
-  "version": 19,
+  "version": 20,
   "view_ids": [
     "490",
     "488",
