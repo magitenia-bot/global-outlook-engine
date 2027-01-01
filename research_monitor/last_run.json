@@ -1,6 +1,6 @@
 {
-  "utc": "2027-01-01T06:46:55.820136+00:00",
-  "mode": "hourly",
+  "utc": "2027-01-01T09:38:41.291208+00:00",
+  "mode": "daily",
   "registered_managers": 30,
   "registered_sources": 30,
   "sources_checked": 33,
@@ -18,10 +18,10 @@
   "new_records": 20,
   "partial_scans": 5,
   "errors": 6,
-  "searches_attempted": 0,
-  "searches_successfully_read": 0,
+  "searches_attempted": 4,
+  "searches_successfully_read": 4,
   "searches_failed": 0,
-  "search_new_records": 0,
+  "search_new_records": 1,
   "error_categories": {
     "access_restricted": 4,
     "throttled": 0,
