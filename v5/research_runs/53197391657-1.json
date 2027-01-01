@@ -1,0 +1,876 @@
+{
+  "run_id": "53197391657-1",
+  "managers": [
+    {
+      "manager": "Allianz Global Investors",
+      "checked_at": "2027-01-01T20:47:24.610006+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights/outlook-2027",
+          "resolved_url": "https://www.allianzgi.com/en/insights/outlook-2027",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:22.464264+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "696d6f3bc04f152c7b3ec7931c89e480374894737e3fdc85f2a69b93fdd14752",
+          "bytes": 232536,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.allianzgi.com/en/insights/critical-commodities-gold-price-outlook",
+            "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Frederik Fischer",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Georgios Georgiou",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Igor Lukin",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Jenny Zeng",
+            "https://www.allianzgi.com/en/insights/outlook-2027?q=Jingjing Chai",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary",
+            "https://www.allianzgi.com/en/insights/outlook-and-commentary?Topics=House%20View%20%26%20Outlooks",
+            "https://www.allianzgi.com/en/capability-landing/equities",
+            "https://www.allianzgi.com/en/capability-landing/equities/systematic-equity",
+            "https://www.allianzgi.com/en/capability-landing/fixed-income",
+            "https://www.allianzgi.com/en/capability-landing/private-markets",
+            "https://www.allianzgi.com/en/credits",
+            "https://www.allianzgi.com/en/insights/allianz-global-investors-academy",
+            "https://www.allianzgi.com/en/insights/powering-european-resilience",
+            "https://www.allianzgi.com/en/insights/the-china-briefing",
+            "https://www.allianzgi.com/en/insights/the-india-briefing",
+            "https://www.allianzgi.com/en/insights/two-minute-tech",
+            "https://www.allianzgi.com/en/sustainability/insights-on-sustainable-investing",
+            "https://www.allianzgi.com/en/insights/sustainability-blog",
+            "https://www.allianzgi.com/en/capability-landing/research"
+          ],
+          "candidate_links_found": 22,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "checked_at": "2027-01-01T20:47:25.523223+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "resolved_url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:24.610042+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "271f39f2ebd164d97a61109efc7e1be9cb7a06d6b6b6a0444cf9f30771d55e4d",
+          "bytes": 538872,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.invesco.com/content/dam/invesco/us/en/documents/prospectus/collegebound-529-program-description.pdf",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-managed-futures-strategy-etf.html",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf.html",
+            "https://www.invesco.com/us/en/financial-products/etfs/invesco-total-return-bond-etf.html",
+            "https://www.invesco.com/us/en/financial-products/mutual-funds/invesco-international-bond-fund-class-a.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/bulletshares-fixed-income-etfs.html",
+            "https://www.invesco.com/us/en/solutions/investing-in-municipal-markets.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts.html",
+            "https://www.invesco.com/us/en/strategies/money-market-and-liquidity.html",
+            "https://www.invesco.com/bond-ladder/",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-credit.html",
+            "https://www.invesco.com/us/en/solutions/equities.html",
+            "https://www.invesco.com/us/en/solutions/equities/fundamental-equities.html",
+            "https://www.invesco.com/us/en/solutions/fixed-income.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/fixed-income.html",
+            "https://www.invesco.com/us/en/solutions/investment-grade.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts/equities.html",
+            "https://www.invesco.com/us/en/solutions/separately-managed-accounts/fixed-income.html",
+            "https://www.invesco.com/us/en/strategies/alternatives/real-estate.html",
+            "https://www.invesco.com/us/en/insights/investors-stock-market-corrections.html",
+            "https://www.invesco.com/us/en/insights/tech-market-selloff-gone-economy-earnings.html",
+            "https://www.invesco.com/us/en/insights/topic/investment-related-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights.html",
+            "https://www.invesco.com/us/en/insights/topic/market-and-economic-insights/greater-possibilities-podcast.html",
+            "https://www.invesco.com/us/en/insights/walls-worry-headlines-dont-tell-full-market-story.html",
+            "https://www.invesco.com/us/en/insights/year-surprises-what-2026-taught-investors-resilience.html",
+            "https://www.invesco.com/us/en/products/view-all-financial-products.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/navigate-volatility-during-market-shifts.html",
+            "https://www.invesco.com/us/contentdetail?contentId=4fef4f7c46771410VgnVCM100000c2f1bf0aRCRD",
+            "https://www.invesco.com/us/en/Individual-investor/account-overview.html",
+            "https://www.invesco.com/us/en/insights/portfolio-playbook.html",
+            "https://www.invesco.com/us/en/insights/topic/featured-insights.html",
+            "https://www.invesco.com/us/en/solutions/alternatives.html",
+            "https://www.invesco.com/us/en/solutions/alternatives/private-markets.html",
+            "https://www.invesco.com/us/en/solutions/education-savings.html",
+            "https://www.invesco.com/us/en/solutions/invesco-etfs/etf-insights.html",
+            "https://www.invesco.com/us/financial-products/money-market-liquidity/performance/overview"
+          ],
+          "candidate_links_found": 38,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Amundi",
+      "checked_at": "2027-01-01T20:47:27.485071+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://research-center.amundi.com/publications/global-investment-views",
+          "resolved_url": "https://research-center.amundi.com/publications/global-investment-views",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:25.523276+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "a852746561d17d6846e1d5a133b9918822ed919478bc71974221e9c4247b85f8",
+          "bytes": 155950,
+          "truncated": false,
+          "candidate_urls": [
+            "https://research-center.amundi.com/article/2027-investment-outlook",
+            "https://research-center.amundi.com/article/global-investment-views-january-2027",
+            "https://research-center.amundi.com/article/price-power-investment-outlook-2027-outerblue-convictions",
+            "https://research-center.amundi.com/article/global-investment-views-august-2026",
+            "https://research-center.amundi.com/article/global-investment-views-december-2026",
+            "https://research-center.amundi.com/article/global-investment-views-july-2026",
+            "https://research-center.amundi.com/article/global-investment-views-november-2026",
+            "https://research-center.amundi.com/article/global-investment-views-october-2026",
+            "https://research-center.amundi.com/article/global-investment-views-september-2026",
+            "https://research-center.amundi.com/publications/global-investment-views?page=1",
+            "https://research-center.amundi.com/topics/fixed-income-fx",
+            "https://research-center.amundi.com/amundi-search?keyword=Equity&search_type=suggestion",
+            "https://research-center.amundi.com/amundi-search?keyword=Fixed%20Income&search_type=suggestion",
+            "https://research-center.amundi.com/topics/equity",
+            "https://research-center.amundi.com/topics/global-outlook",
+            "https://research-center.amundi.com/topics/investment-views",
+            "https://research-center.amundi.com/topics/portfolio-strategy",
+            "https://research-center.amundi.com/topics/capital-market-assumptions",
+            "https://research-center.amundi.com/topics/cross-asset-research",
+            "https://research-center.amundi.com/",
+            "https://research-center.amundi.com/topics/economy-markets",
+            "https://research-center.amundi.com/topics/emerging-markets",
+            "https://research-center.amundi.com/topics/portfolio-allocation",
+            "https://research-center.amundi.com/topics/investment-insights"
+          ],
+          "candidate_links_found": 24,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Morgan Stanley Investment Management",
+      "checked_at": "2027-01-01T20:47:27.676565+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/Themes/outlooks",
+          "resolved_url": "https://www.morganstanley.com/Themes/outlooks",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:27.485104+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0d45ce3593dd093ca8de21201e9d2eeb66e28b65dc36d389d4658061c73e0458",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+            "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+            "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/global-outlook-2027-seth-carpenter-serena-tang",
+            "https://www.morganstanley.com/insights/articles/europe-new-investment-era-guides-economic-outlook-2026",
+            "https://www.morganstanley.com/insights/articles/private-market-outlook-2026",
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/equity.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/capabilities/fixed-income.html",
+            "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/cryptocurrency-exchange-traded-products.html",
+            "https://www.morganstanley.com/im/en-us/individual-investor/insights/articles/the-software-sell-off.html",
+            "https://www.morganstanley.com/insights/articles/digital-assets-next-stage-roundtable-institute-2026",
+            "https://www.morganstanley.com/insights/articles/economic-signals-emerging-from-founders-institute-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
+            "https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026",
+            "https://www.morganstanley.com/insights/articles/private-markets-investment-trends-institute-2026",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+            "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/bull-market-resilience-isnt-complacency-mike-wilson",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders/thermo-fisher-scientific-chairman-ceo-marc-casper",
+            "https://www.morganstanley.com/insights/videos/robot-almanac/physical-ai-robotics-adam-jonas",
+            "https://www.morganstanley.com/what-we-do",
+            "https://www.morganstanley.com/who-we-serve",
+            "https://www.morganstanley.com/insights/institute",
+            "https://www.morganstanley.com/insights/our-series",
+            "https://www.morganstanley.com/insights/topics/artificial-intelligence",
+            "https://www.morganstanley.com/insights/topics/market-trends",
+            "https://www.morganstanley.com/insights/topics/personal-finance",
+            "https://www.morganstanley.com/insights/topics/public-policy",
+            "https://www.morganstanley.com/insights/videos/exceptional-leaders",
+            "https://www.morganstanley.com/insights/videos/hard-lessons",
+            "https://www.morganstanley.com/what-we-do/investment-banking",
+            "https://www.morganstanley.com/insights",
+            "https://www.morganstanley.com/what-we-do/research"
+          ],
+          "candidate_links_found": 33,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Goldman Sachs Asset Management",
+      "checked_at": "2027-01-01T20:47:28.634919+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "resolved_url": "https://am.gs.com/en-se/institutions/insights/article/market-pulse",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:27.676600+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "88824f872397007336c839212996074aa734d3e913096b45b7a36ae74b9b5a58",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+          "resolved_url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:28.191121+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "eb2b6bc6d17ab52daf5114faba5e1b7cc6f9eefbf249c0c4253ef20f2d7ae397",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://am.gs.com/en-int/advisors/insights/list?capability=fixed-income",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=private-credit",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=active-etfs",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=emerging-markets",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=etfs",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=external-investing",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=hedge-funds-and-liquid-alternatives",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=infrastructure",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=multi-asset",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=public-investing",
+            "https://am.gs.com/en-int/advisors/insights/list?capability=secondaries",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=alternatives&capability=alternatives",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=disruptive-technology",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=geopolitics",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=macroeconomics",
+            "https://am.gs.com/en-int/advisors/insights/list?theme=portfolio-construction&capability=portfolio-construction"
+          ],
+          "candidate_links_found": 16,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "J.P. Morgan Asset Management",
+      "checked_at": "2027-01-01T20:47:29.219806+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "resolved_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:28.634966+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "0484eaf0fc4319d71285178c76ba842c1ae7fe0b0854177eeacc3de034244aef",
+          "bytes": 301248,
+          "truncated": false,
+          "candidate_urls": [
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-equities/",
+            "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/our-managed-reserves-strategy/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/global-liquidity-investment-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/fixed-income/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/us-economic-outlook/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/alternatives/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/asset-allocation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/investment-outlook/international-equities/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/capitalizing-on-prime-money-market-funds/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/cash-investment-policy-statement/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/connecting-visions-empowering-growth/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/leveraging-the-power-of-cash-segmentation/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/eye-on-the-market/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/guide-to-the-markets/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/strategic-investment-advisory-group/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/about-us/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/funds/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/case-studies/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/tokenization/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/market-insights/market-updates/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/currency/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/ltcma/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/sustainable-investing/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/my-collections/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/resources/",
+            "https://am.jpmorgan.com/us/en/asset-management/liq/insights/"
+          ],
+          "candidate_links_found": 31,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "HSBC Asset Management",
+      "checked_at": "2027-01-01T20:47:30.692689+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+          "resolved_url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:29.219844+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "e1de45fc42b0446f0021cf729835ec080586b49fea25835f8641058a5548dc2a",
+          "bytes": 136425,
+          "truncated": false,
+          "candidate_urls": [
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/-/media/files/attachments/common/2027-global-investment-outlook.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/-/media/files/attachments/common/2027-investment-outlook-tipping-points-slidepack.pdf",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/common/complaints-handling-policy.PDF",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/common/privacy-policy-notice-amfr-en.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/esg-and-ri-strategies",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/videos-and-webinars",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/equity-insights-december-2026",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/fixed-income-insights-q4-2026-part-two",
+            "https://fi.assetmanagement.hsbc.com/-/media/Files/attachments/nordics/common/privacy-notice.pdf",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/equities",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/capabilities/fixed-income",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/multi-asset-insights-november-2026",
+            "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/investment-views/investment-insights"
+          ],
+          "candidate_links_found": 15,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "BNP Paribas Asset Management",
+      "checked_at": "2027-01-01T20:47:30.852767+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+          "resolved_url": "https://www.bnpparibas-am.com/en/portfolio-perspectives/2027-multi-asset-outlook-the-edge-of-glory/",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:30.692724+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "d755be75744f6f71626c959089c2d127ab15e6f84b706c5b9fe82fb6015764d7",
+          "bytes": 363408,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/direct-private-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/private-equity-secondaries/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/private-equity-expertise/thematic-private-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/real-estate/real-estate-equity/",
+            "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-1-Asset-Allocation-Summary.jpg",
+            "https://www.bnpparibas-am.com/en/wp-content/uploads/2026/12/Exhibit-2-Technology-sector-was-the-main-detractor-to-US-equity-performance-rebased-100-as-of-30-September-2026.jpg",
+            "https://www.bnpparibas-am.com/en/tag/equity/",
+            "https://www.bnpparibas-am.com/en/tag/fixed-income/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/alternative-credit/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/investment-expertise/infrastructure/infrastructure-equity/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/about-liquid/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/investment-expertise-liquid/asset-classes/equities/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/investment-expertise-liquid/asset-classes/fixed-income/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/avoiding-locking-in-your-losses/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/behavioural-bias-when-investing/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/buying-at-the-dip/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/long-term-investing/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/managing-market-driven-emotions-en-hk/",
+            "https://www.bnpparibas-am.com/en/what-we-do/liquid/education/investing-in-volatile-markets/the-benefits-of-investing-regularly/",
+            "https://www.bnpparibas-am.com/en/",
+            "https://www.bnpparibas-am.com/en/how-we-think/insights-11/",
+            "https://www.bnpparibas-am.com/en/what-we-do/alts/insights-alts/",
+            "https://www.bnpparibas-am.com/en/insights"
+          ],
+          "candidate_links_found": 25,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Pictet Asset Management",
+      "checked_at": "2027-01-01T20:47:31.374685+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://am.pictet.com/it/it/institutions/analisi-di-mercato",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:30.852822+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            },
+            {
+              "at": "2027-01-01T20:47:31.078385+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 403: Forbidden"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/corporate-bonds-to-beat-equities-on-risk-adjusted-basis-in-2027/394510",
+          "resolved_url": "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/corporate-bonds-to-beat-equities-on-risk-adjusted-basis-in-2027/394510",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:31.203900+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "bb3d03fcc458f3676ca2df21828221ace83141f86487ac90e55c523ffd03d607",
+          "bytes": 80728,
+          "truncated": false,
+          "candidate_urls": [
+            "https://am.pictet.com/ca/en/investment-views/multi-asset/2027/annual-outlook-for-2027",
+            "https://www.benefitsandpensionsmonitor.com/directories/fixed-income-directory",
+            "https://www.benefitsandpensionsmonitor.com/investments/equity-market",
+            "https://www.benefitsandpensionsmonitor.com/investments/equity-market/us-equity-concentration-poses-portfolio-dilemma-for-pension-plans/394371",
+            "https://www.benefitsandpensionsmonitor.com/investments/fixed-income",
+            "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/canadian-markets-face-valuation-risk-as-real-yields-keep-climbing/394475",
+            "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/pension-investors-are-overthinking-duration-risk-ftse-russell/393901",
+            "https://www.benefitsandpensionsmonitor.com/directories/eafe-emerging-markets-directory",
+            "https://www.benefitsandpensionsmonitor.com/investments/emerging-markets"
+          ],
+          "candidate_links_found": 9,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "Eurizon",
+      "checked_at": "2027-01-01T20:47:35.768295+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:31.374720+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            },
+            {
+              "at": "2027-01-01T20:47:33.590979+00:00",
+              "status": "access_error",
+              "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+            }
+          ],
+          "status": "research_failed",
+          "candidate_urls": [],
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
+          "resolved_url": "https://www.we-wealth.com/content/the-globe-eurizon-mercati-bilancio-2026-outlook",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:35.609814+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "3b07d03b4eb3c97f1e881609f99674064ed6564c513f1943e3a05a6835837091",
+          "bytes": 362447,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.we-wealth.com/news/bnp-paribas-outlook-2027-crescita-inflazione-tassi",
+            "https://www.we-wealth.com/news/bper-cesare-ponti-outlook-2027",
+            "https://www.we-wealth.com/news/t-rowe-price-outlook-2027-corsa-ai-capitali",
+            "https://www.we-wealth.com/news/btp-e-bond-se-il-picco-dei-rendimenti-e-alle-spalle-come-muoversi",
+            "https://www.we-wealth.com/category/investimenti/bond-btp",
+            "https://www.we-wealth.com/category/investimenti/report-outlook",
+            "https://www.we-wealth.com/category/investimenti/strategie-portafoglio",
+            "https://www.we-wealth.com/category/private-market-istituzionali/private-equity",
+            "https://www.we-wealth.com/category/private-market-istituzionali",
+            "https://www.we-wealth.com/news/preview-bce-riunione-dicembre-2026",
+            "https://www.we-wealth.com/category/private-market-istituzionali/investitori-istituzionali",
+            "https://www.we-wealth.com/category/private-market-istituzionali/private-debt",
+            "https://www.we-wealth.com/tag/azionario",
+            "https://www.we-wealth.com/tag/obbligazioni"
+          ],
+          "candidate_links_found": 14,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "Capital Group",
+      "checked_at": "2027-01-01T20:47:36.175333+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "resolved_url": "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions.html",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:35.768329+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "dd2c4a7f1f4a5bab46a7b9d6fc43275d2622927e703a4d3322223d55ac7a2d8a",
+          "bytes": 213381,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.capitalgroup.com/institutional/insights/webinars/2026-new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars/new-cmas-economic-outlook.html",
+            "https://www.capitalgroup.com/institutional/investments/fixed-income-approach.html",
+            "https://www.capitalgroup.com/institutional/investments/international-equity-experience.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/equity.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/fixed-income.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+            "https://www.capitalgroup.com/institutional/investments/strategies/returns",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=equity",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=fixed-income",
+            "https://www.capitalgroup.com/institutional/investments/strategies?asset-class=multi-asset",
+            "https://www.capitalgroup.com/institutional/investments/strategies?default=trueult=true",
+            "https://www.capitalgroup.com/institutional/insights/articles/capital-market-assumptions-what-has-changed.html",
+            "https://www.capitalgroup.com/institutional/insights.html",
+            "https://www.capitalgroup.com/institutional/insights/capital-market-assumptions/cma-report.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/markets-economy.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/multi-asset.html",
+            "https://www.capitalgroup.com/institutional/insights/categories/retirement.html",
+            "https://www.capitalgroup.com/institutional/insights/podcast.html",
+            "https://www.capitalgroup.com/institutional/insights/webinars.html",
+            "https://www.capitalgroup.com/institutional/insights/white-papers.html",
+            "https://www.capitalgroup.com/institutional/investments/emerging-markets.html",
+            "https://www.capitalgroup.com/institutional/investments/screener"
+          ],
+          "candidate_links_found": 23,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Vanguard",
+      "checked_at": "2027-01-01T20:47:36.554768+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "resolved_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:36.175369+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "daef446cdf98ce7a6975de001fe5dcb78c89dd236f577c890ba6fec2aea074d4",
+          "bytes": 81201,
+          "truncated": false,
+          "candidate_urls": [
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/how-stock-bond-valuations-changed.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-united-states.html",
+            "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html"
+          ],
+          "candidate_links_found": 5,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Franklin Templeton",
+      "checked_at": "2027-01-01T20:47:36.846742+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "resolved_url": "https://www.franklintempleton.com/articles/en/series/multi-asset-global-markets-overview",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:36.554809+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "1f37e692f8b7bb15ae0ba4ec8b83edb104bca3e0f39a7b9e247c849841cab054",
+          "bytes": 66538,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        },
+        {
+          "url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "resolved_url": "https://www.franklintempleton.com/insights/collections/global-investment-outlook-2026",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:36.717192+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "1f37e692f8b7bb15ae0ba4ec8b83edb104bca3e0f39a7b9e247c849841cab054",
+          "bytes": 66538,
+          "truncated": false,
+          "candidate_urls": [],
+          "candidate_links_found": 0,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "fallback"
+        }
+      ]
+    },
+    {
+      "manager": "State Street Investment Management",
+      "checked_at": "2027-01-01T20:47:37.175867+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "resolved_url": "https://www.ssga.com/us/en/institutional/insights/the-markets",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:36.846791+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "e8c0c4f63ee6369f28ee3c6df1543cdeb714f813cab540d913bfaf0532cb14c9",
+          "bytes": 153936,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.ssga.com/us/en/institutional/insights/global-market-outlook",
+            "https://www.ssga.com/insights?g=market-news%3Amacroeconomics"
+          ],
+          "candidate_links_found": 2,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "PIMCO",
+      "checked_at": "2027-01-01T20:47:38.250071+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+          "resolved_url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:37.175912+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "4d94070cec7b8fd0dc279b5c015ce67db8ef5eb0ee3476b56652956a8e88b68b",
+          "bytes": 165679,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.pimco.com/us/en/insights/growth-holds-risks-widen",
+            "https://www.pimco.com/us/en/insights/rupture-and-resilience",
+            "https://www.pimco.com/us/en/investment-strategies/tax-efficient-investing",
+            "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+            "https://www.pimco.com/us/en/investment-strategies/alternative-investments",
+            "https://www.pimco.com/us/en/investment-strategies/core-bonds",
+            "https://www.pimco.com/us/en/investment-strategies/etfs",
+            "https://www.pimco.com/us/en/investment-strategies/interval-funds",
+            "https://www.pimco.com/us/en/investment-strategies/investment-strategies",
+            "https://www.pimco.com/us/en/insights/the-case-for-peak-inflation",
+            "https://www.pimco.com/us/en/insights",
+            "https://www.pimco.com/us/en/product-finder"
+          ],
+          "candidate_links_found": 12,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "Fidelity International",
+      "checked_at": "2027-01-01T20:47:38.978192+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "resolved_url": "https://www.fidelity.co.uk/markets-insights/markets/",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:38.250104+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "724cf6c411247e0929c1d6a5e1fc9821645d2c9b8874ec88a12d1e27faa0200e",
+          "bytes": 600000,
+          "truncated": true,
+          "candidate_urls": [
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bulls-bears-and-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/can-shares-live-with-rising-bond-yields",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/doing-nothing-is-the-best-strategy-when-markets-go-wild",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-2",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook-2026-quarter-3",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/shares-climb-a-bond-market-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/what-5-bond-yields-mean-for-stock-market-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-are-people-suddenly-talking-about-private-credit",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/why-investors-should-watch-bond-yields-not-just-ai",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/your-10-most-asked-bond-questions-answered",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/how-high-can-bond-yields-go-before-stocks-suffer",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/rising-bond-yields-what-does-it-mean-and-why-should-i-care",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/the-bond-market-rout-is-painful-but-opportunity-is-coming",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/what-is-a-bond-the-basics",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/what-role-do-bonds-play-now",
+            "https://www.fidelity.co.uk/markets-insights/markets/markets/why-are-bond-markets-under-stress",
+            "https://www.fidelity.co.uk/markets-insights/markets/volatility/the-best-investment-strategy-looks-nothing-like-gambling",
+            "https://www.fidelity.co.uk/media/PI%20UK/pdf/shareholder-rights-and-voting-guide.pdf",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/bullish-2027-forecasts-scale-wall-of-worry",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/investment-outlook",
+            "https://www.fidelity.co.uk/markets-insights/investing-ideas/exchange-traded-funds/?intcmp=megamenu4_other_etfs_july_2026",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/chinas-resurgence-means-investors-are-scrambling-to-return",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/indias-troubled-stock-market-is-priced-for-perfection",
+            "https://www.fidelity.co.uk/markets-insights/markets/asia-emerging-markets/the-hidden-risks-of-investing-in-emerging-markets",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/4-charts-every-investor-needs-when-markets-fall",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/7-reasons-to-stick-with-shares",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-drama-from-price-rout-to-spy-scandal",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-glass-turns-half-empty",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-and-where-to-find-the-next-generation-of-winners",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-investing-where-the-next-winners-could-emerge",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/ai-sell-off-healthy-market-rotation-or-warning-sign",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/all-eyes-on-number-10",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/another-fragile-v-shaped-rally",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/budget-countdown-begins",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/busy-week-for-nervous-investors",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/central-banks-in-the-spotlight",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/central-banks-respond-to-new-inflation-threat",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/correction-or-rotation",
+            "https://www.fidelity.co.uk/markets-insights/markets/global/could-the-ai-boom-be-masking-economic-fragility"
+          ],
+          "candidate_links_found": 135,
+          "candidate_links_omitted": 95,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    },
+    {
+      "manager": "BlackRock",
+      "checked_at": "2027-01-01T20:47:39.580149+00:00",
+      "outcome": "candidate_review_required",
+      "sources": [
+        {
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "resolved_url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "attempts": [
+            {
+              "at": "2027-01-01T20:47:38.978229+00:00",
+              "status": "source_fetched"
+            }
+          ],
+          "status": "candidate_review_required",
+          "content_sha256": "93c1660a9f807e3d4d2ac1d34e3f3a5b6a058fdbfb23ba4446d64530765a2222",
+          "bytes": 338372,
+          "truncated": false,
+          "candidate_urls": [
+            "https://www.blackrock.com/gls-download/literature/publication/uk-corporate-tax-strategy.pdf",
+            "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+            "https://www.blackrock.com/gls-download/literature/publication/fy2025public-country-by-country-report.pdf",
+            "https://www.blackrock.com/gls-download/literature/whitepaper/2026-ireland-gender-pay-gap-report-stamped.pdf",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/our-approach-to-sustainability",
+            "https://www.blackrock.com/corporate",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/archives",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/mega-forces",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/global-insights",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/investment-stewardship",
+            "https://www.blackrock.com/corporate/insights/thought-leadership/public-policy",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights",
+            "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications",
+            "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/research"
+          ],
+          "candidate_links_found": 15,
+          "candidate_links_omitted": 0,
+          "candidate_unseen_links_omitted": 0,
+          "source_role": "primary"
+        }
+      ]
+    }
+  ],
+  "coverage_24h": {
+    "registered_managers": 30,
+    "registered_sources": 83,
+    "primary_sources": 30,
+    "mode": "lean",
+    "attempted_sources": 23,
+    "fetched_sources": 21,
+    "failed_sources": 2,
+    "not_attempted_sources": 60,
+    "managers_attempted": 17,
+    "managers_with_fetched_source": 17,
+    "candidate_links_omitted_this_run": 95,
+    "as_yet_unseen_links_omitted_this_run": 0,
+    "note": "Source-access coverage only; no semantic view or independent discovery recall."
+  }
+}
