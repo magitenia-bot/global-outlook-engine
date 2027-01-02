@@ -1507,5 +1507,380 @@
   },
   "edition_label": "EDIZIONE DI COLLAUDO · NUOVO PERIMETRO · NON UFFICIALE",
   "overall_assessment": "Moderatamente costruttiva; aumentano le indicazioni esplicite e le opinioni neutrali, con divergenze più leggibili.",
-  "comparison_note": "Perimetro aggiornato a 30 case, con 3 sostituzioni e recupero di tabelle ufficiali. Incremento di copertura, non nuove svolte di mercato."
+  "comparison_note": "Perimetro aggiornato a 30 case, con 3 sostituzioni e recupero di tabelle ufficiali. Incremento di copertura, non nuove svolte di mercato.",
+  "independent": {
+    "date": "2027-01-02",
+    "window_days": 30,
+    "assets": [
+      "Azionario globale",
+      "Azionario USA",
+      "Azionario Europa",
+      "Treasury USA",
+      "Bund",
+      "BTP",
+      "Oro",
+      "Liquidità"
+    ],
+    "rows": [
+      {
+        "house": "BCA Research",
+        "status": "evidence",
+        "summary": "Approccio difensivo a 6–12 mesi, preferenza per bond rispetto ad azioni e per il mercato sviluppato extra-USA rispetto agli USA. Vede rischio di contrazione degli investimenti in AI e possibile recessione in eurozona nella prima metà dell’anno.",
+        "sources": [
+          "bca15",
+          "bca07"
+        ],
+        "views": [
+          {
+            "asset": "Azionario globale",
+            "stance": "negative",
+            "kind": "relative",
+            "horizon": "6–12 mesi",
+            "source": "bca15",
+            "note": "Preferisce obbligazioni alle azioni, orientamento difensivo."
+          },
+          {
+            "asset": "Azionario USA",
+            "stance": "negative",
+            "kind": "relative",
+            "horizon": "6–12 mesi",
+            "source": "bca15",
+            "note": "Preferenza sviluppati extra-USA rispetto agli USA."
+          },
+          {
+            "asset": "Azionario Europa",
+            "stance": "positive",
+            "kind": "relative",
+            "horizon": "2027",
+            "source": "bca07",
+            "note": "Attesa sovraperformance Europa rispetto agli USA; non previsione di rialzo assoluto."
+          }
+        ]
+      },
+      {
+        "house": "Capital Economics",
+        "status": "evidence",
+        "summary": "Scenario di rallentamento, non recessione, con affievolimento degli investimenti AI e disinflazione nel corso del 2027. Attende un'ulteriore correzione azionaria e un recupero dei titoli governativi quando si ridurranno i tassi. Target S&P 500 di fine 2027: 6.500; oro debole nel primo semestre e recupero nel secondo. Distingue la discesa dei rendimenti Bund dall'aumento del premio per il rischio fiscale italiano.",
+        "sources": [
+          "ce15",
+          "ce14",
+          "ce22",
+          "ce07",
+          "ce04t",
+          "ce04g"
+        ],
+        "views": [
+          {
+            "asset": "Azionario globale",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "2027",
+            "source": "ce15",
+            "note": "Ulteriori ribassi nei mercati azionari; non un peso di portafoglio."
+          },
+          {
+            "asset": "Azionario USA",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "fine 2027",
+            "source": "ce22",
+            "note": "Target S&P 500 a 6.500 rispetto a livelli di dicembre superiori."
+          },
+          {
+            "asset": "Treasury USA",
+            "stance": "positive",
+            "kind": "yield",
+            "horizon": "ciclo / prossimi mesi",
+            "source": "ce04t",
+            "note": "Previsione di rendimenti Treasury più bassi, favorevole al prezzo a parità di altre condizioni."
+          },
+          {
+            "asset": "Bund",
+            "stance": "positive",
+            "kind": "yield",
+            "horizon": "2027",
+            "source": "ce07",
+            "note": "Rendimenti Bund attesi in calo, non promessa di rendimento totale."
+          },
+          {
+            "asset": "BTP",
+            "stance": "negative",
+            "kind": "spread",
+            "horizon": "2027",
+            "source": "ce07",
+            "note": "Spread atteso in rialzo per rischi fiscali; prudenza relativa vs Bund, non previsione di ribasso assoluto del BTP."
+          },
+          {
+            "asset": "Oro",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "H1 2027",
+            "source": "ce04g",
+            "note": "Atteso calo verso 3.000 USD/oncia in H1, successivo recupero H2: non estendere il segnale a tutto il 2027."
+          }
+        ]
+      },
+      {
+        "house": "Yardeni Research",
+        "status": "evidence",
+        "summary": "Il 20 dicembre conferma 8.500 punti per S&P 500 a fine 2027; il 28 dicembre segnala prudenza di inizio anno per inflazione persistente, energia e investimenti AI. Tesi strutturale favorevole ma rischi tattici espliciti. La direzione positiva riguarda la previsione dell'indice, non il peso tattico.",
+        "sources": [
+          "y20",
+          "y28",
+          "ycb"
+        ],
+        "views": [
+          {
+            "asset": "Azionario USA",
+            "stance": "positive",
+            "kind": "forecast",
+            "horizon": "fine 2027",
+            "source": "y20",
+            "note": "Target 8.500 punti; cautela tattica nel commento del 28/12."
+          }
+        ]
+      },
+      {
+        "house": "MRB Partners",
+        "status": "evidence",
+        "summary": "Negli estratti ufficiali segnala che l'aumento degli utili potrebbe deludere le attese, specialmente nel tech, e rimane prudente sulle esposizioni legate all'AI in azioni e credito. Occupazione più lenta ma mercato del lavoro ancora teso. Non è documentata una posizione complessiva per le classi della matrice.",
+        "sources": [
+          "mrb07",
+          "mrb14"
+        ],
+        "views": []
+      },
+      {
+        "house": "TS Lombard",
+        "status": "context",
+        "summary": "Episodio pubblico del 3 dicembre: discute l'outlook 2027 e richiama la precedente impostazione 2025/26 preferita sul resto del mondo rispetto agli USA neutrali. La descrizione non consente di confermare una nuova posizione 2027 o risposte puntuali: nessun voto.",
+        "sources": [
+          "ts03"
+        ],
+        "views": []
+      },
+      {
+        "house": "Rosenberg Research",
+        "status": "evidence",
+        "summary": "Il commento del 23 dicembre mette in guardia dalla combinazione di inflazione core persistente e debolezza dei consumi e degli investimenti nel quarto trimestre. Rischio stagflazionistico qualitativo; nessuna posizione specifica su un asset ricavata dall'estratto pubblico.",
+        "sources": [
+          "ros23"
+        ],
+        "views": []
+      },
+      {
+        "house": "Prometeia",
+        "status": "evidence",
+        "summary": "Rapporto del 16 dicembre: PIL Italia +0,9% nel 2026 e +0,6% nel 2027; area euro +1,1% nel 2026 e crescita intorno all'1% negli anni successivi. Scenario USA con ulteriore rialzo Fed di 25 pb nei primi mesi del 2027; BCE ferma nel 2027. Energia e costo del capitale rallentano la domanda e gli investimenti. Solo analisi macro; nessuna allocazione dedotta.",
+        "sources": [
+          "pro16"
+        ],
+        "views": []
+      },
+      {
+        "house": "REF Ricerche",
+        "status": "unavailable",
+        "summary": "Nessun nuovo estratto macroeconomico pubblico datato verificato entro gli ultimi 30 giorni. L'ultimo riferimento identificato del 21 ottobre è escluso; aggiornamenti in area riservata non acquisiti.",
+        "sources": [
+          "refold"
+        ],
+        "views": []
+      }
+    ],
+    "sources": {
+      "bca15": {
+        "house": "BCA Research",
+        "title": "CoreMacro Roundtable: Timing The Exit",
+        "date": "2026-12-15",
+        "url": "https://www.bcaresearch.com/reports/coremacro-roundtable-timing-exit-15-12-2026/227868?lang=en",
+        "access": "Estratto pubblico; report integrale riservato"
+      },
+      "bca07": {
+        "house": "BCA Research",
+        "title": "5 Key Views For Europe In 2027",
+        "date": "2026-12-07",
+        "url": "https://www.bcaresearch.com/reports/5-key-views-europe-2027-07-12-2026/227777?lang=en",
+        "access": "Estratto pubblico; report integrale riservato"
+      },
+      "ce15": {
+        "house": "Capital Economics",
+        "title": "Equities and bond yields have further to fall in 2027",
+        "date": "2026-12-15",
+        "url": "https://www.capitaleconomics.com/publications/asset-allocation-outlook/equities-and-bond-yields-have-further-fall-2027",
+        "access": "Estratto pubblico; report integrale riservato"
+      },
+      "ce14": {
+        "house": "Capital Economics",
+        "title": "A turning point for the global economy",
+        "date": "2026-12-14",
+        "url": "https://api.capitaleconomics.com/publications/global-economic-outlook/turning-point-global-economy",
+        "access": "Estratto pubblico; report integrale riservato"
+      },
+      "ce22": {
+        "house": "Capital Economics",
+        "title": "AI stocks will let down the consensus next year",
+        "date": "2026-12-22",
+        "url": "https://www.capitaleconomics.com/publications/capital-daily/ai-stocks-will-let-down-consensus-next-year",
+        "access": "Estratto pubblico; report integrale riservato"
+      },
+      "ce07": {
+        "house": "Capital Economics",
+        "title": "ECB won’t go as far as investors expect",
+        "date": "2026-12-07",
+        "url": "https://www.capitaleconomics.com/publications/europe-economic-outlook/ecb-wont-go-far-investors-expect",
+        "access": "Estratto pubblico indicizzato; report integrale riservato"
+      },
+      "ce04t": {
+        "house": "Capital Economics",
+        "title": "Softer payrolls points to lower UST yields & weaker USD",
+        "date": "2026-12-04",
+        "url": "https://www.capitaleconomics.com/publications/capital-daily/softer-payrolls-points-lower-ust-yields-weaker-usd",
+        "access": "Titolo ed estratto ufficiale indicizzato; report integrale riservato"
+      },
+      "ce04g": {
+        "house": "Capital Economics",
+        "title": "Lessons in gold from Warren Buffett (and Michael Caine)",
+        "date": "2026-12-04",
+        "url": "https://api.capitaleconomics.com/publications/commodities-weekly/lessons-gold-warren-buffett-and-michael-caine",
+        "access": "Estratto pubblico indicizzato; report integrale riservato"
+      },
+      "y20": {
+        "house": "Yardeni Research",
+        "title": "Economic Week Ahead: December 21-25",
+        "date": "2026-12-20",
+        "url": "https://yardeni.com/research/quicktakes/2026/12/20/economic-week-ahead-december-21-25",
+        "access": "Anteprima pubblica; report integrale riservato"
+      },
+      "y28": {
+        "house": "Yardeni Research",
+        "title": "2027: The Year Of Living Dangerously With AI-Assisted Hackers",
+        "date": "2026-12-28",
+        "url": "https://yardeni.com/research/quicktakes/2026/12/28/2027-the-year-of-living-dangerously-with-ai-assisted-hackers",
+        "access": "Anteprima pubblica; report integrale riservato"
+      },
+      "ycb": {
+        "house": "Yardeni Research",
+        "title": "Global Markets Call: Central Banks Split",
+        "date": "2026-12-20",
+        "url": "https://yardeni.com/research/quicktakes/2026/12/20/global-markets-call-central-banks-split",
+        "access": "Anteprima pubblica; report integrale riservato"
+      },
+      "mrb07": {
+        "house": "MRB Partners",
+        "title": "Corporate Earnings: What Is Unsustainable, Won’t Be Sustained",
+        "date": "2026-12-07",
+        "url": "https://www.mrbpartners.com/highlights/corporate-earnings-what-is-unsustainable-wont-be-sustained-december-7-2026/",
+        "access": "Estratto ufficiale indicizzato; apertura diretta non leggibile"
+      },
+      "mrb14": {
+        "house": "MRB Partners",
+        "title": "Low U.S. Job Growth, Yet A Tight Labor Market",
+        "date": "2026-12-14",
+        "url": "https://www.mrbpartners.com/highlights/low-u-s-job-growth-yet-a-tight-labor-market-december-14-2026/",
+        "access": "Estratto ufficiale indicizzato"
+      },
+      "ts03": {
+        "house": "TS Lombard",
+        "title": "Everyone Is Wrong About 2027 (Perkins Vs Beamish)",
+        "date": "2026-12-03",
+        "url": "https://podcasts.apple.com/ca/podcast/everyone-is-wrong-about-2027/id1767634755?i=1000805497745",
+        "access": "Descrizione ufficiale dell'episodio distribuita dall'editore; nessuna trascrizione verificata"
+      },
+      "ros23": {
+        "house": "Rosenberg Research",
+        "title": "Data Flurry: Whiff Of “Stagflation?”",
+        "date": "2026-12-23",
+        "url": "https://www.rosenbergresearch.com/research/",
+        "access": "Estratto pubblico nel catalogo ufficiale; portale del report riservato/non leggibile"
+      },
+      "pro16": {
+        "house": "Prometeia",
+        "title": "Rapporto di Previsione – Dicembre 2026: Energia cara e tassi più alti, l’Italia perde slancio",
+        "date": "2026-12-16",
+        "url": "https://www.prometeia.com/it/about-us/insights/article/energia-cara-e-tassi-piu-alti-litalia-perde-slancio-67430011",
+        "access": "Testo ufficiale indicizzato; apertura testuale non leggibile"
+      },
+      "refold": {
+        "house": "REF Ricerche",
+        "title": "Tenuta dell’economia, le politiche riorientano la domanda",
+        "date": "2026-10-21",
+        "url": "https://refricerche.it/pubblicazione/tenuta-delleconomia-le-politiche-riorientano-la-domanda/",
+        "access": "Fuori finestra: riferimento della ricerca, escluso dall'analisi"
+      }
+    },
+    "macro": [
+      {
+        "title": "Stati Uniti · crescita e inflazione",
+        "text": "Capital Economics vede rallentamento nella seconda parte del 2027 dopo il venir meno del sostegno AI; Yardeni conserva la tesi di crescita e utili, ma teme inflazione persistente all’avvio. MRB è cauto sugli utili e nota tensioni salariali; Rosenberg segnala consumi e capex deboli con inflazione core rigida. PIL/CPI USA 2027 numerici confrontabili: n.d.",
+        "sources": [
+          "ce14",
+          "y28",
+          "mrb14",
+          "ros23"
+        ]
+      },
+      {
+        "title": "Area euro · crescita e BCE",
+        "text": "BCA ritiene possibile recessione in eurozona dovuta allo shock energetico prima della ripresa estiva. Capital Economics vede crescita attorno all’1% e un possibile allentamento BCE a fine anno. Prometeia vede crescita intorno all’1% e BCE ferma durante il 2027. Non sono previsioni identiche.",
+        "sources": [
+          "bca07",
+          "ce07",
+          "pro16"
+        ]
+      },
+      {
+        "title": "Italia · PIL e rischio fiscale",
+        "text": "Prometeia stima PIL reale 2027 +0,6% (2026 +0,9%) per rallentamento investimenti ed esaurimento impulso PNRR. Capital Economics evidenzia pressioni fiscali sul premio per il rischio dei titoli di Stato italiani rispetto al Bund. Inflazione Italia 2027 comparabile e previsioni REF recenti: n.d.",
+        "sources": [
+          "pro16",
+          "ce07"
+        ]
+      },
+      {
+        "title": "Fed · inversione o persistenza",
+        "text": "Capital Economics immagina iniziali rialzi e successivo allentamento entro il 2027; Prometeia prevede un aumento di 25 pb ad inizio anno; Yardeni considera possibile una stretta di breve durata se il petrolio scende, ma il 28 dicembre avverte che l'inflazione rimane ostinata. Non sono disponibili traiettorie numeriche comparabili di fine anno.",
+        "sources": [
+          "ce14",
+          "pro16",
+          "ycb",
+          "y28"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "title": "Rischio AI e utili: il vero contrarian",
+        "signal": "negative",
+        "text": "BCA e Capital Economics ritengono vulnerabile il ciclo degli investimenti AI; MRB teme utili inferiori al consenso. Capital Economics indica un target S&P 500 di 6.500 a fine 2027, Yardeni 8.500: uno scarto di 2.000 punti, non una previsione media. Yardeni è però cauto nel breve.",
+        "sources": [
+          "bca15",
+          "ce22",
+          "mrb07",
+          "y20",
+          "y28"
+        ]
+      },
+      {
+        "title": "Mercati e stagflazione",
+        "signal": "mixed",
+        "text": "Rosenberg identifica il rischio di prezzi ancora rigidi con consumi e investimenti deboli; BCA ipotizza una recessione temporanea in eurozona. Capital Economics prevede invece rallentamento senza recessione. Si tratta di scenari di ricerca, non di probabilità di mercato misurate.",
+        "sources": [
+          "ros23",
+          "bca07",
+          "ce15"
+        ]
+      },
+      {
+        "title": "Oro, debito e cambio",
+        "signal": "mixed",
+        "text": "Capital Economics vede oro verso 3.000 USD/oncia in H1, recupero in H2; attende inoltre dollaro più debole a fine 2027 e rischio di ampliamento degli spread italiani. Non confondere spread BTP/Bund con variazione del prezzo del BTP, né dollaro generale con target EUR/USD.",
+        "sources": [
+          "ce04g",
+          "ce15",
+          "ce07"
+        ]
+      }
+    ],
+    "note": "Direzionalità documentata, non raccomandazioni: posizioni relative (R), previsioni di prezzo (P), orientamenti di prezzo da rendimenti (Y), rischio spread rispetto al Bund (S). Non sommare livelli diversi né confondere neutralità con n.d. Estratti pubblici sufficienti al solo contenuto riportato. Nessun accesso a contenuti riservati. Il confronto con i gestori è descrittivo, non prova di mispricing. I dati osservati e la verifica delle aspettative implicite sono nel distinto Global Market Positioning/Global Macro; senza riscontro numerico non si afferma che un rischio non sia prezzato."
+  }
 }
