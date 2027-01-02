@@ -26,6 +26,11 @@ test('new scope keeps 30x16, 97 unique documented observations, all legacy cells
  const html=fs.readFileSync(o,'utf8'),s=JSON.parse(fs.readFileSync(o+'.summary.json','utf8'));
  assert.equal(s.view_count,97);assert.equal(s.matrix_manager_count,22);assert.equal(s.macro_topics,6);
  assert.equal((html.match(/class="house-logo"/g)||[]).length,30);
+ assert.equal((html.match(/class="house-expansion"/g)||[]).length,30);
+ const expected=[...d.rows].sort((a,b)=>(b.publication_date||"").localeCompare(a.publication_date||"")||a.house.localeCompare(b.house,"it")).map(x=>x.house.replaceAll("&","&amp;"));
+ assert.deepEqual([...html.matchAll(/class="house-logo"[^>]+ alt="([^"]+)"/g)].map(m=>m[1]),expected);
+ for(const row of d.rows)assert.ok(row.description.length>220);
+ assert.ok(html.includes("Pubblicazione: 2026-12-18"));assert.ok(html.includes("Riferimento view: 2026-12-11"));
  assert.ok(html.includes('NON UFFICIALE'));assert.ok(html.includes('id="macro"'));
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });
