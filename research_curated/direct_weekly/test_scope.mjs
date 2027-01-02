@@ -57,3 +57,19 @@ test('GMP optional signals: same-edition comparison, partial, divergent, discord
  delete d.gmp;s=run();assert.equal(s.gmp_comparable_assets,0);assert.equal(s.view_count,97);
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });
+
+test('Independent Research directional map is separate, descriptive and exact-scope only',()=>{
+ const tmp=mkdtempSync(join(tmpdir(),'outlook-ir-map-'));try{
+ const d=read('scope-test-2027-01-02.json'),p=join(tmp,'data.json'),o=join(tmp,'report.html');
+ const run=()=>{fs.writeFileSync(p,JSON.stringify(d));execFileSync(process.execPath,[join(here,'render.mjs'),p,o],{stdio:['ignore','ignore','pipe']});return JSON.parse(fs.readFileSync(o+'.summary.json','utf8'))};
+ const lookup=(r,a)=>r.ir_results.find(x=>x.asset===a);
+ let s=run();assert.equal(s.view_count,97);assert.equal(s.independent_view_count,16);assert.equal(s.ir_comparable_assets,3);
+ assert.equal(lookup(s,'Azionario globale').kind,'divergence');assert.deepEqual(lookup(s,'Azionario USA').counts,{positive:2,negative:3,neutral:0});assert.equal(lookup(s,'Azionario USA').kind,'discordant');assert.equal(lookup(s,'Oro').kind,'divergence');
+ assert.equal(lookup(s,'Azionario Europa').kind,'unavailable');assert.equal(lookup(s,'Azionario Europa').contributors,1);
+ assert.equal(lookup(s,'Governativi USA BT').contributors,0);assert.equal(lookup(s,'Governativi Euro MLT').kind,'unavailable');
+ const h=fs.readFileSync(o,'utf8');assert.equal((h.match(/class="ir-button /g)||[]).length,16);assert.equal((h.match(/class="gmp-button /g)||[]).length,16);assert.ok(h.includes('data-ir-lines'));assert.ok(h.includes('peso 3/3'));
+ for(const row of d.independent.rows)for(const v of row.views)if(v.asset==='Azionario USA')v.stance='positive';s=run();assert.equal(lookup(s,'Azionario USA').kind,'confirmation_positive');assert.equal(s.independent_view_count,16);
+ for(const row of d.independent.rows)for(const v of row.views)if(v.asset==='Azionario USA')v.stance='negative';for(const row of d.rows)for(const v of row.views)if(v.asset==='Azionario USA')v.stance='negative';s=run();assert.equal(lookup(s,'Azionario USA').kind,'confirmation_negative');
+ delete d.independent;s=run();assert.equal(s.ir_comparable_assets,0);assert.equal(s.independent_view_count,0);
+ }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});
