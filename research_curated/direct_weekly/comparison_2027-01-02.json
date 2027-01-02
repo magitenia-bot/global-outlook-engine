@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "old": {
+    "edition": "53259855041-1",
+    "html_sha256": "183f38dca61f39ea560237efcec9becfc77194167a813ea1b55995e40d76fd69",
+    "active_views": 164,
+    "active_houses": 24,
+    "visible_matrix_cells": 47,
+    "visible_matrix_houses": 18,
+    "descriptive_cells": 43,
+    "assets_at_least_one": 13,
+    "assets_at_least_three": 6,
+    "latest_explicit_date_visible_matrix": "2026-12-22",
+    "amundi_matrix_date": "2026-12-01"
+  },
+  "direct": {
+    "sha256": "158c82bd2cd258fbfb2a03f5628e1cb492b267e6cb12fdd19e1293df433fec51",
+    "checked_houses": 30,
+    "source_houses": 26,
+    "matrix_houses": 16,
+    "matrix_cells": 64,
+    "assets_at_least_one": 15,
+    "assets_at_least_three": 8,
+    "latest_explicit_date_matrix": "2026-12-29",
+    "latest_explicit_date_narrative": "2026-12-30",
+    "amundi_date": "2026-12-29",
+    "jpm_date": "2026-12-23",
+    "msim_date": "2026-12-30",
+    "elapsed_end_to_end_minutes_approx": 9
+  },
+  "limits": "Different granularity, scope and sample. Do not equate 164 document-level records with 64 house×asset cells. The old displayed matrix has 47 nonempty cells versus 43 in its descriptive panel. Direct consulted 30 and used 26 dated sources editorially, only 16 case contributors to matrix versus 18 old. No measured credit consumption, no proof forecasting accuracy. Last source dates refer to visible matrix, not publication time.",
+  "conclusion": "Prioritize direct weekly editorial workflow for current qualitative direction, retain all legacy records and manual workflow fallback."
+}
