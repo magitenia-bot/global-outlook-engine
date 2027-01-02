@@ -441,20 +441,20 @@
     "HSBC Asset Management|Azionario emergenti|qualitative|positive",
     "Ninety One|Obbligazionario emergenti|relative|positive"
   ],
-  "produced_at_local": "2027-01-02T13:52:14.596+01:00",
-  "html_sha256": "d87dbfcf049d161a5f9bf286e1bc9ef6c13908e905bda81ee3fb004ca4edede9",
-  "html_size": 82606,
+  "produced_at_local": "2027-01-02T14:03:27.331+01:00",
+  "html_sha256": "6122003ce81e42b534e1746636812088af08fd54f9a312ff24848ff4ca9af12e",
+  "html_size": 362102,
   "publication_verified": {
     "analytical_day": "2027-01-02",
-    "checked_at_utc": "2027-01-02T12:53:15Z",
-    "generated_at": "2027-01-02T13:52:14.596+01:00",
-    "html_sha256": "d87dbfcf049d161a5f9bf286e1bc9ef6c13908e905bda81ee3fb004ca4edede9",
+    "checked_at_utc": "2027-01-02T13:04:35Z",
+    "generated_at": "2027-01-02T14:03:27.331+01:00",
+    "html_sha256": "6122003ce81e42b534e1746636812088af08fd54f9a312ff24848ff4ca9af12e",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "72475a565461a36c5d46bf8804a446fd39a68980"
+    "publisher_verified_commit": "820d92405c5605d1f62cb6854219ae4884c5946a"
   },
   "release_mode": "direct_weekly",
   "release_status": "official",
@@ -464,6 +464,6 @@
     "publisher_repository": "magitenia-bot/trading-system-professional"
   },
   "previous_edition": "53259855041-1",
-  "layout_revision": "semafori-20270102",
-  "previous_layout_sha256": "65e96d8ac43e11f494d844b93f0c4138514eb7fae3b022a3220c1e538ba4e13b"
+  "layout_revision": "loghi-letture-20270102",
+  "previous_layout_sha256": "d87dbfcf049d161a5f9bf286e1bc9ef6c13908e905bda81ee3fb004ca4edede9"
 }
