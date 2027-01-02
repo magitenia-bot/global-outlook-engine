@@ -1,0 +1,58 @@
+{
+  "schema": "5.1-lean",
+  "manager": "J.P. Morgan Asset Management",
+  "source_url": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/portfolio-insights/asset-class-views/asset-allocation-views/",
+  "publication_date": "2026-12-23",
+  "checked_at": "2027-01-02T11:34:22+01:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "outcome": "validated",
+  "document_title": "Global Asset Allocation Views 1Q 2027",
+  "team": "Multi Asset Solutions",
+  "views": [
+    {
+      "asset": "Azionario USA",
+      "stance": "positive",
+      "evidence": "Prospettive di utili sostengono un rendimento favorevole delle large cap; ridotta esposizione ponderata per capitalizzazione.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "horizon": "12 mesi"
+    },
+    {
+      "asset": "Azionario Europa",
+      "stance": "neutral",
+      "evidence": "Il team dichiara un posizionamento neutrale sull'Europa.",
+      "mandate": "multi-asset",
+      "view_kind": "allocation",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": true,
+      "horizon": "12 mesi"
+    },
+    {
+      "asset": "Azionario emergenti",
+      "stance": "neutral",
+      "evidence": "Il team dichiara neutralità sui mercati emergenti.",
+      "mandate": "multi-asset",
+      "view_kind": "allocation",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": true,
+      "horizon": "12 mesi"
+    },
+    {
+      "asset": "Corporate HY USA",
+      "stance": "positive",
+      "evidence": "Carry interessante e fondamentali resilienti giustificano una preferenza misurata, con cautela sugli emittenti fragili.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "horizon": "12 mesi"
+    }
+  ]
+}

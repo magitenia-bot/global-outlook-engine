@@ -173,17 +173,19 @@ if __name__ == "__main__":
             focus=json.loads(args.focus_receipt.read_text(encoding="utf-8"))
             gate=json.loads(args.focus_gate.read_text(encoding="utf-8"))
             if gate.get("applied") is True and focus.get("managers_attempted")==17:
-                fully={(r["manager"],clean(r["url"])) for r in focus["results"] if r["outcome"]=="validated" and r["views"]>0}
-                if gate.get("ambiguous"):fully=set()
+                # A parsed table does not establish that the remaining prose was read.
+                # Preserve candidate documents for a first cumulative semantic review.
                 for dossier in batch["dossiers"]:
                     m=dossier["manager"]
                     dossier["deterministic_review"]=[{"url":d["source_url"],"checked_assets":[v["asset"] for v in d["views"]],"publication_date":d["publication_date"],"review_only_unresolved":not bool(gate.get("ambiguous"))} for d in focus["documents"] if d["manager"]==m]
-                    dossier["documents"]=[d for d in dossier["documents"] if (m,clean(d["url"])) not in fully]
+                    outcomes={clean(r["url"]):r["outcome"] for r in focus["results"] if r["manager"]==m}
+                    for d in dossier["documents"]:
+                        d["deterministic_outcome"]=outcomes.get(clean(d["url"]),"not_checked")
                     if not dossier["documents"]:dossier["status"]="source_check_if_needed"
                 batch["documents_selected"]=sum(len(d["documents"]) for d in batch["dossiers"])
                 batch["managers_with_documents"]=sum(bool(d["documents"]) for d in batch["dossiers"])
                 batch["focus_validation"]={"run_id":focus["run_id"],"validated_views":focus["validated_views"],"gate":gate}
-                batch["notes"]+=" Focus: consultare deterministic_review; non rivalidare le righe già verificate e accettate dal gate. Rivedere soltanto i casi irrisolti o ambigui e le fonti secondarie attribuite."
+                batch["notes"]+=" Focus: consultare deterministic_review; non rivalidare le righe già verificate e accettate dal gate. Leggere integralmente i nuovi documenti effettivi una sola volta, anche con zero view deterministiche o tabelle parziali; non duplicare le view già verificate. Gli indici sono solo puntatori."
         # The historical full queue is preserved; receipts and main queue
         # retain every discovery. Only the small operational dossier changes.
         write_atomic(args.batch_output,batch)

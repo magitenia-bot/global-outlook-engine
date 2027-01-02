@@ -5,12 +5,12 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, unquote
 from zoneinfo import ZoneInfo
-from review_plan import load_reviews, same_revision, inbox_sources, parse_time, month_hint, TERMINAL
+from review_plan import load_reviews, same_revision, inbox_sources, parse_time, month_hint, TERMINAL, NAV
 
 STRATEGIC=re.compile(r"outlook|asset.allocat|investment.views?|house.views?|market.views?|positioning|baromet|capital.market|investor.s.outlook|prospettiv|strategia|allocation.monitor|the.globe|market.pulse|market.update|weekly.commentary|weekly.market|market.directions|markets.overview",re.I)
 FIXED=re.compile(r"fixed.income|bonds?|credit|duration|obbligazion|treasur",re.I)
 EQUITY=re.compile(r"equit(?:y|ies)|stock.market|azionari",re.I)
-OTHER=re.compile(r"market.strategy|market.comment|commodit|(?:^|[-/])gold(?:[-/]|$)|(?:^|[-/])fx(?:[-/]|$)|currency|macro.quarterly",re.I)
+OTHER=re.compile(r"investment.strategy|market.strategy|market.comment|commodit|(?:^|[-/])gold(?:[-/]|$)|(?:^|[-/])fx(?:[-/]|$)|currency|macro.quarterly",re.I)
 NOISE=re.compile(r"privacy|cookie|disclaim|careers?|contact|terms.of|factsheet|prospectus|fund.fact|fund.detail|fund.centre|fund.center|(?:^|/)products?(?:/|$)|(?:^|/)login(?:/|$)|sustainability.report|corporate.press|financial.results|shareholder|webinar.registration",re.I)
 TRACK=re.compile(r"^(utm_|trk$|tracking|placementguid$|fm_li_|gclid$|fbclid$)",re.I)
 
@@ -46,24 +46,29 @@ def rank(row, cfg, now, known, reviews):
     first=parse_time(row.get("first_seen"))
     age=(now-first).total_seconds()/86400 if first else 999
     # Date-like tokens and discovery times are hints only; no inferred publication dates.
-    year=bool(re.search(r"\b(?:"+str(today.year+1)+r")\b",text))
+    year=bool(re.search(r"\b(?:"+str(today.year)+r"|"+str(today.year+1)+r")\b",text))
     dated=bool(hint or re.search(r"\b(?:december|dicembre|november|novembre|janvier|january|gennaio)[-_ /]+"+str(today.year)+r"\b",text,re.I) or re.search(r"20\d{6}",text))
     known_doc=known.get((row["manager"],url.split("#")[0]))
     # No repeat review of a known exact document in the ordinary cycle, absent
     # stronger evidence of a changed revision; hubs remain discovery sources.
-    if known_doc and not primary and not (review and not same_revision(row,review)):
+    # Existing immutable article inbox entries suppress repeat work; a rolling
+    # primary or an explicitly changed revision remains eligible.
+    if known_doc and not primary and dated and not (review and not same_revision(row,review)):
         return None,"gia_in_inbox"
     if not primary and age>40 and not dated and not year:return None,"archivio"
     if not official and p.hostname not in secondary_hosts and (row.get("incremental_hint") or {}).get("priority")!="P1":
         return None,"secondaria_non_prioritaria"
     last=path.rstrip("/").rsplit("/",1)[-1]
-    article=bool(dated or year or path.endswith(".pdf") or len(last.split("-"))>=4)
-    if not primary and not article and not title:return None,"indice"
-    score=(30 if primary else 0)+(12 if official else 0)+(8 if family=="strategia" else 0)+(10 if dated else 0)+(9 if year else 0)+max(0,12-int(age/3))+(5 if article else 0)
+    hub=last in NAV or bool(re.search(r"/(?:publications|topics|collections|series)/[^/]+/?$",path)) or last in {"markets","the-markets","market-insights","analisi-di-mercato","outlooks","market-pulse","global-investment-outlook.html","vemo-return-forecasts.html"}
+    article=not hub and bool(dated or year or path.endswith(".pdf") or len(last.split("-"))>=3 or re.search(r"/(?:article|articles|portfolio-perspectives)/[^/]+$",path))
+    if not article and not primary and not title:return None,"indice"
+    score=(35 if article else 0)+(12 if official else 0)+(8 if family=="strategia" else 0)+(10 if dated else 0)+(9 if year else 0)+max(0,12-int(age/3))+(3 if primary else 0)
+    hashes={s["source_sha256"] for s in row.get("sources",[]) if s.get("direct") and not s.get("truncated") and s.get("source_sha256")}
     return {"id":row["id"],"url":url,"title":title or None,"topic":family,"score":score,
             "source_type":"official" if official else "secondary_candidate",
             "discovery_fingerprint":row.get("discovery_fingerprint"),"first_seen":row.get("first_seen"),
-            "last_seen":row.get("last_seen"),"date_hint_only":dated or year,"configured_primary":primary},"eligible"
+            "last_seen":row.get("last_seen"),"date_hint_only":dated or year,"configured_primary":primary,
+            "document_candidate":article,"document_sha256":next(iter(hashes)) if len(hashes)==1 else None},"eligible"
 
 def build(root,rows,config,now=None):
     now=now or datetime.now(timezone.utc)
@@ -77,44 +82,28 @@ def build(root,rows,config,now=None):
     dossiers=[]
     for manager,cfg in sorted(config.items()):
         ranked=sorted(groups[manager],key=lambda x:(x["score"],x.get("first_seen") or "",x["id"]),reverse=True)
-        unique={};families={}
+        unique={}
         for d in ranked:
             key=clean(d["url"])
-            # Tracking variants deduplicate. Translated/slightly changed
-            # documents stay in archive; one strongest member per topic.
+            # Tracking variants deduplicate.
             if key in unique:counts["url_alias"]+=1;continue
             unique[key]=d
-            families.setdefault(d["topic"],[]).append(d)
-        # One lead, plus independently relevant recent asset/topic documents.
-        # No fixed daily validation quota; all selected house dossiers are usable.
-        selected=[]
-        configured=next((x for x in unique.values() if x["configured_primary"]),None)
-        # A newly registered strategic source is a pointer for review, not
-        # a fabricated discovery receipt. Explicitly distinguish this state.
-        if configured is None:
-            u=cfg["primary"]
-            key=hashlib.sha256(json.dumps((manager,u),ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
-            review=reviews.get(key)
-            if not (review and review.get("outcome") in TERMINAL) and (manager,u) not in known:
-                configured={"id":key,"url":u,"title":None,"topic":"strategia","score":100,
-                    "source_type":"official","configured_primary":True,
-                    "configuration_only":True,"date_hint_only":False,
-                    "discovery_fingerprint":None,"first_seen":None,"last_seen":None}
-        if configured or ranked:
-            lead=configured or next(iter(unique.values()))
-            # A fetched registered secondary article outranks an inaccessible configuration-only pointer.
-            if configured and configured.get("configuration_only"):
-                observed_secondary=next((x for x in unique.values() if urlsplit(x["url"]).hostname in set(cfg.get("secondary_hosts",[])) and clean(x["url"]) in {clean(u) for u in cfg.get("fallback",[]) }),None)
-                if observed_secondary:lead=observed_secondary
-            selected=[lead]
-            for family,docs in families.items():
-                if family==lead["topic"]:continue
-                best=docs[0]
-                if clean(best["url"])==clean(lead["url"]):continue
-                if best["date_hint_only"] and best["source_type"]=="official":
-                    selected.append(best)
-            # If no official source is available, a strong attributable
-            # secondary document may serve as lead, subject to human/AI reading.
+        # Select actual articles before index pages. No one-per-topic bottleneck.
+        # Dedup by canonical URL and terminal review; discovery links are hints.
+        selected=[d for d in unique.values() if d["document_candidate"]]
+        if not selected:
+            # A hub is a fallback discovery pointer, not a document to classify.
+            pointer=next((d for d in unique.values() if d["configured_primary"]),None)
+            if pointer is None and not ranked:
+                u=cfg["primary"]
+                key=hashlib.sha256(json.dumps((manager,u),ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+                review=reviews.get(key)
+                if not (review and review.get("outcome") in TERMINAL):
+                    pointer={"id":key,"url":u,"title":None,"topic":"strategia","score":0,
+                        "source_type":"official","configured_primary":True,"configuration_only":True,
+                        "date_hint_only":False,"discovery_fingerprint":None,"first_seen":None,"last_seen":None,
+                        "document_candidate":False}
+            if pointer: selected=[pointer]
         dossiers.append({"manager":manager,"strategic_source":cfg["primary"],
                          "fallback_sources":cfg.get("fallback",[]),
                          "documents":selected,"eligible_documents":len(unique),

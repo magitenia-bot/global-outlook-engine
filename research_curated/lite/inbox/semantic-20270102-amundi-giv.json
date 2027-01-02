@@ -1,0 +1,116 @@
+{
+  "schema": "5.1-lean",
+  "manager": "Amundi",
+  "source_url": "https://research-center.amundi.com/article/global-investment-views-january-2027",
+  "publication_date": "2026-12-29",
+  "checked_at": "2027-01-02T11:34:22+01:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "outcome": "validated",
+  "document_title": "Global Investment Views - January 2027",
+  "views": [
+    {
+      "asset": "Azionario USA",
+      "stance": "negative",
+      "evidence": "La concentrazione degli indici motiva un sottopeso USA.",
+      "mandate": "house view",
+      "view_kind": "allocation",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Azionario USA",
+      "stance": "positive",
+      "evidence": "Il multi-asset mantiene un giudizio favorevole sullo S&P 500, ridimensionato per valutazioni e concentrazione.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Azionario Europa",
+      "stance": "positive",
+      "evidence": "Preferenza rispetto agli USA per utili, valutazioni e diversificazione.",
+      "mandate": "azionario",
+      "view_kind": "relative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "comparator": "Azionario USA"
+    },
+    {
+      "asset": "Azionario emergenti",
+      "stance": "positive",
+      "evidence": "L'impostazione multi-asset resta favorevole agli emergenti.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Corporate IG Euro",
+      "stance": "positive",
+      "evidence": "Conferma del favore per il credito IG europeo, in particolare bancario.",
+      "mandate": "reddito fisso",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Corporate IG USA",
+      "stance": "positive",
+      "evidence": "Valutazioni più interessanti sostengono una posizione più costruttiva nel multi-asset.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Corporate HY USA",
+      "stance": "negative",
+      "evidence": "Prudenza per spread ancora compressi in termini storici.",
+      "mandate": "reddito fisso",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Obbligazionario emergenti",
+      "stance": "positive",
+      "evidence": "Rendimenti interessanti; preferenza selettiva per debito in valuta forte.",
+      "mandate": "reddito fisso",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "scope": "debito in valuta forte"
+    },
+    {
+      "asset": "Obbligazionario emergenti",
+      "stance": "positive",
+      "evidence": "Posizionamento positivo sul debito emergente con protezione dai rischi fiscali e politici.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    },
+    {
+      "asset": "Oro",
+      "stance": "positive",
+      "evidence": "Acquisti delle banche centrali e squilibri fiscali sostengono la tesi di lungo periodo.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "horizon": "lungo termine"
+    }
+  ]
+}
