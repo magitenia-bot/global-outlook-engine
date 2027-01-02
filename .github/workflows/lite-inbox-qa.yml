@@ -1,11 +1,7 @@
 name: Lite inbox QA
+# Legacy archive only after the 02/01/2027 direct transition.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - research_curated/lite/integrate_inbox.py
-      - research_curated/lite/inbox/**
-      - .github/workflows/lite-inbox-qa.yml
 permissions:
   contents: read
 concurrency:
