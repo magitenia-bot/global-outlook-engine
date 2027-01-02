@@ -21,6 +21,7 @@ test('visual direction, coverage, keyword emphasis and matrix are derived from t
  assert.equal((html.match(/class="house-logo"/g)||[]).length,30);
  assert.equal((html.match(/class="house-view /g)||[]).length,summary.view_count);
  assert.equal((html.match(/class="house-card"/g)||[]).length,30);
+ assert.equal(summary.macro_case_count,18);assert.equal(summary.macro_topics,6);assert.equal(summary.macro_contributions,32);assert.ok(html.includes('id="macro"'));assert.equal((html.match(/class="macro-card tone-/g)||[]).length,6);
  assert.ok((html.match(/class="keyword"/g)||[]).length>20);
  for(const p of summary.profiles){
   const n=snapshot.rows.filter(r=>r.views.some(v=>v.asset===p.asset)).length;
@@ -32,4 +33,9 @@ test('visual direction, coverage, keyword emphasis and matrix are derived from t
  assert.ok(html.includes('Case contribuenti'));
  assert.ok(html.includes('matrice completa')||html.includes('Matrice completa'));
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});
+
+test('invalid optional macro attribution does not alter the analytical matrix or block a valid base report',()=>{
+ const tmp=mkdtempSync(join(tmpdir(),'outlook-macro-'));
+ try{ const x=JSON.parse(fs.readFileSync(join(here,'2027-01-02.json'),'utf8'));const m=JSON.parse(fs.readFileSync(join(here,'macro_2027-01-02.json'),'utf8'));m.themes[0].contributions[0].excerpt='NON DOCUMENTATO';x.macro=m;const p=join(tmp,'input.json'),o=join(tmp,'report.html');fs.writeFileSync(p,JSON.stringify(x));execFileSync(process.execPath,[join(here,'render.mjs'),p,o],{stdio:['ignore','ignore','pipe']});const r=JSON.parse(fs.readFileSync(o+'.summary.json','utf8'));assert.equal(r.macro_case_count,0);assert.equal(r.view_count,64);assert.ok(!fs.readFileSync(o,'utf8').includes('id="macro"'));}finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });

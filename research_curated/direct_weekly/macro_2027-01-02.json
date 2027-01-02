@@ -1,0 +1,226 @@
+{
+  "date": "2027-01-02",
+  "headline": "Crescita ancora resiliente, ma condizioni finanziarie selettive e allentamento monetario non uniforme.",
+  "method": "Lettura qualitativa delle sintesi documentali già raccolte. Una casa per tema; un nome può contribuire a più temi. Sono separati scenario, rischio, condizione e driver. I semafori sono descrittivi del quadro, non conteggi di voti né indicazioni operative.",
+  "themes": [
+    {
+      "id": "growth",
+      "title": "Crescita e ciclo economico",
+      "signal": "positive",
+      "label": "Espansione resiliente",
+      "conclusion": "Il quadro prevalente nelle letture esplicite è di crescita ancora in espansione o resiliente. Rallentamento possibile, non recessione condivisa. La crescita nominale sostiene gli utili in alcune letture, ma non equivale a una stima del PIL reale.",
+      "contributions": [
+        {
+          "house": "Fidelity Investments",
+          "type": "Scenario",
+          "excerpt": "Economia resiliente ma credito più restrittivo"
+        },
+        {
+          "house": "Schroders",
+          "type": "Scenario / rischio",
+          "excerpt": "Crescita resiliente ma rischi aumentano."
+        },
+        {
+          "house": "Invesco",
+          "type": "Scenario",
+          "excerpt": "crescita sopra trend, appetito per il rischio in moderazione"
+        },
+        {
+          "house": "Franklin Templeton",
+          "type": "Scenario / rischio",
+          "excerpt": "Crescita resiliente ma credito e tassi reali alzano il rischio."
+        },
+        {
+          "house": "Eurizon",
+          "type": "Scenario",
+          "excerpt": "Scenario di ciclo globale ancora in espansione con investimenti in tecnologia, difesa, infrastrutture."
+        },
+        {
+          "house": "T. Rowe Price",
+          "type": "Driver",
+          "excerpt": "utili e crescita nominale sostengono equity"
+        },
+        {
+          "house": "PIMCO",
+          "type": "Condizione",
+          "excerpt": "Rendimenti reali elevati offrono reddito e protezione se la crescita rallenta."
+        }
+      ]
+    },
+    {
+      "id": "inflation",
+      "title": "Inflazione e disinflazione",
+      "signal": "mixed",
+      "label": "Disinflazione possibile; rischi presenti",
+      "conclusion": "Eurizon individua disinflazione e petrolio più debole come potenziale sostegno a una politica meno restrittiva. Allianz GI richiama ostacoli legati a inflazione/crescita, mentre Vontobel condiziona una strategia al calo dell'inflazione. Direzione del CPI globale e stime nazionali non determinabili.",
+      "contributions": [
+        {
+          "house": "Eurizon",
+          "type": "Scenario / condizione",
+          "excerpt": "Petrolio in calo e desinflazione possono rendere politica monetaria meno restrittiva di quanto prezzato."
+        },
+        {
+          "house": "Allianz Global Investors",
+          "type": "Rischio",
+          "excerpt": "Treasury con ostacoli inflazione/crescita, euro sovereign carry ma vincoli di offerta."
+        },
+        {
+          "house": "Vontobel Asset Management",
+          "type": "Condizione",
+          "excerpt": "nel secondo semestre se l’inflazione cala"
+        }
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Politica monetaria e tassi reali",
+      "signal": "mixed",
+      "label": "Restrittività e possibile allentamento",
+      "conclusion": "Tassi reali elevati e politiche ancora restrittive sono elementi di cautela. È presente un possibile allentamento più marcato di quanto prezzato, ma non una traiettoria condivisa di Fed e BCE. Il rendimento dei titoli e la duration non sono tassi ufficiali.",
+      "contributions": [
+        {
+          "house": "Goldman Sachs Asset Management",
+          "type": "Rischio",
+          "excerpt": "Tassi reali elevati alzano la soglia per assumere rischio."
+        },
+        {
+          "house": "Franklin Templeton",
+          "type": "Rischio",
+          "excerpt": "Crescita resiliente ma credito e tassi reali alzano il rischio."
+        },
+        {
+          "house": "PIMCO",
+          "type": "Scenario / condizione",
+          "excerpt": "Rendimenti reali elevati offrono reddito e protezione se la crescita rallenta."
+        },
+        {
+          "house": "Morgan Stanley Investment Management",
+          "type": "Contesto monetario",
+          "excerpt": "soprattutto dove la politica è restrittiva"
+        },
+        {
+          "house": "T. Rowe Price",
+          "type": "Rischio",
+          "excerpt": "liquidità utile contro rischio rialzi"
+        },
+        {
+          "house": "Eurizon",
+          "type": "Condizione",
+          "excerpt": "Petrolio in calo e desinflazione possono rendere politica monetaria meno restrittiva di quanto prezzato."
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "title": "Credito e condizioni finanziarie",
+      "signal": "negative",
+      "label": "Cautela e selezione",
+      "conclusion": "Il credito è più selettivo nelle letture: Fidelity Investments richiama un credito più restrittivo, altre case rischi da costo del capitale e spread compressi. Non emerge un giudizio omogeneo di crisi creditizia; la selezione di qualità è una risposta, non una previsione di default.",
+      "contributions": [
+        {
+          "house": "Fidelity Investments",
+          "type": "Rischio",
+          "excerpt": "Economia resiliente ma credito più restrittivo e rischi di concentrazione USA"
+        },
+        {
+          "house": "Franklin Templeton",
+          "type": "Rischio",
+          "excerpt": "Crescita resiliente ma credito e tassi reali alzano il rischio."
+        },
+        {
+          "house": "PIMCO",
+          "type": "Lettura del credito",
+          "excerpt": "Domanda di selettività creditizia, soprattutto sotto investment grade"
+        },
+        {
+          "house": "Schroders",
+          "type": "Lettura del credito",
+          "excerpt": "nel credito privilegiare selezione dei singoli titoli piuttosto che esporsi indiscriminatamente a spread ridotti."
+        },
+        {
+          "house": "Morgan Stanley Investment Management",
+          "type": "Lettura del credito",
+          "excerpt": "prudenza su emittenti A non finanziari, bilanciamento tra credito USA ed Europa."
+        }
+      ]
+    },
+    {
+      "id": "fiscal",
+      "title": "Debito pubblico, offerta e curva",
+      "signal": "mixed",
+      "label": "Rischi sul lungo termine",
+      "conclusion": "Vincoli di offerta sul debito europeo e rischio fiscale USA sul lungo termine sono attenzioni esplicite. Janus Henderson e Vontobel discutono un possibile irripidimento della curva USA; il secondo scenario è condizionato all'inflazione. Non ci sono dati sufficienti per stime condivise di deficit/debito.",
+      "contributions": [
+        {
+          "house": "Allianz Global Investors",
+          "type": "Rischio",
+          "excerpt": "euro sovereign carry ma vincoli di offerta"
+        },
+        {
+          "house": "Janus Henderson Investors",
+          "type": "Scenario / rischio",
+          "excerpt": "curva USA potenzialmente più ripida, rischio fiscale sul lungo termine."
+        },
+        {
+          "house": "Vontobel Asset Management",
+          "type": "Condizione / previsione di mercato",
+          "excerpt": "Preferenza per strategie a irripidimento della curva 2–10 e 5–30 anni nel secondo semestre se l’inflazione cala; Treasury 10 anni attesi in calo a fine anno."
+        }
+      ]
+    },
+    {
+      "id": "structural",
+      "title": "Investimenti, AI e produttività",
+      "signal": "mixed",
+      "label": "Driver strutturale; selettività",
+      "conclusion": "Investimenti in tecnologia, infrastrutture e capitale privato possono sostenere il ciclo; le case distinguono imprese che beneficiano dell'AI, ricavi effettivi e concentrazione. Nomura evidenzia driver specifici del Giappone. Non sono stime quantitative della produttività o del PIL.",
+      "contributions": [
+        {
+          "house": "Eurizon",
+          "type": "Driver",
+          "excerpt": "investimenti in tecnologia, difesa, infrastrutture"
+        },
+        {
+          "house": "Nomura Asset Management",
+          "type": "Driver regionale",
+          "excerpt": "Giappone: opportunità legate all’adozione AI, investimento privato e riforma della governance societaria"
+        },
+        {
+          "house": "BlackRock",
+          "type": "Driver",
+          "excerpt": "AI: i benefici possono estendersi agli utilizzatori."
+        },
+        {
+          "house": "Goldman Sachs Asset Management",
+          "type": "Rischio / selezione",
+          "excerpt": "Verifiche sulle capacità di generare cassa degli emittenti AI."
+        },
+        {
+          "house": "State Street Investment Management",
+          "type": "Driver / selezione",
+          "excerpt": "Predilezione per infrastruttura AI con ricavi e flussi concreti."
+        },
+        {
+          "house": "Vanguard",
+          "type": "Rischio / selezione",
+          "excerpt": "mantenere esposizione AI senza concentrazione"
+        },
+        {
+          "house": "Capital Group",
+          "type": "Rischio / selezione",
+          "excerpt": "L’azionario richiede equilibrio e selezione oltre l'AI"
+        },
+        {
+          "house": "HSBC Asset Management",
+          "type": "Driver / selezione",
+          "excerpt": "allargare le fonti di utili oltre il tech USA."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Non sono disponibili nelle sintesi esaminate stime confrontabili di PIL, CPI, tassi Fed/BCE, disoccupazione o deficit per le singole economie. Indicare n.d., non inferire dati dai sovrappesi.",
+    "Evidenze territoriali: Giappone, USA ed eurozona solo quando la fonte lo specifica. Le preferenze azionarie per regione non sono previsioni macroeconomiche.",
+    "Fidelity International (data non accertata) e gli altri contributi solo contestuali non entrano nei conteggi recenti. Global Macro e Consensus rimangono i moduli dedicati ai dati osservati e alle stime numeriche."
+  ]
+}
