@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2027-01-02T06:25:14.033316+00:00",
+  "generated_at": "2027-01-02T09:00:17.663651+00:00",
   "managers": 17,
   "managers_with_documents": 17,
   "documents_selected": 18,
@@ -32,15 +32,16 @@
           "topic": "strategia",
           "score": 61,
           "source_type": "official",
-          "discovery_fingerprint": "fe8adfdad65f9fd433701604ece4c9c701a6a92d8398b363e6406ab2c123b8d7",
+          "discovery_fingerprint": "161f9de870b8d1e16c30d5933c547b6208954d004b631094057009b706ddf529",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2027-01-02T06:24:56.612456+00:00",
+          "last_seen": "2027-01-02T08:59:23.003976+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 9,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Amundi",
@@ -60,15 +61,16 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "47e0474fe73c497c451bbbeed4576cab2363ecab6f2e3f4ec63b717f9eaaf3c0",
+          "discovery_fingerprint": "544d5e48e279530f962bf5879644dc60678ba2156eae7aeddc278a43e4faaf10",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2027-01-02T06:25:00.585466+00:00",
+          "last_seen": "2027-01-02T08:59:25.081151+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 26,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "BNP Paribas Asset Management",
@@ -85,15 +87,16 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "62c131e88d865d84bf65a216f56fa5a494f4b7430ab5b2bf40f9a5cb7ac4afef",
+          "discovery_fingerprint": "2610c0df537d44b4034670eb979abb9d1cbcc39aec816b3e66f4b7d19c914bef",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2027-01-02T06:25:03.101946+00:00",
+          "last_seen": "2027-01-02T08:59:27.996927+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 12,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "BlackRock",
@@ -109,9 +112,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "eac0ad5a6b11adf9ec220309db8532533257513bf5739abdcd7d7ae03fd05496",
+          "discovery_fingerprint": "b64a9d8a352ca31f911a245d4b2d2fc7cc0680cf8cd7bbcb86c49be55d3b97ad",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2027-01-02T06:25:13.321486+00:00",
+          "last_seen": "2027-01-02T08:59:38.628728+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -122,15 +125,27 @@
           "topic": "macro_altro",
           "score": 35,
           "source_type": "official",
-          "discovery_fingerprint": "3edc0da94960a8af49b7c424b1cb111b9d1b195cb995c2829983ba10889c8a7d",
+          "discovery_fingerprint": "d811bc5493ace4d5aa1bd4c06d03dbab3db6b1d7fd837095c9d484e4f3c8e8c6",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2027-01-02T06:25:13.321486+00:00",
+          "last_seen": "2027-01-02T08:59:38.628728+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
       ],
       "eligible_documents": 6,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": [
+        {
+          "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "checked_assets": [
+            "Azionario USA",
+            "Azionario Europa",
+            "Governativi USA MLT"
+          ],
+          "publication_date": "2026-12",
+          "review_only_unresolved": true
+        }
+      ]
     },
     {
       "manager": "Capital Group",
@@ -146,15 +161,16 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "2b1ea1cb1681a4696b966b1405caa618b21835ac2d66bfc6568c4fa17e1babbf",
+          "discovery_fingerprint": "5ef3a2ca4319349ec1a95a1c96decb9dd33d1c3359bc6522aee05d72238d68bc",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2027-01-02T06:25:09.846889+00:00",
+          "last_seen": "2027-01-02T08:59:33.531233+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 13,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Eurizon",
@@ -173,13 +189,14 @@
           "source_type": "secondary_candidate",
           "discovery_fingerprint": "f2541b0237c739c86ff3a49c8f3e9854684d26be7387df7b21a9d4b91ff220b3",
           "first_seen": "2026-12-31T11:41:10.231400+00:00",
-          "last_seen": "2027-01-02T06:25:09.598465+00:00",
+          "last_seen": "2027-01-02T08:59:33.269804+00:00",
           "date_hint_only": false,
           "configured_primary": false
         }
       ],
       "eligible_documents": 5,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Fidelity International",
@@ -204,7 +221,8 @@
         }
       ],
       "eligible_documents": 27,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Franklin Templeton",
@@ -224,13 +242,14 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2027-01-02T06:25:10.617567+00:00",
+          "last_seen": "2027-01-02T08:59:34.468245+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 6,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Goldman Sachs Asset Management",
@@ -246,15 +265,16 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "b8e6fc22b4819fbea7f1d551437b3e91005750d13e5bf9d5c6668b13cc6ae07a",
+          "discovery_fingerprint": "76ff6aec1bcbc4aec8980e9659432b45e131cd6e51eff0196f4596f6c3884fd5",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2027-01-02T06:25:01.825346+00:00",
+          "last_seen": "2027-01-02T08:59:26.453937+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 4,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "HSBC Asset Management",
@@ -271,15 +291,16 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "51b373889e0ce4164d4a769da6cba42250192343c5018d879aa0480d6d187e74",
+          "discovery_fingerprint": "5889d1899d6547c467d046a194405296ba2bec3db3df999a9588376b201430df",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2027-01-02T06:25:02.895372+00:00",
+          "last_seen": "2027-01-02T08:59:27.843655+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 9,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Invesco",
@@ -297,13 +318,14 @@
           "source_type": "official",
           "discovery_fingerprint": "5cbdd9c8c31d48b338f33838e8995a391fdbf754fdf2a000aa7abdcdafbc6bcd",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2027-01-02T06:24:59.074013+00:00",
+          "last_seen": "2027-01-02T08:59:24.286993+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 17,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "J.P. Morgan Asset Management",
@@ -321,15 +343,16 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "1a1039fcb925027ff064c4344fbdb804a23aae0b8481989427eaa6673cd73cf8",
+          "discovery_fingerprint": "2c759bae392aa84ff4862e2febd4546a59e56d86ec9f341e87de458615ce6f22",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2027-01-02T06:25:02.066183+00:00",
+          "last_seen": "2027-01-02T08:59:26.704425+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 7,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Morgan Stanley Investment Management",
@@ -345,15 +368,16 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "d835b9f24322915d31b37a9876d496d0878532a286c8474498c769b181b7a830",
+          "discovery_fingerprint": "be200b5eea69112ec10b87ccc2f82c20dcbd9263f9123fb3d21a9ccf9be37960",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2027-01-02T06:25:00.949032+00:00",
+          "last_seen": "2027-01-02T08:59:25.415450+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 16,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "PIMCO",
@@ -373,13 +397,14 @@
           "source_type": "official",
           "discovery_fingerprint": "8882fe0b4be43ffa9e3f69413a629ba7506753aef9e6a092004d72055e254b46",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2027-01-02T06:25:12.152312+00:00",
+          "last_seen": "2027-01-02T08:59:37.419730+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 11,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Pictet Asset Management",
@@ -409,7 +434,8 @@
         }
       ],
       "eligible_documents": 2,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "State Street Investment Management",
@@ -434,7 +460,8 @@
         }
       ],
       "eligible_documents": 0,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     },
     {
       "manager": "Vanguard",
@@ -450,19 +477,20 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "17aa737d14e84cf9f35da92ee7295b57a3a9820bc7ba9eda1eaf4df03de74b6c",
+          "discovery_fingerprint": "16fc9f8a6a7ec4fb854e297fc1deaaa0332741b68627780b02299b925be5c81d",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2027-01-02T06:25:10.190064+00:00",
+          "last_seen": "2027-01-02T08:59:33.818903+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
       ],
       "eligible_documents": 9,
-      "status": "documents_selected"
+      "status": "documents_selected",
+      "deterministic_review": []
     }
   ],
   "ledger_errors": [],
-  "notes": "Operational selection only; historic candidates remain in raw receipts and main archive. No age inferred from URL, no obligation to empty backlog, no global review quota. Review all useful new views in each selected source; verify 40-day window and attribution before ingestion.",
+  "notes": "Operational selection only; historic candidates remain in raw receipts and main archive. No age inferred from URL, no obligation to empty backlog, no global review quota. Review all useful new views in each selected source; verify 40-day window and attribution before ingestion. Focus: consultare deterministic_review; non rivalidare le righe già verificate e accettate dal gate. Rivedere soltanto i casi irrisolti o ambigui e le fonti secondarie attribuite.",
   "latest_source_coverage_24h": {
     "registered_managers": 30,
     "registered_sources": 83,
@@ -477,12 +505,24 @@
     "candidate_links_omitted_this_run": 95,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "53259855041-1",
-    "checked_at": "2027-01-02T06:25:13.321486+00:00"
+    "receipt_id": "53275379339-1",
+    "checked_at": "2027-01-02T08:59:38.628728+00:00"
   },
   "incremental_handoff": {
     "added": 662,
     "matched": 47,
     "excluded": 294
+  },
+  "focus_validation": {
+    "run_id": "53275379339-1",
+    "validated_views": 3,
+    "gate": {
+      "duplicates": 3,
+      "ambiguous": 0,
+      "expired": 0,
+      "new": 0,
+      "applied": true,
+      "documents": 0
+    }
   }
 }
