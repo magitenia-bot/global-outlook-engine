@@ -15,7 +15,7 @@ from urllib.request import urlopen
 from zoneinfo import ZoneInfo
 from static_views import ASSETS, canonical, window_status, MAX_VIEW_AGE_DAYS
 from consensus import consensus
-from assessment import classify, overview
+from assessment import classify, overview, coverage_counts
 from publication import Structure, SECTIONS
 
 ROME = ZoneInfo("Europe/Rome")
@@ -97,7 +97,8 @@ def stage(analysis, manifest, receipt, raw):
         raise ValueError("Duplicate view identity")
     groups = [g for g in analysis["consensus"] if g["status"] == "comparable_consensus"]
     profiles = distribution(scope, views)
-    lead, notes = overview(profiles,len(scope),len(groups))
+    active_count,contributing_count=coverage_counts(scope,views)
+    lead, notes = overview(profiles,len(scope),len(groups),active_count=active_count,contributing_count=contributing_count)
     # GSI 1.0 labels a plurality as prevailing, and accepts only two votes.
     # Export only actual comparable groups with strict majority; never feed
     # descriptive counts or conflicting groups to that legacy interface.

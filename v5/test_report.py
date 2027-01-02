@@ -81,3 +81,17 @@ class ReportTest(unittest.TestCase):
         self.assertIn("New <time>2026-12-19</time> · Old <time>2026-12</time>",text)
         self.assertNotIn("2026-12-01",text)
 
+
+    def test_editorial_counts_unique_contributors_not_all_active_houses(self):
+        def v(m,kind,asset="Azionario USA"):
+            return dict(manager=m,publication_date="2026-12-19",asset=asset,
+                        horizon="12m",stance="positive",view_kind=kind,
+                        evidence="Test evidence",source_url="https://example.com/doc")
+        text=sections(["A","B","C","D"],[],[
+            v("A","qualitative"),v("A","directional","Oro"),
+            v("B","relative"),v("C","qualitative","Special sector")
+        ],[],[])
+        editorial=text.split('id="valutazione"',1)[1].split('Valutazione per asset class',1)[0]
+        self.assertIn("1/4 case (25,0%)",editorial)
+        self.assertIn("3/4 case con view attive",editorial)
+        self.assertIn("0 gruppi formalmente comparabili",editorial)

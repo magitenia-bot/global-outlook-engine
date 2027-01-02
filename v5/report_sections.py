@@ -6,7 +6,7 @@ from datetime import datetime,timedelta
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 from static_views import ASSETS, canonical, period, window_status, MAX_VIEW_AGE_DAYS
-from assessment import classify, overview
+from assessment import classify, overview, coverage_counts
 from freshness import bar as freshness_bar, STYLE as FRESHNESS_STYLE
 
 def esc(value):
@@ -136,7 +136,8 @@ def sections(roster, records, views, groups, coverage, new_archive=(), *, today=
         chart_rows.append('<div class="mx-chart-row"><span>'+esc(asset)+'</span><div class="mx-bar" role="img" aria-label="'+esc(', '.join(str(c[k])+' '+k for k in ("positive","neutral","negative","mixed","missing")))+'">'+''.join(f'<i style="width:{100*c[k]/max(len(roster),1):.2f}%;background:{color}"></i>' for k,color in (("positive","#33856a"),("neutral","#d7a852"),("negative","#bc6870"),("mixed","#8da5b6"),("missing","#dfe6eb")))+'</div><b>'+str(c["positive"]+c["neutral"]+c["negative"]+c["mixed"])+'/'+str(len(roster))+' case con orientamento'+recency_line(asset_recent[asset],1)+'</b></div>')
         descriptive.append(row(esc(asset)+recency_line(asset_recent[asset])+fresh(asset_recent[asset],compact=True),*[str(c[k]) for k in ("positive","neutral","negative","mixed","missing")],'<details><summary>Motivazioni</summary><ul>'+motivation+'</ul></details>' if motivation else "n.d."))
     executive+='<h3>Orientamenti riportati — una casa per asset</h3><p>Conteggio descrittivo, non consensus: i giudizi con mandati e orizzonti diversi restano distinti nella matrice; case discordanti sono conteggiate a parte, senza neutralità implicita.</p>'+table(["Asset class","Positive","Neutrali","Negative","Discordanti","n.d.","Evidenze"],descriptive)
-    overall,notes=overview(profiles,len(roster),len(valid_groups))
+    active_count,contributing_count=coverage_counts(roster,views)
+    overall,notes=overview(profiles,len(roster),len(valid_groups),active_count=active_count,contributing_count=contributing_count)
     assessment_rows=[]
     for p in profiles:
         c=p["counts"]

@@ -1,5 +1,6 @@
 """Interpretative overview of the active view distribution; not a new consensus."""
 from collections import Counter
+from static_views import ASSETS, canonical
 
 def classify(counts):
     # Every house counts once per asset; conflict is not neutral.
@@ -11,7 +12,16 @@ def classify(counts):
             return label,k
     return "Quadro eterogeneo", "mixed"
 
-def overview(profiles, roster_size, comparable_count):
+def coverage_counts(roster, views):
+    """Count unique houses that actually enter the descriptive matrix, not just active views."""
+    scope=set(roster)
+    active={v["manager"] for v in views if v["manager"] in scope}
+    contributing={v["manager"] for v in views if v["manager"] in scope
+                  and (v.get("canonical_asset") or canonical(v)) in ASSETS
+                  and v.get("view_kind") not in ("relative","fund","unclassified")}
+    return len(active),len(contributing)
+
+def overview(profiles, roster_size, comparable_count, *, active_count=None, contributing_count=None):
     buckets=Counter(p["signal"] for p in profiles)
     # List asset classes, do not aggregate votes across heterogeneous scopes.
     def names(kind):
@@ -26,6 +36,9 @@ def overview(profiles, roster_size, comparable_count):
     else:
         lead="Non emerge un orientamento trasversale sufficientemente supportato: il quadro resta selettivo e incerto."
     paragraphs=[]
+    if contributing_count is not None and active_count is not None:
+        share=f"{100*contributing_count/max(roster_size,1):.1f}".replace(".",",")
+        paragraphs.append(f"Base della valutazione descrittiva: {contributing_count}/{roster_size} case ({share}%) con almeno un orientamento utilizzabile; {active_count}/{roster_size} case con view attive complessive. Le case sono contate una sola volta, non sono voti comparabili.")
     if favorable: paragraphs.append("Aree di maggiore convergenza favorevole: "+favorable+".")
     if prudent: paragraphs.append("Aree di maggiore prudenza: "+prudent+".")
     if neutral: paragraphs.append("Neutralità esplicita prevalente: "+neutral+".")
