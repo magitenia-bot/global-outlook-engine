@@ -39,3 +39,21 @@ test('new scope keeps 30x16, 97 unique documented observations, all legacy cells
 });
 
 test('invalid optional independent evidence cannot block or change manager report',()=>{const tmp=mkdtempSync(join(tmpdir(),'outlook-independent-'));try{const d=read('scope-test-2027-01-02.json');d.independent.rows[0].views[0].source='refold';const p=join(tmp,'data.json'),o=join(tmp,'report.html');fs.writeFileSync(p,JSON.stringify(d));execFileSync(process.execPath,[join(here,'render.mjs'),p,o],{stdio:['ignore','ignore','pipe']});const s=JSON.parse(fs.readFileSync(o+'.summary.json','utf8'));assert.equal(s.view_count,97);assert.equal(s.independent_view_count,0);assert.ok(fs.readFileSync(o,'utf8').includes('Nessuna evidenza indipendente recente validata'));}finally{fs.rmSync(tmp,{recursive:true,force:true})}});
+
+test('GMP optional signals: same-edition comparison, partial, divergent, discordant, stale and missing',()=>{
+ const tmp=mkdtempSync(join(tmpdir(),'outlook-gmp-'));try{
+ const d=read('scope-test-2027-01-02.json');
+ const cot=(contract,week,four)=>({contract,group:'Asset Manager',date:'2026-12-28',net:12,week,four,source:'https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if'});
+ d.gmp={schema:'gmp-market-signals-v1',observed_at:'2027-01-02T12:09:00+01:00',report_url:'https://private-report-center-publisher.onrender.com/r/cap-'+'a'.repeat(48),report_sha256:'a'.repeat(64),cot:{'Azionario USA':cot('S&P 500 Consolidated',2,5),'Azionario emergenti':cot('MSCI EM INDEX',1,2),'Governativi USA BT':cot('UST 2Y NOTE',1,1),'Azionario Europa':cot('MSCI EAFE',10,20)},flow:{'Azionario USA':{date:'2026-12-23',release:'2026-12-30',week:21000,four:25000,source:'https://www.ici.org/research/stats/combined_flows'}}};
+ const p=join(tmp,'data.json'),o=join(tmp,'report.html');const run=()=>{fs.writeFileSync(p,JSON.stringify(d));execFileSync(process.execPath,[join(here,'render.mjs'),p,o]);return JSON.parse(fs.readFileSync(o+'.summary.json','utf8'))};
+ const lookup=(r,a)=>r.gmp_results.find(x=>x.asset===a);
+ let s=run();assert.equal(s.view_count,97);assert.equal(s.independent_view_count,16);assert.equal(s.gmp_comparable_assets,3);
+ assert.equal(lookup(s,'Azionario USA').label,'Convergenza favorevole');assert.equal(lookup(s,'Azionario emergenti').label,'Convergenza favorevole (parziale)');assert.equal(lookup(s,'Azionario Europa').kind,'unavailable');
+ const h=fs.readFileSync(o,'utf8');assert.equal((h.match(/class="gmp-button /g)||[]).length,16);assert.ok(h.includes('data-gmp-lines'));assert.ok(h.includes('2026-12-23'));assert.ok(h.includes('2026-12-28'));
+ d.gmp.cot['Azionario USA'].week=-2;d.gmp.cot['Azionario USA'].four=-5;d.gmp.cot['Azionario emergenti'].week=-1;d.gmp.cot['Azionario emergenti'].four=-2;s=run();
+ assert.equal(lookup(s,'Azionario USA').kind,'discordant');assert.equal(lookup(s,'Azionario emergenti').label,'Divergenza (parziale)');
+ for(const row of d.rows)for(const v of row.views)if(v.asset==='Azionario USA')v.stance='negative';d.gmp.flow['Azionario USA'].week=-21000;d.gmp.flow['Azionario USA'].four=-25000;s=run();assert.equal(lookup(s,'Azionario USA').label,'Convergenza negativa');
+ d.gmp.observed_at='2026-11-01T12:00:00+01:00';s=run();assert.equal(s.gmp_comparable_assets,0);assert.equal(s.view_count,97);
+ delete d.gmp;s=run();assert.equal(s.gmp_comparable_assets,0);assert.equal(s.view_count,97);
+ }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});
