@@ -1,0 +1,889 @@
+{
+  "date": "2027-01-02",
+  "mode": "direct-weekly",
+  "scope": [
+    "BlackRock",
+    "J.P. Morgan Asset Management",
+    "Amundi",
+    "PIMCO",
+    "Goldman Sachs Asset Management",
+    "Morgan Stanley Investment Management",
+    "Vanguard",
+    "Fidelity International",
+    "Fidelity Investments",
+    "Capital Group",
+    "State Street Investment Management",
+    "UBS Asset Management",
+    "Wellington Management",
+    "T. Rowe Price",
+    "BNP Paribas Asset Management",
+    "Allianz Global Investors",
+    "DWS",
+    "Schroders",
+    "Pictet Asset Management",
+    "Invesco",
+    "Franklin Templeton",
+    "PGIM",
+    "Robeco",
+    "Janus Henderson Investors",
+    "M&G Investments",
+    "HSBC Asset Management",
+    "Ninety One",
+    "Nomura Asset Management",
+    "Eurizon",
+    "Vontobel Asset Management"
+  ],
+  "assets": [
+    "Azionario globale",
+    "Azionario USA",
+    "Azionario Europa",
+    "Azionario emergenti",
+    "Governativi USA BT",
+    "Governativi USA MLT",
+    "Governativi Euro BT",
+    "Governativi Euro MLT",
+    "Corporate IG USA",
+    "Corporate IG Euro",
+    "Corporate HY USA",
+    "Corporate HY Euro",
+    "Obbligazionario emergenti",
+    "Oro",
+    "EUR/USD",
+    "Brent"
+  ],
+  "rows": [
+    {
+      "house": "BlackRock",
+      "date": "2026-12",
+      "source": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "scope": "Global Investment Outlook; BII, 6–12 mesi",
+      "summary": "Sovrappeso USA, emergenti e Treasury brevi; neutralità Europa e Treasury lunghi, prudenza sui governativi euro e credito IG lungo. AI: i benefici possono estendersi agli utilizzatori.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "relative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "neutral",
+          "kind": "relative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "relative"
+        },
+        {
+          "asset": "Governativi USA BT",
+          "stance": "positive",
+          "kind": "relative"
+        },
+        {
+          "asset": "Governativi USA MLT",
+          "stance": "neutral",
+          "kind": "relative"
+        }
+      ]
+    },
+    {
+      "house": "J.P. Morgan Asset Management",
+      "date": "2026-12-23",
+      "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/portfolio-insights/asset-class-views/asset-allocation-views/",
+      "scope": "Global Asset Allocation Views Q1 2027; Multi Asset Solutions, 12 mesi",
+      "summary": "USA e Giappone favorevoli, riduzione ponderazione per capitalizzazione USA; Europa ed emergenti neutrali. HY USA selettivo e duration europea (BTP); dollaro favorito come carry, senza equipararlo a vendita immediata EUR/USD.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "neutral",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "neutral",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Corporate HY USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Amundi",
+      "date": "2026-12-29",
+      "source": "https://research-center.amundi.com/article/global-investment-views-january-2027",
+      "scope": "Global Investment Views gennaio 2027; view azionaria/fixed income",
+      "summary": "Team equity: preferenza Europa, Giappone ed emergenti rispetto agli USA. Obbligazioni: area euro 2–5 anni favorevole; USA duration complessiva quasi neutra. IG euro positivo e IG USA più costruttivo nel multi-asset; emergenti e oro favorevoli. Dollaro favorito nel team fixed income.",
+      "kind": "mixed",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "negative",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Governativi Euro BT",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Corporate IG USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Corporate IG Euro",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Oro",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "PIMCO",
+      "date": "2026-12",
+      "source": "https://www.pimco.com/us/en/insights/the-credit-market-lens-11-charts-worth-a-thousand-words",
+      "scope": "Credit Market Lens; team credito, 2027; mese delle evidenze",
+      "summary": "Rendimenti reali elevati offrono reddito e protezione se la crescita rallenta. Domanda di selettività creditizia, soprattutto sotto investment grade; evitare di interpretare questo come giudizio su tutte le scadenze.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Goldman Sachs Asset Management",
+      "date": "2026-12-02",
+      "source": "https://am.gs.com/en-us/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+      "scope": "Up and Over; comunicato GSAM",
+      "summary": "Tassi reali elevati alzano la soglia per assumere rischio. Preferenza per Treasury USA brevi/intermedi, credito di qualità, azioni emergenti selezionate e infrastrutture. Verifiche sulle capacità di generare cassa degli emittenti AI.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Governativi USA BT",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Morgan Stanley Investment Management",
+      "date": "2026-12-30",
+      "source": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/articles/income-optionality-opportunity-us.html",
+      "scope": "Broad Markets Fixed Income Team, 2027",
+      "summary": "Modesto sovrappeso duration globale, soprattutto dove la politica è restrittiva. Carry e cartolarizzati interessanti; prudenza su emittenti A non finanziari, bilanciamento tra credito USA ed Europa. Non equivale a neutralità per i singoli mercati IG.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Vanguard",
+      "date": "2026-12-15",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-releases-2027-economic-and-market-outlook-121526.html",
+      "scope": "Economic and Market Outlook 2027, team macro e investimenti",
+      "summary": "Azioni sviluppate extra-USA, in particolare Europa, interessanti; mantenere esposizione AI senza concentrazione. Governativi di qualità a durata breve/intermedia per reddito e diversificazione, senza attribuzione automatica geografica.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario Europa",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Fidelity International",
+      "date": null,
+      "source": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf#page=4",
+      "scope": "Outlook 2027, Multi Asset; data del documento non certificata",
+      "summary": "Crescita USA supporta propensione al rischio; selezione AI, banche e mid cap giapponesi, HY ed emergenti; oro tra le coperture. Solo contesto: giorno/mese di pubblicazione non accertati.",
+      "kind": "context",
+      "views": []
+    },
+    {
+      "house": "Fidelity Investments",
+      "date": "2026-12-08",
+      "source": "https://institutional.fidelity.com/institutions/insights/topics/market-commentary/2027-aart-outlook",
+      "scope": "Asset Allocation Research Team; temi 2027",
+      "summary": "Economia resiliente ma credito più restrittivo e rischi di concentrazione USA; un possibile dollaro debole è scenario, non posizione dichiarata. Nessun segnale forzato.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Capital Group",
+      "date": "2026-12",
+      "source": "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+      "scope": "2027 Investment Outlook; sintesi azioni e obbligazioni; mese pubblicato indicato",
+      "summary": "L’azionario richiede equilibrio e selezione oltre l'AI; partenza più favorevole per il reddito obbligazionario. Nessun sovrappeso ricostruito.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "State Street Investment Management",
+      "date": "2026-12-01",
+      "source": "https://www.ssga.com/sg/en/institutional/insights/gmo-equity-outlook",
+      "scope": "Equity Outlook 2027, Investment Strategy & Research",
+      "summary": "Favoriti large cap USA, Giappone ed emergenti selezionati; più cautela su Cina ed Europa. Predilezione per infrastruttura AI con ricavi e flussi concreti.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "negative",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "UBS Asset Management",
+      "date": "2026-12-11",
+      "source": "https://www.ubs.com/de/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+      "scope": "UBS AM Asset Allocation, tabella view 11 dicembre, 3–12 mesi",
+      "summary": "Sovrappeso azioni globali, emergenti e Giappone; USA ed Europa neutrali. Governativi globali, Treasury, Bund e credito globali neutrali; EM debt locale e hard currency neutrali. Non si trasformano le categorie generiche in fasce di duration.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Azionario globale",
+          "stance": "positive",
+          "kind": "relative"
+        },
+        {
+          "asset": "Azionario USA",
+          "stance": "neutral",
+          "kind": "relative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "neutral",
+          "kind": "relative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "relative"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "neutral",
+          "kind": "relative"
+        }
+      ]
+    },
+    {
+      "house": "Wellington Management",
+      "date": null,
+      "source": "https://www.wellington.com/en-us/institutional/insights/monthly-asset-allocation-outlook",
+      "scope": "Wellington Solutions; data conflittuale: pagina 2027-12-31, view novembre 2026",
+      "summary": "Il testo indica moderato sovrappeso azioni e duration, preferenza EM e Giappone, neutralità USA e prudenza Europa ex UK. Stessa data anomala nelle varianti regionali: non conteggiato nella matrice recente.",
+      "kind": "context",
+      "views": []
+    },
+    {
+      "house": "T. Rowe Price",
+      "date": "2026-12",
+      "source": "https://www.troweprice.com/institutional/lu/en/insights/articles/2026/q4/global-asset-allocation-view-from-europe-december-2026.html",
+      "scope": "Global Asset Allocation, vista Europa, dicembre 2026; PDF view as-of novembre (mese) distinto",
+      "summary": "Relazione di dicembre: utili e crescita nominale sostengono equity, liquidità utile contro rischio rialzi. Il documento associato indica moderato sovrappeso equity, sottopeso debito emergente e favore EUR/USD ma view datate genericamente novembre: tali posizioni non entrano nella matrice 40 giorni.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "BNP Paribas Asset Management",
+      "date": "2026-12-22",
+      "source": "https://viewpoint.bnpparibas-am.com/2027-multi-asset-outlook-the-edge-of-glory/",
+      "scope": "2027 Multi-Asset Outlook; CIO multi-asset, mese della pubblicazione indicato",
+      "summary": "Sovrappeso azionario moderato; Europa ciclici selettivi e cautela EM equity in attesa di stabilizzazione. Favoriti governativi euro brevi, IG europeo rispetto USA, HY Europa breve e di qualità, EM locale; oro commodity preferita. Duration europea da aggiungere a rendimenti più interessanti.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Azionario globale",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "negative",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Governativi Euro BT",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Corporate IG Euro",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Corporate HY Euro",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Oro",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Allianz Global Investors",
+      "date": "2026-12",
+      "source": "https://sg.allianzgi.com/documents/AllianzGI-Multi-Asset-Tactical-View-December-2026-SG#page=1",
+      "scope": "Multi Asset Tactical View dicembre 2026",
+      "summary": "Azioni moderatamente favorevoli; USA sostenuti dagli utili, emergenti selettivi. Cautela generale su bond e commodity; Treasury con ostacoli inflazione/crescita, euro sovereign carry ma vincoli di offerta.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario globale",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "DWS",
+      "date": "2026-12-08",
+      "source": "https://download.dws.com/download/asset/inline/5c633e54-4f4b-4afb-8c83-b4eacd7524f7?tenant=Dwscom#page=3",
+      "scope": "Investment Traffic Lights, 8 dicembre 2026; orizzonte strategico dicembre 2027; credito = spread, FX/Brent tattico neutro",
+      "summary": "Strategia 2027: segnali favorevoli USA, Europa ed emergenti equity, Treasury 2/10 anni, spread IG/HY USA ed euro, sovrani EM e oro. EUR/USD e Brent neutrali sul tattico 1–3 mesi; il credito riguarda movimento spread, non rendimento totale. Nel breve le azioni regionali USA/Europa/EM sono neutrali.",
+      "kind": "forecast",
+      "views": [
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Governativi USA BT",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Governativi USA MLT",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Corporate IG USA",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Corporate IG Euro",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Corporate HY USA",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Corporate HY Euro",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Oro",
+          "stance": "positive",
+          "kind": "forecast"
+        },
+        {
+          "asset": "EUR/USD",
+          "stance": "neutral",
+          "kind": "forecast"
+        },
+        {
+          "asset": "Brent",
+          "stance": "neutral",
+          "kind": "forecast"
+        }
+      ]
+    },
+    {
+      "house": "Schroders",
+      "date": "2026-11-30",
+      "source": "https://www.schroders.com/en-us/us/institutional/insights/fixed-income-outlook-2027-higher-yields-strengthen-the-case-for-bonds-but-challenges-remain/",
+      "scope": "Fixed Income Outlook 2027, 30 novembre; insieme a outlook generale",
+      "summary": "Governativi con rendimenti più interessanti; nel credito privilegiare selezione dei singoli titoli piuttosto che esporsi indiscriminatamente a spread ridotti. Crescita resiliente ma rischi aumentano.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Pictet Asset Management",
+      "date": "2026-12-01",
+      "source": "https://am.pictet.com/us/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
+      "scope": "Strategy Unit, annual outlook 2027",
+      "summary": "Azioni USA e tech favorevoli, Europa più cauta; credito sviluppato interessante. Cautela debito EM locale (non estesa all’intero debito EM). Dollaro atteso più debole nel complesso, oro preferito per copertura.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario globale",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario USA",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario Europa",
+          "stance": "negative",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Oro",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Invesco",
+      "date": "2026-12",
+      "source": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/tactical-asset-allocation-dec2026.pdf#page=1",
+      "scope": "Tactical asset allocation dicembre; orizzonte 6 mesi–3 anni",
+      "summary": "Modesto sovrappeso azioni rispetto al reddito fisso; crescita sopra trend, appetito per il rischio in moderazione. Nessun altro segnale stretto dedotto.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Azionario globale",
+          "stance": "positive",
+          "kind": "relative"
+        }
+      ]
+    },
+    {
+      "house": "Franklin Templeton",
+      "date": "2026-12-03",
+      "source": "https://www.franklintempleton.com/institutional/articles/series/multi-asset-global-markets-overview",
+      "scope": "Multi-Asset Global Markets Overview; prospettive integrate dei team",
+      "summary": "Crescita resiliente ma credito e tassi reali alzano il rischio. Azioni emergenti sostenute da prospettive utili e valutazioni, debito locale EM selettivamente interessante. Una sola casa, non somma di tutte le affiliate.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "PGIM",
+      "date": "2026-11",
+      "source": "https://www.pgim.com/us/en/institutional/exp/2027-year-ahead",
+      "scope": "Global Market Outlook 2027; novembre, giorno n.d.",
+      "summary": "Carry selettivo, HY breve e cartolarizzati di qualità; prudenza duration lunga. Intero mese novembre non certamente entro 40 giorni, solo contesto.",
+      "kind": "context",
+      "views": []
+    },
+    {
+      "house": "Robeco",
+      "date": "2026-12",
+      "source": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "scope": "Fixed Income Outlook dicembre 2026; team FI",
+      "summary": "Rendimenti sottostanti più attraenti; IG più costruttivo, preferenza selettiva per credito denominato in euro e debito bancario senior; debito EM con carry e selezione. Non generalizza all’HY USA.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Corporate IG Euro",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Janus Henderson Investors",
+      "date": "2026-11-30",
+      "source": "https://www.janushenderson.com/en-sg/investor/article/fixed-income-outlook-2027-a-brave-new-world/",
+      "scope": "Head of Fixed Income, 2027",
+      "summary": "Miglior rapporto rendimento/rischio per aggiungere duration selettiva; curva USA potenzialmente più ripida, rischio fiscale sul lungo termine. Nessun sovrappeso automatico sui singoli segmenti.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "M&G Investments",
+      "date": null,
+      "source": "https://www.mandg.com/adviser/about/expertise/lighthouse/2027-asset-class-outlook",
+      "scope": "Lighthouse, CIO M&G Life; data non certificata",
+      "summary": "Contesto: reddito obbligazionario rinnovato, valore dei governativi, opportunità selettive EM ed equity meno concentrata. Team per portafogli assicurativi; data precisa non disponibile.",
+      "kind": "context",
+      "views": []
+    },
+    {
+      "house": "HSBC Asset Management",
+      "date": "2026-12-02",
+      "source": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/investment-monthly-december-2026",
+      "scope": "Investment Monthly House View; 2 dicembre",
+      "summary": "Favoriti Giappone, emergenti e frontiera, value europeo selettivo; allargare le fonti di utili oltre il tech USA. Bond ritrovano ruolo di reddito e stabilità, difese da diversificare.",
+      "kind": "qualitative",
+      "views": [
+        {
+          "asset": "Azionario Europa",
+          "stance": "positive",
+          "kind": "qualitative"
+        },
+        {
+          "asset": "Azionario emergenti",
+          "stance": "positive",
+          "kind": "qualitative"
+        }
+      ]
+    },
+    {
+      "house": "Ninety One",
+      "date": "2026-12-11",
+      "source": "https://ninetyone.com/en/insights/emerging-market-debt-indicator-november-2026",
+      "scope": "EM Debt team; pubblicato 11 dicembre",
+      "summary": "Sovrappeso rischio sul debito emergente hard currency e tassi locali; FX emergente neutro, selettività paesi e qualità duration. Mandato specialistico, non view macro house-wide.",
+      "kind": "relative",
+      "views": [
+        {
+          "asset": "Obbligazionario emergenti",
+          "stance": "positive",
+          "kind": "relative"
+        }
+      ]
+    },
+    {
+      "house": "Nomura Asset Management",
+      "date": "2026-12-25",
+      "source": "https://global.nomura-am.co.jp/latest-news/pdf/japan_insights_market_strategy261225.pdf#page=2",
+      "scope": "Japan Insights, 25 dicembre; team strategia Giappone",
+      "summary": "Giappone: opportunità legate all’adozione AI, investimento privato e riforma della governance societaria; mercato specifico, non automaticamente esteso a global/EM.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Eurizon",
+      "date": "2026-12-15",
+      "source": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
+      "scope": "The Globe gennaio 2027; video registrato 15 dicembre",
+      "summary": "Scenario di ciclo globale ancora in espansione con investimenti in tecnologia, difesa, infrastrutture. Petrolio in calo e desinflazione possono rendere politica monetaria meno restrittiva di quanto prezzato. Il riepilogo pubblico non specifica stance delle 16 classi.",
+      "kind": "qualitative",
+      "views": []
+    },
+    {
+      "house": "Vontobel Asset Management",
+      "date": "2026-12",
+      "source": "https://am.vontobel.com/en/insights/curtain-up-on-the-final-act",
+      "scope": "Vontobel AM; strategy su curva Treasury, dicembre",
+      "summary": "Preferenza per strategie a irripidimento della curva 2–10 e 5–30 anni nel secondo semestre se l’inflazione cala; Treasury 10 anni attesi in calo a fine anno. È una lettura relativa di curva/forecast, non un sovrappeso MLT.",
+      "kind": "qualitative",
+      "views": []
+    }
+  ],
+  "previous": {
+    "edition": "53259855041-1",
+    "date": "2027-01-02",
+    "managers": 24,
+    "views": 164,
+    "profiles": [
+      {
+        "asset": "Azionario globale",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Azionario USA",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Azionario Europa",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 2,
+          "neutral": 1,
+          "positive": 3
+        },
+        "judgment": "Quadro eterogeneo",
+        "signal": "mixed"
+      },
+      {
+        "asset": "Azionario emergenti",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Governativi USA BT",
+        "counts": {
+          "missing": 27,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 3
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Governativi USA MLT",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 1,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Governativi Euro BT",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Governativi Euro MLT",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate IG USA",
+        "counts": {
+          "missing": 29,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate IG Euro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 2
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate HY USA",
+        "counts": {
+          "missing": 27,
+          "mixed": 0,
+          "negative": 2,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Orientamento prudente",
+        "signal": "negative"
+      },
+      {
+        "asset": "Corporate HY Euro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Obbligazionario emergenti",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 2
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Oro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "EUR/USD",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 1,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Brent",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      }
+    ]
+  },
+  "executive": [
+    [
+      "Ciclo ancora in espansione",
+      "La maggior parte delle fonti esaminate descrive crescita e utili ancora resilienti, con rischi in aumento per tassi reali, finanziamento dell’AI e geopolitica. Non emerge una lettura uniforme di recessione imminente."
+    ],
+    [
+      "Azioni: orientamento costruttivo, leadership meno scontata",
+      "BlackRock, Pictet, JPM e State Street individuano opportunità USA; Amundi preferisce Europa e altri mercati; UBS AM neutrale sugli USA. Invesco e BNP mantengono un moderato sovrappeso globale. Le preferenze relative divergono, benché molte case condividano la necessità di diversificare."
+    ],
+    [
+      "Giappone ed emergenti",
+      "UBS AM, Amundi, JPM, HSBC e State Street vedono opportunità in Giappone. BlackRock, Amundi, UBS AM e Franklin Templeton esprimono interesse per emergenti, mentre JPM resta neutrale. Nomura evidenzia efficienza del capitale, adozione AI e riforme in Giappone."
+    ],
+    [
+      "Obbligazioni: il reddito conta più del tentativo di prevedere i tassi",
+      "Rendimenti iniziali elevati e carry sono una convergenza di molte case. Preferenza per Treasury brevi BlackRock e GSAM; duration europea JPM / Amundi, BTN in Amundi/BNP. Qualità e selezione nel credito; non attribuire opinioni sul credito globale ai singoli segmenti USA/euro. DWS positivo strategicamente sugli spread: non equivale a total return."
+    ],
+    [
+      "Oro e valuta: diversificatori, non garanzie",
+      "Amundi, BNP, Pictet e DWS favorevoli all’oro (quest'ultima sul lungo orizzonte); Amundi e JPM più costruttivi sul dollaro in senso ampio, Pictet prevede debolezza. Questi giudizi sul dollaro non diventano automaticamente segnali EUR/USD; DWS esplicitamente neutrale. In caso di shock inflazionistico azioni e bond possono perdere insieme."
+    ],
+    [
+      "Flussi e posizionamento separati",
+      "Global Market Positioning aggiunge dati osservati ICI/CFTC/BCE, ma non vota nel giudizio delle case. Consultarlo per confrontare affermazioni e comportamento del mercato."
+    ]
+  ],
+  "methodology": "Una sintesi per casa, una fonte strategica rappresentativa per ciclo; il giorno non noto è indicato come mese e le fonti con data incerta sono solo contesto. Segnali descrittivi per asset, non consenso statistico; per le posizioni relative non si inferiscono pesi. Le categorie di obbligazioni non specificate per paese/scadenza non sono ripartite artificialmente. Nessun arretrato."
+}
