@@ -12,3 +12,6 @@ Riutilizzare l'unico task Global Outlook 5 e il publisher privato magitenia-bot/
 
 ## Adozione definitiva 02/01/2027
 La fotografia 2027-01-02.json è ufficiale; lo SHA di analisi resta invariato. La prova comparativa rimane in archivio, l'HTML ufficiale rimuove soltanto l'etichetta di prova. Il puntatore canonico e la baseline 5.3-direct-weekly sono concordanti. Il registro D1 Sintesi Diretta contiene una sola edizione per data; inviare presentation_version e matrix_managers distinti da managers. PBI e Global Market Positioning leggono esclusivamente la nuova versione; il vecchio flusso è sospeso. Prossimo rilascio ordinario 04/01/2027.
+
+### Layout 02/01/2027
+Semafori riepilogativi su tutte le 16 classi, conteggi direzionali, barre su 30 case, copertura distinta dalla direzione, lettura strategica con parole chiave evidenziate. Verde favorevole, rosso prudente, giallo eterogeneo, grigio meno di 3 case; blu solo neutralità esplicita nei conteggi. Nessuna modifica ai dati. Il renderer accetta keywords e overall_assessment opzionali tratte dalla nuova analisi; non riusa un giudizio precedente. Verifica locale: `node --test research_curated/direct_weekly/test_render.mjs`.
