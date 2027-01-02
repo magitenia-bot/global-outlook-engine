@@ -30,6 +30,17 @@ test('visual direction, coverage, keyword emphasis and matrix are derived from t
  }
  assert.ok(html.includes('EDIZIONE UFFICIALE')); assert.ok(!html.includes('NON SOSTITUISCE'));
  assert.ok(html.includes('role="img" aria-label='));
+ assert.ok(!html.includes('class="segment missing"'));
+ assert.ok(!html.includes('class="chip positive">+ '));
+ assert.ok(!html.includes('class="chip negative">− '));
+ assert.ok(html.includes('class="chip positive">↑ '));
+ assert.ok(html.includes('class="chip negative">↓ '));
+ assert.ok(html.includes('class="chip missing">n.d. '));
+ const bars=[...html.matchAll(/<div class="distribution"[^>]*>(.*?)<\/div>/g)];
+ const available=summary.profiles.filter(p=>p.n>0);
+ assert.equal(bars.length,available.length*2);
+ bars.forEach((b,i)=>assert.equal([...b[1].matchAll(/style="flex:(\d+)"/g)].reduce((sum,m)=>sum+Number(m[1]),0),available[i%available.length].n));
+ assert.equal((html.match(/class="note no-indications"/g)||[]).length,2*summary.profiles.filter(p=>p.n===0).length);
  assert.ok(html.includes('Case contribuenti'));
  assert.ok(html.includes('matrice completa')||html.includes('Matrice completa'));
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
