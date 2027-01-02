@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "mode": "5.1-lean",
-  "generated_at": "2027-01-01T20:48:13.445372+00:00",
+  "generated_at": "2027-01-02T01:55:50.620594+00:00",
   "managers": 17,
   "managers_with_documents": 17,
   "documents_selected": 18,
@@ -32,9 +32,9 @@
           "topic": "strategia",
           "score": 62,
           "source_type": "official",
-          "discovery_fingerprint": "b6ddea7f39df5b573aef04af24035c40f5e1a42e97857215a6fa3ff23f3a6233",
+          "discovery_fingerprint": "e5dcb276a881b6424498251ba4f9346aff99f0f4c0d3744172965bf758baebd2",
           "first_seen": "2026-12-30T03:26:50.879211+00:00",
-          "last_seen": "2027-01-01T20:47:24.610006+00:00",
+          "last_seen": "2027-01-02T01:55:03.063818+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -61,9 +61,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "e4ba12809626e5aa0d2eaffd8f57f0350cc5873bd01ec78aed5478d49450d34b",
+          "discovery_fingerprint": "dbff556e3e8b6cb9435bac6f26d20fbb016fb78aaa9627fe54723ce4e58be1fa",
           "first_seen": "2026-12-19T22:35:43.503317+00:00",
-          "last_seen": "2027-01-01T20:47:27.485071+00:00",
+          "last_seen": "2027-01-02T01:55:04.922505+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -87,9 +87,9 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "3d2419f4ee05942ba3121038fdb3750cb62afc8a2efa755c708f2b93f4d87f6b",
+          "discovery_fingerprint": "c3b1a66dc8e4336c11d4fd35ace11fa6c9e97e9101f8d7f22a28165cf741de09",
           "first_seen": "2026-12-30T19:24:37.150966+00:00",
-          "last_seen": "2027-01-01T20:47:30.852767+00:00",
+          "last_seen": "2027-01-02T01:55:07.551567+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -112,9 +112,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "1586842ff8a81eabbe6a3b2018a33b4c17111b80b71ddde71482f59e1f16d747",
+          "discovery_fingerprint": "47887e33048a663b19724e69386f8d13dde7a0175e7fea59958e14de5ae37246",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2027-01-01T20:47:39.580149+00:00",
+          "last_seen": "2027-01-02T01:55:15.694819+00:00",
           "date_hint_only": false,
           "configured_primary": true
         },
@@ -125,9 +125,9 @@
           "topic": "macro_altro",
           "score": 35,
           "source_type": "official",
-          "discovery_fingerprint": "7eaa42eb6d5724a86e9992348867d83b1baec73db73f8b0d05b316e5859b2012",
+          "discovery_fingerprint": "8ae0216921eaf4143a647c093769228c2ffd55ebac6be96fa0d661ae327d1257",
           "first_seen": "2026-12-19T20:47:34.263087+00:00",
-          "last_seen": "2027-01-01T20:47:39.580149+00:00",
+          "last_seen": "2027-01-02T01:55:15.694819+00:00",
           "date_hint_only": true,
           "configured_primary": false
         }
@@ -161,9 +161,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "8b28f52e74f25b369d519e3d595621f8094ba4ee91d47be351813fdf856f574b",
+          "discovery_fingerprint": "89f8fae6016627c06554357a8cc85d4e580cb0016ea19b7e57bb134d6c27703c",
           "first_seen": "2026-12-19T13:47:49.426812+00:00",
-          "last_seen": "2027-01-01T20:47:36.175333+00:00",
+          "last_seen": "2027-01-02T01:55:12.873531+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -189,7 +189,7 @@
           "source_type": "secondary_candidate",
           "discovery_fingerprint": "f2541b0237c739c86ff3a49c8f3e9854684d26be7387df7b21a9d4b91ff220b3",
           "first_seen": "2026-12-31T11:41:10.231400+00:00",
-          "last_seen": "2027-01-01T20:47:35.768295+00:00",
+          "last_seen": "2027-01-02T01:55:12.634882+00:00",
           "date_hint_only": false,
           "configured_primary": false
         }
@@ -242,7 +242,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5088e9d8ee8644134d4742f7c71666f42d7150bdf109ab21a2b14cdb439511ad",
           "first_seen": "2026-12-29T16:29:01.500910+00:00",
-          "last_seen": "2027-01-01T20:47:36.846742+00:00",
+          "last_seen": "2027-01-02T01:55:13.295195+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -265,9 +265,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "c9e174dcc0cc6883e1e83759a4e46f1bdc5199f81f8530ed7ca510269c31cfc3",
+          "discovery_fingerprint": "c461c14767d93e74d4d7dd4e28e163f603b45fea1dfc1cb710ba1416c6c90a82",
           "first_seen": "2026-12-19T22:37:42.224174+00:00",
-          "last_seen": "2027-01-01T20:47:28.634919+00:00",
+          "last_seen": "2027-01-02T01:55:05.936959+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -291,9 +291,9 @@
           "topic": "strategia",
           "score": 67,
           "source_type": "official",
-          "discovery_fingerprint": "551ed0687b788edbf2270b863b97b8ad05642a9902cef51dafc20f1954e53a4e",
+          "discovery_fingerprint": "f3f0fbd139ec8e1fd6972a51a231b361d7cd61e94e2f4514a7945e6ceeb6e09d",
           "first_seen": "2026-12-30T19:24:36.474739+00:00",
-          "last_seen": "2027-01-01T20:47:30.692689+00:00",
+          "last_seen": "2027-01-02T01:55:07.432973+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -318,7 +318,7 @@
           "source_type": "official",
           "discovery_fingerprint": "5cbdd9c8c31d48b338f33838e8995a391fdbf754fdf2a000aa7abdcdafbc6bcd",
           "first_seen": "2026-12-19T20:47:45.064661+00:00",
-          "last_seen": "2027-01-01T20:47:25.523223+00:00",
+          "last_seen": "2027-01-02T01:55:03.677369+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -345,7 +345,7 @@
           "source_type": "official",
           "discovery_fingerprint": "1a1039fcb925027ff064c4344fbdb804a23aae0b8481989427eaa6673cd73cf8",
           "first_seen": "2026-12-19T22:39:35.755642+00:00",
-          "last_seen": "2027-01-01T20:47:29.219806+00:00",
+          "last_seen": "2027-01-02T01:55:06.142865+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -368,9 +368,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "e8b58117cd01f36542bff072af9caa900ad42b33f9421dc80d625b6317a1cb3f",
+          "discovery_fingerprint": "3154eb26e727a3705829a0e44e73d286224fb02d692903938f927d236048cb27",
           "first_seen": "2026-12-19T22:37:41.280684+00:00",
-          "last_seen": "2027-01-01T20:47:27.676565+00:00",
+          "last_seen": "2027-01-02T01:55:05.115424+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -393,11 +393,11 @@
           "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027",
           "title": "High Yields, High Quality: Positioning for 2027 (video) | PIMCO",
           "topic": "strategia",
-          "score": 67,
+          "score": 66,
           "source_type": "official",
-          "discovery_fingerprint": "fe49c705e680acf75b3d683e60ac09fc6493ab39060aab2cdda84f9e80190cdc",
+          "discovery_fingerprint": "1e2874d3248ea22ccb4540173095a1837de2c941410c4ce884948694fbb82777",
           "first_seen": "2026-12-29T22:40:03.773431+00:00",
-          "last_seen": "2027-01-01T20:47:38.250071+00:00",
+          "last_seen": "2027-01-02T01:55:14.351234+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -477,9 +477,9 @@
           "topic": "strategia",
           "score": 58,
           "source_type": "official",
-          "discovery_fingerprint": "05a4d1facfe04d61ccca22f6508663ca1f755d0cb921ee9940d4496c40a43ad9",
+          "discovery_fingerprint": "b6a3e84f1673f770d8801a1548961f4693c3813877e9e1ad2c8d6ea1c4afa5b3",
           "first_seen": "2026-12-19T20:34:25.104783+00:00",
-          "last_seen": "2027-01-01T20:47:36.554768+00:00",
+          "last_seen": "2027-01-02T01:55:13.058851+00:00",
           "date_hint_only": false,
           "configured_primary": true
         }
@@ -505,8 +505,8 @@
     "candidate_links_omitted_this_run": 95,
     "as_yet_unseen_links_omitted_this_run": 0,
     "note": "Source-access coverage only; no semantic view or independent discovery recall.",
-    "receipt_id": "53197391657-1",
-    "checked_at": "2027-01-01T20:47:39.580149+00:00"
+    "receipt_id": "53232346143-1",
+    "checked_at": "2027-01-02T01:55:15.694819+00:00"
   },
   "incremental_handoff": {
     "added": 662,
@@ -514,7 +514,7 @@
     "excluded": 294
   },
   "focus_validation": {
-    "run_id": "53197391657-1",
+    "run_id": "53232346143-1",
     "validated_views": 3,
     "gate": {
       "duplicates": 3,
