@@ -1685,6 +1685,94 @@
           "refold"
         ],
         "views": []
+      },
+      {
+        "house": "Alpine Macro / Oxford Economics",
+        "status": "evidence",
+        "summary": "Il gruppo considera ancora sostenibile l'espansione degli investimenti in AI e prospetta nuovi massimi per l'S&P 500 nel 2027. Indica duration Treasury USA in linea con il riferimento, pronta ad aumentare se la disinflazione lo consentisse. È prudente su oro e petrolio e favorevole al dollaro. Il ciclo mondiale è divergente: impulso tecnologico USA, debolezza relativa dell'Europa e pressioni deflazionistiche in Cina. Oxford Economics e Alpine Macro sono conteggiati come un unico gruppo di ricerca.",
+        "sources": [
+          "ox04",
+          "ox10"
+        ],
+        "views": [
+          {
+            "asset": "Azionario USA",
+            "stance": "positive",
+            "kind": "forecast",
+            "horizon": "2027",
+            "source": "ox04",
+            "note": "Prevede nuovi massimi dell'S&P 500; non è un peso tattico."
+          },
+          {
+            "asset": "Treasury USA",
+            "stance": "neutral",
+            "kind": "relative",
+            "horizon": "2027",
+            "source": "ox04",
+            "note": "Duration in linea col benchmark, eventuale aumento condizionato alla disinflazione."
+          },
+          {
+            "asset": "Oro",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "2027",
+            "source": "ox04",
+            "note": "Giudizio ribassista esplicito sul metallo."
+          }
+        ]
+      },
+      {
+        "house": "Fathom Consulting",
+        "status": "evidence",
+        "summary": "Nello scenario centrale (probabilità assegnata dall'autore 50%) anticipa una correzione AI nel secondo trimestre 2027 e recessione USA. S&P 500 previsto −27% su base annua nel trimestre; Fed e Treasury decennali in calo dei rendimenti. Preferenza per obbligazioni rispetto all'azionario, condizionata all'assenza di uno stimolo fiscale che aumenti il premio per il rischio sovrano. È uno scenario probabilistico, non un esito certo.",
+        "sources": [
+          "fa04"
+        ],
+        "views": [
+          {
+            "asset": "Azionario USA",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "Q2 2027; scenario 50%",
+            "source": "fa04",
+            "note": "S&P 500 previsto -27% anno su anno nello scenario centrale."
+          },
+          {
+            "asset": "Treasury USA",
+            "stance": "positive",
+            "kind": "yield",
+            "horizon": "2027; scenario centrale",
+            "source": "fa04",
+            "note": "Rendimenti decennali in calo; risposta fiscale espansiva può invalidare la view."
+          }
+        ]
+      },
+      {
+        "house": "Longview Economics",
+        "status": "evidence",
+        "summary": "Indica esposizione zero all'oro nel portafoglio modello strategico e rischio di ulteriore debolezza su 12–18 mesi per dollaro e rendimenti USA. Un eventuale rimbalzo tattico non cambia la preferenza di medio periodo; la casa resta invece costruttiva sul metallo a 5–20 anni. Le due temporalità non vanno confuse.",
+        "sources": [
+          "lo07"
+        ],
+        "views": [
+          {
+            "asset": "Oro",
+            "stance": "negative",
+            "kind": "forecast",
+            "horizon": "12–18 mesi",
+            "source": "lo07",
+            "note": "Rischio di debolezza di medio periodo; prospettiva 5–20 anni favorevole."
+          }
+        ]
+      },
+      {
+        "house": "The Conference Board",
+        "status": "evidence",
+        "summary": "Istituto indipendente non profit. Aggiornamento macro del 14 dicembre: crescita reale stimata al 3,3% mondiale nel 2027, 2,4% USA e 1,1% eurozona; ulteriore inasprimento Fed previsto di 50 pb nel 2027. La differente resilienza regionale sostiene la mappatura del ciclo; nessuna posizione finanziaria inferita dalle stime.",
+        "sources": [
+          "tc14"
+        ],
+        "views": []
       }
     ],
     "sources": {
@@ -1806,26 +1894,65 @@
         "date": "2026-10-21",
         "url": "https://refricerche.it/pubblicazione/tenuta-delleconomia-le-politiche-riorientano-la-domanda/",
         "access": "Fuori finestra: riferimento della ricerca, escluso dall'analisi"
+      },
+      "ox04": {
+        "house": "Alpine Macro / Oxford Economics",
+        "title": "On The Precipice Of Systemic Shifts: Outlook For 2027 & Beyond",
+        "date": "2026-12-04",
+        "url": "https://www.oxfordeconomics.com/resource/on-the-precipice-of-systemic-shifts-outlook-for-2027-beyond/",
+        "access": "Sintesi pubblica ufficiale indicizzata; report integrale non acquisito"
+      },
+      "ox10": {
+        "house": "Alpine Macro / Oxford Economics",
+        "title": "2027 AI Outlook: Playing For Keeps",
+        "date": "2026-12-10",
+        "url": "https://www.oxfordeconomics.com/resource/2027-ai-outlook-playing-for-keeps/",
+        "access": "Sintesi pubblica ufficiale dell'analisi Alpine Macro"
+      },
+      "fa04": {
+        "house": "Fathom Consulting",
+        "title": "2027: time to go defensive?",
+        "date": "2026-12-04",
+        "url": "https://www.fathom-consulting.com/2027-time-to-go-defensive/",
+        "access": "Blog pubblico; riportati soli fatti e previsioni con attribuzione, nessuna riproduzione del documento"
+      },
+      "lo07": {
+        "house": "Longview Economics",
+        "title": "Is The Gold Bull Market Over?",
+        "date": "2026-12-07",
+        "url": "https://www.longvieweconomics.com/news-and-media/blog/insights/gold-outlook-bull-market-over",
+        "access": "Blog pubblico del 7/12; webinar del 3/12; slide complete non acquisite"
+      },
+      "tc14": {
+        "house": "The Conference Board",
+        "title": "Global Forecast Update – Global Economy Strengthening as 2027 Approaches",
+        "date": "2026-12-14",
+        "url": "https://www.conference-board.org/publications/global-economic-forecast-update",
+        "access": "Sintesi pubblica; documento completo per membri"
       }
     },
     "macro": [
       {
         "title": "Stati Uniti · crescita e inflazione",
-        "text": "Capital Economics vede rallentamento nella seconda parte del 2027 dopo il venir meno del sostegno AI; Yardeni conserva la tesi di crescita e utili, ma teme inflazione persistente all’avvio. MRB è cauto sugli utili e nota tensioni salariali; Rosenberg segnala consumi e capex deboli con inflazione core rigida. PIL/CPI USA 2027 numerici confrontabili: n.d.",
+        "text": "Capital Economics vede rallentamento nella seconda parte del 2027 dopo il venir meno del sostegno AI; Yardeni conserva la tesi di crescita e utili, ma teme inflazione persistente all’avvio. MRB è cauto sugli utili e nota tensioni salariali; Rosenberg segnala consumi e capex deboli con inflazione core rigida. CPI USA 2027 numerico confrontabile: n.d. The Conference Board prevede crescita USA del 2,4% nel 2027; Alpine Macro/Oxford considera la dinamica AI ancora propulsiva, mentre Fathom vede una recessione nello scenario centrale.",
         "sources": [
           "ce14",
           "y28",
           "mrb14",
-          "ros23"
+          "ros23",
+          "tc14",
+          "ox04",
+          "fa04"
         ]
       },
       {
         "title": "Area euro · crescita e BCE",
-        "text": "BCA ritiene possibile recessione in eurozona dovuta allo shock energetico prima della ripresa estiva. Capital Economics vede crescita attorno all’1% e un possibile allentamento BCE a fine anno. Prometeia vede crescita intorno all’1% e BCE ferma durante il 2027. Non sono previsioni identiche.",
+        "text": "BCA ritiene possibile recessione in eurozona dovuta allo shock energetico prima della ripresa estiva. Capital Economics vede crescita attorno all’1% e un possibile allentamento BCE a fine anno. Prometeia vede crescita intorno all’1% e BCE ferma durante il 2027. Non sono previsioni identiche. The Conference Board stima PIL reale eurozona +1,1% nel 2027.",
         "sources": [
           "bca07",
           "ce07",
-          "pro16"
+          "pro16",
+          "tc14"
         ]
       },
       {
@@ -1838,12 +1965,14 @@
       },
       {
         "title": "Fed · inversione o persistenza",
-        "text": "Capital Economics immagina iniziali rialzi e successivo allentamento entro il 2027; Prometeia prevede un aumento di 25 pb ad inizio anno; Yardeni considera possibile una stretta di breve durata se il petrolio scende, ma il 28 dicembre avverte che l'inflazione rimane ostinata. Non sono disponibili traiettorie numeriche comparabili di fine anno.",
+        "text": "Capital Economics immagina iniziali rialzi e successivo allentamento entro il 2027; Prometeia prevede un aumento di 25 pb ad inizio anno; Yardeni considera possibile una stretta di breve durata se il petrolio scende, ma il 28 dicembre avverte che l'inflazione rimane ostinata. Non sono disponibili traiettorie numeriche comparabili di fine anno. The Conference Board attende ulteriori rialzi Fed complessivi di 50 pb nel 2027, in contrasto con lo scenario recessivo e di tagli delineato da Fathom.",
         "sources": [
           "ce14",
           "pro16",
           "ycb",
-          "y28"
+          "y28",
+          "tc14",
+          "fa04"
         ]
       }
     ],
@@ -1851,13 +1980,15 @@
       {
         "title": "Rischio AI e utili: il vero contrarian",
         "signal": "negative",
-        "text": "BCA e Capital Economics ritengono vulnerabile il ciclo degli investimenti AI; MRB teme utili inferiori al consenso. Capital Economics indica un target S&P 500 di 6.500 a fine 2027, Yardeni 8.500: uno scarto di 2.000 punti, non una previsione media. Yardeni è però cauto nel breve.",
+        "text": "BCA e Capital Economics ritengono vulnerabile il ciclo degli investimenti AI; MRB teme utili inferiori al consenso. Capital Economics indica un target S&P 500 di 6.500 a fine 2027, Yardeni 8.500: uno scarto di 2.000 punti, non una previsione media. Yardeni è però cauto nel breve. L'opposizione si rafforza: Alpine Macro ritiene prematuri i timori di eccesso di AI, mentre Fathom assegna il 50% allo scenario di rottura nel Q2 2027 e indica una caduta annua dell'S&P 500 del 27% in quel trimestre. Non sono previsioni equiparabili per orizzonte o probabilità.",
         "sources": [
           "bca15",
           "ce22",
           "mrb07",
           "y20",
-          "y28"
+          "y28",
+          "ox10",
+          "fa04"
         ]
       },
       {
@@ -1873,11 +2004,13 @@
       {
         "title": "Oro, debito e cambio",
         "signal": "mixed",
-        "text": "Capital Economics vede oro verso 3.000 USD/oncia in H1, recupero in H2; attende inoltre dollaro più debole a fine 2027 e rischio di ampliamento degli spread italiani. Non confondere spread BTP/Bund con variazione del prezzo del BTP, né dollaro generale con target EUR/USD.",
+        "text": "Capital Economics vede oro verso 3.000 USD/oncia in H1, recupero in H2; attende inoltre dollaro più debole a fine 2027 e rischio di ampliamento degli spread italiani. Non confondere spread BTP/Bund con variazione del prezzo del BTP, né dollaro generale con target EUR/USD. Alpine Macro è anch'essa prudente sull'oro e neutrale sulla duration dei Treasury. Longview mantiene un orientamento negativo sul metallo per 12–18 mesi ma positivo su un orizzonte pluriennale.",
         "sources": [
           "ce04g",
           "ce15",
-          "ce07"
+          "ce07",
+          "ox04",
+          "lo07"
         ]
       }
     ],
