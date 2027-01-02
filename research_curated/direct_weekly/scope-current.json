@@ -1,0 +1,224 @@
+{
+  "version": "scope-2027-01-02",
+  "effective_next_cycle": "2027-01-04",
+  "scope": [
+    "BlackRock",
+    "J.P. Morgan Asset Management",
+    "Amundi",
+    "PIMCO",
+    "Goldman Sachs Asset Management",
+    "Morgan Stanley Investment Management",
+    "Vanguard",
+    "Fidelity International",
+    "Fidelity Investments",
+    "Capital Group",
+    "State Street Investment Management",
+    "UBS Asset Management",
+    "Candriam",
+    "T. Rowe Price",
+    "BNP Paribas Asset Management",
+    "Allianz Global Investors",
+    "DWS",
+    "Schroders",
+    "Pictet Asset Management",
+    "Invesco",
+    "Franklin Templeton",
+    "Generali Asset Management",
+    "Robeco",
+    "Janus Henderson Investors",
+    "M&G Investments",
+    "HSBC Asset Management",
+    "Ninety One",
+    "Anima SGR",
+    "Eurizon",
+    "Vontobel Asset Management"
+  ],
+  "assets": [
+    "Azionario globale",
+    "Azionario USA",
+    "Azionario Europa",
+    "Azionario emergenti",
+    "Governativi USA BT",
+    "Governativi USA MLT",
+    "Governativi Euro BT",
+    "Governativi Euro MLT",
+    "Corporate IG USA",
+    "Corporate IG Euro",
+    "Corporate HY USA",
+    "Corporate HY Euro",
+    "Obbligazionario emergenti",
+    "Oro",
+    "EUR/USD",
+    "Brent"
+  ],
+  "sources": [
+    {
+      "house": "BlackRock",
+      "primary": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+      "scope_hint": "Global Investment Outlook; BII, 6–12 mesi"
+    },
+    {
+      "house": "J.P. Morgan Asset Management",
+      "primary": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/portfolio-insights/asset-class-views/asset-allocation-views/",
+      "scope_hint": "Global Asset Allocation Views Q1 2027; Multi Asset Solutions, 12 mesi"
+    },
+    {
+      "house": "Amundi",
+      "primary": "https://research-center.amundi.com/article/global-investment-views-january-2027",
+      "scope_hint": "Global Investment Views gennaio 2027; view azionaria/fixed income"
+    },
+    {
+      "house": "PIMCO",
+      "primary": "https://www.pimco.com/us/en/insights/the-credit-market-lens-11-charts-worth-a-thousand-words",
+      "scope_hint": "Credit Market Lens; team credito, 2027; mese delle evidenze"
+    },
+    {
+      "house": "Goldman Sachs Asset Management",
+      "primary": "https://am.gs.com/en-us/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
+      "scope_hint": "Up and Over; comunicato GSAM"
+    },
+    {
+      "house": "Morgan Stanley Investment Management",
+      "primary": "https://www.morganstanley.com/im/en-se/institutional-investor/insights/articles/income-optionality-opportunity-emea.html",
+      "scope_hint": "Broad Markets Fixed Income Team, 2027"
+    },
+    {
+      "house": "Vanguard",
+      "primary": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-releases-2027-economic-and-market-outlook-121526.html",
+      "scope_hint": "Economic and Market Outlook 2027, team macro e investimenti"
+    },
+    {
+      "house": "Fidelity International",
+      "primary": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf#page=4",
+      "scope_hint": "Outlook 2027, Multi Asset; data del documento non certificata"
+    },
+    {
+      "house": "Fidelity Investments",
+      "primary": "https://institutional.fidelity.com/institutions/insights/topics/market-commentary/2027-aart-outlook",
+      "scope_hint": "Asset Allocation Research Team; temi 2027"
+    },
+    {
+      "house": "Capital Group",
+      "primary": "https://www.capitalgroup.com/institutional/insights/categories/outlook.html",
+      "scope_hint": "2027 Investment Outlook; sintesi azioni e obbligazioni; mese pubblicato indicato"
+    },
+    {
+      "house": "State Street Investment Management",
+      "primary": "https://www.ssga.com/sg/en/institutional/insights/gmo-equity-outlook",
+      "scope_hint": "Equity Outlook 2027, Investment Strategy & Research"
+    },
+    {
+      "house": "UBS Asset Management",
+      "primary": "https://www.ubs.com/de/en/assetmanagement/insights/market-updates/articles/macro-quarterly-q1-2027.html",
+      "scope_hint": "UBS AM Asset Allocation, tabella view 11 dicembre, 3–12 mesi"
+    },
+    {
+      "house": "Candriam",
+      "primary": "https://www.candriam.com/en-sg/professional/insight-overview/coffee-break/14122026/",
+      "scope_hint": "Cross Asset Strategy; portafoglio diversificato, tattico; 14/12"
+    },
+    {
+      "house": "T. Rowe Price",
+      "primary": "https://www.troweprice.com/institutional/lu/en/insights/articles/2026/q4/monthly-asset-allocation-update-december-2026.html",
+      "scope_hint": "Europe/UK Regional Investment Committees; tabella tattica esplicita as of 30/11, pubblicata dicembre"
+    },
+    {
+      "house": "BNP Paribas Asset Management",
+      "primary": "https://viewpoint.bnpparibas-am.com/2027-multi-asset-outlook-the-edge-of-glory/",
+      "scope_hint": "2027 Multi-Asset Outlook; CIO multi-asset, mese della pubblicazione indicato"
+    },
+    {
+      "house": "Allianz Global Investors",
+      "primary": "https://sg.allianzgi.com/documents/AllianzGI-Multi-Asset-Tactical-View-December-2026-SG#page=1",
+      "scope_hint": "Multi Asset Tactical View dicembre 2026"
+    },
+    {
+      "house": "DWS",
+      "primary": "https://download.dws.com/download/asset/inline/5c633e54-4f4b-4afb-8c83-b4eacd7524f7?tenant=Dwscom#page=3",
+      "scope_hint": "Investment Traffic Lights, 8 dicembre 2026; orizzonte strategico dicembre 2027; credito = spread, FX/Brent tattico neutro"
+    },
+    {
+      "house": "Schroders",
+      "primary": "https://www.schroders.com/en-us/us/institutional/insights/fixed-income-outlook-2027-higher-yields-strengthen-the-case-for-bonds-but-challenges-remain/",
+      "scope_hint": "Fixed Income Outlook 2027, 30 novembre; insieme a outlook generale"
+    },
+    {
+      "house": "Pictet Asset Management",
+      "primary": "https://am.pictet.com/us/en/institutions/investment-views/multi-asset/2027/annual-outlook-for-2027",
+      "scope_hint": "Strategy Unit, annual outlook 2027"
+    },
+    {
+      "house": "Invesco",
+      "primary": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/tactical-asset-allocation-dec2026.pdf#page=1",
+      "scope_hint": "Tactical asset allocation dicembre; orizzonte 6 mesi–3 anni"
+    },
+    {
+      "house": "Franklin Templeton",
+      "primary": "https://www.franklintempleton.com/institutional/articles/series/multi-asset-global-markets-overview",
+      "scope_hint": "Multi-Asset Global Markets Overview; prospettive integrate dei team"
+    },
+    {
+      "house": "Generali Asset Management",
+      "primary": "https://www.generali-investments.com/uploads/a17fc5ac-ee4e-a59d-6307-c429750e73cc/GenAM_AO_2027.pdf#page=21",
+      "scope_hint": "GenAM Outlook 2027, Asset Allocation e model portfolio, 3/12 mesi; pubblicato 07/12"
+    },
+    {
+      "house": "Robeco",
+      "primary": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "scope_hint": "Fixed Income Outlook dicembre 2026; team FI"
+    },
+    {
+      "house": "Janus Henderson Investors",
+      "primary": "https://www.janushenderson.com/en-gb/institutional/article/macro-outlook-can-investors-have-their-diversification-cake-and-eat-it-too/",
+      "scope_hint": "Market GPS; Macro and Customized Investing, Bernstein/Contopoulos/Hetts, 2027"
+    },
+    {
+      "house": "M&G Investments",
+      "primary": "https://www.mandginvestments.com/institutional/en-gb/insights/2026/q4/strat-na-na-ip-2027-investment-outlook",
+      "scope_hint": "CIO Perspectives e Global Macro, outlook annuale 2027"
+    },
+    {
+      "house": "HSBC Asset Management",
+      "primary": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/news-and-insights/investment-monthly-december-2026",
+      "scope_hint": "Investment Monthly House View; 2 dicembre"
+    },
+    {
+      "house": "Ninety One",
+      "primary": "https://ninetyone.com/en/insights/emerging-market-debt-indicator-november-2026",
+      "scope_hint": "EM Debt team; pubblicato 11 dicembre"
+    },
+    {
+      "house": "Anima SGR",
+      "primary": "https://www.animasgr.it/IT/investitore-Istituzionale/mercati-e-approfondimenti/Pagine/blog/blog/la-view-di-anima-gennaio-2027.aspx",
+      "scope_hint": "View gennaio 2027, Comitato Investimenti 10–11/12; tabella direzionale, non obbligo allocativo"
+    },
+    {
+      "house": "Eurizon",
+      "primary": "https://www.eurizoncapital.com/it-IT/analisi-mercati/the-globe",
+      "scope_hint": "The Globe gennaio 2027; video registrato 15 dicembre"
+    },
+    {
+      "house": "Vontobel Asset Management",
+      "primary": "https://am.vontobel.com/en/insights/curtain-up-on-the-final-act",
+      "scope_hint": "Vontobel AM; strategy su curva Treasury, dicembre"
+    }
+  ],
+  "replacements": [
+    {
+      "out": "Wellington Management",
+      "in": "Candriam",
+      "reason": "Nessuna indicazione nella matrice ufficiale 02/01; fonte più produttiva verificata."
+    },
+    {
+      "out": "PGIM",
+      "in": "Generali Asset Management",
+      "reason": "Nessuna indicazione nella matrice ufficiale 02/01; fonte più produttiva verificata."
+    },
+    {
+      "out": "Nomura Asset Management",
+      "in": "Anima SGR",
+      "reason": "Nessuna indicazione nella matrice ufficiale 02/01; fonte più produttiva verificata."
+    }
+  ],
+  "limits": "Verificare il documento effettivo e data/as-of a ogni ciclo; riferimenti del collaudo non sono posizioni da riutilizzare automaticamente; una ricerca per casa, max un fallback mirato."
+}
