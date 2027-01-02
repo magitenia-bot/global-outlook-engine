@@ -15,3 +15,6 @@ La fotografia 2027-01-02.json è ufficiale; lo SHA di analisi resta invariato. L
 
 ### Layout 02/01/2027
 Semafori riepilogativi su tutte le 16 classi, conteggi direzionali, barre su 30 case, copertura distinta dalla direzione, lettura strategica con parole chiave evidenziate. Verde favorevole, rosso prudente, giallo eterogeneo, grigio meno di 3 case; blu solo neutralità esplicita nei conteggi. Nessuna modifica ai dati. Il renderer accetta keywords e overall_assessment opzionali tratte dalla nuova analisi; non riusa un giudizio precedente. Verifica locale: `node --test research_curated/direct_weekly/test_render.mjs`.
+
+### Schede gestori: identità visiva e view (02/01/2027)
+`logos-inline.json` è un repertorio statico di 30 asset immagine WebP incorporati, con provenienza da pagina/documento ufficiale; usare il file accanto a render.mjs. Le immagini sono etichette identificative delle fonti, non un'affiliazione; i marchi di gruppo sono accompagnati dall'identità della casa dove necessario. Le 30 schede mostrano il logo, data, scope, badge delle sole view esplicite e testo originale evidenziato. Casi di sola sintesi/contesto non diventano neutri. Fonte logo indicata nella scheda; nessuna richiesta immagine a terzi in apertura. Non riscaricare loghi a ogni ciclo. Conservare il file e i test, riutilizzare i loghi già verificati.

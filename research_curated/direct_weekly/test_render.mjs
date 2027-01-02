@@ -18,6 +18,9 @@ test('visual direction, coverage, keyword emphasis and matrix are derived from t
  assert.equal(summary.view_count,snapshot.rows.reduce((n,r)=>n+r.views.length,0));
  assert.equal((html.match(/class="asset-card tone-/g)||[]).length,16);
  assert.equal((html.match(/class="strategy-card"/g)||[]).length,snapshot.executive.length);
+ assert.equal((html.match(/class="house-logo"/g)||[]).length,30);
+ assert.equal((html.match(/class="house-view /g)||[]).length,summary.view_count);
+ assert.equal((html.match(/class="house-card"/g)||[]).length,30);
  assert.ok((html.match(/class="keyword"/g)||[]).length>20);
  for(const p of summary.profiles){
   const n=snapshot.rows.filter(r=>r.views.some(v=>v.asset===p.asset)).length;
