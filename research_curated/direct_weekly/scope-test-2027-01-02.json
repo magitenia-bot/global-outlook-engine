@@ -85,7 +85,9 @@
           "stance": "neutral",
           "kind": "relative"
         }
-      ]
+      ],
+      "description": "La lettura a 6–12 mesi privilegia il rischio azionario dove il tema dell’intelligenza artificiale può tradursi in crescita degli utili, ma distingue le società che forniscono infrastrutture da quelle che beneficiano dell’adozione. Sul reddito fisso, la preferenza per i Treasury brevi non va confusa con una posizione favorevole a tutta la curva: governativi USA lunghi neutrali e selettività nel debito in euro. La view è quindi costruttiva, con protezione e liquidità concentrate sulle scadenze più brevi.",
+      "publication_date": "2026-12"
     },
     {
       "house": "J.P. Morgan Asset Management",
@@ -115,7 +117,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il team multi-asset distingue la preferenza geografica dalla concentrazione nelle mega-cap statunitensi: una valutazione costruttiva degli USA non implica replicarne automaticamente la ponderazione di mercato. Giappone favorevole, Europa ed emergenti esplicitamente neutrali. Nel reddito fisso emergono opportunità selettive su credito high yield statunitense e duration europea, particolarmente sull’Italia. Il vantaggio di carry del dollaro resta un elemento di contesto, non una previsione diretta di EUR/USD.",
+      "publication_date": "2026-12-23"
     },
     {
       "house": "Amundi",
@@ -165,7 +169,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La divergenza principale è tra una maggiore convinzione sulle azioni non statunitensi e un orientamento più cauto degli equity team sugli USA. In obbligazionario si distingue la preferenza per il tratto breve/intermedio dell’eurozona dall’esposizione complessiva USA, quasi neutrale sulla duration. Il credito di qualità, il debito emergente e l’oro offrono fonti diverse di esposizione; il giudizio valutario favorevole al dollaro del fixed income non deve essere esteso automaticamente al portafoglio multi-asset.",
+      "publication_date": "2026-12-29"
     },
     {
       "house": "PIMCO",
@@ -174,7 +180,9 @@
       "scope": "Credit Market Lens; team credito, 2027; mese delle evidenze",
       "summary": "Rendimenti reali elevati offrono reddito e protezione se la crescita rallenta. Domanda di selettività creditizia, soprattutto sotto investment grade; evitare di interpretare questo come giudizio su tutte le scadenze.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "Il costo del capitale è il filo conduttore dell’analisi. Rendimenti reali più elevati offrono un punto di ingresso interessante e una potenziale difesa da sorprese negative sulla crescita, ma il rifinanziamento pesa soprattutto sui debitori meno solidi. PIMCO osserva anche che la spesa in AI collega il rischio tecnologico all’intero ciclo economico, complicando la diversificazione. La selezione per qualità, necessità di finanziamento e bilanci conta più di una semplice preferenza per tutto il mercato corporate; non sono attribuiti giudizi regionali o di durata non dichiarati.",
+      "publication_date": "2026-12-21"
     },
     {
       "house": "Goldman Sachs Asset Management",
@@ -194,7 +202,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La prospettiva 2027 separa le opportunità strutturali legate agli investimenti in infrastrutture e AI dalle valutazioni del rischio finanziario. Con rendimenti reali elevati diventa più importante la capacità degli emittenti di sostenere investimenti attraverso flussi di cassa. Il giudizio su Treasury brevi e intermedi mira a catturare reddito senza estendere automaticamente la preferenza alla scadenza lunga. Le azioni emergenti richiedono selezione, così come il credito più solido.",
+      "publication_date": "2026-12-02"
     },
     {
       "house": "Morgan Stanley Investment Management",
@@ -209,7 +219,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il team obbligazionario ricerca carry con una duration moderatamente superiore al riferimento, privilegiando mercati in cui la politica rimane ancora restrittiva. Il bilanciamento tra credito USA ed Europa non è un via libera generalizzato agli emittenti investment grade: nel segmento A non finanziario prevale prudenza. Per gli emergenti resta una posizione costruttiva, con maggiore attenzione ai tassi locali rispetto all’obbligazionario in valuta forte. La crescita positiva ma meno dinamica e l’inflazione in moderazione sostengono questa lettura; è una view di team, non dell’intera casa.",
+      "publication_date": "2026-12-30"
     },
     {
       "house": "Vanguard",
@@ -224,7 +236,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il messaggio di diversificazione è centrale: mantenere esposizione alla crescita guidata dall’AI, senza far dipendere l’intero portafoglio da un numero ristretto di titoli tecnologici USA. Il mercato azionario sviluppato fuori dagli Stati Uniti, compresa l’Europa, offre opportunità relative. I governativi di qualità a scadenze brevi e intermedie svolgono una funzione di reddito e bilanciamento del rischio. Il documento non permette di assegnare questa preferenza obbligazionaria a ogni area o singola durata della matrice.",
+      "publication_date": "2026-12-15"
     },
     {
       "house": "Fidelity International",
@@ -233,7 +247,9 @@
       "scope": "Outlook 2027, Multi Asset; data del documento non certificata",
       "summary": "Crescita USA supporta propensione al rischio; selezione AI, banche e mid cap giapponesi, HY ed emergenti; oro tra le coperture. Solo contesto: giorno/mese di pubblicazione non accertati.",
       "kind": "context",
-      "views": []
+      "views": [],
+      "description": "Il documento descrive uno scenario in cui la resilienza americana mantiene spazio per attività rischiose, ma le opportunità sono riconducibili a specifiche aree e segmenti, tra cui banche e società di media capitalizzazione giapponesi. L’oro viene considerato fra gli strumenti di diversificazione e nel credito la preferenza è selettiva. Queste indicazioni restano esclusivamente contestuali perché la data del documento non è certificata; non vengono trasformate in voti.",
+      "publication_date": null
     },
     {
       "house": "Fidelity Investments",
@@ -242,7 +258,9 @@
       "scope": "Asset Allocation Research Team; temi 2027",
       "summary": "Economia resiliente ma credito più restrittivo e rischi di concentrazione USA; un possibile dollaro debole è scenario, non posizione dichiarata. Nessun segnale forzato.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "La resilienza del ciclo non elimina il problema della concentrazione dei listini americani né quello delle condizioni di finanziamento. Il team AART mette in evidenza i rischi di un credito più restrittivo, mentre un dollaro meno forte rappresenta un possibile scenario, non una posizione di portafoglio esplicita. Il contributo è utile soprattutto per comprendere i fattori che potrebbero limitare il rendimento delle attività rischiose, senza tradurlo in giudizi su singole classi.",
+      "publication_date": "2026-12-08"
     },
     {
       "house": "Capital Group",
@@ -251,7 +269,9 @@
       "scope": "2027 Investment Outlook; sintesi azioni e obbligazioni; mese pubblicato indicato",
       "summary": "L’azionario richiede equilibrio e selezione oltre l'AI; partenza più favorevole per il reddito obbligazionario. Nessun sovrappeso ricostruito.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "L’outlook combina una lettura dell’azionario centrata sulla diversificazione delle opportunità oltre l’AI con il ritorno di rendimenti obbligazionari più interessanti. La preferenza qualitativa per la selezione delle imprese non coincide con un sovrappeso globale, e la maggiore appetibilità del reddito fisso non specifica area geografica o durata. È quindi una lettura strategica utile al quadro complessivo, non una fonte di celle direzionali comparabili.",
+      "publication_date": "2026-12"
     },
     {
       "house": "State Street Investment Management",
@@ -276,7 +296,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il team azionario mantiene una preferenza per le grandi imprese statunitensi e per il Giappone, con opportunità selettive nei mercati emergenti. Il giudizio sugli emergenti non implica una preferenza uniforme per la Cina, dove l’analisi rimane più prudente; anche l’Europa è valutata con cautela. L’AI viene letta attraverso investimenti infrastrutturali e ricavi effettivi, non soltanto attraverso aspettative di valutazione. Non è un outlook obbligazionario.",
+      "publication_date": "2026-12-01"
     },
     {
       "house": "UBS Asset Management",
@@ -311,7 +333,9 @@
           "stance": "neutral",
           "kind": "relative"
         }
-      ]
+      ],
+      "description": "UBS collega la funzione di copertura dei bond alla natura del prossimo shock: se le preoccupazioni sull’AI indeboliscono crescita e investimenti, la duration può tornare utile; un’inflazione persistente ne ridurrebbe invece la protezione. Restano favorevoli le azioni globali e i mercati emergenti, mentre USA ed Europa sono neutrali. La tabella di asset allocation è riferita all’11 dicembre, mentre il commento è stato pubblicato il 17 dicembre. Le indicazioni aggregate su governativi e credito non autorizzano celle per specifiche scadenze.",
+      "publication_date": "2026-12-17"
     },
     {
       "house": "Candriam",
@@ -371,7 +395,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La strategia diversificata mantiene una propensione al rischio moderata. La preferenza azionaria riguarda il mercato mondiale, gli Stati Uniti e gli emergenti; l’Europa si mantiene neutrale. Nel credito la casa distingue con precisione fra IG, sostanzialmente neutrale sia in USA sia in euro, e high yield USA, più prudente. Oro e debito sovrano emergente completano il quadro. Il possibile rallentamento dell’inasprimento Fed dipende dall’inflazione, mentre finanziamento degli investimenti in AI e crescita restano i rischi da monitorare.",
+      "publication_date": "2026-12-14"
     },
     {
       "house": "T. Rowe Price",
@@ -416,7 +442,9 @@
           "stance": "positive",
           "kind": "relative"
         }
-      ]
+      ],
+      "description": "Il comitato Europa/Regno Unito descrive un’impostazione moderatamente pro-ciclica, affidata soprattutto all’azionario anziché a forti esposizioni creditizie. La robustezza degli utili e gli investimenti in AI sostengono il 2027, ma il ritmo di crescita potrebbe perdere slancio e la politica monetaria rimane un rischio. Il team ha ridotto il peso delle small cap USA a favore delle large cap. La tabella di fine novembre distingue con chiarezza USA/emergenti favorevoli, Europa e debito emergente prudenti, oro neutrale ed EUR preferito al USD.",
+      "publication_date": "2026-12"
     },
     {
       "house": "BNP Paribas Asset Management",
@@ -466,7 +494,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La convinzione positiva sulle azioni rimane moderata: la crescita degli utili sostiene il caso azionario, ma elevati tassi reali e dubbi sul rendimento degli investimenti in AI invitano a cautela. In Europa vengono selezionati i ciclici, mentre l’esposizione agli emergenti azionari resta più prudente. Il reddito fisso privilegia qualità, carry e scadenze contenute; oro e debito emergente locale aiutano a diversificare. L’aumento della duration europea è condizionato a rendimenti di ingresso più interessanti.",
+      "publication_date": "2026-12-22"
     },
     {
       "house": "Allianz Global Investors",
@@ -491,7 +521,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "L’orientamento tattico è moderatamente favorevole alle azioni, sostenuto soprattutto dalle prospettive degli utili statunitensi e da opportunità selettive negli emergenti. Nel reddito fisso pesano ancora i rischi di inflazione e crescita negli USA e l’offerta di debito pubblico nell’eurozona, nonostante l’interesse per il carry. La cautela generale non equivale a un sottopeso di tutte le singole categorie obbligazionarie: le celle restano limitate a quelle documentate.",
+      "publication_date": "2026-12"
     },
     {
       "house": "DWS",
@@ -566,7 +598,9 @@
           "stance": "neutral",
           "kind": "forecast"
         }
-      ]
+      ],
+      "description": "La tabella distingue l’orizzonte strategico di fine 2027 dal tattico a pochi mesi. Sul primo, la casa indica prospettive favorevoli per azionario regionale, Treasury su due scadenze, credito misurato attraverso gli spread, debito emergente e oro. Le valutazioni su EUR/USD e Brent sono invece neutrali nel breve. L’azionario tattico regionale è neutrale: è essenziale non leggere le due temporalità come una contraddizione, né equiparare attese di compressione degli spread a rendimento totale positivo.",
+      "publication_date": "2026-12-08"
     },
     {
       "house": "Schroders",
@@ -575,7 +609,9 @@
       "scope": "Fixed Income Outlook 2027, 30 novembre; insieme a outlook generale",
       "summary": "Governativi con rendimenti più interessanti; nel credito privilegiare selezione dei singoli titoli piuttosto che esporsi indiscriminatamente a spread ridotti. Crescita resiliente ma rischi aumentano.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "Il ritorno di rendimenti di partenza più elevati amplia le opportunità del reddito fisso rispetto a periodi di tassi molto bassi. Lo scenario di ciclo ancora resiliente non elimina però i rischi di una frenata o delle condizioni di finanziamento. Nel credito, spread ridotti possono lasciare poco margine di sicurezza: la scelta fra singoli emittenti è quindi più importante della pura esposizione al mercato. Il documento non fornisce un’indicazione distinta per ogni paese e scadenza.",
+      "publication_date": "2026-11-30"
     },
     {
       "house": "Pictet Asset Management",
@@ -610,7 +646,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La Strategy Unit esprime un giudizio costruttivo su azioni globali, USA e tecnologia, con maggiore cautela verso l’Europa e opportunità selettive negli emergenti. In obbligazionario distingue l’interesse per il credito sviluppato dalla prudenza sul debito locale emergente, senza estendere quest’ultima all’intero universo EM. Un dollaro più debole è una prospettiva qualitativa del quadro, mentre l’oro rappresenta un elemento di copertura. Non vanno ricostruite singole posizioni non esplicitate.",
+      "publication_date": "2026-12-01"
     },
     {
       "house": "Invesco",
@@ -625,7 +663,9 @@
           "stance": "positive",
           "kind": "relative"
         }
-      ]
+      ],
+      "description": "Il modesto sovrappeso azionario indica una propensione al rischio contenuta rispetto al reddito fisso, non un giudizio positivo indistinto per ogni borsa. L’ipotesi di una crescita ancora sopra tendenza si accompagna a segnali di moderazione dell’appetito per il rischio. La lettura va dunque interpretata nell’orizzonte multi-asset dichiarato e con attenzione alla separazione fra contesto economico e singole classi, per cui non ci sono posizioni esplicite sufficienti.",
+      "publication_date": "2026-12"
     },
     {
       "house": "Franklin Templeton",
@@ -645,7 +685,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La prospettiva integrata valorizza una crescita ancora resiliente e il potenziale offerto dagli utili e dalle valutazioni nelle azioni emergenti. Il debito emergente locale è oggetto di opportunità selettive, mentre tassi reali e credito possono irrigidire le condizioni finanziarie. Il senso del contributo è una preferenza relativa per determinate opportunità emergenti, non un giudizio ottimistico su tutto il rischio. Le singole affiliate non vengono conteggiate come case indipendenti.",
+      "publication_date": "2026-12-03"
     },
     {
       "house": "Generali Asset Management",
@@ -690,7 +732,9 @@
           "stance": "positive",
           "kind": "forecast"
         }
-      ]
+      ],
+      "description": "Il portafoglio modello mantiene un orientamento moderatamente pro-rischio, con preferenza per azioni globali, Europa ed emergenti e per credito di qualità nelle due aree principali. Il debito sovrano emergente è favorito; sulla duration globale prevale neutralità, mentre il sottopeso governativo non specifica le fasce della matrice. La prospettiva valutaria distingue il sostegno iniziale al dollaro da un recupero dell’euro successivo. Lo scenario di crescita solida e inflazione in discesa dopo l’inverno è il riferimento di queste indicazioni.",
+      "publication_date": "2026-12-07"
     },
     {
       "house": "Robeco",
@@ -710,7 +754,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La strategia obbligazionaria vede rendimenti iniziali più interessanti e una possibile ripresa della funzione di protezione dei governativi nelle fasi di avversione al rischio. Lo scenario di base prevede un rallentamento americano senza recessione e inflazione gradualmente meno intensa; resta l’incognita dell’ingente fabbisogno di finanziamento dei governi e dell’AI. La selezione di credito in euro e debito bancario senior, insieme al carry emergente, è preferita a una generalizzazione sul credito high yield USA.",
+      "publication_date": "2026-12-14"
     },
     {
       "house": "Janus Henderson Investors",
@@ -725,7 +771,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il team macro e customized investing distingue una fase di crescita nominale ancora positiva da un vero avvicinamento alla recessione, che cambierebbe l’attrattività delle diverse esposizioni. Finché il ciclo tiene, le azioni e le obbligazioni a breve duration conservano interesse. La diversificazione azionaria oltre l’AI riduce la dipendenza da un unico driver. Non emerge un sovrappeso specifico per USA, Europa o singole fasce di governativi.",
+      "publication_date": "2026-11-30"
     },
     {
       "house": "M&G Investments",
@@ -734,7 +782,9 @@
       "scope": "CIO Perspectives e Global Macro, outlook annuale 2027",
       "summary": "Outlook del gestore, non del team assicurativo: crescita e utili hanno tenuto ma costi di finanziamento più alti e incertezza sulla redditività AI impongono selezione. Rendimenti obbligazionari più attrattivi dopo il repricing; il team Global Macro vede valutazioni interessanti in molti mercati azionari e obbligazionari emergenti. Valutazione relativa di lungo termine, non posizione di portafoglio.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "I CIO del gestore rilevano che crescita e utili hanno tenuto, ma il maggiore costo del finanziamento e la redditività ancora incerta degli investimenti AI rendono importante la selezione. Il repricing obbligazionario migliora le valutazioni relative e il team macro vede valore in diversi mercati emergenti sia azionari sia obbligazionari. Si tratta di una valutazione di lungo periodo, da distinguere da una posizione già assunta nell’allocazione tattica: mancano celle esplicite comparabili.",
+      "publication_date": "2026-11-30"
     },
     {
       "house": "HSBC Asset Management",
@@ -754,7 +804,9 @@
           "stance": "positive",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "La casa ricerca opportunità geografiche più diversificate, privilegiando Giappone, mercati emergenti e di frontiera, oltre a segmenti value in Europa. L’obiettivo della lettura è allargare le fonti della crescita degli utili oltre il predominio della tecnologia americana. I bond riacquistano rilevanza come fonte di reddito e stabilità, ma la diversificazione delle difese rimane importante. Non viene attribuita una posizione specifica alle aree e scadenze obbligazionarie non documentate.",
+      "publication_date": "2026-12-02"
     },
     {
       "house": "Ninety One",
@@ -769,7 +821,9 @@
           "stance": "positive",
           "kind": "relative"
         }
-      ]
+      ],
+      "description": "L’analisi specialistica sul debito emergente distingue il rischio sovrano espresso in valuta forte dai mercati dei tassi locali. Entrambi offrono opportunità selettive, mentre il giudizio sulle valute emergenti rimane neutrale. L’eterogeneità dei paesi richiede attenzione alla qualità e alla duration, evitando di leggere il sovrappeso come preferenza indiscriminata per qualunque emittente emergente. Le conclusioni del team non si estendono automaticamente all’asset allocation complessiva della casa.",
+      "publication_date": "2026-12-11"
     },
     {
       "house": "Anima SGR",
@@ -809,7 +863,9 @@
           "stance": "neutral",
           "kind": "qualitative"
         }
-      ]
+      ],
+      "description": "Il quadro pubblicato il 18 dicembre segnala rischi di rallentamento della fiducia e pressioni sul finanziamento dell’AI, più che un deterioramento già generalizzato dei fondamentali. L’azionario è neutrale con maggiore importanza attribuita alla scelta di società dagli utili prevedibili e bilanci solidi. Treasury, Bund e BTP restano moderatamente interessanti, soprattutto sulle scadenze intermedie; il credito richiede cautela per spread compressi. La tabella del comitato del 10–11 dicembre è distinta dalla data di pubblicazione.",
+      "publication_date": "2026-12-18"
     },
     {
       "house": "Eurizon",
@@ -818,7 +874,9 @@
       "scope": "The Globe gennaio 2027; video registrato 15 dicembre",
       "summary": "Scenario di ciclo globale ancora in espansione con investimenti in tecnologia, difesa, infrastrutture. Petrolio in calo e desinflazione possono rendere politica monetaria meno restrittiva di quanto prezzato. Il riepilogo pubblico non specifica stance delle 16 classi.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "L’edizione The Globe considera la prosecuzione dell’espansione mondiale alla luce di investimenti in tecnologia, difesa e infrastrutture. Le prospettive energetiche e il possibile raffreddamento dell’inflazione sono rilevanti perché potrebbero attenuare la necessità di una politica monetaria restrittiva. La sintesi pubblica permette di leggere il ciclo e i suoi driver ma non di assegnare un orientamento preciso alle sedici classi. La registrazione è del 15 dicembre; non coincide necessariamente con la pubblicazione.",
+      "publication_date": null
     },
     {
       "house": "Vontobel Asset Management",
@@ -827,7 +885,9 @@
       "scope": "Vontobel AM; strategy su curva Treasury, dicembre",
       "summary": "Preferenza per strategie a irripidimento della curva 2–10 e 5–30 anni nel secondo semestre se l’inflazione cala; Treasury 10 anni attesi in calo a fine anno. È una lettura relativa di curva/forecast, non un sovrappeso MLT.",
       "kind": "qualitative",
-      "views": []
+      "views": [],
+      "description": "La lettura del team fixed income è centrata sulla forma della curva americana: quando il mercato comincerà a prezzare la fine dei rialzi e il calo dell’inflazione, il tratto breve potrebbe reagire più favorevolmente di quello lungo. Strategie di irripidimento a scadenze diverse esprimono una posizione relativa, non un sovrappeso generalizzato dei Treasury a lunga durata. Il rischio di reflazione o di un ciclo di stretta più prolungato è quindi decisivo nell’interpretazione della tesi.",
+      "publication_date": "2026-12-10"
     }
   ],
   "previous": {
