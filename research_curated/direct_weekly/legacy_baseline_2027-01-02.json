@@ -1,0 +1,470 @@
+{
+  "analysis_cutoff": "2026-11-23",
+  "analysis_sha256": "7be75da52e5651b389b80c67dc25c7250c6e80e15b0525c5e357c2846578fe1e",
+  "comparable_groups": [],
+  "date": "2027-01-02",
+  "descriptive_view": {
+    "label": "La mia lettura è selettiva: le indicazioni favorevoli non sono generalizzate a tutte le classi di investimento.",
+    "notes": [
+      "Aree di maggiore convergenza favorevole: Azionario globale, Azionario USA, Azionario emergenti, Governativi USA BT.",
+      "Aree di maggiore prudenza: Corporate HY USA.",
+      "Divergenze senza prevalenza: Azionario Europa.",
+      "Azionario: la convergenza di più aree sostiene un'impostazione costruttiva ma selettiva; non implica un sovrappeso rispetto a un benchmark comune.",
+      "Le divergenze regionali richiedono di distinguere le singole esposizioni e le motivazioni, senza estendere automaticamente il giudizio globale.",
+      "Diversificatori: oro, cambio e petrolio hanno indicazioni limitate o divergenti; non ricavo da esse una direzione comune per le coperture.",
+      "Su 10 classi le indicazioni provengono da meno di tre case: non attribuisco un giudizio direzionale complessivo.",
+      "Perimetro: 30 case monitorate; 0 gruppi formalmente comparabili. Il giudizio è descrittivo, non una raccomandazione di allocazione né un consenso tra mandati e orizzonti differenti."
+    ],
+    "profiles": [
+      {
+        "asset": "Azionario globale",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Azionario USA",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Azionario Europa",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 2,
+          "neutral": 1,
+          "positive": 3
+        },
+        "judgment": "Quadro eterogeneo",
+        "signal": "mixed"
+      },
+      {
+        "asset": "Azionario emergenti",
+        "counts": {
+          "missing": 24,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 6
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Governativi USA BT",
+        "counts": {
+          "missing": 27,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 3
+        },
+        "judgment": "Orientamento favorevole",
+        "signal": "positive"
+      },
+      {
+        "asset": "Governativi USA MLT",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 1,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Governativi Euro BT",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Governativi Euro MLT",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate IG USA",
+        "counts": {
+          "missing": 29,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate IG Euro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 2
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Corporate HY USA",
+        "counts": {
+          "missing": 27,
+          "mixed": 0,
+          "negative": 2,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Orientamento prudente",
+        "signal": "negative"
+      },
+      {
+        "asset": "Corporate HY Euro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Obbligazionario emergenti",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 2
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Oro",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 0,
+          "positive": 1
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "EUR/USD",
+        "counts": {
+          "missing": 28,
+          "mixed": 0,
+          "negative": 1,
+          "neutral": 1,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      },
+      {
+        "asset": "Brent",
+        "counts": {
+          "missing": 30,
+          "mixed": 0,
+          "negative": 0,
+          "neutral": 0,
+          "positive": 0
+        },
+        "judgment": "Copertura insufficiente",
+        "signal": "missing"
+      }
+    ],
+    "segment_signals": {
+      "missing": 10,
+      "mixed": 1,
+      "negative": 1,
+      "positive": 4
+    }
+  },
+  "edition": "53259855041-1",
+  "html_sha256": "183f38dca61f39ea560237efcec9becfc77194167a813ea1b55995e40d76fd69",
+  "html_size": 751168,
+  "market_view": {
+    "confidence": "Non determinabile a livello aggregato",
+    "counts": {
+      "covered": 0,
+      "negative": 0,
+      "neutral": 0,
+      "positive": 0
+    },
+    "defensives": {},
+    "label": "Global Outlook 5.0 — consensus comparabile non disponibile",
+    "sleeves": {},
+    "tone": "missing"
+  },
+  "overall": {
+    "comparable_group_count": 0,
+    "manager_count": 24,
+    "scope_manager_count": 30,
+    "view_count": 164
+  },
+  "produced_at_local": "2027-01-02T07:26:03.011342+01:00",
+  "publication_verified": {
+    "analytical_day": "2027-01-02",
+    "checked_at_utc": "2027-01-02T06:28:19.462964+00:00",
+    "generated_at": "2027-01-02T07:26:03.011342+01:00",
+    "html_sha256": "183f38dca61f39ea560237efcec9becfc77194167a813ea1b55995e40d76fd69",
+    "http_status": 200,
+    "matrix": [
+      30,
+      16
+    ],
+    "publisher_verified_commit": "a4600a458b6fefe182875d7704cc716415612fd0"
+  },
+  "release_mode": "daily_0700",
+  "release_status": "official",
+  "report_source": {
+    "pointer_path": "publisher/global_outlook_current.json",
+    "publisher_branch": "report-center-publisher",
+    "publisher_repository": "magitenia-bot/trading-system-professional"
+  },
+  "scope": [
+    "Allianz Global Investors",
+    "Amundi",
+    "BNP Paribas Asset Management",
+    "BlackRock",
+    "Capital Group",
+    "DWS",
+    "Eurizon",
+    "Fidelity International",
+    "Fidelity Investments",
+    "Franklin Templeton",
+    "Goldman Sachs Asset Management",
+    "HSBC Asset Management",
+    "Invesco",
+    "J.P. Morgan Asset Management",
+    "Janus Henderson Investors",
+    "M&G Investments",
+    "Morgan Stanley Investment Management",
+    "Ninety One",
+    "Nomura Asset Management",
+    "PGIM",
+    "PIMCO",
+    "Pictet Asset Management",
+    "Robeco",
+    "Schroders",
+    "State Street Investment Management",
+    "T. Rowe Price",
+    "UBS Asset Management",
+    "Vanguard",
+    "Vontobel Asset Management",
+    "Wellington Management"
+  ],
+  "shadow_publication": {
+    "attempts": 2,
+    "date": "2027-01-02",
+    "edition": "53259855041-1",
+    "relative_path": "editions/53259855041-1.html",
+    "sha256": "183f38dca61f39ea560237efcec9becfc77194167a813ea1b55995e40d76fd69",
+    "size": 751168,
+    "status": "verified",
+    "url": "https://global-outlook-v5-shadow.onrender.com/editions/53259855041-1.html"
+  },
+  "version": 21,
+  "view_ids": [
+    "490",
+    "488",
+    "489",
+    "493",
+    "492",
+    "491",
+    "494",
+    "495",
+    "320",
+    "410",
+    "317",
+    "412",
+    "318",
+    "411",
+    "313",
+    "408",
+    "311",
+    "312",
+    "407",
+    "314",
+    "409",
+    "405",
+    "315",
+    "406",
+    "310",
+    "316",
+    "520",
+    "321",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:586a4ad48669062cc5ad2c60f433906115ed289b48a4bb135fc5358578cf2c56",
+    "338",
+    "345",
+    "344",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:4f7eeae67591e4ee24fcb167dbf16de0c024747dea4e3d878b5b3d411a6c6342",
+    "343",
+    "342",
+    "349",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:37f25737e9b848fc23335d0d013bf62a39ca1d932239681ac403b2405b66e2e9",
+    "341",
+    "339",
+    "347",
+    "346",
+    "new:bb96a41584377a0a3f9dd8e47211e894bc4079f7574aecd7d34f145a637e9543:13c112a41eab663c712ef556637f70c3beb937a6075bf26607cdecf651486e94",
+    "348",
+    "340",
+    "309",
+    "415",
+    "305",
+    "413",
+    "414",
+    "418",
+    "417",
+    "416",
+    "423",
+    "308",
+    "424",
+    "421",
+    "422",
+    "419",
+    "291",
+    "420",
+    "292",
+    "381",
+    "515",
+    "382",
+    "380",
+    "516",
+    "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:c5a160f78f5261da4ea17e8f3be111ff8c2cea61aa3e6f1c406d5f0cd9147b93",
+    "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:fc587e4ec8e8728cd19c72a4f67d95439a59aa4c9b1c76723ddd683bf88a26fd",
+    "new:f28d3d4e18190b5fd8c23b134e44bae58923c8f65f4fde609f883e42541c51e9:21fc271c78a4eb454bcce2c491a7dddadfb475056588c63cefadf6dd0003a035",
+    "367",
+    "368",
+    "366",
+    "369",
+    "365",
+    "395",
+    "396",
+    "398",
+    "397",
+    "383",
+    "384",
+    "new:4e7fc837dc69312faa13fa1ff074620f83ec4567b64b3e3d808d51fb7d72b6f2:1773c7b88ea159374e91762b0ffd8f4097580e8c883dc31b727b9f819f442a0a",
+    "363",
+    "361",
+    "new:425772ef3be450f0376edb0e74b952924fc84e645e2de550b3f824ac43a00c00:a9c171af38e90f377e27c4f21fa9869a85f55e2ab7c8b9576a82e0697e4a3b17",
+    "new:425772ef3be450f0376edb0e74b952924fc84e645e2de550b3f824ac43a00c00:6406e9368207ed998190b4f9139150e08e1df4137673757c8554acd4e4c70ea7",
+    "new:4e7fc837dc69312faa13fa1ff074620f83ec4567b64b3e3d808d51fb7d72b6f2:f49ace9016872804804e213bf5d52ba040b8e92b254c23bdf61a46c4eb1acdfb",
+    "new:4e7fc837dc69312faa13fa1ff074620f83ec4567b64b3e3d808d51fb7d72b6f2:7dc652067cf176b29b71f2d70a859d4391ee1210137c345c33742af4fe8ceb0e",
+    "362",
+    "475",
+    "322",
+    "474",
+    "325",
+    "327",
+    "323",
+    "326",
+    "324",
+    "479",
+    "480",
+    "385",
+    "388",
+    "390",
+    "389",
+    "387",
+    "386",
+    "294",
+    "359",
+    "524",
+    "525",
+    "358",
+    "521",
+    "522",
+    "301",
+    "526",
+    "523",
+    "302",
+    "360",
+    "new:c06db9d15fee6486ae11fac7cd3bd1e8f2c3d585fe5a71f9490e8f9fb4e64729:dc66d89ed6b4ac4a24005f08180635a6c3f6c7fc04a0e1a43a9a8d5d8647645d",
+    "499",
+    "497",
+    "496",
+    "498",
+    "375",
+    "364",
+    "378",
+    "377",
+    "379",
+    "376",
+    "352",
+    "351",
+    "350",
+    "354",
+    "353",
+    "356",
+    "357",
+    "355",
+    "373",
+    "374",
+    "394",
+    "334",
+    "392",
+    "393",
+    "370",
+    "371",
+    "372",
+    "391",
+    "new:0e0f9c57b1a68ff6af05a586b6db88c8997214e5d24faefb863a4558fbabddea:fa92a9d37c69c3fcceb96265fe8c1427e2a5a998e28f065234ad4a9bb8af3c52",
+    "new:186dc6edabcbaa041457aa22f799c781659af127c32c93d1e1fdb985f88b60ac:91b21e34687db15b262cb0590cfbcc9ba0af15aed7954ad875877d482212629f",
+    "337",
+    "335",
+    "425",
+    "426",
+    "428",
+    "427",
+    "336",
+    "328",
+    "329",
+    "new:1651491b1f1cdac82d995c747dfccbd55b1fd872f816860749f1b5fd1a1e0f0e:009181237adade8d0a17b22bff501c0b3741a1074133602609741f9e0c3951d0",
+    "500",
+    "501",
+    "504",
+    "503",
+    "506",
+    "505",
+    "502"
+  ]
+}
