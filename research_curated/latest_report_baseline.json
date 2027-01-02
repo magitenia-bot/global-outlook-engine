@@ -442,19 +442,19 @@
     "Ninety One|Obbligazionario emergenti|relative|positive"
   ],
   "produced_at_local": "2027-01-02T12:56:07.889+01:00",
-  "html_sha256": "158c82bd2cd258fbfb2a03f5628e1cb492b267e6cb12fdd19e1293df433fec51",
-  "html_size": 58199,
+  "html_sha256": "65e96d8ac43e11f494d844b93f0c4138514eb7fae3b022a3220c1e538ba4e13b",
+  "html_size": 58223,
   "publication_verified": {
     "analytical_day": "2027-01-02",
-    "checked_at_utc": "2027-01-02T12:10:01Z",
+    "checked_at_utc": "2027-01-02T12:16:56Z",
     "generated_at": "2027-01-02T12:56:07.889+01:00",
-    "html_sha256": "158c82bd2cd258fbfb2a03f5628e1cb492b267e6cb12fdd19e1293df433fec51",
+    "html_sha256": "65e96d8ac43e11f494d844b93f0c4138514eb7fae3b022a3220c1e538ba4e13b",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "4f6f5c08978dead8c12126a8aa5542e9492ce881"
+    "publisher_verified_commit": "d4bf52c63b07be371a05f57be2b0475b42f7d441"
   },
   "release_mode": "direct_weekly",
   "release_status": "official",
