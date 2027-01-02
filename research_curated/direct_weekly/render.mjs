@@ -55,7 +55,7 @@ if(macro){
  try{
   if(macro.date!==data.date||!Array.isArray(macro.themes)||macro.themes.length>10||new Set(macro.themes.map(t=>t.id)).size!==macro.themes.length)throw Error('Schema macro non valido');
   const used=new Set();
-  const evidenceFor=e=>{const r=data.rows.find(r=>r.house===e.house);if(!r||r.kind==='context'||!r.date||!r.summary.includes(e.excerpt)||typeof e.excerpt!=='string'||e.excerpt.length<8)throw Error('Evidenza macro non attribuita');return r};
+  const evidenceFor=e=>{const r=data.rows.find(r=>r.house===e.house);if(!r||r.kind==='context'||!r.date||typeof e.excerpt!=='string'||e.excerpt.length<8||!r.summary.includes(e.excerpt))throw Error('Evidenza macro non attribuita');const day=/^\d{4}-\d{2}-\d{2}$/.test(r.date),month=/^\d{4}-\d{2}$/.test(r.date),asOf=new Date(data.date+'T00:00:00Z'),first=new Date((day?r.date:r.date+'-01')+'T00:00:00Z');if((!day&&!month)||!Number.isFinite(first.getTime())||first>asOf||(asOf-first)/86400000>40)throw Error('Evidenza macro non recente');return r};
   const cards=macro.themes.map(t=>{
    if(!order.includes(t.signal)||!t.title||!t.label||!Array.isArray(t.contributions)||!t.conclusion||new Set(t.contributions.map(e=>e.house)).size!==t.contributions.length)throw Error('Tema macro non valido');
    const links=t.contributions.map(e=>{const r=evidenceFor(e);used.add(e.house);return '<li><div><a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(r.house)+'</strong></a> <span class="date-tag">'+esc(r.date)+'</span> <span class="macro-type">'+esc(e.type)+'</span></div><p>'+highlight(e.excerpt)+'</p></li>'});
