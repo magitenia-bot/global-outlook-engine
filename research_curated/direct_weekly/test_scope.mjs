@@ -31,6 +31,11 @@ test('new scope keeps 30x16, 97 unique documented observations, all legacy cells
  assert.deepEqual([...html.matchAll(/class="house-logo"[^>]+ alt="([^"]+)"/g)].map(m=>m[1]),expected);
  for(const row of d.rows)assert.ok(row.description.length>220);
  assert.ok(html.includes("Pubblicazione: 2026-12-18"));assert.ok(html.includes("Riferimento view: 2026-12-11"));
+ assert.equal(s.independent_evidence_houses,6);assert.equal(s.independent_matrix_houses,3);assert.equal(s.independent_view_count,10);
+ assert.ok(html.includes('id="independent"'));assert.ok(html.includes('class="report-nav"'));assert.ok(html.includes('position:sticky;top:0'));
+ assert.ok(html.includes('6.500'));assert.ok(html.includes('8.500'));assert.ok(html.includes('ESCLUSO: fuori finestra'));
  assert.ok(html.includes('NON UFFICIALE'));assert.ok(html.includes('id="macro"'));
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });
+
+test('invalid optional independent evidence cannot block or change manager report',()=>{const tmp=mkdtempSync(join(tmpdir(),'outlook-independent-'));try{const d=read('scope-test-2027-01-02.json');d.independent.rows[0].views[0].source='refold';const p=join(tmp,'data.json'),o=join(tmp,'report.html');fs.writeFileSync(p,JSON.stringify(d));execFileSync(process.execPath,[join(here,'render.mjs'),p,o],{stdio:['ignore','ignore','pipe']});const s=JSON.parse(fs.readFileSync(o+'.summary.json','utf8'));assert.equal(s.view_count,97);assert.equal(s.independent_view_count,0);assert.ok(fs.readFileSync(o,'utf8').includes('Nessuna evidenza indipendente recente validata'));}finally{fs.rmSync(tmp,{recursive:true,force:true})}});
