@@ -441,20 +441,20 @@
     "HSBC Asset Management|Azionario emergenti|qualitative|positive",
     "Ninety One|Obbligazionario emergenti|relative|positive"
   ],
-  "produced_at_local": "2027-01-02T14:03:27.331+01:00",
-  "html_sha256": "6122003ce81e42b534e1746636812088af08fd54f9a312ff24848ff4ca9af12e",
-  "html_size": 362102,
+  "produced_at_local": "2027-01-02T14:11:20.910+01:00",
+  "html_sha256": "8509d3404efff353d17cb42801b479f47d69b26238cbc9ac4b64a815d4205660",
+  "html_size": 383775,
   "publication_verified": {
     "analytical_day": "2027-01-02",
-    "checked_at_utc": "2027-01-02T13:04:35Z",
-    "generated_at": "2027-01-02T14:03:27.331+01:00",
-    "html_sha256": "6122003ce81e42b534e1746636812088af08fd54f9a312ff24848ff4ca9af12e",
+    "checked_at_utc": "2027-01-02T13:12:55Z",
+    "generated_at": "2027-01-02T14:11:20.910+01:00",
+    "html_sha256": "8509d3404efff353d17cb42801b479f47d69b26238cbc9ac4b64a815d4205660",
     "http_status": 200,
     "matrix": [
       30,
       16
     ],
-    "publisher_verified_commit": "820d92405c5605d1f62cb6854219ae4884c5946a"
+    "publisher_verified_commit": "f2645555e85b548c0e06f12555ef99728c8b3289"
   },
   "release_mode": "direct_weekly",
   "release_status": "official",
@@ -464,6 +464,15 @@
     "publisher_repository": "magitenia-bot/trading-system-professional"
   },
   "previous_edition": "53259855041-1",
-  "layout_revision": "loghi-letture-20270102",
-  "previous_layout_sha256": "d87dbfcf049d161a5f9bf286e1bc9ef6c13908e905bda81ee3fb004ca4edede9"
+  "layout_revision": "macro-20270102",
+  "previous_layout_sha256": "6122003ce81e42b534e1746636812088af08fd54f9a312ff24848ff4ca9af12e",
+  "macroeconomic_reading": {
+    "source": "research_curated/direct_weekly/macro_2027-01-02.json",
+    "sha256": "243094c517ddef7bd94f60bd609d8d717530a25cfc0df3f642af72b91e3fbd44",
+    "case_count": 18,
+    "theme_count": 6,
+    "contribution_count": 32,
+    "method": "qualitative-from-existing-source-summaries",
+    "headline": "Crescita ancora resiliente, ma condizioni finanziarie selettive e allentamento monetario non uniforme."
+  }
 }
