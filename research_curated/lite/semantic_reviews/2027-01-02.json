@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "candidate_id": "e48b37b7becc0358cade0b8c15fad8ce04a166155a2e7e2a25a2bfd4415ad6e9",
+      "checked_at": "2027-01-02T11:34:22+01:00",
+      "source": "https://research-center.amundi.com/article/global-investment-views-january-2027",
+      "publication_date": "2026-12-29",
+      "outcome": "verified_view",
+      "reason": "Testo pubblico e data documentale verificati; solo orientamenti espliciti in parafrasi, nessun dato riservato o metadato inferito. Gate locale esistente: tutte le osservazioni ammesse; eventuali grafici non interpretati.",
+      "views_admitted": 10
+    },
+    {
+      "candidate_id": "1b54437281d776fd3436e6cea897362ca33264a1b966284a283b7591b02a84f2",
+      "checked_at": "2027-01-02T11:34:22+01:00",
+      "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/insights/portfolio-insights/asset-class-views/asset-allocation-views/",
+      "publication_date": "2026-12-23",
+      "outcome": "verified_view",
+      "reason": "Testo pubblico e data documentale verificati; solo orientamenti espliciti in parafrasi, nessun dato riservato o metadato inferito. Gate locale esistente: tutte le osservazioni ammesse; eventuali grafici non interpretati.",
+      "views_admitted": 4
+    }
+  ]
+}
