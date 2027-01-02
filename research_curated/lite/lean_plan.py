@@ -30,7 +30,8 @@ def rank(row, cfg, now, known, reviews):
     title=(row.get("incremental_hint") or {}).get("title","")
     text=path+" "+title
     if re.search(r"\.(?:jpe?g|png|gif|webp|svg|ico|css|js|woff2?|mp4|mp3)$",path,re.I):return None,"non_documento"
-    if NOISE.search(path):return None,"rumore"
+    if NOISE.search(path) or re.search(r"/(?:financial-products|directories|shares)/",path):return None,"rumore"
+    if any(k.lower() in {"q","search","query","host","theme","capability"} for k,v in parse_qsl(p.query)):return None,"indice"
     review=reviews.get(row["id"])
     if review and review.get("outcome") in TERMINAL and same_revision(row,review):
         return None,"gia_esaminato"
@@ -59,9 +60,11 @@ def rank(row, cfg, now, known, reviews):
     if not official and p.hostname not in secondary_hosts and (row.get("incremental_hint") or {}).get("priority")!="P1":
         return None,"secondaria_non_prioritaria"
     last=path.rstrip("/").rsplit("/",1)[-1]
-    hub=last in NAV or bool(re.search(r"/(?:publications|topics|collections|series)/[^/]+/?$",path)) or last in {"markets","the-markets","market-insights","analisi-di-mercato","outlooks","market-pulse","global-investment-outlook.html","vemo-return-forecasts.html"}
+    hub=p.hostname=="news.google.com" or last in NAV or bool(re.search(r"/(?:publications|topics|collections|series)/[^/]+/?$",path)) or last in {"markets","the-markets","market-insights","analisi-di-mercato","outlooks","market-pulse","investment-outlook","global-investment-outlook.html","weekly-market-recap","the-weekly-brief","vemo-return-forecasts.html"}
     article=not hub and bool(dated or year or path.endswith(".pdf") or len(last.split("-"))>=3 or re.search(r"/(?:article|articles|portfolio-perspectives)/[^/]+$",path))
     if not article and not primary and not title:return None,"indice"
+    if not official and p.hostname in secondary_hosts and clean(url) not in {clean(u) for u in cfg.get("fallback",[])} and row["manager"].split()[0].casefold() not in text.casefold():
+        return None,"secondaria_attribuzione_da_verificare"
     score=(35 if article else 0)+(12 if official else 0)+(8 if family=="strategia" else 0)+(10 if dated else 0)+(9 if year else 0)+max(0,12-int(age/3))+(3 if primary else 0)
     hashes={s["source_sha256"] for s in row.get("sources",[]) if s.get("direct") and not s.get("truncated") and s.get("source_sha256")}
     return {"id":row["id"],"url":url,"title":title or None,"topic":family,"score":score,
@@ -94,7 +97,9 @@ def build(root,rows,config,now=None):
         if not selected:
             # A hub is a fallback discovery pointer, not a document to classify.
             pointer=next((d for d in unique.values() if d["configured_primary"]),None)
-            if pointer is None and not ranked:
+            if pointer is None:
+                pointer=next(iter(unique.values()),None)
+            if pointer is None:
                 u=cfg["primary"]
                 key=hashlib.sha256(json.dumps((manager,u),ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
                 review=reviews.get(key)
