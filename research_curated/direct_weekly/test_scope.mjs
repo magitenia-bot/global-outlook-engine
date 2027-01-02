@@ -32,7 +32,7 @@ test('new scope keeps 30x16, 97 unique documented observations, all legacy cells
  for(const row of d.rows)assert.ok(row.description.length>220);
  assert.ok(html.includes("Pubblicazione: 2026-12-18"));assert.ok(html.includes("Riferimento view: 2026-12-11"));
  assert.equal(s.independent_evidence_houses,10);assert.equal(s.independent_matrix_houses,6);assert.equal(s.independent_view_count,16);
- assert.ok(html.includes('id="independent"'));assert.ok(html.includes('class="report-nav"'));assert.ok(html.includes('position:sticky;top:0'));
+ assert.ok(html.includes('id="independent"'));assert.ok(html.indexOf('id="case"')<html.indexOf('id="independent"'));assert.ok(html.indexOf('id="independent"')<html.indexOf('id="confronto"'));assert.ok(html.indexOf('href="#case">Case di gestione')<html.indexOf('href="#independent">Independent Research'));assert.ok(html.includes('class="report-nav"'));assert.ok(html.includes('position:sticky;top:0'));
  assert.ok(html.includes('6.500'));assert.ok(html.includes('8.500'));assert.ok(html.includes('ESCLUSO: fuori finestra'));assert.ok(html.includes('Lettura delle 12 società'));assert.ok(html.includes('Alpine Macro / Oxford Economics'));assert.ok(html.includes('The Conference Board'));
  assert.ok(html.includes('NON UFFICIALE'));assert.ok(html.includes('id="macro"'));
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
