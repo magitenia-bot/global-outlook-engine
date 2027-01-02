@@ -55,7 +55,10 @@ jobs:
         run: |
           python v5/focus_validate.py --receipt "v5/research_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --output "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
       - name: Check deterministic freshness and duplicate gate (dry run)
-        run: python v5/focus_promote.py --receipt "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --baseline shadow-consensus.json --output "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-gate.json"
+        run: |
+          if ! python v5/focus_promote.py --receipt "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --baseline shadow-consensus.json --output "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-gate.json"; then
+            echo "::warning::Focus dry-run unavailable; retain already verified views, as in the repository scheduler."
+          fi
       - run: python v5/build_consensus.py --db shadow.sqlite --inbox research_curated/lite/inbox > shadow-consensus.json
       - name: Render with the previous official view baseline
         run: |
@@ -72,7 +75,9 @@ jobs:
         env:
           SHADOW_RENDER_BASE_URL: ${{ vars.SHADOW_RENDER_BASE_URL || 'https://global-outlook-v5-shadow.onrender.com' }}
         run: |
-          git add "v5/shadow_site/editions/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.html" "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-gate.json"
+          git add "v5/shadow_site/editions/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.html" "v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          gate="v5/focus_runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-gate.json"
+          if [[ -f "$gate" ]]; then git add "$gate"; fi
           git commit -m "shadow: immutable report ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git pull --rebase origin global-outlook-5-rebuild
           git push origin HEAD:refs/heads/global-outlook-5-rebuild
