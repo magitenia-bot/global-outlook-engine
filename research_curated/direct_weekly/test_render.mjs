@@ -29,17 +29,31 @@ test('visual direction, coverage, keyword emphasis and matrix are derived from t
   if(n<3)assert.equal(p.signal,'missing');
  }
  assert.ok(html.includes('EDIZIONE UFFICIALE')); assert.ok(!html.includes('NON SOSTITUISCE'));
- assert.ok(html.includes('role="img" aria-label='));
+ assert.ok(html.includes('role="group" aria-label='));
  assert.ok(!html.includes('class="segment missing"'));
  assert.ok(!html.includes('class="chip positive">+ '));
  assert.ok(!html.includes('class="chip negative">− '));
  assert.ok(html.includes('class="chip positive">↑ '));
  assert.ok(html.includes('class="chip negative">↓ '));
  assert.ok(html.includes('class="chip missing">n.d. '));
+ assert.ok(html.includes('class="chip neutral">= '));
+ assert.ok(!html.includes('class="chip mixed"'));
+ assert.ok(!html.includes('<th title="Indicazione mista">M</th>'));
+ assert.ok(html.includes('id="view-tooltip"'));
+ assert.doesNotThrow(()=>new Function(html.match(/<script>([\s\S]+?)<\/script>/)[1]));
+ assert.ok(html.includes('.segment.neutral{background:#e9be27}'));
  const bars=[...html.matchAll(/<div class="distribution"[^>]*>(.*?)<\/div>/g)];
  const available=summary.profiles.filter(p=>p.n>0);
  assert.equal(bars.length,available.length*2);
- bars.forEach((b,i)=>assert.equal([...b[1].matchAll(/style="flex:(\d+)"/g)].reduce((sum,m)=>sum+Number(m[1]),0),available[i%available.length].n));
+ bars.forEach((b,i)=>{
+  const p=available[i%available.length];
+  assert.equal([...b[1].matchAll(/style="flex:(\d+)"/g)].reduce((sum,m)=>sum+Number(m[1]),0),p.n);
+  for(const [,stance,count,encoded] of b[1].matchAll(/class="segment (\w+)" style="flex:(\d+)" data-view-label="[^"]+" data-houses="([^"]+)"/g)){
+   const names=JSON.parse(encoded.replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&'));
+   assert.deepEqual(names,snapshot.rows.filter(h=>h.views.some(v=>v.asset===p.asset&&v.stance===stance)).map(h=>h.house));
+   assert.equal(names.length,Number(count));
+  }
+ });
  assert.equal((html.match(/class="note no-indications"/g)||[]).length,2*summary.profiles.filter(p=>p.n===0).length);
  assert.ok(html.includes('Case contribuenti'));
  assert.ok(html.includes('matrice completa')||html.includes('Matrice completa'));
@@ -50,3 +64,5 @@ test('invalid optional macro attribution does not alter the analytical matrix or
  const tmp=mkdtempSync(join(tmpdir(),'outlook-macro-'));
  try{ const x=JSON.parse(fs.readFileSync(join(here,'2027-01-02.json'),'utf8'));const m=JSON.parse(fs.readFileSync(join(here,'macro_2027-01-02.json'),'utf8'));m.themes[0].contributions[0].excerpt='NON DOCUMENTATO';x.macro=m;const p=join(tmp,'input.json'),o=join(tmp,'report.html');fs.writeFileSync(p,JSON.stringify(x));execFileSync(process.execPath,[join(here,'render.mjs'),p,o],{stdio:['ignore','ignore','pipe']});const r=JSON.parse(fs.readFileSync(o+'.summary.json','utf8'));assert.equal(r.macro_case_count,0);assert.equal(r.view_count,64);assert.ok(!fs.readFileSync(o,'utf8').includes('id="macro"'));}finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });
+
+test('explicit mixed stance is preserved and shown only when present',()=>{const tmp=mkdtempSync(join(tmpdir(),'outlook-mixed-'));try{const x=JSON.parse(fs.readFileSync(join(here,'2027-01-02.json'),'utf8'));const row=x.rows.find(r=>r.views.length);row.views[0].stance='mixed';const source=join(tmp,'source.json'),report=join(tmp,'report.html');fs.writeFileSync(source,JSON.stringify(x));execFileSync(process.execPath,[join(here,'render.mjs'),source,report]);const html=fs.readFileSync(report,'utf8');const summary=JSON.parse(fs.readFileSync(report+'.summary.json','utf8'));assert.equal(summary.view_count,64);assert.ok(html.includes('<th title="Indicazione mista">M</th>'));assert.ok(html.includes('class="chip mixed">M 1'));assert.ok(html.includes('class="segment mixed"'));}finally{fs.rmSync(tmp,{recursive:true,force:true})}});
