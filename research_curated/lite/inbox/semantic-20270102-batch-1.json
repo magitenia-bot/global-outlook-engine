@@ -1,0 +1,24 @@
+{
+  "schema": "5.1-lean",
+  "manager": "Allianz Global Investors",
+  "source_url": "https://www.allianzgi.com/en/insights/critical-commodities-gold-price-outlook",
+  "publication_date": "2026-12-17",
+  "checked_at": "2027-01-02T12:06:20+01:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "outcome": "validated",
+  "document_title": "Gold price outlook | Allianz Global Investors",
+  "views": [
+    {
+      "asset": "Oro",
+      "stance": "positive",
+      "evidence": "Gli acquisti delle banche centrali e i rischi geopolitici e fiscali sostengono la convinzione strutturale sull'oro; l'esposizione tattica è stata ridotta.",
+      "mandate": "multi-asset",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "horizon": "lungo termine"
+    }
+  ]
+}

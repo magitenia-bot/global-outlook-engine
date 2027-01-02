@@ -1,0 +1,23 @@
+{
+  "schema": "5.1-lean",
+  "manager": "Morgan Stanley Investment Management",
+  "source_url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/global-fixed-income-bulletin/relief-without-reversal.html",
+  "publication_date": "2026-12-21",
+  "checked_at": "2027-01-02T12:06:20+01:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "outcome": "validated",
+  "document_title": "Relief Without Reversal | Morgan Stanley",
+  "views": [
+    {
+      "asset": "Obbligazionario emergenti",
+      "stance": "positive",
+      "evidence": "Mantiene un sovrappeso, pur riducendolo per valutazioni e scenario monetario meno favorevoli.",
+      "mandate": "Broad Markets Fixed Income",
+      "view_kind": "allocation",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false
+    }
+  ]
+}

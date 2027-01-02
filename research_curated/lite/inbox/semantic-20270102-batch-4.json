@@ -1,0 +1,35 @@
+{
+  "schema": "5.1-lean",
+  "manager": "Allianz Global Investors",
+  "source_url": "https://www.allianzgi.com/en/insights/fixed-income-forward-december-2026",
+  "publication_date": "2026-12-16",
+  "checked_at": "2027-01-02T12:06:20+01:00",
+  "source_type": "official",
+  "attribution_verified": true,
+  "outcome": "validated",
+  "document_title": "2027: Year of the creditor | AllianzGI",
+  "views": [
+    {
+      "asset": "Governativi USA MLT",
+      "stance": "positive",
+      "evidence": "Per il breve periodo, l'appiattimento della curva e i riacquisti del Tesoro sostengono i Treasury a lunga scadenza.",
+      "mandate": "reddito fisso",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "horizon": "breve termine"
+    },
+    {
+      "asset": "Obbligazionario emergenti",
+      "stance": "positive",
+      "evidence": "Il team ha aumentato selettivamente il rischio nel debito emergente, in particolare hard currency e mercati a maggiore rendimento.",
+      "mandate": "reddito fisso",
+      "view_kind": "qualitative",
+      "explicit_stance": true,
+      "evidence_verified": true,
+      "explicit_neutral": false,
+      "scope": "hard currency e mercati a rendimento elevato"
+    }
+  ]
+}
