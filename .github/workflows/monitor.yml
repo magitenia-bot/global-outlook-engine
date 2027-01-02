@@ -1,25 +1,8 @@
 name: Global Outlook - Source Extraction
 
+# Legacy archived: automatic execution retired 02/01/2027 for Direct weekly; manual fallback only.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/monitor.yml'
-      - 'test_*.py'
-      - 'acquire.py'
-      - 'snapshot_sources.py'
-      - 'discover.py'
-      - 'verify_documents_v2.py'
-      - 'select_outlooks_v21.py'
-      - 'extract_views.py'
-      - 'document_content.py'
-      - 'collect_document_evidence.py'
-      - 'analyze_evidence.py'
-      - 'propose_stances.py'
-      - 'sources.csv'
-  schedule:
-    - cron: '0 4,5 * * *'
 
 permissions:
   contents: write

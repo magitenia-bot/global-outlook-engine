@@ -1,16 +1,6 @@
 name: Global Outlook incremental research monitor
+# Legacy archived: automatic execution retired 02/01/2027 for Direct weekly; manual fallback only.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'research_monitor.py'
-      - 'sources.csv'
-      - 'test_research_source_coverage.py'
-      - 'test_build_review_queue.py'
-      - 'build_review_queue.py'
-  schedule:
-    - cron: '17 */2 * * *'
-    - cron: '10 2 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -19,6 +9,7 @@ on:
         default: hourly
         type: choice
         options: [hourly, daily]
+
 permissions:
   contents: write
 concurrency:

@@ -1,12 +1,8 @@
 name: Global Outlook 5 - Scheduler repository
+# Legacy archived: automatic execution retired 02/01/2027 for Direct weekly; manual fallback only.
 on:
-  schedule:
-    - cron: '7 * * * *'
-    - cron: '47 4,5 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/global-outlook-v5-scheduler.yml']
+
 permissions:
   contents: write
 concurrency:

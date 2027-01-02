@@ -1,14 +1,10 @@
 name: Global Outlook v5 — daily candidate
 # Scheduled workflows run on the default branch. The analysis is checked out
 # from the approved rebuild branch, not from main. Only a candidate is built.
+# Legacy archived: automatic execution retired 02/01/2027 for Direct weekly; manual fallback only.
 on:
-  schedule:
-    - cron: '15 4 * * *'
-    - cron: '15 5 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/global-outlook-v5-daily-prep.yml']
+
 permissions:
   contents: write
 concurrency:
